@@ -425,7 +425,7 @@ def run_sync():
                     {"category": "General / OBC / EWS", "fee": "₹100/- (मानक)", "note": "ऑनलाइन माध्यम से देय"},
                     {"category": "SC / ST / PwD / Female", "fee": "₹0/- (निशुल्क)", "note": "आवेदन शुल्क में 100% छूट"}
                 ],
-                "description": it['description'] or clean_title,
+                "description": f"{clean_title} — {org} की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
                 "links": [
                     {"title": f"आधिकारिक पोर्टल ({verified_board})", "url": clean_portal_url, "type": "primary"},
                     {"title": "National Portal of India", "url": "https://india.gov.in", "type": "outline"}

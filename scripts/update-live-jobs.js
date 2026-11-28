@@ -176,7 +176,7 @@ async function run() {
             isOfficialVerified: true,
             isJustIn: true,
             discoveredAt: new Date().toISOString(),
-            description: item.description || item.title,
+            description: `${item.title} — ${org} की आधिकारिक सूचना, पात्रता व आवेदन लिंक।`,
             links: [
               { title: `आधिकारिक पोर्टल (${org})`, url: url, type: 'primary' },
               { title: 'National Portal of India', url: 'https://india.gov.in', type: 'outline' }
