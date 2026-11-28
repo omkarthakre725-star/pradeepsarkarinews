@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us (हमारे बारे में) - Pradeep Sarkari News</title>
+  <meta name="description" content="About Pradeep Sarkari News - India's modern, authentic, and fast career guidance portal for government jobs, admit cards, exam results, and educational tools.">
+  <link rel="canonical" href="about.html">
+
+  <!-- Security Headers (Anti-Sniff & Referrer Policy) -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Performance Preconnect & DNS-Prefetch -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .legal-container {
+      padding: 30px 0 60px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .legal-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .legal-header {
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .legal-title {
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+    [data-theme="dark"] .legal-title {
+      color: #93c5fd;
+    }
+    .legal-meta {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .legal-content h2 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 28px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent-green);
+    }
+    [data-theme="dark"] .legal-content h2 {
+      color: #93c5fd;
+    }
+    .legal-content p {
+      font-size: 0.94rem;
+      color: var(--text-main);
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 18px 0;
+    }
+    .mission-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .mission-box i {
+      font-size: 1.6rem;
+      color: var(--primary-light);
+      margin-top: 4px;
+    }
+    .disclaimer-alert-box {
+      background: rgba(220, 38, 38, 0.06);
+      border: 1px solid var(--accent-red);
+      border-left: 5px solid var(--accent-red);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-left">
+        <a href="index.html" style="color:white; font-weight:600;"><i class="fas fa-arrow-left"></i> Home (होमपेज पर जाएं)</a>
+        <span style="color:#94a3b8;">/</span>
+        <span style="font-weight:600; color:#fef08a;"><i class="fas fa-info-circle"></i> About Pradeep Sarkari News</span>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-legal-icons">
+          <a href="about.html" class="corner-icon-link" title="About Us (हमारे बारे में)" style="background:rgba(255,255,255,0.25);">
+            <i class="fas fa-info-circle"></i>
+            <span>About</span>
+          </a>
+          <a href="privacy-policy.html" class="corner-icon-link" title="Privacy Policy (गोपनीयता नीति)">
+            <i class="fas fa-user-shield"></i>
+            <span>Privacy</span>
+          </a>
+          <a href="terms.html" class="corner-icon-link" title="Terms & Disclaimer (नियम व शर्तें)">
+            <i class="fas fa-gavel"></i>
+            <span>Terms</span>
+          </a>
+          <a href="contact.html" class="corner-icon-link" title="Contact Support (संपर्क करें)">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+          </a>
+        </div>
+        <button id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Dark/Light Mode" style="margin-left:4px;">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header-main" style="padding: 14px 0;">
+    <div class="container header-row">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon" style="width: 44px; height: 44px; background: #ffffff; padding: 3px; overflow: hidden;">
+          <img src="assets/logo-icon.png" alt="Pradeep Sarkari News Logo" style="width: 100%; height: 100%; object-fit: contain;">
+        </div>
+        <div class="brand-titles">
+          <a href="index.html" class="brand-name" style="font-size: 1.4rem;">
+            PRADEEP SARKARI <span class="highlight">NEWS</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <a href="index.html" class="col-action-btn" style="background:var(--primary); color:white; padding:8px 16px;">
+          <i class="fas fa-home"></i> Back to Jobs Portal
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="legal-container">
+    <div class="container">
+      <div class="legal-card">
+        
+        <div class="legal-header">
+          <h1 class="legal-title">About Us (हमारे बारे में)</h1>
+          <div class="legal-meta">
+            <span><i class="fas fa-award" style="color:var(--accent-amber);"></i> Independent Educational Initiative</span>
+            <span>•</span>
+            <span><i class="fas fa-users"></i> Dedicated to Indian Aspirants</span>
+            <span>•</span>
+            <span><i class="fas fa-shield-alt"></i> 100% Original & Copyright-Free</span>
+          </div>
+        </div>
+
+        <div class="legal-content">
+          <p>
+            <strong>Pradeep Sarkari News (प्रदीप सरकारी न्यूज़)</strong> भारत का एक आधुनिक, विश्वसनीय और त्वरित गति से कार्य करने वाला स्वतंत्र शैक्षिक एवं करियर सूचना पोर्टल है। हमारा उद्देश्य भारत के कोने-कोने में रहने वाले युवाओं और प्रतियोगी परीक्षाओं की तैयारी कर रहे विद्यार्थियों को केंद्र एवं राज्य सरकारों की सभी आधिकारिक भर्तियों, प्रवेश पत्रों (Admit Cards), परीक्षा परिणामों (Results), उत्तर कुंजियों (Answer Keys), और विस्तृत पाठ्यक्रमों (Syllabus) की सही व निष्पक्ष जानकारी सबसे पहले उपलब्ध कराना है।
+          </p>
+
+          <h2>हमारा ध्येय एवं संकल्प (Our Mission & Vision)</h2>
+          <p>
+            इंटरनेट पर सरकारी नौकरियों से जुड़ी जानकारी की भरमार है, लेकिन कई बार भ्रामक शीर्षकों, जटिल नेविगेशन और अत्यधिक विज्ञापनों के कारण अभ्यर्थियों का कीमती समय नष्ट होता है। <strong>Pradeep Sarkari News</strong> को इस प्रकार विकसित किया गया है कि विद्यार्थी को बिना किसी भटकाव के, सिर्फ 1-क्लिक में उसकी पात्रता, पद संख्या, आवेदन शुल्क और आधिकारिक लिंक मिल सके।
+          </p>
+
+          <div class="mission-grid">
+            <div class="mission-box">
+              <i class="fas fa-bolt"></i>
+              <div>
+                <h4 style="margin:0 0 4px; font-weight:800; font-size:1rem; color:var(--text-main);">सुपरफास्ट एवं लाइव अपडेट्स</h4>
+                <p style="margin:0; font-size:0.86rem; color:var(--text-muted); line-height:1.5;">24x7 ऑटो-सिंक तकनीक के जरिए जैसे ही कोई भर्ती, एडमिट कार्ड या रिजल्ट निकलता है, वह तुरंत पोर्टल पर उपलब्ध होता है।</p>
+              </div>
+            </div>
+
+            <div class="mission-box">
+              <i class="fas fa-check-double"></i>
+              <div>
+                <h4 style="margin:0 0 4px; font-weight:800; font-size:1rem; color:var(--text-main);">100% प्रामाणिक स्रोत</h4>
+                <p style="margin:0; font-size:0.86rem; color:var(--text-muted); line-height:1.5;">प्रत्येक सूचना की सत्यता आधिकारिक गजट (Employment News) और अधिकृत आयोगों (SSC, UPSC, Railway, Police) के माध्यम से सत्यापित की जाती है।</p>
+              </div>
+            </div>
+
+            <div class="mission-box">
+              <i class="fas fa-crop-alt"></i>
+              <div>
+                <h4 style="margin:0 0 4px; font-weight:800; font-size:1rem; color:var(--text-main);">मुफ्त उपयोगी टूल्स (Toolkit)</h4>
+                <p style="margin:0; font-size:0.86rem; color:var(--text-muted); line-height:1.5;">फोटो व सिग्नेचर रिसाइज़र (20-50 KB), आयु कैलकुलेटर, 7वां वेतन आयोग सैलरी कैलकुलेटर और दैनिक करंट अफेयर्स क्विज़।</p>
+              </div>
+            </div>
+
+            <div class="mission-box">
+              <i class="fas fa-mobile-alt"></i>
+              <div>
+                <h4 style="margin:0 0 4px; font-weight:800; font-size:1rem; color:var(--text-main);">मोबाइल एवं डेटा अनुकूल</h4>
+                <p style="margin:0; font-size:0.86rem; color:var(--text-muted); line-height:1.5;">धीमे 2G/3G इंटरनेट पर भी बिजली जैसी तेज लोडिंग गति, डार्क/लाइट थीम और बिना किसी भारी स्क्रिप्ट के स्वच्छ लेआउट।</p>
+              </div>
+            </div>
+          </div>
+
+          <h2>हमारी संपादकीय नीति एवं बौद्धिक संपदा (Editorial Standards & Original Content)</h2>
+          <p>
+            <strong>Pradeep Sarkari News</strong> एक पूर्णतः स्वतंत्र शैक्षिक मंच है जो किसी भी अन्य निजी एग्रीगेटर पोर्टल (जैसे Sarkari Result आदि) की सामग्री या डिजाइन का प्रतिरूपण नहीं करता है। हमारे सभी आर्टिकल्स, सारांश, तालिकाएं और इन-बिल्ट टूल्स (Age Calculator, Photo Resizer आदि) मूल रूप से तैयार किए गए हैं।
+          </p>
+          <p>
+            भारतीय कॉपीराइट अधिनियम 1957 (धारा 52) के तहत केंद्र व राज्य सरकारों द्वारा जारी सभी परीक्षा तिथियां, पद संख्या, पात्रता नियम और सरकारी विज्ञापन सार्वजनिक डोमेन (Public Domain) के अंतर्गत आते हैं। हमारी टीम सीधे अधिकृत आयोगों की आधिकारिक वेबसाइटों से ही डेटा संकलित करती है:
+          </p>
+          <ol style="margin-left:20px; line-height:1.8; font-size:0.92rem;">
+            <li><strong>आधिकारिक विज्ञापन (Official Notification PDF):</strong> संबंधित भर्ती बोर्ड (जैसे SSC, UPSC, UPPRPB, RRB, NTA) द्वारा जारी विस्तृत अधिसूचना का अध्ययन।</li>
+            <li><strong>पात्रता व आरक्षण सत्यापन:</strong> आयु सीमा, शैक्षणिक योग्यता, आरक्षण वार रिक्तियों (UR, OBC, EWS, SC, ST) और परीक्षा शुल्क का सटीक मिलान।</li>
+            <li><strong>सीधे आधिकारिक लिंक्स:</strong> केवल अधिकृत सरकारी सर्वरों के ही अप्लाई लिंक, रिजल्ट लिंक एवं एडमिट कार्ड लिंक प्रदान करना ताकि अभ्यर्थियों के साथ कोई साइबर फ्रॉड न हो।</li>
+          </ol>
+
+          <!-- Non-Government Organization Disclaimer (Mandatory for AdSense & Legal Transparency) -->
+          <div class="disclaimer-alert-box">
+            <h3 style="margin-top:0; color:var(--accent-red); font-size:1.05rem;"><i class="fas fa-exclamation-triangle"></i> गैर-सरकारी सूचनात्मक पोर्टल (Non-Governmental Entity Notice)</h3>
+            <p style="margin-bottom:0; font-size:0.9rem; line-height:1.6; color:var(--text-main);">
+              <strong>Pradeep Sarkari News</strong> एक निजी एवं स्वतंत्र करियर सूचना पोर्टल है। इसका भारत सरकार, किसी राज्य सरकार, या किसी भी सरकारी मंत्रालय/आयोग से कोई प्रत्यक्ष या अप्रत्यक्ष संबंध नहीं है। हम किसी भी भर्ती का संचालन नहीं करते हैं। हमारा एकमात्र कार्य अभ्यर्थियों की सुविधा के लिए विभिन्न सरकारी स्रोतों से प्राप्त सूचनाओं को सरल, स्पष्ट और सुगम भाषा में संकलित कर प्रस्तुत करना है। अभ्यर्थियों से अनुरोध है कि आवेदन करने से पूर्व संबंधित विभाग की आधिकारिक वेबसाइट से विज्ञापन का मिलान अवश्य करें।
+            </p>
+          </div>
+
+          <h2>हमारी तकनीकी टीम एवं संपर्क (Our Team & Support)</h2>
+          <p>
+            <em>Pradeep Sarkari News</em> का संचालन अनुभवी वेब डेवलपर्स, शोधकर्ताओं और करियर मार्गदर्शकों की एक समर्पित टीम द्वारा किया जाता है। यदि आपके पास पोर्टल को और बेहतर बनाने के लिए कोई सुझाव, प्रतिक्रिया या सुधार की सूचना है, तो आपका सदैव स्वागत है।
+          </p>
+
+          <div style="background:var(--bg-subtle); padding:16px; border-radius:var(--radius-md); border:1px solid var(--border-color); font-size:0.9rem;">
+            <div><strong>मुख्य संपादक / पोर्टल संचालक:</strong> Pradeep Sarkari News Editorial Desk</div>
+            <div style="margin-top:4px;"><strong>सपोर्ट ईमेल:</strong> <a href="mailto:pradeepthkre1223@gmail.com" style="color:var(--primary-light); font-weight:700;">pradeepthkre1223@gmail.com</a></div>
+            <div style="margin-top:4px;"><strong>वेबसाइट:</strong> <a href="index.html" style="color:var(--primary-light); font-weight:700;">https://pradeepsarkarinews.com</a></div>
+            <div style="margin-top:4px;"><strong>मुख्य उद्देश्य:</strong> 100% निःशुल्क करियर मार्गदर्शन एवं सटीक भर्ती समाचार</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <div class="brand-titles">
+            <span class="brand-name" style="font-size:1.3rem;">PRADEEP SARKARI <span class="highlight">NEWS</span></span>
+          </div>
+          <p style="margin-top:10px; font-size:0.86rem; color:#94a3b8; line-height:1.6;">
+            भारत के युवाओं को नवीनतम सरकारी भर्तियों, प्रवेश पत्रों, परीक्षा परिणामों एवं शैक्षणिक योजनाओं की प्रामाणिक जानकारी उपलब्ध कराने वाला प्रमुख पोर्टल।
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>महत्वपूर्ण लिंक्स (Quick Links)</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#latest-jobs">Latest Jobs 2026-27</a></li>
+            <li><a href="index.html#admit-card">Admit Card Downloads</a></li>
+            <li><a href="index.html#results">Exam Results & Cutoff</a></li>
+            <li><a href="index.html#answer-key">Official Answer Keys</a></li>
+            <li><a href="index.html#toolkit">Super Career Tools</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>कानूनी नीतियां (Legal & AdSense Policy)</h4>
+          <ul class="footer-links-list">
+            <li><a href="about.html" style="color:#fef08a; font-weight:700;">About Us (हमारे बारे में)</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy (गोपनीयता नीति)</a></li>
+            <li><a href="terms.html">Terms & Conditions (नियम व शर्तें)</a></li>
+            <li><a href="disclaimer.html">Disclaimer (अस्वीकरण)</a></li>
+            <li><a href="contact.html">Contact Us (संपर्क करें)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>सहायता एवं संपर्क (Support)</h4>
+          <p style="font-size:0.85rem; color:#94a3b8; line-height:1.6;">
+            किसी भी भर्ती सूचना, फॉर्म सुधार या तकनीकी सहायता के लिए हमारे आधिकारिक ईमेल पर संपर्क करें:
+          </p>
+          <div style="margin-top:8px; font-weight:700; color:#38bdf8; font-size:0.88rem;">
+            <a href="mailto:pradeepthkre1223@gmail.com" style="color:#38bdf8;">pradeepthkre1223@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026-27 <strong>Pradeep Sarkari News</strong>. सर्वाधिकार सुरक्षित। (100% कॉपीराइट मुक्त एवं स्वतंत्र शैक्षिक पोर्टल)।
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App-Style Bottom Navigation for Mobile Phones -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <i class="fas fa-home"></i>
+      <span>होम</span>
+    </a>
+    <a href="index.html#latest-jobs" class="mobile-nav-item">
+      <i class="fas fa-briefcase"></i>
+      <span>जॉब्स</span>
+      <span class="mobile-nav-badge">New</span>
+    </a>
+    <a href="index.html#admit-card" class="mobile-nav-item">
+      <i class="fas fa-id-card"></i>
+      <span>एडमिट</span>
+    </a>
+    <a href="index.html#results" class="mobile-nav-item">
+      <i class="fas fa-trophy"></i>
+      <span>रिजल्ट</span>
+    </a>
+    <a href="https://wa.me/917067822423?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%98%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%A8%E0%A5%8C%E0%A4%95%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%AB%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE%20%E0%A4%AD%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%AF%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AC%E0%A4%A4%E0%A4%BE%E0%A4%8F%E0%A4%82%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="mobile-nav-item highlight">
+      <i class="fab fa-whatsapp"></i>
+      <span>फॉर्म ₹60</span>
+    </a>
+  </nav>
+
+  <script>
+    // Theme init
+    const savedTheme = localStorage.getItem('psn_theme') || 'light';
+    if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    document.getElementById('themeToggleBtn')?.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('psn_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('psn_theme', 'dark');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1006 @@
+/**
+ * ============================================================================
+ *  LATEST JOBS (नई सरकारी भर्तियाँ) - MANUAL DATA FILE
+ * ============================================================================
+ *  यहाँ से आप बिना बड़ी फाइल खोले नई Job आसानी से जोड़ सकते हैं।
+ *  नोट: सबसे ऊपर जो Job जोड़ेंगे, वो वेबसाइट के Latest Jobs कॉलम में ऊपर दिखेगी।
+ *
+ *  [COPY-PASTE TEMPLATE] नई Job जोड़ने के लिए नीचे दिए गए { ... }, ब्लॉक को
+ *  SARKARI_DATA.jobs = [ के ठीक बाद (सबसे ऊपर) पेस्ट करें और अपनी जानकारी भरें:
+ *
+ *    {
+ *      id: "my-new-job-2026",                      // यूनिक ID (बिना स्पेस के, छोटे अक्षरों में)
+ *      title: "SSC / Railway New Vacancy 2026 (1000 Posts)", // पूरा नाम (डिटेल पेज के लिए)
+ *      shortTitle: "SSC New Vacancy 2026 (1000 Posts)",     // कॉलम में दिखने वाला छोटा नाम
+ *      category: "latest-jobs",                    // इसे "latest-jobs" ही रहने दें
+ *      organization: "Staff Selection Commission", // विभाग / बोर्ड का नाम
+ *      postDate: "26 Nov 2026",                    // पोस्ट करने की तारीख
+ *      lastDate: "30 Dec 2026",                    // आवेदन की अंतिम तारीख
+ *      isOpen: true,                               // फॉर्म चालू है तो true, बंद है तो false
+ *      totalVacancy: "1000 Posts",                 // कुल पद (Vacancy)
+ *      badge: "New Bharti",                        // छोटा टैग (जैसे: New, Apply Online, Hot)
+ *      badgeType: "hot",                           // "hot" (लाल) या "new" (हरा)
+ *      qualification: "10th / 12th / Graduate Pass", // शैक्षणिक योग्यता
+ *      ageLimit: "18 to 27 Years",                 // आयु सीमा
+ *      applyLink: "https://ssc.gov.in",          // ऑनलाइन आवेदन (Apply) का लिंक
+ *      officialWebsite: "https://ssc.gov.in",    // आधिकारिक वेबसाइट का लिंक
+ *      description: "यहाँ भर्ती के बारे में संक्षिप्त जानकारी लिखें।",
+ *      links: [
+ *        { title: "Apply Online (ऑनलाइन आवेदन)", url: "https://ssc.gov.in", type: "primary" },
+ *        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://ssc.gov.in", type: "outline" }
+ *      ]
+ *    },
+ * ============================================================================
+ */
+
+SARKARI_DATA.jobs = [
+    {
+      id: "iaf-afcat-01-2027",
+      title: "Air Force AFCAT 01/2027 Recruitment (Flying & Ground Duty Branch) - 317 Posts",
+      shortTitle: "Air Force AFCAT 01/2027 Entry (317 Posts • Apply 01-30 Dec)",
+      category: "latest-jobs",
+      organization: "Indian Air Force (IAF)",
+      postDate: "25 Nov 2026",
+      lastDate: "Starts 01 Dec - 30 Dec 2026",
+      isOpen: false,
+      totalVacancy: "317 Posts (Flying Branch & Ground Duty Technical / Non-Technical)",
+      badge: "Apply 01-30 Dec",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree in Any Stream (with minimum 60% Marks & 50% in Maths & Physics at 10+2) OR B.E. / B.Tech Engineering Degree",
+      ageLimit: "Flying Branch: 20 to 24 Years. Ground Duty: 20 to 26 Years as on 01/01/2028",
+      applyLink: "https://afcat.cdac.in",
+      admitCardLink: "https://afcat.cdac.in",
+      officialWebsite: "https://careerindianairforce.cdac.in",
+      categoryVacancy: {
+        ur: "Flying: 28 Posts",
+        obc: "Technical (AE): 156 Posts",
+        ews: "Admin & Logistics: 89 Posts",
+        sc: "Accounts: 24 Posts",
+        st: "Meteorology: 20 Posts",
+        total: "317 Posts"
+      },
+      detailedFee: [
+        {"category": "सभी वर्ग (All Candidates - AFCAT Entry)", "fee": "₹550/- + GST", "note": "ऑनलाइन माध्यम द्वारा देय"},
+        {"category": "NCC Special Entry", "fee": "₹0/- (निशुल्क)", "note": "कोई परीक्षा शुल्क नहीं"}
+      ],
+      applicationFee: {
+        genObc: "₹550/-",
+        scStPh: "₹550/- (NCC: ₹0)",
+        female: "₹550/-"
+      },
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 के अंतिम सप्ताह में",
+        examStartDate: "फरवरी 2027 (ऑनलाइन CBT)",
+        examEndDate: "30 Dec 2026",
+        answerKeyDate: "परीक्षा समाप्ति के 5 दिन बाद",
+        resultExpected: "मार्च 2027 में जारी होगा"
+      },
+      importantDates: [
+        {"label": "अधिसूचना जारी", "value": "25 नवंबर 2026"},
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "01 दिसंबर 2026 (सुबह 11:00 बजे)"},
+        {"label": "ऑनलाइन आवेदन की अंतिम तिथि", "value": "30 दिसंबर 2026 (शाम 05:00 बजे तक)"},
+        {"label": "फीस भुगतान की अंतिम तिथि", "value": "30 दिसंबर 2026"},
+        {"label": "ऑनलाइन परीक्षा (CBT) तिथि", "value": "फरवरी 2027 (प्रस्तावित)"}
+      ],
+      selectionProcess: [
+        "चरण 1: ऑनलाइन कंप्यूटर आधारित परीक्षा (AFCAT CBT - 300 अंक, 100 प्रश्न)",
+        "चरण 2: एयर फोर्स सिलेक्शन बोर्ड (AFSB) 5 दिवसीय इंटरव्यू / साइकोलॉजिकल टेस्ट",
+        "चरण 3: भारतीय वायुसेना चिकित्सा बोर्ड द्वारा गहन मेडिकल परीक्षण"
+      ],
+      description: "भारतीय वायुसेना (IAF) द्वारा फ्लाइंग एवं ग्राउंड ड्यूटी (टेक्निकल/नॉन-टेक्निकल) शाखाओं में शॉर्ट सर्विस कमीशन (SSC) के तहत 317 राजपत्रित अधिकारी पदों पर ऑनलाइन आवेदन आमंत्रित किए गए हैं। ऑनलाइन आवेदन 01 दिसंबर से 30 दिसंबर 2026 तक स्वीकार किए जाएंगे।",
+      links: [
+        {"title": "IAF AFCAT 01/2027 आधिकारिक पोर्टल", "url": "https://afcat.cdac.in", "type": "primary"},
+        {"title": "भारतीय वायुसेना करियर वेबसाइट", "url": "https://careerindianairforce.cdac.in", "type": "outline"}
+      ]
+    },
+    {
+      id: "iocl-apprentice-1720-2026",
+      title: "IOCL Trade & Technician Apprentice Recruitment 2026 - 1,720 Posts",
+      shortTitle: "IOCL 1,720 Apprentice 2026 (10th/ITI/Diploma • Last Date: 15 Dec)",
+      category: "latest-jobs",
+      organization: "Indian Oil Corporation Limited (IOCL)",
+      postDate: "24 Nov 2026",
+      lastDate: "15 Dec 2026",
+      isOpen: true,
+      totalVacancy: "1,720 Posts (All India Refineries & Marketing Divisions)",
+      badge: "10th/ITI/Dip",
+      badgeType: "hot",
+      qualification: "10th Pass + ITI (Fitter, Electrician, Electronics, Welder, Machinist) OR 3 Years Diploma in Engineering OR B.Sc / B.Com / B.A. Degree",
+      ageLimit: "18 to 24 Years as on 30/11/2026 (OBC +3 Yrs, SC/ST +5 Yrs)",
+      applyLink: "https://iocl.com",
+      admitCardLink: "https://iocl.com",
+      officialWebsite: "https://iocl.com",
+      categoryVacancy: {
+        ur: "870 Posts",
+        obc: "450 Posts",
+        ews: "172 Posts",
+        sc: "148 Posts",
+        st: "80 Posts",
+        total: "1,720 Posts"
+      },
+      detailedFee: [
+        {"category": "सभी वर्ग (General / OBC / SC / ST / EWS)", "fee": "₹0/- (निशुल्क)", "note": "कोई आवेदन शुल्क नहीं है"}
+      ],
+      applicationFee: {
+        genObc: "₹0/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "दिसंबर 2026 के चौथे सप्ताह में",
+        examStartDate: "लिखित परीक्षा / मेरिट सत्यापन",
+        examEndDate: "15 Dec 2026",
+        answerKeyDate: "लागू नहीं",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "14 नवंबर 2026"},
+        {"label": "आवेदन की अंतिम तिथि", "value": "15 दिसंबर 2026 (शाम 05:00 बजे तक)"},
+        {"label": "दस्तावेज सत्यापन एवं मेरिट", "value": "जनवरी 2027"}
+      ],
+      selectionProcess: [
+        "चरण 1: योग्यता परीक्षा में प्राप्त अंकों के आधार पर ऑनलाइन लिखित परीक्षा / मेरिट",
+        "चरण 2: मूल दस्तावेज सत्यापन (Document Verification)",
+        "चरण 3: प्री-एंगेजमेंट मेडिकल परीक्षण"
+      ],
+      description: "इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) द्वारा संपूर्ण भारत के रिफाइनरी व मार्केटिंग डिविजनों में 1,720 ट्रेड व तकनीशियन अप्रेंटिस पदों पर ऑनलाइन आवेदन आमंत्रित। सभी वर्गों के लिए आवेदन पूरी तरह निशुल्क है। अंतिम तिथि 15 दिसंबर 2026 है।",
+      links: [
+        {"title": "IOCL अप्रेंटिस ऑनलाइन आवेदन लिंक", "url": "https://iocl.com", "type": "primary"},
+        {"title": "IOCL आधिकारिक पोर्टल", "url": "https://iocl.com", "type": "outline"}
+      ]
+    },
+    {
+      id: "ongc-apprentice-2236-2026",
+      title: "ONGC Apprentice Recruitment 2026-27 (Northern, Southern, Western & Eastern Sectors) - 2,236 Posts",
+      shortTitle: "ONGC Apprentice 2026 (2,236 Posts • Last Date: 14 Dec)",
+      category: "latest-jobs",
+      organization: "Oil and Natural Gas Corporation Limited (ONGC)",
+      postDate: "23 Nov 2026",
+      lastDate: "14 Dec 2026",
+      isOpen: true,
+      totalVacancy: "2,236 Posts (Dehradun, Delhi, Mumbai, Goa, Hazira, Mehsana, Ankleshwar)",
+      badge: "2,236 Posts",
+      badgeType: "hot",
+      qualification: "ITI in Relevant Trade (Electrician, Fitter, Welder, COPA) OR Diploma in Engineering OR Graduate in Any Stream",
+      ageLimit: "18 to 24 Years as on 14/12/2026 (Relaxation as per Govt Norms)",
+      applyLink: "https://ongcindia.com",
+      admitCardLink: "https://ongcindia.com",
+      officialWebsite: "https://ongcindia.com",
+      categoryVacancy: {
+        ur: "1,120 Posts",
+        obc: "580 Posts",
+        ews: "220 Posts",
+        sc: "216 Posts",
+        st: "100 Posts",
+        total: "2,236 Posts"
+      },
+      detailedFee: [
+        {"category": "सभी वर्ग (General / OBC / EWS / SC / ST)", "fee": "₹0/- (निशुल्क)", "note": "कोई आवेदन शुल्क नहीं"}
+      ],
+      applicationFee: {
+        genObc: "₹0/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "लागू नहीं (सीधी मेरिट भर्ती)",
+        examStartDate: "कोई लिखित परीक्षा नहीं",
+        examEndDate: "14 Dec 2026",
+        answerKeyDate: "लागू नहीं",
+        resultExpected: "25 दिसंबर 2026 को मेरिट सूची"
+      },
+      importantDates: [
+        {"label": "ऑनलाइन फॉर्म प्रारंभ", "value": "20 नवंबर 2026"},
+        {"label": "ऑनलाइन आवेदन की अंतिम तिथि", "value": "14 दिसंबर 2026 (शाम 06:00 बजे)"},
+        {"label": "परिणाम / मेरिट घोषणा", "value": "25 दिसंबर 2026"}
+      ],
+      selectionProcess: [
+        "चरण 1: आईटीआई / डिप्लोमा / स्नातक में प्राप्त अंकों के आधार पर सीधी मेरिट सूची",
+        "चरण 2: संबंधित वर्क-सेंटर पर दस्तावेज सत्यापन"
+      ],
+      description: "महारत्न कंपनी ऑयल एंड नेचुरल गैस कॉर्पोरेशन (ONGC) में 2,236 अप्रेंटिस पदों पर 10वीं, आईटीआई, डिप्लोमा व स्नातक उत्तीर्ण युवाओं से ऑनलाइन आवेदन आमंत्रित। चयन पूरी तरह अंकों की मेरिट पर होगा। अंतिम तिथि 14 दिसंबर 2026 है।",
+      links: [
+        {"title": "ONGC अप्रेंटिस पोर्टल ऑनलाइन फॉर्म", "url": "https://ongcindia.com", "type": "primary"},
+        {"title": "ONGC आधिकारिक वेबसाइट", "url": "https://ongcindia.com", "type": "outline"}
+      ]
+    },
+    {
+      id: "railway-rrc-nr-apprentice-2026",
+      title: "Railway RRC Northern Railway (NR) Trade Apprentice Recruitment 2026 - 4,651 Posts",
+      shortTitle: "Railway RRC NR Delhi Apprentice 2026 (4,651 Posts • Last Date: 11 Dec)",
+      category: "latest-jobs",
+      organization: "Railway Recruitment Cell, Northern Railway (RRC NR New Delhi)",
+      postDate: "11 Nov 2026",
+      lastDate: "11 Dec 2026",
+      isOpen: true,
+      totalVacancy: "4,651 Posts (Lucknow, Delhi, Ambala, Firozpur, Moradabad, Jammu)",
+      badge: "10th + ITI",
+      badgeType: "hot",
+      qualification: "Class 10th High School / Matriculation with minimum 50% Marks + NCVT / SCVT ITI Certificate in Relevant Trade",
+      ageLimit: "15 to 24 Years as on 11/12/2026 (OBC +3 Yrs, SC/ST +5 Yrs, PwBD +10 Yrs)",
+      applyLink: "https://www.rrcnr.org",
+      admitCardLink: "https://www.rrcnr.org",
+      officialWebsite: "https://www.rrcnr.org",
+      categoryVacancy: {
+        ur: "2,350 Posts",
+        obc: "1,255 Posts",
+        ews: "465 Posts",
+        sc: "697 Posts",
+        st: "349 Posts",
+        total: "4,651 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS Male", fee: "₹100/-", note: "ऑनलाइन पेमेंट गेटवे द्वारा" },
+        { category: "SC / ST / PwD / All Female", fee: "₹0/- (निशुल्क)", note: "पूरी तरह निशुल्क आवेदन" }
+      ],
+      applicationFee: {
+        genObc: "₹100/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "फरवरी 2027 (दस्तावेज सत्यापन बुलावा पत्र)",
+        examStartDate: "सीधी मेरिट भर्ती (No Written Exam - 10वीं + ITI अंकों पर चयन)",
+        examEndDate: "कोई लिखित परीक्षा नहीं होगी",
+        answerKeyDate: "लागू नहीं",
+        resultExpected: "फरवरी 2027 में क्लस्टरवार मेरिट सूची"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "11 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "11 दिसंबर 2026 (शाम 11:59 बजे तक)" },
+        { label: "फीस भुगतान की अंतिम तिथि", value: "11 दिसंबर 2026" },
+        { label: "लिखित परीक्षा तिथि", value: "कोई परीक्षा नहीं होगी (सीधी मेरिट)" },
+        { label: "दस्तावेज सत्यापन एवं मेरिट", value: "फरवरी 2027 (प्रस्तावित)" }
+      ],
+      selectionProcess: [
+        "चरण 1: 10वीं कक्षा (न्यूनतम 50%) एवं आईटीआई में प्राप्त अंकों के औसत आधार पर सीधी मेरिट सूची",
+        "चरण 2: क्लस्टरवार मूल दस्तावेज सत्यापन (DV)",
+        "चरण 3: रेलवे चिकित्सालय में मानक मेडिकल फिटनेस परीक्षण"
+      ],
+      description: "रेलवे भर्ती सेल, उत्तर रेलवे (RRC NR नई दिल्ली) द्वारा लखनऊ, दिल्ली, अंबाला, फिरोजपुर, मुरादाबाद एवं जम्मू क्लस्टर्स में 4,651 ट्रेड अप्रेंटिस पदों पर ऑनलाइन आवेदन आमंत्रित। कोई लिखित परीक्षा नहीं होगी, चयन 10वीं व आईटीआई मेरिट पर होगा। आवेदन की अंतिम तिथि 11 दिसंबर 2026 (रात 11:59 बजे तक) है।",
+      links: [
+        { title: "RRC Northern Railway अप्रेंटिस ऑनलाइन आवेदन करें", url: "https://www.rrcnr.org", type: "primary" },
+        { title: "RRC NR आधिकारिक पोर्टल", url: "https://www.rrcnr.org", type: "outline" }
+      ]
+    },
+    {
+      id: "up-tgt-teacher-2026",
+      title: "UP TGT Trained Graduate Teacher Recruitment 2026 (Advt No. 01/2026) - 17,735 Posts",
+      shortTitle: "UP TGT Teacher 2026 (17,735 Posts • Date Extended)",
+      category: "latest-jobs",
+      organization: "Uttar Pradesh Secondary Education Services Selection Board (UPSESSB)",
+      postDate: "20 Nov 2026",
+      lastDate: "28 Nov 2026 (Extended)",
+      isOpen: true,
+      isExtended: true,
+      totalVacancy: "17,735 Posts (Subject-Wise Teacher Vacancies)",
+      badge: "Date Extended",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree in Relevant Subject + B.Ed / Equivalent Training Qualification from Recognized University",
+      ageLimit: "Minimum 21 Years (No Upper Age Limit for Qualified Teachers)",
+      applyLink: "https://upsessb.pariksha.nic.in",
+      admitCardLink: "https://upsessb.pariksha.nic.in",
+      officialWebsite: "https://upsessb.org",
+      categoryVacancy: {
+        ur: "8,940 Posts",
+        obc: "4,625 Posts",
+        ews: "1,770 Posts",
+        sc: "2,210 Posts",
+        st: "190 Posts",
+        total: "17,735 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC", fee: "₹750/-", note: "ऑनलाइन नेट बैंकिंग / डेबिट कार्ड" },
+        { category: "EWS / SC", fee: "₹450/-", note: "ऑनलाइन शुल्क" },
+        { category: "ST Candidates", fee: "₹250/-", note: "ऑनलाइन शुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹750/-",
+        scStPh: "₹450/- (SC/EWS) / ₹250/- (ST)",
+        female: "वर्गानुसार देय"
+      },
+      timelineHub: {
+        admitCardRelease: "दिसंबर 2026 द्वितीय सप्ताह",
+        examStartDate: "23 व 24 दिसंबर 2026",
+        examEndDate: "28 Nov 2026",
+        answerKeyDate: "परीक्षा समाप्ति के 3 दिन बाद",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "अक्टूबर 2026" },
+        { label: "आवेदन की अंतिम तिथि (विस्तारित)", value: "28 नवंबर 2026 (11:59 PM)" },
+        { label: "लिखित परीक्षा तिथि", value: "23 से 24 दिसंबर 2026" }
+      ],
+      selectionProcess: [
+        "चरण 1: ऑफलाइन लिखित परीक्षा (500 अंक - 125 बहुविकल्पीय प्रश्न, समय 2 घंटे)",
+        "चरण 2: विषयवार मेरिट सूची एवं दस्तावेज सत्यापन (DV)"
+      ],
+      description: "उत्तर प्रदेश माध्यमिक शिक्षा सेवा चयन बोर्ड (UPSESSB) द्वारा अशासकीय सहायता प्राप्त अशासकीय माध्यमिक विद्यालयों में प्रशिक्षित स्नातक शिक्षक (TGT) के 17,735 पदों पर ऑनलाइन आवेदन की अंतिम तिथि 28 नवंबर 2026 तक बढ़ा दी गई है।",
+      links: [
+        { title: "UP TGT ऑनलाइन आवेदन करें (Pariksha Portal)", url: "https://upsessb.pariksha.nic.in", type: "primary" },
+        { title: "UPSESSB आधिकारिक वेबसाइट", url: "https://upsessb.org", type: "outline" }
+      ]
+    },
+    {
+      id: "haryana-htet-2026",
+      title: "Haryana Teacher Eligibility Test (HTET 2026) Online Form (PRT, TGT & PGT Level)",
+      shortTitle: "Haryana HTET Online Form 2026 (PRT, TGT, PGT)",
+      category: "latest-jobs",
+      organization: "Board of School Education Haryana (BSEH, Bhiwani)",
+      postDate: "18 Nov 2026",
+      lastDate: "27 Nov 2026",
+      isOpen: true,
+      totalVacancy: "Teacher Eligibility Certification (Levels 1, 2 & 3)",
+      badge: "Teaching Form",
+      badgeType: "hot",
+      qualification: "PRT (Level-1): 12th + D.El.Ed / JBT. TGT (Level-2): Graduation + B.Ed. PGT (Level-3): Post Graduation (Master Degree) + B.Ed.",
+      ageLimit: "18 to 42 Years (Relaxation as per Haryana Govt Rules)",
+      applyLink: "https://bseh.org.in",
+      admitCardLink: "https://bseh.org.in",
+      officialWebsite: "https://bseh.org.in",
+      categoryVacancy: {
+        ur: "All India Level 1, 2, 3",
+        obc: "Haryana BC-A & BC-B",
+        ews: "Haryana EWS",
+        sc: "Haryana SC",
+        st: "Haryana ST",
+        total: "Eligibility Exam"
+      },
+      detailedFee: [
+        { category: "Single Subject (Gen/OBC/Other State)", fee: "₹1,000/-", note: "ऑनलाइन शुल्क" },
+        { category: "Two Subjects (Gen/OBC)", fee: "₹1,800/-", note: "ऑनलाइन शुल्क" },
+        { category: "Three Subjects (Gen/OBC)", fee: "₹2,400/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / PH (Haryana Domicile)", fee: "₹500 / ₹900 / ₹1,200", note: "हरियाणा आरक्षित" }
+      ],
+      applicationFee: {
+        genObc: "₹1,000/- (1 Paper) / ₹1,800/- (2 Papers)",
+        scStPh: "₹500/- (Haryana SC/PH)",
+        female: "श्रेणी अनुसार"
+      },
+      timelineHub: {
+        admitCardRelease: "18 दिसंबर 2026 से डाउनलोड शुरू",
+        examStartDate: "26 व 27 दिसंबर 2026",
+        examEndDate: "27 Nov 2026",
+        answerKeyDate: "परीक्षा के 2 दिन बाद",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "04 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "27 नवंबर 2026 (11:59 PM)" },
+        { label: "ऑनलाइन करेक्शन विंडो", value: "28 से 30 नवंबर 2026" },
+        { label: "HTET परीक्षा तिथि", value: "26 व 27 दिसंबर 2026" }
+      ],
+      selectionProcess: [
+        "चरण 1: वस्तुनिष्ठ ओएमआर लिखित परीक्षा (150 प्रश्न, 150 अंक, कोई निगेटिव मार्किंग नहीं)",
+        "चरण 2: न्यूनतम 60% अंक (90 अंक) उत्तीर्ण होने पर आजीवन वैध प्रमाण पत्र"
+      ],
+      description: "हरियाणा विद्यालय शिक्षा बोर्ड, भिवानी द्वारा प्राथमिक (पीआरटी), प्रशिक्षित स्नातक (टीजीटी) एवं स्नातकोत्तर शिक्षक (पीजीटी) पात्रता परीक्षा 2026 हेतु ऑनलाइन आवेदन आमंत्रित किए गए हैं।",
+      links: [
+        { title: "HTET 2026 ऑनलाइन आवेदन करें", url: "https://bseh.org.in", type: "primary" },
+        { title: "BSEH आधिकारिक पोर्टल", url: "https://bseh.org.in", type: "outline" }
+      ]
+    },
+    {
+      id: "railway-rrc-cr-apprentice-2026",
+      title: "Railway RRC Central Railway Trade Apprentice Recruitment 2026 - 2,861 Posts",
+      shortTitle: "Railway Central Railway Apprentice 2026 (2,861 Posts • 10th + ITI)",
+      category: "latest-jobs",
+      organization: "Railway Recruitment Cell, Central Railway (RRC CR Mumbai)",
+      postDate: "03 Nov 2026",
+      lastDate: "02 Dec 2026",
+      isOpen: true,
+      totalVacancy: "2,861 Posts (Mumbai, Bhusawal, Pune, Nagpur, Solapur Clusters)",
+      badge: "10th + ITI",
+      badgeType: "hot",
+      qualification: "10th Class Pass (Matriculation) with minimum 50% Marks + National Trade Certificate (NCVT / SCVT ITI) in Relevant Trade",
+      ageLimit: "15 to 24 Years (OBC +3 Yrs, SC/ST +5 Yrs, PwBD +10 Yrs Relaxation)",
+      applyLink: "https://www.rrccr.com",
+      admitCardLink: "https://www.rrccr.com",
+      officialWebsite: "https://www.rrccr.com",
+      categoryVacancy: {
+        ur: "1,445 Posts",
+        obc: "772 Posts",
+        ews: "286 Posts",
+        sc: "429 Posts",
+        st: "215 Posts",
+        total: "2,861 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS Male", fee: "₹100/-", note: "ऑनलाइन पेमेंट गेटवे द्वारा" },
+        { category: "SC / ST / PwD / All Female", fee: "₹0/- (निशुल्क)", note: "पूरी तरह निशुल्क आवेदन" }
+      ],
+      applicationFee: {
+        genObc: "₹100/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "दिसंबर 2026 (दस्तावेज सत्यापन बुलावा पत्र)",
+        examStartDate: "सीधी मेरिट भर्ती (No Written Exam - 10वीं + ITI अंकों पर चयन)",
+        examEndDate: "कोई लिखित परीक्षा नहीं होगी",
+        answerKeyDate: "लागू नहीं",
+        resultExpected: "दिसंबर 2026 / जनवरी 2027 में मेरिट लिस्ट"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "03 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "02 दिसंबर 2026 (शाम 5:00 बजे तक)" },
+        { label: "फीस भुगतान की अंतिम तिथि", value: "02 दिसंबर 2026" },
+        { label: "लिखित परीक्षा तिथि", value: "कोई परीक्षा नहीं (10वीं + ITI सीधी मेरिट)" },
+        { label: "दस्तावेज सत्यापन एवं मेरिट", value: "दिसंबर 2026 / जनवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: 10वीं कक्षा (न्यूनतम 50%) एवं आईटीआई में प्राप्त अंकों के औसत आधार पर सीधी मेरिट",
+        "चरण 2: क्लस्टरवार मूल दस्तावेज सत्यापन (DV)",
+        "चरण 3: रेलवे चिकित्सालय में मानक मेडिकल फिटनेस परीक्षण"
+      ],
+      description: "रेलवे भर्ती सेल, मध्य रेलवे (RRC CR मुंबई) द्वारा फिटर, वेल्डर, इलेक्ट्रीशियन, मशीनिस्ट, कारपेंटर सहित विभिन्न ट्रेड्स में 2,861 एक्ट अप्रेंटिस पदों पर ऑनलाइन आवेदन आमंत्रित। कोई लिखित परीक्षा नहीं होगी, 10वीं व आईटीआई मेरिट पर सीधी भर्ती होगी। आवेदन की अंतिम तिथि 02 दिसंबर 2026 (शाम 5:00 बजे तक) है।",
+      links: [
+        { title: "Central Railway अप्रेंटिस ऑनलाइन आवेदन करें", url: "https://www.rrccr.com", type: "primary" },
+        { title: "RRC CR आधिकारिक वेबसाइट", url: "https://www.rrccr.com", type: "outline" }
+      ]
+    },
+    {
+      id: "mp-nhm-staff-nurse-2026",
+      title: "MP NHM Contract Staff Nurse Recruitment 2026-27 - 301 Vacancies Online Form",
+      shortTitle: "MP NHM Staff Nurse Recruitment 2026-27 (301 Posts)",
+      category: "latest-jobs",
+      organization: "National Health Mission, Madhya Pradesh (NHM MP)",
+      postDate: "20 Nov 2026",
+      lastDate: "05 Dec 2026",
+      isOpen: true,
+      totalVacancy: "301 Posts (Contractual Staff Nurse Male & Female)",
+      badge: "Medical Form",
+      badgeType: "hot",
+      qualification: "10+2 with Physics, Chemistry, Biology + GNM (General Nursing and Midwifery) OR B.Sc Nursing from Recognized Institute with Valid Registration in MP Nursing Council",
+      ageLimit: "21 to 43 Years (Female/SC/ST/OBC +5 Years Relaxation)",
+      applyLink: "https://mponline.gov.in",
+      admitCardLink: "https://mponline.gov.in",
+      officialWebsite: "https://nhmmp.gov.in",
+      categoryVacancy: {
+        ur: "81 Posts",
+        obc: "81 Posts",
+        ews: "30 Posts",
+        sc: "48 Posts",
+        st: "61 Posts",
+        total: "301 Posts"
+      },
+      detailedFee: [
+        { category: "सभी वर्ग (General / OBC / SC / ST / EWS)", fee: "₹0/- (निशुल्क) + MPOnline पोर्टल चार्ज", note: "ऑनलाइन पोर्टल द्वारा देय" }
+      ],
+      applicationFee: {
+        genObc: "पोर्टल चार्ज मात्र",
+        scStPh: "पोर्टल चार्ज मात्र",
+        female: "पोर्टल चार्ज मात्र"
+      },
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 7 दिन पूर्व एमपीऑनलाइन पर",
+        examStartDate: "लिखित परीक्षा दिसंबर 2026 अंत में",
+        examEndDate: "05 Dec 2026",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "15 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "05 दिसंबर 2026" },
+        { label: "संविदा परीक्षा तिथि", value: "दिसंबर 2026 अंत" }
+      ],
+      selectionProcess: [
+        "चरण 1: कंप्यूटर आधारित ऑनलाइन परीक्षा (CBT - नर्सिंग विषय + सामान्य ज्ञान)",
+        "चरण 2: दस्तावेज सत्यापन एवं जिला स्तर पर पदस्थापना"
+      ],
+      description: "राष्ट्रीय स्वास्थ्य मिशन, मध्य प्रदेश द्वारा संविदा स्टाफ नर्स के 301 पदों पर चयन हेतु एमपीऑनलाइन पोर्टल के माध्यम से ऑनलाइन आवेदन आमंत्रित किए गए हैं।",
+      links: [
+        { title: "MP NHM स्टाफ नर्स ऑनलाइन फॉर्म भरें", url: "https://mponline.gov.in", type: "primary" },
+        { title: "NHM MP आधिकारिक वेबसाइट", url: "https://nhmmp.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "dvc-executive-trainee-2026",
+      title: "Damodar Valley Corporation (DVC) Executive Trainee Recruitment 2026 - 108 Posts",
+      shortTitle: "DVC Executive Trainee Recruitment 2026 (108 Posts • Govt PSU)",
+      category: "latest-jobs",
+      organization: "Damodar Valley Corporation (Govt of India PSU under Ministry of Power)",
+      postDate: "21 Nov 2026",
+      lastDate: "06 Dec 2026",
+      isOpen: true,
+      totalVacancy: "108 Posts (Mechanical, Electrical, Civil, C&I, IT)",
+      badge: "Govt PSU",
+      badgeType: "hot",
+      qualification: "Full-Time Bachelor's Degree in Engineering / Technology (B.E. / B.Tech / B.Sc Engg) with minimum 65% Marks (55% for SC/ST/PwBD)",
+      ageLimit: "Maximum 29 Years (OBC +3 Yrs, SC/ST +5 Yrs Relaxation)",
+      applyLink: "https://www.dvc.gov.in",
+      admitCardLink: "https://www.dvc.gov.in",
+      officialWebsite: "https://www.dvc.gov.in",
+      categoryVacancy: {
+        ur: "48 Posts",
+        obc: "29 Posts",
+        ews: "10 Posts",
+        sc: "14 Posts",
+        st: "07 Posts",
+        total: "108 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS Male", fee: "₹300/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / ST / PwBD / Female", fee: "₹0/- (निशुल्क)", note: "पूरी तरह निशुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹300/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 10 दिन पूर्व",
+        examStartDate: "सीबीटी परीक्षा दिसंबर 2026 / जनवरी 2027",
+        examEndDate: "06 Dec 2026",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "16 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "06 दिसंबर 2026 (11:59 PM)" },
+        { label: "कंप्यूटर आधारित परीक्षा", value: "दिसंबर 2026 / जनवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: कंप्यूटर आधारित लिखित परीक्षा (CBT - तकनीकी विषय + एप्टीट्यूड)",
+        "चरण 2: व्यक्तिगत साक्षात्कार (GD / Personal Interview)",
+        "चरण 3: दस्तावेज सत्यापन एवं मेडिकल"
+      ],
+      description: "दामोदर घाटी निगम (विद्युत मंत्रालय, भारत सरकार का उपक्रम) द्वारा एग्जीक्यूटिव ट्रेनी (इंजीनियरिंग) के 108 पदों पर नियमित भर्ती हेतु ऑनलाइन आवेदन।",
+      links: [
+        { title: "DVC ऑनलाइन आवेदन करें", url: "https://www.dvc.gov.in", type: "primary" },
+        { title: "DVC आधिकारिक पोर्टल", url: "https://www.dvc.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "sbi-sco-manager-2026",
+      title: "State Bank of India (SBI) Specialist Cadre Officers (SCO) Manager Posts 2026",
+      shortTitle: "SBI Specialist Officer SCO Recruitment 2026 (20 Posts)",
+      category: "latest-jobs",
+      organization: "State Bank of India (CRPD)",
+      postDate: "21 Nov 2026",
+      lastDate: "10 Dec 2026",
+      isOpen: true,
+      totalVacancy: "20 Posts (Credit Specialist, Risk Manager, Investment Officers)",
+      badge: "Bank Officer",
+      badgeType: "hot",
+      qualification: "Chartered Accountant (CA) / MBA (Finance) / PGDM with relevant banking experience",
+      ageLimit: "25 to 38 Years (Relaxation as per Govt Norms)",
+      applyLink: "https://sbi.co.in/careers",
+      admitCardLink: "https://sbi.co.in/careers",
+      officialWebsite: "https://sbi.co.in",
+      categoryVacancy: {
+        ur: "10 Posts",
+        obc: "05 Posts",
+        ews: "02 Posts",
+        sc: "02 Posts",
+        st: "01 Post",
+        total: "20 Posts"
+      },
+      detailedFee: [
+        { category: "General / EWS / OBC", fee: "₹750/-", note: "ऑनलाइन पेमेंट" },
+        { category: "SC / ST / PwD", fee: "₹0/- (निशुल्क)", note: "निशुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹750/-",
+        scStPh: "₹0/-",
+        female: "₹750/- (Gen/OBC)"
+      },
+      timelineHub: {
+        admitCardRelease: "साक्षात्कार से 7 दिन पूर्व",
+        examStartDate: "शॉर्टलिस्टिंग एवं इंटरव्यू",
+        examEndDate: "10 Dec 2026",
+        answerKeyDate: "लागू नहीं",
+        resultExpected: "दिसंबर 2026 अंत"
+      },
+      importantDates: [
+        { label: "ऑनलाइन आवेदन प्रारंभ", value: "20 नवंबर 2026" },
+        { label: "आवेदन की अंतिम तिथि", value: "10 दिसंबर 2026" },
+        { label: "साक्षात्कार तिथि", value: "दिसंबर 2026 अंत" }
+      ],
+      selectionProcess: [
+        "चरण 1: योग्यता एवं कार्यानुभव के आधार पर शॉर्टलिस्टिंग",
+        "चरण 2: व्यक्तिगत साक्षात्कार (100 अंक)",
+        "चरण 3: अंतिम मेरिट सूची एवं दस्तावेज सत्यापन"
+      ],
+      description: "भारतीय स्टेट बैंक (SBI) द्वारा विशेषज्ञ संवर्ग अधिकारी (SCO) के तहत मैनेजर (क्रेडिट व रिस्क) के विभिन्न पदों पर भर्ती का आधिकारिक विज्ञापन।",
+      links: [
+        { title: "SBI SCO ऑनलाइन आवेदन करें", url: "https://sbi.co.in/careers", type: "primary" },
+        { title: "SBI आधिकारिक करियर पोर्टल", url: "https://sbi.co.in", type: "outline" }
+      ]
+    },
+    {
+      id: "sidbi-assistant-manager-2026",
+      title: "Small Industries Development Bank of India (SIDBI) Assistant Manager (Grade-A) 2026",
+      shortTitle: "SIDBI Assistant Manager Grade-A Recruitment 2026",
+      category: "latest-jobs",
+      organization: "SIDBI (Principal Financial Institution for MSME)",
+      postDate: "21 Nov 2026",
+      lastDate: "11 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Grade-A General & Specialist Stream Posts",
+      badge: "Bank Manager",
+      badgeType: "hot",
+      qualification: "Post Graduation in Any Discipline / Bachelor Degree in Law / B.E. / B.Tech / CA / CS with minimum 60% Marks",
+      ageLimit: "21 to 30 Years (OBC +3 Yrs, SC/ST +5 Yrs Relaxation)",
+      applyLink: "https://www.sidbi.in",
+      admitCardLink: "https://www.sidbi.in",
+      officialWebsite: "https://www.sidbi.in",
+      categoryVacancy: {
+        ur: "General Stream",
+        obc: "OBC Stream",
+        ews: "EWS Stream",
+        sc: "SC Stream",
+        st: "ST Stream",
+        total: "Multiple Grade A Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS", fee: "₹1,100/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / ST / PwBD", fee: "₹175/- (इंटिमेशन चार्ज)", note: "केवल इंटिमेशन शुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹1,100/-",
+        scStPh: "₹175/-",
+        female: "₹1,100/- (Gen/OBC) / ₹175/- (SC/ST)"
+      },
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 10 दिन पूर्व पोर्टल पर",
+        examStartDate: "ऑनलाइन ऑनलाइन लिखित परीक्षा दिसंबर 2026",
+        examEndDate: "11 Dec 2026",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "21 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "11 दिसंबर 2026" },
+        { label: "ऑनलाइन परीक्षा तिथि", value: "दिसंबर 2026 अंत" }
+      ],
+      selectionProcess: [
+        "चरण 1: ऑनलाइन वस्तुनिष्ठ व वर्णनात्मक परीक्षा (Objective + Descriptive)",
+        "चरण 2: साइकोमेट्रिक टेस्ट एवं व्यक्तिगत साक्षात्कार",
+        "चरण 3: अंतिम मेरिट सूची"
+      ],
+      description: "सिडबी (SIDBI) द्वारा सहायक प्रबंधक (ग्रेड-ए) के पदों पर अखिल भारतीय स्तर पर ऑनलाइन आवेदन आमंत्रित।",
+      links: [
+        { title: "SIDBI ऑनलाइन आवेदन करें", url: "https://www.sidbi.in", type: "primary" },
+        { title: "SIDBI आधिकारिक पोर्टल", url: "https://www.sidbi.in", type: "outline" }
+      ]
+    },
+    {
+      id: "nlc-graduate-executive-2026",
+      title: "NLC India Limited (NLCIL) Graduate Executive Trainee (GET) Recruitment 2026 - 143 Posts",
+      shortTitle: "NLC Graduate Executive Trainee 2026 (143 Posts • Navratna PSU)",
+      category: "latest-jobs",
+      organization: "NLC India Limited (Navratna Govt of India Enterprise)",
+      postDate: "21 Nov 2026",
+      lastDate: "14 Dec 2026",
+      isOpen: true,
+      totalVacancy: "143 Posts (Thermal, Mining, Electrical, Mechanical, Civil)",
+      badge: "Govt PSU",
+      badgeType: "hot",
+      qualification: "Full-Time Engineering Degree (B.E. / B.Tech) with 60% Marks (50% for SC/ST) OR M.Tech / M.Sc in Relevant Discipline",
+      ageLimit: "Maximum 30 Years (OBC +3 Yrs, SC/ST +5 Yrs Relaxation)",
+      applyLink: "https://www.nlcindia.in",
+      admitCardLink: "https://www.nlcindia.in",
+      officialWebsite: "https://www.nlcindia.in",
+      categoryVacancy: {
+        ur: "64 Posts",
+        obc: "38 Posts",
+        ews: "14 Posts",
+        sc: "20 Posts",
+        st: "07 Posts",
+        total: "143 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS", fee: "₹854/-", note: "एप्लीकेशन + प्रोसेसिंग फीस" },
+        { category: "SC / ST / PwBD / Ex-Servicemen", fee: "₹354/-", note: "केवल प्रोसेसिंग फीस" }
+      ],
+      applicationFee: {
+        genObc: "₹854/-",
+        scStPh: "₹354/-",
+        female: "श्रेणी अनुसार देय"
+      },
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 10 दिन पूर्व पोर्टल पर",
+        examStartDate: "CBT परीक्षा जनवरी 2027 में",
+        examEndDate: "14 Dec 2026",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "फरवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "15 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "14 दिसंबर 2026 (5:00 PM)" },
+        { label: "कंप्यूटर आधारित परीक्षा", value: "जनवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: कंप्यूटर आधारित ऑनलाइन परीक्षा (CBT - 120 प्रश्न, 2 घंटे)",
+        "चरण 2: मूल दस्तावेज सत्यापन एवं मेडिकल परीक्षण"
+      ],
+      description: "नेवेली लिग्नाइट कॉर्पोरेशन (NLC इंडिया लिमिटेड - नवरत्न केंद्रीय पीएसयू) द्वारा ग्रेजुएट एग्जीक्यूटिव ट्रेनी (GET) के 143 पदों पर ऑनलाइन आवेदन आमंत्रित।",
+      links: [
+        { title: "NLC GET ऑनलाइन आवेदन करें", url: "https://www.nlcindia.in", type: "primary" },
+        { title: "NLCIL आधिकारिक पोर्टल", url: "https://www.nlcindia.in", type: "outline" }
+      ]
+    },
+    {
+      id: "uppsc-pcs-j-pre-2026",
+      title: "UPPSC Uttar Pradesh Judicial Service Civil Judge (Junior Division) Examination 2026 - 365 Posts",
+      shortTitle: "UPPSC Civil Judge (PCS-J) Pre 2026 (365 Posts)",
+      category: "latest-jobs",
+      organization: "Uttar Pradesh Public Service Commission (UPPSC)",
+      postDate: "21 Nov 2026",
+      lastDate: "21 Dec 2026",
+      isOpen: true,
+      totalVacancy: "365 Posts (Civil Judge Junior Division)",
+      badge: "UPPSC Form",
+      badgeType: "hot",
+      qualification: "Bachelor of Laws (LL.B.) Degree from a University recognized by Law in India + Registered as an Advocate under the Advocates Act 1961",
+      ageLimit: "22 to 35 Years (UP SC/ST/OBC +5 Years Relaxation)",
+      applyLink: "https://uppsc.up.nic.in",
+      admitCardLink: "https://uppsc.up.nic.in",
+      officialWebsite: "https://uppsc.up.nic.in",
+      categoryVacancy: {
+        ur: "150 Posts",
+        obc: "98 Posts",
+        ews: "36 Posts",
+        sc: "74 Posts",
+        st: "07 Posts",
+        total: "365 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS", fee: "₹125/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / ST Candidates (UP Domicile)", fee: "₹65/-", note: "ऑनलाइन शुल्क" },
+        { category: "PwD Candidates (दिव्यांगजन)", fee: "₹25/-", note: "केवल ऑनलाइन प्रोसेसिंग चार्ज" }
+      ],
+      applicationFee: {
+        genObc: "₹125/-",
+        scStPh: "₹65/- (SC/ST) / ₹25/- (PwD)",
+        female: "श्रेणी अनुसार"
+      },
+      timelineHub: {
+        admitCardRelease: "प्रीलिम्स से 10 दिन पूर्व यूपीपीएससी पोर्टल पर",
+        examStartDate: "प्रारंभिक परीक्षा जनवरी 2027 में",
+        examEndDate: "21 Dec 2026",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "फरवरी 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "21 नवंबर 2026" },
+        { label: "ऑनलाइन फीस जमा करने की अंतिम तिथि", value: "18 दिसंबर 2026" },
+        { label: "ऑनलाइन फॉर्म सबमिट करने की अंतिम तिथि", value: "21 दिसंबर 2026" },
+        { label: "प्रारंभिक परीक्षा (Prelims)", value: "जनवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: वस्तुनिष्ठ प्रारंभिक परीक्षा (Paper 1: सामान्य ज्ञान 150 अंक, Paper 2: विधि 300 अंक)",
+        "चरण 2: मुख्य लिखित परीक्षा (वर्णनात्मक - 5 प्रश्नपत्र कुल 1000 अंक)",
+        "चरण 3: व्यक्तिगत साक्षात्कार (100 अंक)"
+      ],
+      description: "उत्तर प्रदेश लोक सेवा आयोग (UPPSC) द्वारा उत्तर प्रदेश न्यायिक सेवा सिविल जज (जूनियर डिवीजन) के 365 पदों पर सीधी भर्ती हेतु विस्तृत विज्ञापन एवं ऑनलाइन फॉर्म जारी।",
+      links: [
+        { title: "UPPSC PCS-J ऑनलाइन आवेदन करें", url: "https://uppsc.up.nic.in", type: "primary" },
+        { title: "UPPSC आधिकारिक वेबसाइट", url: "https://uppsc.up.nic.in", type: "outline" }
+      ]
+    },
+    {
+      id: "uksssc-police-constable-2026",
+      title: "UKSSSC Uttarakhand Police Constable & Fireman Recruitment 2026 - 1,694 Vacancies",
+      shortTitle: "Uttarakhand Police Constable Recruitment 2026 (1,694 Posts)",
+      category: "latest-jobs",
+      organization: "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+      postDate: "22 Nov 2026",
+      lastDate: "25 Dec 2026",
+      isOpen: true,
+      totalVacancy: "1,694 Posts (Civil Police, PAC/IRB, Fireman)",
+      badge: "Police Form",
+      badgeType: "hot",
+      qualification: "10+2 (Intermediate) Passed from Uttarakhand Board or Any Recognized Board in India",
+      ageLimit: "18 to 22/25 Years (Relaxation as per Uttarakhand State Rules)",
+      applyLink: "https://sssc.uk.gov.in",
+      admitCardLink: "https://sssc.uk.gov.in",
+      officialWebsite: "https://sssc.uk.gov.in",
+      categoryVacancy: {
+        ur: "850 Posts",
+        obc: "235 Posts",
+        ews: "169 Posts",
+        sc: "325 Posts",
+        st: "115 Posts",
+        total: "1,694 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC Male", fee: "₹300/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / ST / EWS / PwD (Uttarakhand)", fee: "₹150/-", note: "ऑनलाइन शुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹300/-",
+        scStPh: "₹150/-",
+        female: "श्रेणी अनुसार"
+      },
+      timelineHub: {
+        admitCardRelease: "PET/PST शारीरिक मानक से 10 दिन पूर्व",
+        examStartDate: "लिखित परीक्षा 04 अप्रैल 2027",
+        examEndDate: "25 Dec 2026",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "मई 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन फॉर्म प्रारंभ", value: "25 नवंबर 2026" },
+        { label: "ऑनलाइन आवेदन की अंतिम तिथि", value: "25 दिसंबर 2026" },
+        { label: "लिखित परीक्षा तिथि", value: "04 अप्रैल 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: शारीरिक मानक परीक्षण (PST) एवं शारीरिक दक्षता परीक्षा (PET - 100 अंक)",
+        "चरण 2: वस्तुनिष्ठ लिखित परीक्षा (100 अंक, 2 घंटे)",
+        "चरण 3: दस्तावेज सत्यापन एवं मेडिकल"
+      ],
+      description: "उत्तराखंड अधीनस्थ सेवा चयन आयोग (UKSSSC) द्वारा उत्तराखंड पुलिस विभाग के अंतर्गत आरक्षी नागरिक पुलिस, पीएसी/आईआरबी एवं फायरमैन के कुल 1,694 पदों पर भर्ती हेतु ऑनलाइन आवेदन।",
+      links: [
+        { title: "उत्तराखंड पुलिस कांस्टेबल ऑनलाइन आवेदन करें", url: "https://sssc.uk.gov.in", type: "primary" },
+        { title: "UKSSSC आधिकारिक पोर्टल", url: "https://sssc.uk.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "ssc-gd-constable-2026",
+      title: "SSC GD Constable in CAPF, SSF, Rifleman (GD) & NCB 2026-27 (42,000+ Posts)",
+      shortTitle: "SSC GD Constable 2026-27 (Application Closed • CBT in Jan-Feb 2027)",
+      category: "latest-jobs",
+      organization: "Staff Selection Commission (SSC)",
+      postDate: "15 Sep 2026",
+      lastDate: "Application Closed (Exam: Jan-Feb 2027)",
+      isOpen: false,
+      totalVacancy: "42,000+ Posts (BSF, CISF, CRPF, SSB, ITBP, AR, SSF, NCB)",
+      badge: "Exam: Jan-Feb 2027",
+      badgeType: "warning",
+      qualification: "10th Class (Matriculation) Pass from Recognized Board",
+      ageLimit: "18 to 23 Years + Category Relaxation",
+      applyLink: "https://ssc.gov.in",
+      admitCardLink: "https://ssc.gov.in",
+      officialWebsite: "https://ssc.gov.in",
+      categoryVacancy: {
+        ur: "18,200 Posts",
+        obc: "9,800 Posts",
+        ews: "4,200 Posts",
+        sc: "6,500 Posts",
+        st: "3,300 Posts",
+        total: "42,000+ Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS Male", fee: "₹100/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / ST / All Female / ESM", fee: "₹0/- (निशुल्क)", note: "पूरी तरह निशुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹100/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 4 दिन पूर्व (जनवरी 2027 में)",
+        examStartDate: "जनवरी व फरवरी 2027 में CBT परीक्षा",
+        examEndDate: "समाप्त",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "मार्च 2027"
+      },
+      importantDates: [
+        { label: "ऑनलाइन आवेदन प्रारंभ", value: "सितंबर 2026" },
+        { label: "आवेदन की अंतिम तिथि", value: "अक्टूबर 2026 (समाप्त)" },
+        { label: "CBT कंप्यूटर परीक्षा तिथि", value: "जनवरी व फरवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: कंप्यूटर आधारित परीक्षा (CBT - 80 प्रश्न, 160 अंक, 60 मिनट)",
+        "चरण 2: शारीरिक मानक व दक्षता परीक्षण (PST / PET)",
+        "चरण 3: विस्तृत चिकित्सा परीक्षण (DME) एवं दस्तावेज सत्यापन"
+      ],
+      description: "एसएससी द्वारा केंद्रीय सशस्त्र पुलिस बलों (CAPFs) में कांस्टेबल (जनरल ड्यूटी) भर्ती। आवेदन समाप्त हो चुके हैं, कंप्यूटर आधारित परीक्षा जनवरी-फरवरी 2027 में आयोजित होगी।",
+      links: [
+        { title: "SSC आधिकारिक पोर्टल (ssc.gov.in)", url: "https://ssc.gov.in", type: "primary" }
+      ]
+    },
+    {
+      id: "rrb-ntpc-recruitment-2026",
+      title: "Railway RRB NTPC Graduate & Undergraduate Recruitment 2026 (CEN 05/2026 & 06/2026)",
+      shortTitle: "Railway RRB NTPC 2026 (Application Closed • CBT: Dec-Jan)",
+      category: "latest-jobs",
+      organization: "Railway Recruitment Board (RRB)",
+      postDate: "14 Sep 2026",
+      lastDate: "Application Closed (Exam: Dec 2026-Jan 2027)",
+      isOpen: false,
+      totalVacancy: "11,558 Posts (Graduate & Undergraduate)",
+      badge: "Exam: Dec-Jan",
+      badgeType: "warning",
+      qualification: "Undergraduate: 12th Intermediate. Graduate: Bachelor Degree in Any Discipline.",
+      ageLimit: "18 to 33/36 Years",
+      applyLink: "https://www.rrbapply.gov.in",
+      admitCardLink: "https://www.rrbapply.gov.in",
+      officialWebsite: "https://indianrailways.gov.in",
+      categoryVacancy: {
+        ur: "4,980 Posts",
+        obc: "2,890 Posts",
+        ews: "1,155 Posts",
+        sc: "1,690 Posts",
+        st: "843 Posts",
+        total: "11,558 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC Male", fee: "₹500/-", note: "CBT-1 में बैठने पर ₹400/- रिफंड" },
+        { category: "SC / ST / PwD / Female", fee: "₹250/-", note: "CBT-1 में बैठने पर पूरा ₹250/- रिफंड" }
+      ],
+      applicationFee: {
+        genObc: "₹500/- (₹400 Refundable)",
+        scStPh: "₹250/- (Refundable)",
+        female: "₹250/- (Refundable)"
+      },
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 4 दिन पूर्व",
+        examStartDate: "दिसंबर 2026 / जनवरी 2027",
+        examEndDate: "समाप्त",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "फरवरी 2027"
+      },
+      importantDates: [
+        { label: "आवेदन की अंतिम तिथि", value: "अक्टूबर 2026 (समाप्त)" },
+        { label: "CBT स्टेज-1 परीक्षा", value: "दिसंबर 2026 व जनवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: प्रथम चरण कंप्यूटर आधारित टेस्ट (CBT-1)",
+        "चरण 2: द्वितीय चरण कंप्यूटर आधारित टेस्ट (CBT-2)",
+        "चरण 3: टाइपिंग / एप्टीट्यूड टेस्ट एवं दस्तावेज सत्यापन"
+      ],
+      description: "रेलवे भर्ती बोर्ड द्वारा गैर-तकनीकी लोकप्रिय कोटि (NTPC) पदों पर भर्ती। आवेदन प्रक्रिया समाप्त हो चुकी है, परीक्षा दिसंबर 2026 - जनवरी 2027 में प्रस्तावित है।",
+      links: [
+        { title: "RRB आधिकारिक पोर्टल", url: "https://www.rrbapply.gov.in", type: "primary" }
+      ]
+    },
+    {
+      id: "ssc-cgl-2026-notification",
+      title: "SSC Combined Graduate Level (CGL) 2026 Notification - 17,727 Posts",
+      shortTitle: "SSC CGL 2026 (Application Closed • Tier-2 in Jan 2027)",
+      category: "latest-jobs",
+      organization: "Staff Selection Commission (SSC)",
+      postDate: "24 Jun 2026",
+      lastDate: "Application Closed (Tier-2: 18-20 Jan 2027)",
+      isOpen: false,
+      totalVacancy: "17,727 Posts (Group B & Group C)",
+      badge: "Tier 2 in Jan 2027",
+      badgeType: "warning",
+      qualification: "Bachelor's Degree (Graduation) in Any Stream from Recognized University",
+      ageLimit: "18 to 32 Years (Post-wise variation)",
+      applyLink: "https://ssc.gov.in",
+      admitCardLink: "https://ssc.gov.in",
+      officialWebsite: "https://ssc.gov.in",
+      categoryVacancy: {
+        ur: "7,235 Posts",
+        obc: "4,790 Posts",
+        ews: "1,770 Posts",
+        sc: "2,650 Posts",
+        st: "1,282 Posts",
+        total: "17,727 Posts"
+      },
+      detailedFee: [
+        { category: "General / OBC / EWS Male", fee: "₹100/-", note: "ऑनलाइन शुल्क" },
+        { category: "SC / ST / PwD / All Female", fee: "₹0/- (निशुल्क)", note: "पूरी तरह निशुल्क" }
+      ],
+      applicationFee: {
+        genObc: "₹100/-",
+        scStPh: "₹0/-",
+        female: "₹0/-"
+      },
+      timelineHub: {
+        admitCardRelease: "टियर-2 परीक्षा से 4 दिन पूर्व",
+        examStartDate: "टियर-2 मुख्य परीक्षा: 18 से 20 जनवरी 2027",
+        examEndDate: "समाप्त",
+        answerKeyDate: "परीक्षा बाद",
+        resultExpected: "फरवरी 2027"
+      },
+      importantDates: [
+        { label: "टियर-1 परीक्षा", value: "सितंबर 2026 (संपन्न)" },
+        { label: "टियर-2 मुख्य परीक्षा", value: "18 से 20 जनवरी 2027" }
+      ],
+      selectionProcess: [
+        "चरण 1: टियर-1 कंप्यूटर आधारित परीक्षा (Qualifying)",
+        "चरण 2: टियर-2 कंप्यूटर आधारित मुख्य परीक्षा (Mains)",
+        "चरण 3: कंप्यूटर ज्ञान टेस्ट (CKT) एवं दस्तावेज सत्यापन"
+      ],
+      description: "एसएससी द्वारा भारत सरकार के मंत्रालयों में 17,727 पदों पर भर्ती। टियर-2 परीक्षा 18 से 20 जनवरी 2027 को आयोजित होगी।",
+      links: [
+        { title: "SSC आधिकारिक पोर्टल (ssc.gov.in)", url: "https://ssc.gov.in", type: "primary" }
+      ]
+    }
+  ];

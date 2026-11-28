@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPCT Typing Portal - Live Exam Test & GUI Finger Tutor (English & Hindi) - Pradeep Sarkari News</title>
+  
+  <meta name="description" content="100% Free CPCT English and Hindi Mangal Remington Gail Typing Test with live speed WPM, accuracy, 500+ words passages, auto-looping, interactive GUI finger keyboard tutor, and verified certificate.">
+  <meta name="keywords" content="CPCT typing test, Hindi typing test, Mangal Remington Gail typing, Learn typing from 0, GUI finger typing tutor, free typing certificate 2026">
+  <meta name="author" content="Pradeep Sarkari News">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/icons/icon-192.png">
+
+  <!-- Performance Preconnect & DNS-Prefetch -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  </noscript>
+  
+  <!-- Base Site Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* ========================================================
+       CPCT PORTAL MASTER STYLESHEET
+       ======================================================== */
+    :root {
+      --gold-primary: #d4af37;
+      --gold-dark: #aa820a;
+      --gold-light: #fef08a;
+      --royal-navy: #0f172a;
+      --royal-blue: #1e3a8a;
+      --finger-pinky: #f43f5e;
+      --finger-ring: #f59e0b;
+      --finger-middle: #10b981;
+      --finger-index: #3b82f6;
+      --finger-thumb: #8b5cf6;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Navigation bar */
+    .cpct-top-navbar {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 12px 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .cpct-nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cpct-nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: white;
+    }
+    .cpct-brand-badge {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .cpct-nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cpct-nav-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: none;
+      background: rgba(255,255,255,0.12);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .cpct-nav-btn:hover {
+      background: rgba(255,255,255,0.22);
+    }
+
+    /* Top Switcher Tabs (Test vs GUI Tutor) */
+    .cpct-switcher-bar {
+      background: var(--bg-card);
+      border-bottom: 2px solid var(--border-color);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .cpct-switcher-inner {
+      max-width: 1050px;
+      margin: 0 auto;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .mode-tab-btn {
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      border: 2px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+    .mode-tab-btn:hover {
+      border-color: var(--primary-light);
+    }
+    .mode-tab-btn.active {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      border-color: #1e3a8a;
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+    }
+
+    /* Main Container */
+    .cpct-main-container {
+      max-width: 1050px;
+      margin: 18px auto;
+      padding: 0 16px 40px;
+      flex: 1;
+      width: 100%;
+    }
+
+    /* ========================================================
+       SECTION 1: TEST SETTINGS & ARENA
+       ======================================================== */
+    .setup-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 20px;
+    }
+    .setup-header-banner {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1e1b4b 100%);
+      color: white;
+      padding: 22px 20px;
+      border-radius: var(--radius-lg);
+      margin-bottom: 24px;
+      border: 1.5px solid rgba(255,255,255,0.15);
+      position: relative;
+      overflow: hidden;
+    }
+    .setup-header-banner::after {
+      content: "⌨️";
+      position: absolute;
+      right: 15px;
+      bottom: -15px;
+      font-size: 5rem;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+    .setup-header-title {
+      font-size: 1.55rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .setup-header-subtitle {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+
+    .form-group-label {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .input-field {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-size: 1rem;
+      font-weight: 600;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: var(--primary-light);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(95px, 1fr));
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .time-pill-btn {
+      background: var(--bg-subtle);
+      border: 1.5px solid var(--border-color);
+      border-radius: 10px;
+      padding: 10px 8px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: all 0.2s;
+      position: relative;
+    }
+    .time-pill-btn:hover {
+      border-color: var(--primary-light);
+      background: rgba(59, 130, 246, 0.08);
+    }
+    .time-pill-btn.active {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      border-color: #1e3a8a;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.3);
+    }
+    .time-pill-badge {
+      font-size: 0.62rem;
+      background: #f59e0b;
+      color: #78350f;
+      font-weight: 900;
+      padding: 1px 5px;
+      border-radius: 8px;
+      position: absolute;
+      top: -8px;
+      right: 4px;
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 600px) {
+      .lang-grid { grid-template-columns: 1fr; }
+    }
+    .lang-card {
+      border: 2px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px;
+      cursor: pointer;
+      background: var(--bg-card);
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+    }
+    .lang-card:hover { border-color: var(--primary-light); }
+    .lang-card.active {
+      border-color: #10b981;
+      background: rgba(16, 185, 129, 0.05);
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.15);
+    }
+    .lang-card-icon { font-size: 2rem; flex-shrink: 0; }
+    .lang-card-title { font-size: 1.05rem; font-weight: 800; color: var(--text-main); }
+    .lang-card-sub { font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
+    .lang-check-icon { margin-left: auto; font-size: 1.2rem; color: #10b981; display: none; }
+    .lang-card.active .lang-check-icon { display: block; }
+
+    .passage-preview-box {
+      background: var(--bg-subtle);
+      border: 1px dashed var(--border-highlight);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .start-test-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 1.15rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 4px 15px rgba(22, 163, 74, 0.35);
+      transition: all 0.2s;
+      margin-top: 24px;
+    }
+    .start-test-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.45);
+    }
+
+    /* ========================================================
+       ARENA STYLES
+       ======================================================== */
+    #cpctArenaScreen { display: none; }
+
+    .arena-topbar {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 16px;
+      position: sticky;
+      top: 60px;
+      z-index: 90;
+    }
+    .arena-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 12px;
+    }
+    .arena-candidate-badge {
+      font-size: 0.95rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .arena-timer-box {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #38bdf8;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 1.6rem;
+      font-weight: 900;
+      padding: 6px 16px;
+      border-radius: 8px;
+      border: 1px solid #38bdf8;
+      letter-spacing: 2px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .arena-timer-box.urgent {
+      color: #ef4444;
+      border-color: #ef4444;
+      animation: pulseAlert 1s infinite;
+    }
+    @keyframes pulseAlert {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+
+    .arena-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 640px) {
+      .arena-stats-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .stat-mini-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+    .stat-mini-val {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--primary-light);
+    }
+    .stat-mini-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .passage-arena-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+    .arena-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .font-size-btns { display: flex; gap: 4px; }
+    .font-btn {
+      padding: 3px 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      border-radius: 4px;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+
+    /* Fixed container position for smooth relative scrolling */
+    .passage-words-scroll {
+      position: relative !important;
+      max-height: 220px;
+      overflow-y: auto;
+      padding: 16px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1.5px solid var(--border-color);
+      line-height: 2.2;
+      user-select: none;
+      scroll-behavior: smooth;
+    }
+    .passage-words-scroll.font-small { font-size: 1rem; }
+    .passage-words-scroll.font-normal { font-size: 1.15rem; }
+    .passage-words-scroll.font-large { font-size: 1.35rem; }
+
+    .loop-notice-pill {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      display: block;
+      box-shadow: 0 2px 6px rgba(16, 185, 129, 0.3);
+      animation: pulseAlert 1.5s 2;
+    }
+
+    .passage-word {
+      padding: 2px 5px;
+      margin: 0 1px;
+      border-radius: 4px;
+      display: inline-block;
+      transition: background-color 0.1s ease;
+    }
+    .passage-word.current {
+      background-color: #fef08a;
+      color: #854d0e;
+      font-weight: 800;
+      box-shadow: 0 0 0 2px #eab308;
+    }
+    [data-theme="dark"] .passage-word.current {
+      background-color: #854d0e;
+      color: #fef08a;
+      box-shadow: 0 0 0 2px #facc15;
+    }
+    .passage-word.correct {
+      background-color: rgba(16, 185, 129, 0.15);
+      color: #059669;
+      font-weight: 600;
+    }
+    .passage-word.wrong {
+      background-color: rgba(239, 68, 68, 0.15);
+      color: #dc2626;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+    .passage-word.has-typo {
+      background-color: #fecaca !important;
+      color: #b91c1c !important;
+    }
+
+    .typing-input-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 20px;
+    }
+    .live-input-box {
+      width: 100%;
+      padding: 16px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      border: 2px solid var(--primary-light);
+      border-radius: 12px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      box-shadow: 0 4px 12px rgba(59, 130, 246, 0.12);
+      transition: all 0.2s;
+    }
+    .live-input-box:focus {
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.25);
+    }
+    .live-input-box.typo-warning {
+      border-color: #ef4444;
+      background-color: rgba(239, 68, 68, 0.04);
+      color: #dc2626;
+    }
+    .typing-hint-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .arena-action-btns {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .btn-finish-test {
+      background: linear-gradient(135deg, #ef4444, #b91c1c);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+    }
+    .btn-restart-test {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    /* ========================================================
+       GUI FINGER TYPING TUTOR STYLES (0 से सीखें)
+       ======================================================== */
+    #cpctTutorPortalView { display: none; }
+
+    .tutor-lesson-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 20px;
+    }
+
+    /* Real-Time Finger Prompt Callout */
+    .tutor-callout-box {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #f59e0b;
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 16px 0;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.2);
+      flex-wrap: wrap;
+      text-align: center;
+    }
+    .callout-key {
+      background: #1e3a8a;
+      color: white;
+      padding: 4px 14px;
+      border-radius: 8px;
+      font-size: 1.3rem;
+      font-family: monospace;
+      font-weight: 900;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    }
+
+    /* Tutor Language Switcher Buttons */
+    .tutor-lang-btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 2px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+    .tutor-lang-btn:hover {
+      border-color: #10b981;
+    }
+    .tutor-lang-btn.active {
+      background: linear-gradient(135deg, #059669, #10b981);
+      color: white;
+      border-color: #059669;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+    }
+
+    /* Streaming Char Display */
+    .tutor-stream-wrapper {
+      background: var(--bg-subtle);
+      border: 2px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px 20px;
+      overflow-x: auto;
+      white-space: nowrap;
+      margin-bottom: 16px;
+      user-select: none;
+      scroll-behavior: smooth;
+    }
+    .tutor-char {
+      font-size: 1.8rem;
+      font-family: monospace;
+      font-weight: 800;
+      padding: 2px 6px;
+      margin: 0 2px;
+      border-radius: 6px;
+      display: inline-block;
+      color: var(--text-muted);
+    }
+    .tutor-char.current {
+      background-color: #fef08a;
+      color: #854d0e;
+      box-shadow: 0 0 0 3px #f59e0b;
+      transform: scale(1.1);
+    }
+    .tutor-char.correct {
+      color: #10b981;
+      background: rgba(16, 185, 129, 0.1);
+    }
+    .tutor-char.wrong {
+      color: #ef4444;
+      background: rgba(239, 68, 68, 0.15);
+      text-decoration: underline;
+    }
+
+    /* GUI Interactive Virtual Keyboard */
+    .virtual-keyboard-box {
+      background: #0f172a;
+      border-radius: 14px;
+      padding: 16px 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      margin: 20px auto;
+      max-width: 900px;
+      user-select: none;
+    }
+    .vrow {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .vkey {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1.5px solid #334155;
+      border-radius: 6px;
+      min-width: 44px;
+      height: 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.88rem;
+      position: relative;
+      transition: all 0.15s;
+    }
+    .vkey .vhin {
+      font-size: 0.68rem;
+      color: #94a3b8;
+      margin-top: -2px;
+    }
+    .vkey-space { min-width: 240px; }
+    .vkey-wide { min-width: 65px; }
+
+    /* Key Finger Color Borders */
+    .vkey.f-pinky { border-bottom: 3px solid var(--finger-pinky); }
+    .vkey.f-ring { border-bottom: 3px solid var(--finger-ring); }
+    .vkey.f-middle { border-bottom: 3px solid var(--finger-middle); }
+    .vkey.f-index { border-bottom: 3px solid var(--finger-index); }
+    .vkey.f-thumb { border-bottom: 3px solid var(--finger-thumb); }
+
+    /* Active Glowing Target Key */
+    .vkey.active-target {
+      background: linear-gradient(135deg, #fef08a, #f59e0b) !important;
+      color: #78350f !important;
+      border-color: #f59e0b !important;
+      box-shadow: 0 0 15px rgba(245, 158, 11, 0.8), 0 0 0 3px #ffffff !important;
+      transform: scale(1.12);
+      z-index: 10;
+      animation: pulseKey 0.8s infinite;
+    }
+    .vkey.active-target .vhin { color: #78350f !important; font-weight: 900; }
+
+    @keyframes pulseKey {
+      0%, 100% { transform: scale(1.1); box-shadow: 0 0 12px rgba(245, 158, 11, 0.9); }
+      50% { transform: scale(1.16); box-shadow: 0 0 22px rgba(245, 158, 11, 1); }
+    }
+
+    /* GUI Interactive Two Hands Graphic */
+    .hands-gui-container {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      margin-top: 16px;
+      text-align: center;
+    }
+    .hands-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .hand-box {
+      background: var(--bg-subtle);
+      border: 1.5px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px;
+      min-width: 280px;
+      text-align: center;
+    }
+    .hand-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+    .fingers-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+    .hand-finger {
+      width: 48px;
+      height: 90px;
+      border-radius: 24px 24px 8px 8px;
+      background: #e2e8f0;
+      border: 2px solid #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 8px;
+      font-size: 0.65rem;
+      font-weight: 800;
+      color: #475569;
+      transition: all 0.2s;
+    }
+    [data-theme="dark"] .hand-finger {
+      background: #1e293b;
+      border-color: #334155;
+      color: #94a3b8;
+    }
+
+    .hand-finger.f-pinky { border-top: 5px solid var(--finger-pinky); }
+    .hand-finger.f-ring { border-top: 5px solid var(--finger-ring); }
+    .hand-finger.f-middle { border-top: 5px solid var(--finger-middle); }
+    .hand-finger.f-index { border-top: 5px solid var(--finger-index); }
+    .hand-finger.f-thumb { border-top: 5px solid var(--finger-thumb); width: 44px; height: 65px; align-self: flex-end; }
+
+    /* Active Glowing Finger Animation */
+    .hand-finger.active-finger {
+      background: linear-gradient(135deg, #fef08a, #f59e0b) !important;
+      color: #78350f !important;
+      border-color: #d97706 !important;
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.8), 0 0 0 3px #ffffff !important;
+      transform: translateY(-8px) scale(1.08);
+      font-weight: 900;
+      animation: pulseFinger 0.8s infinite;
+    }
+    @keyframes pulseFinger {
+      0%, 100% { transform: translateY(-8px) scale(1.08); }
+      50% { transform: translateY(-14px) scale(1.14); box-shadow: 0 0 24px rgba(245, 158, 11, 1); }
+    }
+
+    /* ========================================================
+       SECTION 3: CERTIFICATE STYLES
+       ======================================================== */
+    #cpctResultScreen { display: none; }
+
+    .result-action-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding: 14px 18px;
+      background: var(--bg-card);
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+    .cert-action-btn {
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: all 0.2s;
+      border: none;
+    }
+    .btn-print-cert {
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+      color: white;
+      box-shadow: 0 3px 10px rgba(30, 58, 138, 0.3);
+    }
+    .btn-whatsapp-share {
+      background: #25d366;
+      color: white;
+      box-shadow: 0 3px 10px rgba(37, 211, 102, 0.3);
+    }
+    .btn-retest {
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+    }
+
+    .certificate-outer-frame {
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.12), 0 5px 15px rgba(0,0,0,0.06);
+      margin: 0 auto 30px;
+      max-width: 900px;
+      position: relative;
+    }
+    .certificate-inner-border {
+      border: 4px double #d4af37;
+      padding: 30px 24px;
+      position: relative;
+      background: radial-gradient(circle at center, #ffffff 0%, #faf8f2 100%);
+      border-radius: 8px;
+      outline: 2px solid #1e3a8a;
+      outline-offset: -12px;
+    }
+    .cert-corner { position: absolute; width: 44px; height: 44px; pointer-events: none; }
+    .cert-corner-tl { top: 16px; left: 16px; border-top: 3px solid #d4af37; border-left: 3px solid #d4af37; }
+    .cert-corner-tr { top: 16px; right: 16px; border-top: 3px solid #d4af37; border-right: 3px solid #d4af37; }
+    .cert-corner-bl { bottom: 16px; left: 16px; border-bottom: 3px solid #d4af37; border-left: 3px solid #d4af37; }
+    .cert-corner-br { bottom: 16px; right: 16px; border-bottom: 3px solid #d4af37; border-right: 3px solid #d4af37; }
+
+    .cert-header { text-align: center; margin-bottom: 20px; position: relative; }
+    .cert-emblem { font-size: 2.5rem; margin-bottom: 6px; }
+    .cert-portal-name {
+      font-family: 'Cinzel', 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: #1e3a8a;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .cert-board-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #aa820a;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+    .cert-main-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 12px 0 4px;
+      letter-spacing: 1px;
+    }
+    .cert-sub-rule {
+      width: 140px;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #d4af37, #1e3a8a, #d4af37, transparent);
+      margin: 8px auto 16px;
+    }
+
+    .cert-body-intro { text-align: center; font-size: 0.95rem; color: #475569; font-style: italic; }
+    .cert-candidate-name {
+      text-align: center;
+      font-family: 'Playfair Display', 'Noto Sans Devanagari', serif;
+      font-size: 2.1rem;
+      font-weight: 900;
+      color: #1e3a8a;
+      text-decoration: underline;
+      text-decoration-color: #d4af37;
+      text-underline-offset: 6px;
+      margin: 8px 0 14px;
+    }
+    .cert-body-desc {
+      text-align: center;
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: #334155;
+      max-width: 720px;
+      margin: 0 auto 20px;
+    }
+
+    .cert-metrics-box {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px;
+      margin: 20px auto;
+      max-width: 760px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .cert-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .cert-stat-item {
+      padding: 10px;
+      background: #f8fafc;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+    .cert-stat-num { font-size: 1.6rem; font-weight: 900; color: #1e3a8a; }
+    .cert-stat-title { font-size: 0.75rem; font-weight: 800; color: #64748b; text-transform: uppercase; margin-top: 2px; }
+
+    .cert-status-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 14px 20px;
+      border-radius: 10px;
+      margin: 20px auto;
+      max-width: 620px;
+      text-align: left;
+    }
+    .cert-status-badge.qualified {
+      background: #f0fdf4;
+      border: 2px solid #22c55e;
+      color: #15803d;
+    }
+    .cert-status-badge.participated {
+      background: #eff6ff;
+      border: 2px solid #3b82f6;
+      color: #1e40af;
+    }
+    .cert-status-badge .status-icon { font-size: 2.2rem; flex-shrink: 0; }
+    .cert-status-badge .status-title { font-size: 1.15rem; font-weight: 900; }
+    .cert-status-badge .status-sub { font-size: 0.82rem; margin-top: 2px; opacity: 0.9; }
+
+    .cert-footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px dashed #cbd5e1;
+    }
+    .cert-seal-badge {
+      text-align: center;
+      padding: 8px 14px;
+      background: linear-gradient(135deg, #fef08a, #fde047);
+      border: 2px solid #ca8a04;
+      border-radius: 50px;
+      font-weight: 900;
+      font-size: 0.75rem;
+      color: #854d0e;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .cert-verify-info { font-size: 0.78rem; color: #64748b; line-height: 1.5; }
+    .cert-signature-box { text-align: center; min-width: 160px; }
+    .cert-sig-line {
+      font-family: 'Cinzel', cursive;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      border-bottom: 1.5px solid #334155;
+      padding-bottom: 4px;
+      margin-bottom: 4px;
+    }
+    .cert-sig-sub { font-size: 0.72rem; font-weight: 700; color: #64748b; text-transform: uppercase; }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .cpct-main-container { padding: 0 10px 30px; margin: 12px auto; }
+      .setup-header-banner { padding: 16px 14px; margin-bottom: 16px; }
+      .setup-header-title { font-size: 1.22rem; }
+      .setup-header-subtitle { font-size: 0.82rem; }
+      .setup-card { padding: 16px 14px; }
+      .arena-topbar { padding: 12px 14px; top: 52px; }
+      .arena-timer-box { font-size: 1.25rem; padding: 4px 10px; }
+      .stat-mini-val { font-size: 1.1rem; }
+      .stat-mini-label { font-size: 0.65rem; }
+      .passage-arena-card { padding: 14px; }
+      .passage-words-scroll { max-height: 180px; }
+      .typing-input-card { padding: 14px; }
+      .live-input-box { font-size: 1.1rem; padding: 12px; }
+      .certificate-outer-frame { padding: 12px 8px; }
+      .certificate-inner-border { padding: 18px 10px; outline-offset: -8px; }
+      .cert-portal-name { font-size: 1.2rem; }
+      .cert-main-heading { font-size: 1.35rem; }
+      .cert-candidate-name { font-size: 1.6rem; }
+      .cert-body-desc { font-size: 0.86rem; }
+      .cert-stat-num { font-size: 1.3rem; }
+      .cert-stat-title { font-size: 0.68rem; }
+      .cert-status-badge { flex-direction: column; text-align: center; gap: 8px; padding: 12px; }
+      .cert-footer-row { flex-direction: column; align-items: center; text-align: center; gap: 14px; }
+      .vkey { min-width: 28px; height: 40px; font-size: 0.75rem; }
+      .vkey .vhin { font-size: 0.55rem; }
+      .vkey-space { min-width: 140px; }
+      .hand-box { min-width: 100%; }
+    }
+
+    /* Print Formatting Rules */
+    @media print {
+      body { background: white !important; color: black !important; padding: 0 !important; margin: 0 !important; }
+      .cpct-top-navbar, .cpct-switcher-bar, .result-action-bar, #cpctSetupScreen, #cpctArenaScreen, #cpctTutorPortalView, .site-footer {
+        display: none !important;
+      }
+      .cpct-main-container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .certificate-outer-frame { box-shadow: none !important; border: none !important; padding: 0 !important; margin: 0 !important; width: 100% !important; }
+      .certificate-inner-border { border: 3px double #aa820a !important; outline: 1.5px solid #1e3a8a !important; padding: 24px !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="cpct-top-navbar">
+    <div class="cpct-nav-inner">
+      <a href="index.html" class="cpct-nav-brand">
+        <div style="background:#d97706; width:34px; height:34px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:1.1rem;">
+          ⌨️
+        </div>
+        <div>
+          <div style="font-weight:900; font-size:1.05rem; letter-spacing:0.5px;">
+            PRADEEP SARKARI <span style="color:#60a5fa;">NEWS</span>
+          </div>
+          <div style="font-size:0.72rem; color:#cbd5e1;">
+            CPCT Hindi & English Typing Portal 2026-27
+          </div>
+        </div>
+        <span class="cpct-brand-badge"><i class="fas fa-check-circle"></i> 100% FREE</span>
+      </a>
+
+      <div class="cpct-nav-actions">
+        <a href="index.html" class="cpct-nav-btn">
+          <i class="fas fa-home"></i> <span>Home</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Top Mode Switcher Bar (Test vs Hindi Tutor vs English Tutor vs Real Exam) -->
+  <div class="cpct-switcher-bar">
+    <div class="cpct-switcher-inner">
+      <button id="tabBtnTest" class="mode-tab-btn active" onclick="switchCpctTab('test')">
+        <i class="fas fa-file-signature"></i> 📝 1. CPCT लाइव टाइपिंग टेस्ट (500+ शब्द • फ्री)
+      </button>
+      <button id="tabBtnTutorHindi" class="mode-tab-btn" onclick="switchCpctTab('tutor_hin')">
+        <i class="fas fa-hands"></i> 🇮🇳 2. हिंदी टाइपिंग सीखें (0 से शुरुआत • रेमिंगटन गेल)
+      </button>
+      <button id="tabBtnTutorEnglish" class="mode-tab-btn" onclick="switchCpctTab('tutor_eng')">
+        <i class="fas fa-keyboard"></i> 🇬🇧 3. इंग्लिश टाइपिंग सीखें (English Tutor)
+      </button>
+      <a href="cpct-exam.html" class="mode-tab-btn" style="background: linear-gradient(135deg, #d97706, #b45309); color: white; border: none; font-weight: 800; box-shadow: 0 3px 10px rgba(217, 119, 6, 0.35); text-decoration: none;">
+        <i class="fas fa-desktop"></i> 🎯 4. CPCT रियल परीक्षा (Real Exam CBT + Typing - Free)
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="cpct-main-container">
+
+    <!-- ========================================================
+         VIEW 1: CPCT SPEED TEST PORTAL
+         ======================================================== -->
+    <div id="cpctTestPortalView">
+
+      <!-- SCREEN 1: TEST SETUP -->
+      <div id="cpctSetupScreen">
+        <!-- Real Exam Highlight Banner -->
+        <div style="background: linear-gradient(135deg, #1e1b4b, #312e81); border: 2px solid #6366f1; border-radius: 12px; padding: 16px 20px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: white;">
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="font-size: 2.2rem;">🏛️</div>
+            <div>
+              <div style="font-size: 1.12rem; font-weight: 900;">🎯 ऑल इंडिया CPCT संपूर्ण रियल परीक्षा (Full Mock CBT + Typing)</div>
+              <div style="font-size: 0.82rem; color: #cbd5e1; margin-top: 2px;">
+                75 प्रश्न CBT थ्योरी पेपर + 15 मिनट इंग्लिश टाइपिंग + 15 मिनट हिंदी टाइपिंग + संयुक्त स्कोरकार्ड (100% Free)
+              </div>
+            </div>
+          </div>
+          <a href="cpct-exam.html" style="background: #10b981; color: white; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 800; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(16, 185, 129, 0.4);">
+            <i class="fas fa-play"></i> रियल परीक्षा शुरू करें (Start Real Exam)
+          </a>
+        </div>
+        <div class="setup-header-banner">
+          <div class="setup-header-title">
+            <span>⌨️ ऑल इंडिया CPCT टाइपिंग स्पीड टेस्ट 2026-27</span>
+            <span style="background:#10b981; color:white; font-size:0.72rem; font-weight:800; padding:2px 8px; border-radius:12px;">500+ WORDS PASSAGES</span>
+          </div>
+          <p class="setup-header-subtitle">
+            प्रत्येक गद्यांश पूरे 500+ शब्दों का है। यदि आप समय शेष रहते गद्यांश पूर्ण कर लेते हैं, तो वह स्वतः पुनः आरंभ हो जाएगा! 
+            सटीक लाइव WPM गति, वास्तविक CPCT मंगल रेमिंगटन गेल व अंग्रेजी टाइपिंग और <b>डाउनलोड योग्य आकर्षक प्रमाण-पत्र</b> प्राप्त करें।
+          </p>
+        </div>
+
+        <div class="setup-card">
+          <!-- Candidate Name -->
+          <div style="margin-bottom: 22px;">
+            <label class="form-group-label" for="candidateNameInput">
+              <i class="fas fa-user-edit" style="color:var(--primary-light);"></i>
+              <span>अभ्यर्थी का नाम (Candidate Full Name):</span>
+            </label>
+            <input 
+              type="text" 
+              id="candidateNameInput" 
+              class="input-field" 
+              placeholder="अपना पूरा नाम दर्ज करें (उदा. राहुल शर्मा / Rahul Sharma)" 
+              maxlength="50"
+              required
+            >
+            <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">
+              * यह नाम आपके टाइपिंग पूर्णता प्रमाण-पत्र (Certificate) पर मुद्रित होगा।
+            </div>
+          </div>
+
+          <!-- Language Selection -->
+          <div style="margin-bottom: 22px;">
+            <label class="form-group-label">
+              <i class="fas fa-language" style="color:#10b981;"></i>
+              <span>टाइपिंग भाषा चुनें (Select Typing Language):</span>
+            </label>
+            
+            <div class="lang-grid">
+              <div id="langCardEnglish" class="lang-card active" onclick="CPCT_ENGINE.setLanguage('english')">
+                <div class="lang-card-icon">🇬🇧</div>
+                <div>
+                  <div class="lang-card-title">English Typing</div>
+                  <div class="lang-card-sub">CPCT Passing Standard: 30+ Net WPM</div>
+                </div>
+                <i class="fas fa-check-circle lang-check-icon"></i>
+              </div>
+
+              <div id="langCardHindi" class="lang-card" onclick="CPCT_ENGINE.setLanguage('hindi')">
+                <div class="lang-card-icon">🇮🇳</div>
+                <div>
+                  <div class="lang-card-title">Hindi Typing (हिंदी टाइपिंग)</div>
+                  <div class="lang-card-sub">CPCT Mangal Remington Gail / Inscript: 20+ Net WPM</div>
+                </div>
+                <i class="fas fa-check-circle lang-check-icon"></i>
+              </div>
+            </div>
+
+            <!-- Remington Toggle for Hindi -->
+            <div id="remingtonToggleRow" style="display:none; background:var(--bg-subtle); padding:12px 14px; border-radius:10px; border:1px solid var(--border-color); margin-top:8px;">
+              <label style="display:flex; align-items:center; gap:10px; cursor:pointer; font-size:0.88rem; font-weight:700; color:var(--text-main);">
+                <input type="checkbox" id="remingtonToggleCheckbox" onchange="CPCT_ENGINE.toggleRemington(this)" style="width:18px; height:18px; accent-color:#16a34a;">
+                <span>⌨️ इन-ब्राउज़र रेमिंगटन गेल मोड (यदि कंप्यूटर में रेमिंगटन कीबोर्ड नहीं है तो इसे टिक करें)</span>
+              </label>
+              <div id="remingtonActiveNotice" style="display:none; font-size:0.75rem; color:#15803d; margin-top:6px; font-weight:600;">
+                ✓ सक्रिय: 'f' दबाने पर छोटी 'ि' की मात्रा व्यंजन के साथ स्वतः व्यवस्थित होगी तथा सभी मात्राएं सही टाइप होंगी।
+              </div>
+            </div>
+          </div>
+
+          <!-- Time Selection (1, 2, 3, 4, 5, 10, 15, 50, or Custom) -->
+          <div style="margin-bottom: 22px;">
+            <label class="form-group-label">
+              <i class="fas fa-stopwatch" style="color:#f59e0b;"></i>
+              <span>समय सीमा चुनें (Select Test Duration):</span>
+            </label>
+            
+            <div class="time-grid">
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(1, this)">1 मिनट</button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(2, this)">2 मिनट</button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(3, this)">3 मिनट</button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(4, this)">4 मिनट</button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(5, this)">5 मिनट</button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(10, this)">10 मिनट</button>
+              <button class="time-pill-btn active" onclick="CPCT_ENGINE.setTimeOption(15, this)">
+                15 मिनट
+                <span class="time-pill-badge">CPCT</span>
+              </button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption(50, this)">50 मिनट</button>
+              <button class="time-pill-btn" onclick="CPCT_ENGINE.setTimeOption('custom', this)">कस्टम...</button>
+            </div>
+
+            <div id="customTimeWrapper" style="display:none; align-items:center; gap:10px; margin-top:10px;">
+              <input type="number" id="customTimeInput" class="input-field" style="max-width:140px;" min="1" max="120" value="10" placeholder="मिनट">
+              <span style="font-size:0.85rem; font-weight:700; color:var(--text-muted);">मिनट (1 से 120 मिनट के बीच)</span>
+            </div>
+          </div>
+
+          <!-- 15 Passages Selection -->
+          <div style="margin-bottom: 22px;">
+            <label class="form-group-label" for="passageSelect">
+              <i class="fas fa-book-reader" style="color:#8b5cf6;"></i>
+              <span>गद्यांश चुनें (15 प्रामाणिक 500+ शब्दों के गद्यांश उपलब्ध):</span>
+            </label>
+
+            <select id="passageSelect" class="input-field" style="cursor:pointer; font-weight:600;">
+              <!-- Populated via JS -->
+            </select>
+
+            <div class="passage-preview-box">
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
+                <b id="passagePreviewTitle" style="color:var(--text-main);">गद्यांश शीर्षक</b>
+                <div style="display:flex; gap:6px;">
+                  <span id="passagePreviewBadge" style="background:#e0e7ff; color:#3730a3; padding:1px 6px; border-radius:6px; font-size:0.7rem; font-weight:700;">500+ Words</span>
+                  <span id="passagePreviewWords" style="background:#fef3c7; color:#92400e; padding:1px 6px; border-radius:6px; font-size:0.7rem; font-weight:700;">515 शब्द</span>
+                </div>
+              </div>
+              <p id="passagePreviewExcerpt" style="margin:0;">गद्यांश का सारांश यहाँ दिखाई देगा...</p>
+            </div>
+          </div>
+
+          <!-- Start Button -->
+          <button class="start-test-btn" onclick="CPCT_ENGINE.startTest()">
+            <i class="fas fa-play"></i> <span>🚀 टाइपिंग टेस्ट शुरू करें (Start Test)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- SCREEN 2: LIVE ARENA -->
+      <div id="cpctArenaScreen">
+        <!-- Top Sticky Stats Bar -->
+        <div class="arena-topbar">
+          <div class="arena-meta-row">
+            <div class="arena-candidate-badge">
+              <i class="fas fa-user-circle" style="color:var(--primary-light); font-size:1.2rem;"></i>
+              <span id="arenaCandidateName">अभ्यर्थी</span>
+              <span id="arenaLangBadge" style="background:#e0f2fe; color:#0369a1; font-size:0.72rem; padding:2px 8px; border-radius:10px;">English</span>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:12px;">
+              <div class="arena-timer-box" title="समय शेष">
+                <i class="fas fa-clock"></i>
+                <span id="arenaTimerDisplay">15:00</span>
+              </div>
+              <button id="soundToggleBtn" onclick="CPCT_ENGINE.toggleSound()" class="font-btn" style="padding:6px 10px;">
+                <i class="fas fa-volume-up"></i> Sound On
+              </button>
+            </div>
+          </div>
+
+          <!-- 5 Metrics -->
+          <div class="arena-stats-grid">
+            <div class="stat-mini-card">
+              <div id="liveNetWpm" class="stat-mini-val" style="color:#10b981;">0</div>
+              <div class="stat-mini-label">Net WPM (शुद्ध गति)</div>
+            </div>
+            <div class="stat-mini-card">
+              <div id="liveGrossWpm" class="stat-mini-val">0</div>
+              <div class="stat-mini-label">Gross WPM</div>
+            </div>
+            <div class="stat-mini-card">
+              <div id="liveAccuracy" class="stat-mini-val" style="color:#3b82f6;">100%</div>
+              <div class="stat-mini-label">Accuracy (सटीकता)</div>
+            </div>
+            <div class="stat-mini-card">
+              <div id="liveWordsCount" class="stat-mini-val">0</div>
+              <div class="stat-mini-label">Words Typed</div>
+            </div>
+            <div class="stat-mini-card">
+              <div id="liveErrorsCount" class="stat-mini-val" style="color:#ef4444;">0</div>
+              <div class="stat-mini-label">Errors (गलतियाँ)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Passage Reading Display -->
+        <div class="passage-arena-card">
+          <div class="arena-toolbar">
+            <div>
+              <span id="arenaPassageTitle" style="font-weight:800; color:var(--text-main);">Passage Title</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <span>फ़ॉन्ट साइज़:</span>
+              <div class="font-size-btns">
+                <button class="font-btn" onclick="CPCT_ENGINE.changeFontSize('small')">A-</button>
+                <button class="font-btn" onclick="CPCT_ENGINE.changeFontSize('normal')">A</button>
+                <button class="font-btn" onclick="CPCT_ENGINE.changeFontSize('large')">A+</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="passageWordsContainer" class="passage-words-scroll font-normal">
+            <!-- Spans populated via JS -->
+          </div>
+        </div>
+
+        <!-- Typing Box Area -->
+        <div class="typing-input-card">
+          <input 
+            type="text" 
+            id="typingInputBox" 
+            class="live-input-box" 
+            placeholder="यहाँ टाइप करना शुरू करें... (पहला अक्षर दबाते ही टाइमर शुरू होगा)"
+            autocomplete="off" 
+            autocorrect="off" 
+            autocapitalize="off" 
+            spellcheck="false"
+          >
+          <div class="typing-hint-row">
+            <div>
+              💡 <b>टिप:</b> प्रत्येक शब्द के बाद <kbd style="background:#e2e8f0; padding:2px 6px; border-radius:4px; font-weight:800;">Space Bar</kbd> दबाएँ। पूरा गद्यांश समाप्त होने पर स्वतः रिपीट होगा!
+            </div>
+            <div class="arena-action-btns">
+              <button class="btn-restart-test" onclick="CPCT_ENGINE.restartTest()">
+                <i class="fas fa-redo"></i> रिस्टार्ट
+              </button>
+              <button class="btn-finish-test" onclick="CPCT_ENGINE.finishTest('manual_submit')">
+                <i class="fas fa-check-double"></i> टेस्ट समाप्त करें (Submit)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCREEN 3: GRAND OFFICIAL CERTIFICATE -->
+      <div id="cpctResultScreen">
+        <div class="result-action-bar">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <button class="cert-action-btn btn-print-cert" onclick="CPCT_ENGINE.printCertificate()">
+              <i class="fas fa-print"></i> <span>प्रिंट / PDF डाउनलोड करें</span>
+            </button>
+            <a id="certShareWhatsappBtn" target="_blank" class="cert-action-btn btn-whatsapp-share">
+              <i class="fab fa-whatsapp"></i> <span>व्हाट्सएप पर शेयर करें</span>
+            </a>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <button class="cert-action-btn btn-retest" onclick="CPCT_ENGINE.backToSetup()">
+              <i class="fas fa-redo"></i> <span>नया टेस्ट दें</span>
+            </button>
+            <a href="index.html" class="cert-action-btn btn-retest">
+              <i class="fas fa-home"></i> <span>होम पेज</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- The Certificate -->
+        <div id="cpctCertificate" class="certificate-outer-frame">
+          <div class="certificate-inner-border">
+            <div class="cert-corner cert-corner-tl"></div>
+            <div class="cert-corner cert-corner-tr"></div>
+            <div class="cert-corner cert-corner-bl"></div>
+            <div class="cert-corner cert-corner-br"></div>
+
+            <div class="cert-header">
+              <div class="cert-emblem">🏛️ 🇮🇳 📜</div>
+              <div class="cert-portal-name">PRADEEP SARKARI NEWS</div>
+              <div class="cert-board-title">ALL INDIA CPCT & COMPUTER TYPING PROFICIENCY EXAMINATION</div>
+              <h1 class="cert-main-heading">CERTIFICATE OF TYPING PROFICIENCY</h1>
+              <div class="cert-sub-rule"></div>
+            </div>
+
+            <div class="cert-body-intro">
+              प्रमाणित किया जाता है कि अभ्यर्थी / This is to certify that candidate
+            </div>
+            <div id="certCandidateName" class="cert-candidate-name">
+              राहुल शर्मा
+            </div>
+            <div class="cert-body-desc">
+              ने <b>प्रदीप सरकारी न्यूज़</b> द्वारा आयोजित ऑल इंडिया ऑनलाइन कंप्यूटर एवं टाइपिंग दक्षता परीक्षा में सफलतापूर्वक भाग लिया। 
+              अभ्यर्थी के लाइव टाइपिंग टेस्ट का पूर्ण विश्लेषण एवं गति मानक नीचे प्रमाणित रूप से दर्ज हैं:
+            </div>
+
+            <div class="cert-metrics-box">
+              <div class="cert-grid">
+                <div class="cert-stat-item">
+                  <div id="certNetWpm" class="cert-stat-num" style="color:#059669;">38</div>
+                  <div class="cert-stat-title">Net Speed (WPM)</div>
+                </div>
+                <div class="cert-stat-item">
+                  <div id="certGrossWpm" class="cert-stat-num">41</div>
+                  <div class="cert-stat-title">Gross Speed (WPM)</div>
+                </div>
+                <div class="cert-stat-item">
+                  <div id="certAccuracy" class="cert-stat-num" style="color:#2563eb;">96%</div>
+                  <div class="cert-stat-title">Accuracy Rate (सटीकता)</div>
+                </div>
+                <div class="cert-stat-item">
+                  <div id="certTotalWords" class="cert-stat-num">142</div>
+                  <div class="cert-stat-title">Total Words Typed</div>
+                </div>
+                <div class="cert-stat-item">
+                  <div id="certErrors" class="cert-stat-num" style="color:#dc2626;">3</div>
+                  <div class="cert-stat-title">Total Errors (त्रुटियां)</div>
+                </div>
+                <div class="cert-stat-item">
+                  <div id="certKeystrokes" class="cert-stat-num">710</div>
+                  <div class="cert-stat-title">Keystrokes (की-स्ट्रोक्स)</div>
+                </div>
+              </div>
+            </div>
+
+            <div id="certStatusBox" class="cert-status-badge qualified">
+              <div class="status-icon">🏆</div>
+              <div>
+                <div class="status-title">QUALIFIED / परीक्षा में उत्तीर्ण!</div>
+                <div class="status-sub">CPCT मानक गति एवं सटीकता सफलतापूर्वक पूर्ण की।</div>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:0.82rem; color:#475569; padding:0 8px; margin-top:14px;">
+              <div><b>भाषा (Language):</b> <span id="certLanguage">English Typing</span></div>
+              <div><b>अवधि (Duration):</b> <span id="certDuration">15 मिनट</span></div>
+              <div><b>दिनांक (Test Date):</b> <span id="certDate">25 नवम्बर 2026</span></div>
+            </div>
+
+            <div class="cert-footer-row">
+              <div class="cert-verify-info">
+                <div><b>Certificate ID:</b> <span id="certCertId" style="font-family:monospace; font-weight:800; color:#1e3a8a;">PSN-CPCT-2026-894172</span></div>
+                <div style="color:#94a3b8; font-size:0.7rem; margin-top:2px;">* डिजिटली सत्यापित दस्तावेज • Pradeep Sarkari News Official Verification System</div>
+              </div>
+
+              <div class="cert-seal-badge">
+                <i class="fas fa-medal"></i> 100% VERIFIED TEST RESULT
+              </div>
+
+              <div class="cert-signature-box">
+                <div class="cert-sig-line">Pradeep Sarkari News</div>
+                <div class="cert-sig-sub">Controller of Examinations</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ========================================================
+         VIEW 2: GUI FINGER TYPING TUTOR (शून्य से टाइपिंग सीखें)
+         ======================================================== -->
+    <div id="cpctTutorPortalView">
+      <div class="setup-header-banner" style="background: linear-gradient(135deg, #065f46 0%, #064e3b 100%);">
+        <div class="setup-header-title">
+          <span>🎓 शून्य से टाइपिंग सीखें (GUI Finger Typing Tutor)</span>
+          <span style="background:#f59e0b; color:#78350f; font-size:0.72rem; font-weight:900; padding:2px 8px; border-radius:12px;">100% INTERACTIVE</span>
+        </div>
+        <p class="setup-header-subtitle">
+          यदि आपको टाइपिंग बिल्कुल नहीं आती, तो चिंता न करें! नीचे दी गई दोनों हाथों की उंगलियों और कीबोर्ड के लाइव रंगों को देखकर अभ्यास करें। 
+          सक्रिय उंगली आपको बताएगी कि कौन सी उंगली से कौन सा बटन दबाना है।
+        </p>
+      </div>
+
+      <div class="tutor-lesson-card">
+        <!-- Tutor Language Mode Buttons -->
+        <div style="display:flex; gap:10px; margin-bottom:18px; flex-wrap:wrap;">
+          <button id="tutorSwitchHinBtn" class="tutor-lang-btn active" onclick="GUI_TUTOR.setTutorMode('hindi')">
+            <i class="fas fa-flag"></i> 🇮🇳 हिंदी टाइपिंग (मंगल रेमिंगटन गेल - 8 लेसन्स)
+          </button>
+          <button id="tutorSwitchEngBtn" class="tutor-lang-btn" onclick="GUI_TUTOR.setTutorMode('english')">
+            <i class="fas fa-globe"></i> 🇬🇧 इंग्लिश टाइपिंग (English QWERTY - 4 लेसन्स)
+          </button>
+        </div>
+
+        <!-- Lesson Select Row -->
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+          <div style="flex:1; min-width:260px;">
+            <label class="form-group-label" for="tutorLessonSelect">
+              <i class="fas fa-graduation-cap" style="color:#10b981;"></i>
+              <span>अभ्यास लेसन चुनें (Select Lesson):</span>
+            </label>
+            <select id="tutorLessonSelect" class="input-field" style="cursor:pointer; font-weight:700;">
+              <!-- Populated via JS -->
+            </select>
+          </div>
+
+          <!-- Score / Progress -->
+          <div style="display:flex; gap:10px;">
+            <div class="stat-mini-card" style="min-width:100px;">
+              <div id="tutorScoreAccuracy" class="stat-mini-val" style="color:#10b981;">100%</div>
+              <div class="stat-mini-label">एक्यूरेसी</div>
+            </div>
+            <div class="stat-mini-card" style="min-width:110px;">
+              <div id="tutorScoreProgress" class="stat-mini-val" style="color:#3b82f6;">0 / 50</div>
+              <div class="stat-mini-label">प्रोग्रेस (अक्षर)</div>
+            </div>
+          </div>
+        </div>
+
+        <p id="tutorLessonDesc" style="font-size:0.88rem; color:var(--text-muted); margin-bottom:14px; line-height:1.6;">
+          होम रो कुंजियों (ASDF और JKL;) से शुरुआत करें।
+        </p>
+
+        <!-- Dynamic Finger Guidance Callout -->
+        <div id="tutorFingerCallout" class="tutor-callout-box">
+          <span class="callout-key">F</span>
+          <span>दबाने के लिए 👉 <b>बाएं हाथ की तर्जनी (Left Index Finger)</b> का उपयोग करें</span>
+        </div>
+
+        <!-- Real-Time Stream Display -->
+        <div id="tutorStreamContainer" class="tutor-stream-wrapper">
+          <!-- Populated via JS -->
+        </div>
+
+        <!-- Hidden/Focused input to capture keypresses smoothly -->
+        <div style="text-align:center; margin-bottom:16px;">
+          <input 
+            type="text" 
+            id="tutorLiveInput" 
+            class="input-field" 
+            style="max-width:320px; text-align:center; font-size:1.1rem; border-color:#10b981;"
+            placeholder="यहाँ कीबोर्ड से टाइप करें..."
+          >
+          <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">
+            * कीबोर्ड से सही बटन दबाएं। सही दबने पर हरा होगा और अगली उंगली का संकेत मिलेगा।
+          </div>
+        </div>
+
+        <!-- GUI INTERACTIVE VIRTUAL KEYBOARD -->
+        <div class="virtual-keyboard-box">
+          <!-- Row 1: Numbers -->
+          <div class="vrow">
+            <div id="vkey_`" class="vkey f-pinky">` <span class="vhin">~</span></div>
+            <div id="vkey_1" class="vkey f-pinky">1</div>
+            <div id="vkey_2" class="vkey f-ring">2</div>
+            <div id="vkey_3" class="vkey f-middle">3</div>
+            <div id="vkey_4" class="vkey f-index">4</div>
+            <div id="vkey_5" class="vkey f-index">5</div>
+            <div id="vkey_6" class="vkey f-index">6</div>
+            <div id="vkey_7" class="vkey f-index">7</div>
+            <div id="vkey_8" class="vkey f-middle">8</div>
+            <div id="vkey_9" class="vkey f-ring">9</div>
+            <div id="vkey_0" class="vkey f-pinky">0</div>
+            <div id="vkey_-" class="vkey f-pinky">-</div>
+            <div id="vkey_=" class="vkey f-pinky">=</div>
+          </div>
+
+          <!-- Row 2: Top Row (QWERTY) -->
+          <div class="vrow">
+            <div id="vkey_q" class="vkey f-pinky">Q <span class="vhin">ु</span></div>
+            <div id="vkey_w" class="vkey f-ring">W <span class="vhin">ू</span></div>
+            <div id="vkey_e" class="vkey f-middle">E <span class="vhin">म</span></div>
+            <div id="vkey_r" class="vkey f-index">R <span class="vhin">त</span></div>
+            <div id="vkey_t" class="vkey f-index">T <span class="vhin">ज</span></div>
+            <div id="vkey_y" class="vkey f-index">Y <span class="vhin">ल</span></div>
+            <div id="vkey_u" class="vkey f-index">U <span class="vhin">न</span></div>
+            <div id="vkey_i" class="vkey f-middle">I <span class="vhin">प</span></div>
+            <div id="vkey_o" class="vkey f-ring">O <span class="vhin">व</span></div>
+            <div id="vkey_p" class="vkey f-pinky">P <span class="vhin">च</span></div>
+            <div id="vkey_[" class="vkey f-pinky">[ <span class="vhin">ख्</span></div>
+            <div id="vkey_]" class="vkey f-pinky">] <span class="vhin">,</span></div>
+          </div>
+
+          <!-- Row 3: Home Row (ASDF JKL;) -->
+          <div class="vrow">
+            <div id="vkey_a" class="vkey f-pinky">A <span class="vhin">ं</span></div>
+            <div id="vkey_s" class="vkey f-ring">S <span class="vhin">े</span></div>
+            <div id="vkey_d" class="vkey f-middle">D <span class="vhin">क</span></div>
+            <div id="vkey_f" class="vkey f-index">F <span class="vhin">ि</span></div>
+            <div id="vkey_g" class="vkey f-index">G <span class="vhin">ह</span></div>
+            <div id="vkey_h" class="vkey f-index">H <span class="vhin">ी</span></div>
+            <div id="vkey_j" class="vkey f-index">J <span class="vhin">र</span></div>
+            <div id="vkey_k" class="vkey f-middle">K <span class="vhin">ा</span></div>
+            <div id="vkey_l" class="vkey f-ring">L <span class="vhin">स</span></div>
+            <div id="vkey_;" class="vkey f-pinky">; <span class="vhin">य</span></div>
+            <div id="vkey_'" class="vkey f-pinky">' <span class="vhin">श</span></div>
+          </div>
+
+          <!-- Row 4: Bottom Row (ZXCVBNM) -->
+          <div class="vrow">
+            <div id="vkey_z" class="vkey f-pinky">Z <span class="vhin">्र</span></div>
+            <div id="vkey_x" class="vkey f-ring">X <span class="vhin">ग</span></div>
+            <div id="vkey_c" class="vkey f-middle">C <span class="vhin">ब</span></div>
+            <div id="vkey_v" class="vkey f-index">V <span class="vhin">अ</span></div>
+            <div id="vkey_b" class="vkey f-index">B <span class="vhin">इ</span></div>
+            <div id="vkey_n" class="vkey f-index">N <span class="vhin">द</span></div>
+            <div id="vkey_m" class="vkey f-index">M <span class="vhin">उ</span></div>
+            <div id="vkey_," class="vkey f-middle">, <span class="vhin">ए</span></div>
+            <div id="vkey_." class="vkey f-ring">. <span class="vhin">ण्</span></div>
+            <div id="vkey_/" class="vkey f-pinky">/ <span class="vhin">ध्</span></div>
+          </div>
+
+          <!-- Row 5: Spacebar -->
+          <div class="vrow">
+            <div id="vkey_space" class="vkey vkey-space f-thumb">Space Bar ␣</div>
+          </div>
+        </div>
+
+        <!-- GUI INTERACTIVE TWO HANDS GRAPHIC -->
+        <div class="hands-gui-container">
+          <div style="font-weight:900; font-size:1.1rem; color:var(--text-main);">
+            👐 दोनों हाथों की उंगलियों की स्थिति (Hand & Finger Visualizer)
+          </div>
+          <p style="font-size:0.8rem; color:var(--text-muted); margin-top:4px;">
+            सक्रिय उंगली पीली रोशनी से चमकेगी। वही उंगली संबंधित बटन पर रखें।
+          </p>
+
+          <div class="hands-wrapper">
+            <!-- Left Hand -->
+            <div class="hand-box">
+              <div class="hand-title">🤚 बायां हाथ (Left Hand)</div>
+              <div class="fingers-row">
+                <div id="finger_L-Pinky" class="hand-finger f-pinky" title="कनिष्ठिका (Pinky): 1, Q, A, Z">
+                  <span>Pinky</span>
+                  <span>A Q Z</span>
+                </div>
+                <div id="finger_L-Ring" class="hand-finger f-ring" title="अनामिका (Ring): 2, W, S, X">
+                  <span>Ring</span>
+                  <span>S W X</span>
+                </div>
+                <div id="finger_L-Middle" class="hand-finger f-middle" title="मध्यमा (Middle): 3, E, D, C">
+                  <span>Mid</span>
+                  <span>D E C</span>
+                </div>
+                <div id="finger_L-Index" class="hand-finger f-index" title="तर्जनी (Index): 4, 5, R, T, F, G, V, B">
+                  <span>Index</span>
+                  <span>F G R T</span>
+                </div>
+                <div id="finger_L-Thumb" class="hand-finger f-thumb" title="अंगूठा (Thumb): Space">
+                  <span>Thumb</span>
+                  <span>Space</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Hand -->
+            <div class="hand-box">
+              <div class="hand-title">✋ दायां हाथ (Right Hand)</div>
+              <div class="fingers-row">
+                <div id="finger_R-Thumb" class="hand-finger f-thumb" title="अंगूठा (Thumb): Space">
+                  <span>Thumb</span>
+                  <span>Space</span>
+                </div>
+                <div id="finger_R-Index" class="hand-finger f-index" title="तर्जनी (Index): 6, 7, Y, U, H, J, N, M">
+                  <span>Index</span>
+                  <span>J H U Y</span>
+                </div>
+                <div id="finger_R-Middle" class="hand-finger f-middle" title="मध्यमा (Middle): 8, I, K, ,">
+                  <span>Mid</span>
+                  <span>K I ,</span>
+                </div>
+                <div id="finger_R-Ring" class="hand-finger f-ring" title="अनामिका (Ring): 9, O, L, .">
+                  <span>Ring</span>
+                  <span>L O .</span>
+                </div>
+                <div id="finger_R-Pinky" class="hand-finger f-pinky" title="कनिष्ठिका (Pinky): 0, P, ;, /, -">
+                  <span>Pinky</span>
+                  <span>; P /</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer" style="background:#0f172a; color:#94a3b8; padding:30px 16px; font-size:0.85rem; text-align:center; border-top:1px solid #1e293b; margin-top:auto;">
+    <div style="max-width:1000px; margin:0 auto;">
+      <div style="font-weight:800; color:white; font-size:1.1rem; margin-bottom:8px;">
+        PRADEEP SARKARI NEWS - CPCT TYPING PORTAL
+      </div>
+      <p style="max-width:650px; margin:0 auto 14px; font-size:0.8rem; line-height:1.6;">
+        यह पोर्टल सभी प्रतियोगी छात्रों के लिए 100% निशुल्क है। यहाँ म.प्र. CPCT, MP High Court, पटवारी, SSC CGL/CHSL, रेलवे, BSF एवं केंद्रीय भर्तियों हेतु टाइपिंग अभ्यास करें।
+      </p>
+      <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap; font-size:0.82rem; margin-bottom:12px;">
+        <a href="index.html" style="color:#93c5fd; text-decoration:none;">मुख्य पृष्ठ (Home)</a>
+        <a href="about.html" style="color:#93c5fd; text-decoration:none;">हमारे बारे में</a>
+        <a href="privacy-policy.html" style="color:#93c5fd; text-decoration:none;">गोपनीयता नीति</a>
+        <a href="terms.html" style="color:#93c5fd; text-decoration:none;">नियम व शर्तें</a>
+        <a href="disclaimer.html" style="color:#fef08a; text-decoration:none; font-weight:700;">अस्वीकरण (Disclaimer)</a>
+        <a href="contact.html" style="color:#93c5fd; text-decoration:none;">सम्पर्क करें</a>
+      </div>
+      <div style="color:#64748b; font-size:0.75rem;">
+        © 2026-27 Pradeep Sarkari News. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/cpct-passages.js"></script>
+  <script src="js/cpct-typing.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MP CPCT Official CBT Mock Examination 2026-27 - Pradeep Sarkari News</title>
+  
+  <meta name="description" content="Official 75 Questions CPCT CBT Real Exam + English & Hindi Typing Simulation. 100% Free, Anti-Cheating Protected, TCS iON Style Interface.">
+  <link rel="icon" type="image/x-icon" href="assets/icons/icon-192.png">
+
+  <!-- Performance Preconnect & DNS-Prefetch -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* ========================================================
+       REAL CPCT CBT EXAM CONSOLE (TCS iON STYLE FULLSCREEN)
+       ======================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none; /* Prevents text selection for anti-cheating */
+    }
+
+    body {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      font-family: 'Inter', 'Noto Sans Devanagari', -apple-system, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Anti-Cheating Blackout Shield */
+    #examBlackoutShield {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; width: 100vw; height: 100vh;
+      background: #000000;
+      z-index: 999999;
+    }
+
+    /* Anti-Cheating Warning Banner */
+    #examCheatingBanner {
+      display: none;
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, #ef4444, #b91c1c);
+      color: white;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      z-index: 99999;
+      animation: alertPulse 0.5s infinite alternate;
+    }
+    @keyframes alertPulse {
+      from { transform: translateX(-50%) scale(1); }
+      to { transform: translateX(-50%) scale(1.04); }
+    }
+
+    /* SCREEN 1: CANDIDATE LOGIN & EXAM INSTRUCTIONS */
+    #examInstructionsScreen {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    .inst-card {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+    .inst-header {
+      background: linear-gradient(135deg, #1e3a8a, #0f172a);
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .inst-title { font-size: 1.45rem; font-weight: 900; }
+    .inst-sub { font-size: 0.85rem; color: #cbd5e1; margin-top: 4px; }
+
+    .inst-list {
+      padding-left: 20px;
+      font-size: 0.92rem;
+      line-height: 1.8;
+      color: #334155;
+      margin-bottom: 24px;
+    }
+    .inst-list li { margin-bottom: 8px; }
+
+    .name-input-group {
+      margin-bottom: 24px;
+      background: #f8fafc;
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+    .name-input-field {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1.5px solid #cbd5e1;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-top: 6px;
+    }
+
+    .start-exam-main-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #16a34a, #15803d);
+      color: white;
+      border: none;
+      padding: 16px;
+      border-radius: 10px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 4px 15px rgba(22, 163, 74, 0.4);
+      transition: all 0.2s;
+    }
+    .start-exam-main-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.5);
+    }
+
+    /* SCREEN 2: THE REAL CBT EXAM CONSOLE */
+    #examCBTConsole {
+      display: none;
+      height: 100vh;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Console Header */
+    .cbt-header {
+      background: #0f172a;
+      color: white;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid #334155;
+      flex-shrink: 0;
+    }
+    .cbt-exam-branding {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .cbt-timer-badge {
+      background: #000000;
+      color: #38bdf8;
+      font-family: monospace;
+      font-size: 1.5rem;
+      font-weight: 900;
+      padding: 4px 14px;
+      border-radius: 6px;
+      border: 1px solid #38bdf8;
+      letter-spacing: 2px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cbt-timer-badge.urgent {
+      color: #ef4444;
+      border-color: #ef4444;
+    }
+    .cbt-user-profile {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #1e293b;
+      padding: 4px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+    }
+
+    /* Main Console Workspace (Split 75% Question / 25% Palette) */
+    .cbt-workspace {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+      height: calc(100vh - 60px);
+    }
+
+    /* Left Area: Question Display */
+    .cbt-question-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+      border-right: 2px solid #cbd5e1;
+      overflow-y: auto;
+    }
+    .cbt-q-topbar {
+      padding: 10px 16px;
+      background: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+    .cbt-q-scroll-content {
+      padding: 20px 24px;
+      flex: 1;
+      overflow-y: auto;
+    }
+    .cbt-q-text-hi {
+      font-size: 1.2rem;
+      font-weight: 800;
+      line-height: 1.6;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .cbt-q-text-en {
+      font-size: 0.98rem;
+      color: #475569;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+    .cbt-passage-container {
+      background: #f8fafc;
+      border-left: 4px solid #3b82f6;
+      padding: 14px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #334155;
+    }
+
+    /* Options */
+    .cbt-option-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .cbt-option-row:hover {
+      border-color: #3b82f6;
+      background: #f0f7ff;
+    }
+    .cbt-option-row.selected {
+      border-color: #16a34a;
+      background: #f0fdf4;
+      box-shadow: 0 0 0 2px #16a34a;
+    }
+    .cbt-option-row input[type="radio"] {
+      width: 18px;
+      height: 18px;
+      accent-color: #16a34a;
+      cursor: pointer;
+    }
+    .opt-badge {
+      font-weight: 900;
+      font-size: 0.95rem;
+      color: #1e3a8a;
+    }
+    .opt-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    /* Bottom Action Bar */
+    .cbt-bottom-bar {
+      padding: 12px 16px;
+      background: #f1f5f9;
+      border-top: 1.5px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .cbt-btn {
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-prev { background: #e2e8f0; color: #334155; }
+    .btn-clear { background: #fee2e2; color: #b91c1c; border: 1px solid #ef4444; }
+    .btn-mark { background: #ede9fe; color: #6d28d9; border: 1px solid #8b5cf6; }
+    .btn-save-next { background: #16a34a; color: white; box-shadow: 0 2px 6px rgba(22, 163, 74, 0.3); }
+    .btn-submit-cbt { background: #dc2626; color: white; }
+
+    /* Right Area: Palette */
+    .cbt-palette-area {
+      width: 320px;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      border-left: 1px solid #cbd5e1;
+    }
+    .palette-legend-box {
+      padding: 12px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 0.75rem;
+      font-weight: 700;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .leg-item { display: flex; align-items: center; gap: 6px; }
+    .leg-circle { width: 14px; height: 14px; border-radius: 50%; }
+
+    .palette-grid-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      align-content: flex-start;
+    }
+    .palette-btn {
+      width: 44px;
+      height: 38px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.1s;
+    }
+    .palette-btn.answered { background: #16a34a; color: white; border-color: #16a34a; }
+    .palette-btn.not-answered { background: #ef4444; color: white; border-color: #ef4444; }
+    .palette-btn.marked { background: #8b5cf6; color: white; border-color: #8b5cf6; }
+    .palette-btn.ans-marked { background: #8b5cf6; color: white; border-color: #8b5cf6; position: relative; }
+    .palette-btn.ans-marked::after { content: "•"; position: absolute; bottom: 0; right: 2px; color: #4ade80; font-size: 1.2rem; }
+    .palette-btn.not-visited { background: #ffffff; color: #475569; }
+    .palette-btn.active-q { outline: 3px solid #1e3a8a; }
+
+    /* STAGE TRANSITION MODAL */
+    #examStageTransitionModal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; width: 100vw; height: 100vh;
+      background: rgba(15, 23, 42, 0.85);
+      z-index: 10000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .transition-card {
+      background: white;
+      border-radius: 14px;
+      padding: 30px;
+      max-width: 580px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    }
+
+    /* SCREEN 3: EXAM TYPING CONSOLE (Stages 2 & 3) */
+    #examTypingConsole {
+      display: none;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 16px 40px;
+    }
+    .typing-console-header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 16px 20px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    /* SCREEN 4: GRAND RESULT & VERIFIED QUESTION REVIEW */
+    #examGrandResultConsole {
+      display: none;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 16px 40px;
+    }
+    .grand-status-banner {
+      padding: 24px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 24px;
+      color: white;
+    }
+    .grand-status-banner.pass { background: linear-gradient(135deg, #15803d, #166534); border: 2px solid #22c55e; }
+    .grand-status-banner.partial { background: linear-gradient(135deg, #1e3a8a, #0f172a); border: 2px solid #3b82f6; }
+
+    .score-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 768px) {
+      .score-summary-grid { grid-template-columns: 1fr; }
+      .cbt-palette-area { display: none; } /* Mobile palette drawer */
+    }
+    .score-card {
+      background: white;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+    }
+    .score-val { font-size: 2rem; font-weight: 900; color: #1e3a8a; }
+    .status-pill {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-top: 6px;
+    }
+    .status-pill.pass { background: #dcfce7; color: #15803d; }
+    .status-pill.fail { background: #fee2e2; color: #b91c1c; }
+
+    /* Review Questions Section */
+    .review-q-card {
+      background: white;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+    .review-q-card.correct { border-left: 5px solid #16a34a; }
+    .review-q-card.wrong { border-left: 5px solid #dc2626; }
+    .review-q-card.unattempted { border-left: 5px solid #94a3b8; }
+
+    .review-q-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .review-status-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-correct { background: #dcfce7; color: #15803d; }
+    .tag-wrong { background: #fee2e2; color: #b91c1c; }
+    .tag-unatt { background: #f1f5f9; color: #64748b; }
+
+    .review-options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 12px 0;
+    }
+    @media (max-width: 600px) {
+      .review-options-grid { grid-template-columns: 1fr; }
+    }
+    .review-opt {
+      padding: 8px 12px;
+      border-radius: 6px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      font-size: 0.9rem;
+    }
+    .opt-is-correct { background: #dcfce7; border-color: #22c55e; font-weight: 800; color: #15803d; }
+    .opt-is-user-wrong { background: #fee2e2; border-color: #ef4444; font-weight: 800; color: #b91c1c; }
+
+    .review-expl-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      color: #1e40af;
+      line-height: 1.5;
+    }
+
+    .filter-rev-btn {
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      border: 1px solid #cbd5e1;
+      background: white;
+      color: #475569;
+    }
+    .filter-rev-btn.active {
+      background: #1e3a8a;
+      color: white;
+      border-color: #1e3a8a;
+    }
+
+    @keyframes modalPop {
+      0% { transform: scale(0.92); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Print Rules */
+    @media print {
+      body { background: white !important; }
+      #examInstructionsScreen, #examCBTConsole, #examTypingConsole, .review-expl-box, .filter-rev-btns, .print-hide-btn {
+        display: none !important;
+      }
+      #examGrandResultConsole { display: block !important; padding: 0 !important; }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;">
+
+  <!-- Anti-Cheating Blackout Shield (blocks screenshots) -->
+  <div id="examBlackoutShield"></div>
+
+  <!-- Anti-Cheating Warning Banner -->
+  <div id="examCheatingBanner">⚠️ चेतावनी: परीक्षा हॉल में स्क्रीनशॉट लेना सख्त वर्जित है!</div>
+
+  <!-- ========================================================
+       STAGE 0: CANDIDATE REGISTRATION & OFFICIAL INSTRUCTIONS
+       ======================================================== -->
+  <div id="examInstructionsScreen">
+    <div class="inst-header">
+      <div>
+        <div class="inst-title" style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span>🏛️ MP CPCT ऑल इंडिया CBT मॉक परीक्षा 2026-27</span>
+          <span style="background: linear-gradient(135deg, #16a34a, #15803d); color: white; padding: 3px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.5px;">
+            <i class="fas fa-award"></i> Conducted by: Pradeep Sarkari News
+          </span>
+        </div>
+        <div class="inst-sub">मध्य प्रदेश शासन CPCT परीक्षा पैटर्न • 100% निःशुल्क रियल एग्जाम हॉल सिमुलेशन • आयोजक: प्रदीप सरकारी न्यूज़</div>
+      </div>
+      <button onclick="window.location.href='cpct-typing.html'" style="background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:white; padding:6px 14px; border-radius:6px; cursor:pointer; font-weight:700;">
+        <i class="fas fa-times"></i> बाहर जाएं
+      </button>
+    </div>
+
+    <div class="inst-card">
+      <div class="name-input-group">
+        <label style="font-weight:800; font-size:0.95rem; color:#1e3a8a;">
+          <i class="fas fa-user-edit"></i> अपना पूरा नाम दर्ज करें (Candidate Full Name):
+        </label>
+        <input type="text" id="examCandidateNameInput" class="name-input-field" placeholder="उदा. राहुल शर्मा / Rahul Sharma" maxlength="50">
+        <div style="font-size:0.75rem; color:#64748b; margin-top:4px;">
+          * यह नाम आपके आधिकारिक CPCT स्कोरकार्ड एवं सर्टिफिकेट पर दर्ज किया जाएगा।
+        </div>
+      </div>
+
+      <!-- Non-Governmental Educational Fair-Use Disclaimer (AdSense & Legal Protection) -->
+      <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:10px 14px; margin-bottom:16px; font-size:0.78rem; color:#1e40af; line-height:1.5;">
+        <i class="fas fa-info-circle"></i> <b>शैक्षणिक अस्वीकरण (Educational Disclaimer):</b> यह परीक्षा पोर्टल केवल छात्रों के अभ्यास एवं मॉक टेस्ट तैयारी हेतु <b>प्रदीप सरकारी न्यूज़ (Pradeep Sarkari News)</b> द्वारा स्वतंत्र रूप से संचालित है। यह मध्य प्रदेश शासन, MAP_IT या किसी भी सरकारी संस्था से आधिकारिक तौर पर संबद्ध नहीं है।
+      </div>
+
+      <div style="font-weight:900; font-size:1.05rem; margin-bottom:12px; color:#0f172a;">
+        📋 महत्वपूर्ण परीक्षा निर्देश (Exam Instructions):
+      </div>
+
+      <ul class="inst-list">
+        <li><b>स्टेज 1 (CBT थ्योरी पेपर):</b> कुल <b>75 बहुविकल्पीय प्रश्न</b> होंगे। कुल समय <b>75 मिनट</b> है। (पासिंग मार्क्स: 38/75 - 50%)।</li>
+        <li><b>स्टेज 2 (इंग्लिश टाइपिंग):</b> CBT पेपर समाप्त होते ही 15 मिनट का इंग्लिश टाइपिंग टेस्ट होगा (मानक अर्हता: 30+ WPM)।</li>
+        <li><b>स्टेज 3 (हिंदी टाइपिंग):</b> इंग्लिश टेस्ट के बाद 15 मिनट का मंगल रेमिंगटन गेल हिंदी टाइपिंग टेस्ट होगा (मानक अर्हता: 20+ WPM)।</li>
+        <li><b>स्टेज 4 (स्कोरकार्ड व हल):</b> अंत में तीनों चरणों का संयुक्त रिजल्ट तथा सभी 75 प्रश्नों के 100% सत्यापित उत्तर व विस्तृत व्याख्या दिखाई जाएगी।</li>
+        <li><b>चीटिंग रोकथाम (Anti-Cheating):</b> स्क्रीनशॉट लेना, प्रिंटस्क्रीन दबाना या टैब बदलना वर्जित है। पूर्ण स्क्रीन में परीक्षा दें।</li>
+        <li><b>शुल्क विवरण (Exam Fees):</b> प्रत्येक दिन का <b>प्रथम टेस्ट 100% पूर्णतः निःशुल्क (Free)</b> है। उसी दिन दोबारा री-टेस्ट देने पर मात्र ₹25 शुल्क (UPI द्वारा) देय होगा।</li>
+      </ul>
+
+      <button class="start-exam-main-btn" onclick="CPCT_EXAM.startCBTExam()">
+        <i class="fas fa-shield-alt"></i> <span>🚀 CPCT ऑफिशियल परीक्षा प्रारंभ करें (Start Real Exam)</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       STAGE 1: PURE REAL CBT CONSOLE (TCS iON STYLE)
+       ======================================================== -->
+  <div id="examCBTConsole">
+    <!-- Header -->
+    <header class="cbt-header">
+      <div class="cbt-exam-branding">
+        <div style="background:#d97706; width:34px; height:34px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:1.1rem; font-weight:900;">
+          CPCT
+        </div>
+        <div>
+          <div style="font-weight:900; font-size:0.98rem; letter-spacing:0.5px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span>MP CPCT OFFICIAL CBT EXAMINATION 2026-27</span>
+            <span style="background: linear-gradient(135deg, #16a34a, #15803d); color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px;">
+              <i class="fas fa-award"></i> Conducted by: Pradeep Sarkari News
+            </span>
+          </div>
+          <div style="font-size:0.72rem; color:#94a3b8;">
+            मध्य प्रदेश कंप्यूटर दक्षता प्रमाणीकरण परीक्षा (मॉक टेस्ट) • आयोजक: प्रदीप सरकारी न्यूज़
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex; align-items:center; gap:16px;">
+        <div class="cbt-timer-badge">
+          <i class="fas fa-clock"></i>
+          <span id="cbtTimerDisplay">75:00</span>
+        </div>
+
+        <div class="cbt-user-profile">
+          <i class="fas fa-user-circle" style="font-size:1.4rem; color:#38bdf8;"></i>
+          <div>
+            <div id="cbtHeaderCandidateName" style="font-weight:800;">अभ्यर्थी</div>
+            <div style="font-size:0.7rem; color:#94a3b8;">
+              Roll: <span id="cbtHeaderRollNo">CPCT-2026</span> | Sys: <span id="cbtHeaderSystemNo">C-014</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Workspace -->
+    <div class="cbt-workspace">
+      <!-- Left: Question Area -->
+      <div class="cbt-question-area">
+        <div class="cbt-q-topbar">
+          <span id="cbtSectionTitle">सेक्शन: कंप्यूटर दक्षता (Computer Proficiency)</span>
+          <span style="color:#16a34a;">+1 अंक | गलत उत्तर: 0 (No Negative Marking)</span>
+        </div>
+
+        <div class="cbt-q-scroll-content">
+          <div id="cbtQuestionNumber" style="font-weight:800; font-size:0.92rem; color:#1e3a8a; margin-bottom:8px;">
+            प्रश्न संख्या (Question No.) : 1 / 75
+          </div>
+
+          <!-- Passage for Reading Comprehension if any -->
+          <div id="cbtPassageBox" class="cbt-passage-container" style="display:none;"></div>
+
+          <div id="cbtQuestionTextHindi" class="cbt-q-text-hi">प्रश्न यहाँ लोड होगा...</div>
+          <div id="cbtQuestionTextEnglish" class="cbt-q-text-en">Question will load here...</div>
+
+          <!-- 4 Options -->
+          <div id="cbtOptionsContainer"></div>
+        </div>
+
+        <!-- Bottom Action Bar -->
+        <div class="cbt-bottom-bar">
+          <div style="display:flex; gap:8px;">
+            <button class="cbt-btn btn-prev" id="cbtPrevBtn" onclick="CPCT_EXAM.saveAndPrevious()">
+              <i class="fas fa-chevron-left"></i> पिछला (Previous)
+            </button>
+            <button class="cbt-btn btn-clear" onclick="CPCT_EXAM.clearResponse()">
+              <i class="fas fa-eraser"></i> उत्तर हटाएं (Clear)
+            </button>
+            <button class="cbt-btn btn-mark" onclick="CPCT_EXAM.markForReview()">
+              <i class="fas fa-bookmark"></i> समीक्षा हेतु चिह्नित करें (Review)
+            </button>
+          </div>
+
+          <div style="display:flex; gap:8px;">
+            <button class="cbt-btn btn-save-next" onclick="CPCT_EXAM.saveAndNext()">
+              सुरक्षित करें एवं अगला (Save & Next) <i class="fas fa-chevron-right"></i>
+            </button>
+            <button class="cbt-btn btn-submit-cbt" onclick="CPCT_EXAM.confirmSubmitCBT()">
+              <i class="fas fa-check-double"></i> CBT पेपर सबमिट करें (Submit)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Palette Area -->
+      <div class="cbt-palette-area">
+        <div class="palette-legend-box">
+          <div class="leg-item"><div class="leg-circle" style="background:#16a34a;"></div> उत्तर दिया (<span id="cbtCountAnswered">0</span>)</div>
+          <div class="leg-item"><div class="leg-circle" style="background:#ef4444;"></div> उत्तर नहीं दिया (<span id="cbtCountNotAnswered">0</span>)</div>
+          <div class="leg-item"><div class="leg-circle" style="background:#8b5cf6;"></div> समीक्षा हेतु (<span id="cbtCountMarked">0</span>)</div>
+          <div class="leg-item"><div class="leg-circle" style="background:#ffffff; border:1px solid #cbd5e1;"></div> नहीं देखा (<span id="cbtCountNotVisited">75</span>)</div>
+        </div>
+
+        <div style="padding:10px 12px; font-weight:800; font-size:0.85rem; border-bottom:1px solid #e2e8f0; color:#1e3a8a;">
+          प्रश्न पैलेट (Question Palette - 1 से 75):
+        </div>
+
+        <div id="cbtPaletteGrid" class="palette-grid-scroll"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE TRANSITION MODAL -->
+  <div id="examStageTransitionModal">
+    <div class="transition-card">
+      <div style="font-size:3rem; margin-bottom:10px;">📋 ➡️ ⌨️</div>
+      <h2 id="transitionModalTitle" style="color:#1e3a8a; margin-bottom:12px;">स्टेज पूर्ण हुआ</h2>
+      <p id="transitionModalSub" style="font-size:0.95rem; line-height:1.7; color:#475569; margin-bottom:20px;"></p>
+      <button id="transitionStartBtn" class="start-exam-main-btn">शुरू करें</button>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       STAGES 2 & 3: EXAM TYPING CONSOLE (ENGLISH & HINDI)
+       ======================================================== -->
+  <div id="examTypingConsole">
+    <div class="typing-console-header">
+      <div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
+          <div id="typingConsoleStageTitle" style="font-weight:900; font-size:1.15rem;">स्टेज 2 : ऑफिशियल इंग्लिश टाइपिंग टेस्ट</div>
+          <span style="background: linear-gradient(135deg, #16a34a, #15803d); color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px;">
+            <i class="fas fa-award"></i> Conducted by: Pradeep Sarkari News
+          </span>
+        </div>
+        <span id="typingConsoleLangBadge" style="background:#3b82f6; font-size:0.75rem; font-weight:800; padding:2px 8px; border-radius:10px;">English Typing</span>
+      </div>
+
+      <div style="display:flex; align-items:center; gap:16px;">
+        <div class="cbt-timer-badge">
+          <i class="fas fa-clock"></i>
+          <span id="examTypingTimerDisplay">15:00</span>
+        </div>
+        <button class="cbt-btn btn-submit-cbt" onclick="CPCT_EXAM.finishExamTypingStage(CPCT_EXAM.state.currentStage === 'eng_typing' ? 'eng' : 'hin')">
+          टाइपिंग सबमिट करें (Submit)
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Metrics -->
+    <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin-bottom:16px;">
+      <div class="score-card" style="padding:10px;">
+        <div id="examLiveNetWpm" style="font-size:1.4rem; font-weight:900; color:#16a34a;">0</div>
+        <div style="font-size:0.7rem; font-weight:800; color:#64748b;">NET WPM</div>
+      </div>
+      <div class="score-card" style="padding:10px;">
+        <div id="examLiveGrossWpm" style="font-size:1.4rem; font-weight:900; color:#3b82f6;">0</div>
+        <div style="font-size:0.7rem; font-weight:800; color:#64748b;">GROSS WPM</div>
+      </div>
+      <div class="score-card" style="padding:10px;">
+        <div id="examLiveAcc" style="font-size:1.4rem; font-weight:900; color:#d97706;">100%</div>
+        <div style="font-size:0.7rem; font-weight:800; color:#64748b;">ACCURACY</div>
+      </div>
+      <div class="score-card" style="padding:10px;">
+        <div id="examLiveWords" style="font-size:1.4rem; font-weight:900; color:#0f172a;">0</div>
+        <div style="font-size:0.7rem; font-weight:800; color:#64748b;">WORDS TYPED</div>
+      </div>
+    </div>
+
+    <!-- Passage Reading Area -->
+    <div style="background:white; border:1.5px solid #cbd5e1; border-radius:10px; padding:20px; margin-bottom:16px;">
+      <div id="examPassageContainer" style="position:relative; max-height:220px; overflow-y:auto; padding:12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; line-height:2.2; font-size:1.15rem; scroll-behavior:smooth;"></div>
+    </div>
+
+    <!-- Input Box -->
+    <div style="background:white; border:1.5px solid #cbd5e1; border-radius:10px; padding:20px;">
+      <input 
+        type="text" 
+        id="examTypingInputBox" 
+        style="width:100%; padding:14px; font-size:1.25rem; font-weight:700; border:2px solid #3b82f6; border-radius:8px;"
+        placeholder="यहाँ टाइप करना शुरू करें..."
+        onkeydown="CPCT_EXAM.handleExamTypingKeydown(event)"
+        oninput="CPCT_EXAM.handleExamTypingInput(event)"
+        autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+      >
+      <div style="margin-top:8px; font-size:0.8rem; color:#64748b;">
+        💡 <b>निर्देश:</b> प्रत्येक शब्द टाइप करने के बाद स्पेस बार (Space Bar) दबाएँ। समय शेष रहने पर 500 शब्द समाप्त होने के बाद गद्यांश स्वतः रिपीट होगा।
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       STAGE 4: GRAND CPCT SCORECARD & DETAILED QUESTION REVIEW
+       ======================================================== -->
+  <div id="examGrandResultConsole">
+    <!-- Top Action Bar -->
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+      <div style="display:flex; gap:10px;">
+        <button class="cbt-btn btn-save-next print-hide-btn" onclick="CPCT_EXAM.printGrandResult()">
+          <i class="fas fa-print"></i> पूरा स्कोरकार्ड व रिजल्ट प्रिंट / PDF सेव करें
+        </button>
+        <button class="cbt-btn btn-prev print-hide-btn" onclick="window.location.reload()">
+          <i class="fas fa-redo"></i> पुनः टेस्ट दें
+        </button>
+      </div>
+      <button class="cbt-btn btn-prev print-hide-btn" onclick="window.location.href='index.html'">
+        <i class="fas fa-home"></i> होम पेज
+      </button>
+    </div>
+
+    <!-- Grand Status Banner -->
+    <div id="grandOverallStatusBanner" class="grand-status-banner pass"></div>
+
+    <!-- Candidate Info Header -->
+    <div style="background:white; border:1.5px solid #cbd5e1; border-radius:10px; padding:16px 20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:20px; font-size:0.9rem;">
+      <div><b>अभ्यर्थी:</b> <span id="grandCandidateName">राहुल शर्मा</span></div>
+      <div><b>अनुक्रमांक (Roll No):</b> <span id="grandRollNo">CPCT-2026-8910</span></div>
+      <div><b>परीक्षा दिनांक:</b> <span id="grandExamDate">25 नवम्बर 2026</span></div>
+      <div><b>आयोजक (Conducted by):</b> Pradeep Sarkari News Online Examination Portal</div>
+    </div>
+
+    <!-- 3 Stage Scorecards -->
+    <div class="score-summary-grid">
+      <!-- 1. CBT Theory -->
+      <div class="score-card">
+        <div style="font-weight:800; font-size:0.95rem; margin-bottom:6px;">1. CBT थ्योरी परीक्षा</div>
+        <div id="grandCbtScore" class="score-val">54 / 75</div>
+        <div style="font-size:0.8rem; color:#64748b;">प्रतिशत: <span id="grandCbtPercent">72%</span> (अर्हता: 38/75)</div>
+        <div id="grandCbtBadge" class="status-pill pass">QUALIFIED</div>
+      </div>
+
+      <!-- 2. English Typing -->
+      <div class="score-card">
+        <div style="font-weight:800; font-size:0.95rem; margin-bottom:6px;">2. इंग्लिश टाइपिंग</div>
+        <div id="grandEngSpeed" class="score-val" style="color:#16a34a;">36 WPM</div>
+        <div style="font-size:0.8rem; color:#64748b;">सटीकता: <span id="grandEngAcc">97%</span> (अर्हता: 30 WPM)</div>
+        <div id="grandEngBadge" class="status-pill pass">QUALIFIED</div>
+      </div>
+
+      <!-- 3. Hindi Typing -->
+      <div class="score-card">
+        <div style="font-weight:800; font-size:0.95rem; margin-bottom:6px;">3. हिंदी टाइपिंग (मंगल)</div>
+        <div id="grandHinSpeed" class="score-val" style="color:#d97706;">24 WPM</div>
+        <div style="font-size:0.8rem; color:#64748b;">सटीकता: <span id="grandHinAcc">95%</span> (अर्हता: 20 WPM)</div>
+        <div id="grandHinBadge" class="status-pill pass">QUALIFIED</div>
+      </div>
+    </div>
+
+    <!-- Detailed 75 Questions Review Section -->
+    <div style="background:white; border:1.5px solid #cbd5e1; border-radius:10px; padding:22px; margin-top:24px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px; border-bottom:2px solid #f1f5f9; padding-bottom:12px;">
+        <div>
+          <h3 style="color:#1e3a8a; font-size:1.25rem;">🔍 CBT पेपर के सभी 75 प्रश्नों की विस्तृत उत्तर कुंजी एवं व्याख्या</h3>
+          <p style="font-size:0.82rem; color:#64748b; margin-top:2px;">प्रत्येक प्रश्न का आधिकारिक सही उत्तर एवं सत्यापित स्पष्टीकरण</p>
+        </div>
+
+        <div class="filter-rev-btns" style="display:flex; gap:6px;">
+          <button class="filter-rev-btn active" onclick="CPCT_EXAM.filterReviewQuestions('all', this)">सभी (75)</button>
+          <button class="filter-rev-btn" onclick="CPCT_EXAM.filterReviewQuestions('correct', this)">सही (Correct)</button>
+          <button class="filter-rev-btn" onclick="CPCT_EXAM.filterReviewQuestions('wrong', this)">गलत (Wrong)</button>
+          <button class="filter-rev-btn" onclick="CPCT_EXAM.filterReviewQuestions('unattempted', this)">छोड़े गए</button>
+        </div>
+      </div>
+
+      <div id="grandQuestionsReviewList"></div>
+    </div>
+  </div>
+
+  <!-- CPCT Re-Test ₹25 Payment Modal -->
+  <div id="cpctRetestPaymentModal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(15,23,42,0.85); backdrop-filter:blur(6px); z-index:99999; justify-content:center; align-items:center; padding:16px;">
+    <div style="background:white; border-radius:16px; max-width:480px; width:100%; box-shadow:0 25px 50px -12px rgba(0,0,0,0.35); overflow:hidden; border:2px solid #2563eb; animation:modalPop 0.3s cubic-bezier(0.16,1,0.3,1);">
+      <!-- Header -->
+      <div style="background:linear-gradient(135deg, #1e3a8a, #2563eb); color:white; padding:18px 24px; display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <h3 style="font-size:1.15rem; font-weight:800; display:flex; align-items:center; gap:8px;">
+            <i class="fas fa-lock"></i> CPCT री-टेस्ट अनलॉक (₹25)
+          </h3>
+          <p style="font-size:0.8rem; color:#bfdbfe; margin-top:2px;">आज का प्रथम टेस्ट निःशुल्क था • दूसरा टेस्ट देने के लिए शुल्क अनिवार्य है</p>
+        </div>
+        <button onclick="CPCT_EXAM.closeRetestModal()" style="background:rgba(255,255,255,0.2); border:none; color:white; width:32px; height:32px; border-radius:50%; font-size:1.2rem; cursor:pointer; display:flex; align-items:center; justify-content:center;">&times;</button>
+      </div>
+
+      <!-- Body -->
+      <div style="padding:22px; text-align:center;">
+        <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:10px; padding:12px; margin-bottom:16px;">
+          <div style="font-size:0.85rem; color:#1e40af; font-weight:600;">री-टेस्ट फीस: <span style="font-size:1.3rem; font-weight:900; color:#1e3a8a;">₹25</span> मात्र</div>
+          <div style="font-size:0.78rem; color:#64748b; margin-top:2px;">UPI ID: <b style="color:#0f172a; font-family:monospace; font-size:0.95rem;">7067822423@upi</b> (Pradeep Sarkari News)</div>
+        </div>
+
+        <!-- Step 1: QR Code + OK Button -->
+        <div id="cpctQrStep">
+          <!-- QR Code -->
+          <div style="display:inline-block; padding:10px; background:white; border:2px dashed #93c5fd; border-radius:12px; margin-bottom:14px;">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=upi%3A%2F%2Fpay%3Fpa%3D7067822423%40upi%26pn%3DPradeep%2520Sarkari%2520News%26am%3D25%26cu%3DINR%26tn%3DCPCT%2520Retest%2520Fee" alt="Pay ₹25 via UPI QR" style="width:170px; height:170px; display:block; border-radius:8px;">
+            <div style="font-size:0.75rem; color:#64748b; margin-top:6px; font-weight:600;">Scan with PhonePe / GPay / Paytm / BHIM</div>
+          </div>
+
+          <!-- Quick Pay Button (for Mobile) -->
+          <div style="margin-bottom:10px;">
+            <a href="upi://pay?pa=7067822423@upi&pn=Pradeep%20Sarkari%20News&am=25&cu=INR&tn=CPCT%20Retest%20Fee" style="display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; background:#16a34a; color:white; padding:11px 18px; border-radius:8px; font-weight:700; text-decoration:none; font-size:0.92rem; box-shadow:0 4px 12px rgba(22,163,74,0.3);">
+              <i class="fas fa-mobile-alt"></i> सीधे UPI ऐप से ₹25 पे करें (PhonePe / GPay / Paytm)
+            </a>
+          </div>
+
+          <!-- OK Button -->
+          <button type="button" onclick="document.getElementById('cpctQrStep').style.display='none'; document.getElementById('cpctUtrStep').style.display='block'; setTimeout(() => document.getElementById('retestUtrInput')?.focus(), 100);" style="width:100%; background:#2563eb; color:white; border:none; padding:12px 18px; border-radius:8px; font-weight:800; font-size:0.96rem; cursor:pointer; box-shadow:0 4px 12px rgba(37,99,235,0.25);">
+            <i class="fas fa-check-circle"></i> OK (मैंने ₹25 पेमेंट कर दिया है)
+          </button>
+        </div>
+
+        <!-- Step 2: UTR Entry Form (Shown ONLY AFTER clicking OK) -->
+        <div id="cpctUtrStep" style="display:none; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:14px; text-align:left;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <label style="display:block; font-size:0.82rem; font-weight:700; color:#334155;">
+              पेमेंट के बाद 12-अंकों का UTR / Transaction No. दर्ज करें:
+            </label>
+            <button type="button" onclick="document.getElementById('cpctUtrStep').style.display='none'; document.getElementById('cpctQrStep').style.display='block';" style="background:none; border:none; color:#2563eb; font-size:0.78rem; font-weight:700; cursor:pointer; text-decoration:underline; white-space:nowrap;">← QR देखें</button>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="retestUtrInput" maxlength="12" placeholder="उदा. 432109876543" style="flex:1; padding:10px 12px; border:1.5px solid #cbd5e1; border-radius:8px; font-size:0.95rem; font-family:monospace; letter-spacing:1px; outline:none;" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+            <button onclick="CPCT_EXAM.verifyAndUnlockRetest()" style="background:#16a34a; color:white; border:none; padding:10px 18px; border-radius:8px; font-weight:800; font-size:0.9rem; cursor:pointer; white-space:nowrap;">
+              Submit व टेस्ट शुरू करें <i class="fas fa-play"></i>
+            </button>
+          </div>
+          <div id="retestUtrError" style="display:none; color:#dc2626; font-size:0.78rem; font-weight:600; margin-top:6px;"></div>
+        </div>
+
+        <!-- Retest benefits notice -->
+        <div style="font-size:0.75rem; color:#64748b; margin-top:12px; line-height:1.4;">
+          ✨ री-टेस्ट में नए व बदले हुए प्रश्न एवं नए टाइपिंग पैसेज प्राप्त होंगे।
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (Deferred for Rapid 1-2s Load) -->
+  <script src="js/cpct-passages.js" defer></script>
+  <script src="js/cpct-typing.js" defer></script>
+  <script src="js/cpct-exam-questions.js" defer></script>
+  <script src="js/cpct-exam-engine.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+name: Auto-Update Live Govt Jobs & Dates
+
+on:
+  schedule:
+    # Runs automatically every 1 hour (UTC)
+    - cron: '0 * * * *'
+  workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-vacancies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install --quiet pillow
+
+      - name: Fetch Latest Govt Jobs, Results & Admit Cards
+        run: node scripts/update-live-jobs.js
+
+      - name: Broadcast New Alerts to Telegram Channel
+        run: python telegram_alert.py 5
+
+      - name: Commit and Push Updated Data & Telegram Log
+        run: |
+          git config --local user.email "bot@pradeepsarkarinews.com"
+          git config --local user.name "PSN Auto-Updater Bot"
+          git add live_updates.json android-app/app/src/main/assets/www/live_updates.json sent_telegram_posts.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "⚡ Auto-sync latest govt jobs & Telegram alerts" && git push)

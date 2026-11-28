@@ -1,0 +1,60 @@
+{
+  "name": "Pradeep Sarkari News - Sarkari Job Alert & Result",
+  "short_name": "Sarkari News",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1a56db",
+  "description": "भारत का सबसे तेज़ व सटीक सरकारी रिजल्ट, जॉब नोटिफिकेशन और एडमिट कार्ड पोर्टल। 100% सही परीक्षा तिथियां एवं 0-Day एरर गारंटी।",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Latest Jobs",
+      "short_name": "Jobs",
+      "description": "View Latest Government Jobs",
+      "url": "./index.html#latest-jobs",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Admit Card",
+      "short_name": "Admit Card",
+      "description": "Download Exam Admit Cards",
+      "url": "./index.html#admit-card",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Results",
+      "short_name": "Results",
+      "description": "Check Sarkari Results",
+      "url": "./index.html#results",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Student Tools",
+      "short_name": "Tools",
+      "description": "Age Calculator, Resizer & Quiz",
+      "url": "./tools.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "orientation": "portrait-primary",
+  "categories": ["education", "news", "productivity"]
+}

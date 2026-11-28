@@ -1,0 +1,648 @@
+/**
+ * Pradeep Sarkari News - Comprehensive Notification-Grade Job Database
+ * 100% Verified with Official Portals, Sarkari Result & Live 2026-27 Notifications.
+ * Current Session: 2026 - 2027
+ */
+
+const SARKARI_DATA = {
+  breakingNews: [
+    { text: "Air Force AFCAT 01/2027 (317 Posts) Official Notification Out - Online Form 01 to 30 Dec 2026", link: "job-details.html?id=iaf-afcat-01-2027", isNew: true },
+    { text: "Railway RRB NTPC UG Level 2 & 3 CBTST Typing Test Admit Card & City Slip Released - Check at rrbcdg.gov.in", link: "job-details.html?id=rrb-ntpc-ug-cbtst-admit-card-2026", isNew: true },
+    { text: "Bihar BSSC Stenographer 2026 Exam City Slip Live - Exam on 08 Dec 2026 at bssc.bihar.gov.in", link: "job-details.html?id=bssc-steno-city-slip-2026", isNew: true },
+    { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "job-details.html?id=iocl-apprentice-1720-2026", isNew: true },
+    { text: "ONGC Apprentice Recruitment 2026-27: 2,236 Posts Apply Online - Last Date 14 Dec 2026", link: "job-details.html?id=ongc-apprentice-2236-2026", isNew: true },
+    { text: "MP Police Constable (7,500 Posts): Revised Exam Date Starting 09 Dec 2026 - Check Official Notice at esb.mp.gov.in", link: "job-details.html?id=mp-police-constable-7500-admit-card", isNew: true },
+    { text: "UP TGT Teacher Bharti 2026: 17,735 Posts Application Last Date Extended to 28 Nov 2026 - Exam 23-24 Dec", link: "job-details.html?id=up-tgt-teacher-2026", isNew: true },
+    { text: "BSF Constable Tradesman CBT 2026: Computer Based Exam on 02 Dec in 3 Shifts - Admit Card Live", link: "job-details.html?id=bsf-tradesman-2026-admit-card", isNew: true }
+  ],
+
+  featuredHighlights: [
+    {
+      id: "iaf-afcat-01-2027",
+      title: "Air Force AFCAT 01/2027",
+      tag: "317 Posts • Flying & Ground Duty",
+      status: "Notice Out",
+      color: "gradient-indigo",
+      category: "latest-jobs",
+      deadline: "Apply: 01-30 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "iocl-apprentice-1720-2026",
+      title: "IOCL Apprentice 2026",
+      tag: "1,720 Posts • 10th / ITI / Diploma",
+      status: "Apply Online",
+      color: "gradient-amber",
+      category: "latest-jobs",
+      deadline: "Last Date: 15 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "railway-rrc-nr-apprentice-2026",
+      title: "RRC Northern Railway 2026",
+      tag: "4,651 Posts • 10th + ITI Pass",
+      status: "Apply Online",
+      color: "gradient-blue",
+      category: "latest-jobs",
+      deadline: "Last Date: 11 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "railway-rrc-cr-apprentice-2026",
+      title: "RRC Central Railway 2026",
+      tag: "2,861 Posts • 10th + ITI Pass",
+      status: "Apply Online",
+      color: "gradient-teal",
+      category: "latest-jobs",
+      deadline: "Last Date: 02 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "up-tgt-teacher-2026",
+      title: "UP TGT Teacher 2026",
+      tag: "17,735 Posts • B.Ed / Graduation",
+      status: "Apply Online",
+      color: "gradient-indigo",
+      category: "latest-jobs",
+      deadline: "Last Date: 28 Nov 2026",
+      isExtended: true
+    },
+    {
+      id: "mp-nhm-staff-nurse-2026",
+      title: "MP NHM Staff Nurse 2026-27",
+      tag: "301 Posts • GNM / B.Sc Nursing",
+      status: "Apply Online",
+      color: "gradient-rose",
+      category: "latest-jobs",
+      deadline: "Last Date: 05 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "dvc-executive-trainee-2026",
+      title: "DVC Executive Trainee 2026",
+      tag: "108 Posts • B.E. / B.Tech PSU",
+      status: "Apply Online",
+      color: "gradient-teal",
+      category: "latest-jobs",
+      deadline: "Last Date: 06 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "sbi-sco-manager-2026",
+      title: "SBI SCO Manager 2026",
+      tag: "20 Posts • Specialist Officers",
+      status: "Apply Online",
+      color: "gradient-purple",
+      category: "latest-jobs",
+      deadline: "Last Date: 10 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "nlc-graduate-executive-2026",
+      title: "NLC Graduate Executive 2026",
+      tag: "143 Posts • Engineering Degree",
+      status: "Apply Online",
+      color: "gradient-amber",
+      category: "latest-jobs",
+      deadline: "Last Date: 14 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "uppsc-pcs-j-pre-2026",
+      title: "UPPSC Civil Judge (PCS-J) 2026",
+      tag: "365 Posts • Law Graduate (LLB)",
+      status: "Apply Online",
+      color: "gradient-pink",
+      category: "latest-jobs",
+      deadline: "Last Date: 21 Dec 2026",
+      isExtended: false
+    }
+  ],
+
+  // Latest Jobs, Admit Cards और Results अब अलग-अलग फाइलों में हैं:
+  // js/data-latest-jobs.js | js/data-admit-cards.js | js/data-results.js
+  jobs: [],
+  admitCards: [],
+  results: [],
+
+  answerKeys: [
+    {
+      id: "mp-police-asi-subedar-answer-key-2026",
+      title: "MP Police ASI & Subedar (Steno / Ministerial 655 Posts) Official Answer Key & Objection Link 2026",
+      shortTitle: "MP Police ASI & Subedar Answer Key 2026 (Live)",
+      category: "answer-key",
+      organization: "Madhya Pradesh Employees Selection Board (MPESB Bhopal)",
+      postDate: "23 Nov 2026",
+      lastDate: "Objection Till 26 Nov 2026",
+      badge: "Answer Key Live",
+      badgeType: "hot",
+      links: [{ title: "MP Police ASI उत्तर कुंजी व आपत्ति दर्ज करें", url: "https://esb.mp.gov.in" }]
+    },
+    {
+      id: "sci-jca-answer-key-2026",
+      title: "Supreme Court of India (SCI) Junior Court Assistant (JCA) Official Answer Key & Objection Link 2026",
+      shortTitle: "Supreme Court JCA Answer Key 2026 (Response Sheet Out)",
+      category: "answer-key",
+      organization: "Supreme Court of India",
+      postDate: "21 Nov 2026",
+      lastDate: "Objection Till 26 Nov 2026",
+      badge: "Answer Key",
+      badgeType: "hot",
+      links: [{ title: "SCI JCA आंसर की देखें", url: "https://sci.gov.in" }]
+    },
+    {
+      id: "bihar-deled-answer-key-2026",
+      title: "Bihar DElEd Joint Entrance Examination Official Answer Key & Response Sheet 2026",
+      shortTitle: "Bihar DElEd Answer Key 2026 (Download PDF)",
+      category: "answer-key",
+      organization: "Bihar School Examination Board (BSEB)",
+      postDate: "20 Nov 2026",
+      lastDate: "Check Official Notice",
+      badge: "Answer Key",
+      badgeType: "trending",
+      links: [{ title: "BSEB DElEd आंसर की देखें", url: "https://bsebdeled.com" }]
+    }
+  ],
+
+  syllabus: [
+    {
+      id: "up-tgt-detailed-syllabus-2026",
+      title: "UP TGT Teacher 2026 Subject-Wise Detailed Syllabus, Exam Pattern & Marking Scheme",
+      shortTitle: "UP TGT Syllabus & Pattern 2026 (Hindi, Maths, Science)",
+      category: "syllabus",
+      organization: "UPSESSB Uttar Pradesh",
+      postDate: "20 Nov 2026",
+      badge: "Syllabus Guide",
+      badgeType: "hot",
+      links: [{ title: "UP TGT सिलेबस पीडीएफ डाउनलोड करें", url: "https://upsessb.org" }]
+    },
+    {
+      id: "htet-2026-exam-pattern-syllabus",
+      title: "Haryana HTET 2026 Level-1 (PRT), Level-2 (TGT) & Level-3 (PGT) Complete Syllabus",
+      shortTitle: "HTET 2026 Complete Syllabus & Pattern (PRT, TGT, PGT)",
+      category: "syllabus",
+      organization: "Board of School Education Haryana",
+      postDate: "18 Nov 2026",
+      badge: "Syllabus Guide",
+      badgeType: "trending",
+      links: [{ title: "HTET पाठ्यक्रम देखें", url: "https://bseh.org.in" }]
+    }
+  ],
+
+  admissions: [
+    {
+      id: "uptet-feb-2027-admission",
+      title: "UPTET (Uttar Pradesh Teacher Eligibility Test) February 2027 Examination Online Form",
+      shortTitle: "UPTET February 2027 Online Registration",
+      category: "admission",
+      organization: "UP Examination Regulatory Authority (PNP Prayagraj)",
+      postDate: "22 Nov 2026",
+      lastDate: "23 Dec 2026",
+      badge: "Admission",
+      badgeType: "hot",
+      links: [{ title: "UPTET ऑनलाइन आवेदन करें", url: "https://updeled.gov.in" }]
+    },
+    {
+      id: "govt-iti-admission-2026",
+      title: "Govt & Private ITI Admission Online Registration & Choice Filling 2026-27",
+      shortTitle: "State ITI Admission Online Form 2026-27",
+      category: "admission",
+      organization: "Directorate General of Training (DGT / NCVT)",
+      postDate: "22 Nov 2026",
+      lastDate: "31 Dec 2026",
+      badge: "Admission",
+      badgeType: "trending",
+      links: [{ title: "आईटीआई एडमिशन पोर्टल", url: "https://www.ncvtmis.gov.in" }]
+    }
+  ],
+
+  itiUpdates: [
+    {
+      id: "railway-rrc-nr-apprentice-2026",
+      title: "Railway RRC Northern Railway (NR) Trade Apprentice Recruitment 2026 - 4,651 Posts",
+      shortTitle: "RRC Northern Railway 4,651 Apprentice (10th + ITI)",
+      category: "iti",
+      organization: "Railway Recruitment Cell, Northern Railway (RRC NR Delhi)",
+      postDate: "11 Nov 2026",
+      lastDate: "11 Dec 2026",
+      isOpen: true,
+      totalVacancy: "4,651 Posts",
+      badge: "10th + ITI",
+      badgeType: "hot",
+      qualification: "10th Pass (50% Marks) + ITI Certificate in Relevant Trade",
+      ageLimit: "15 to 24 Years",
+      applyLink: "https://www.rrcnr.org",
+      officialWebsite: "https://www.rrcnr.org",
+      description: "उत्तर रेलवे (RRC NR) में 4,651 पदों पर 10वीं व आईटीआई पास युवाओं के लिए बिना परीक्षा सीधी मेरिट भर्ती। आवेदन की अंतिम तिथि 11 दिसंबर 2026 है।",
+      links: [{ title: "उत्तर रेलवे अप्रेंटिस ऑनलाइन आवेदन करें", url: "https://www.rrcnr.org", type: "primary" }]
+    },
+    {
+      id: "railway-rrc-cr-apprentice-2026",
+      title: "Railway RRC Central Railway Trade Apprentice Recruitment 2026 - 2,861 Posts",
+      shortTitle: "RRC Central Railway 2,861 Apprentice (10th + ITI)",
+      category: "iti",
+      organization: "Railway Recruitment Cell, Central Railway",
+      postDate: "03 Nov 2026",
+      lastDate: "02 Dec 2026",
+      isOpen: true,
+      totalVacancy: "2,861 Posts",
+      badge: "10th + ITI",
+      badgeType: "hot",
+      qualification: "10th Pass (50% Marks) + ITI Certificate in Relevant Trade",
+      ageLimit: "15 to 24 Years",
+      applyLink: "https://www.rrccr.com",
+      officialWebsite: "https://www.rrccr.com",
+      description: "मध्य रेलवे में 2,861 पदों पर 10वीं व आईटीआई पास युवाओं के लिए बिना परीक्षा सीधी मेरिट भर्ती।",
+      links: [{ title: "सेंट्रल रेलवे अप्रेंटिस आवेदन करें", url: "https://www.rrccr.com", type: "primary" }]
+    },
+    {
+      id: "ncvt-mis-iti-result-2026",
+      title: "NCVT MIS ITI 1st & 2nd Year Annual CBT Exam Result & Marksheet 2026",
+      shortTitle: "NCVT MIS ITI Annual Marksheet 2026 (Live)",
+      category: "iti",
+      organization: "NCVT MIS / DGT Portal",
+      postDate: "22 Nov 2026",
+      lastDate: "Result Live",
+      isOpen: true,
+      totalVacancy: "All ITI Trainees",
+      badge: "Result Live",
+      badgeType: "hot",
+      qualification: "Enrolled ITI Students",
+      ageLimit: "All Batches",
+      applyLink: "https://www.ncvtmis.gov.in",
+      officialWebsite: "https://www.ncvtmis.gov.in",
+      description: "एनसीवीटी एमआईएस पोर्टल पर आईटीआई परीक्षा परिणाम व ई-मार्कशीट डाउनलोड लाइव।",
+      links: [{ title: "NCVT MIS रिजल्ट देखें", url: "https://www.ncvtmis.gov.in", type: "primary" }]
+    },
+    {
+      id: "drdo-iti-apprentice-2026",
+      title: "DRDO Trade & Technician Apprentice Recruitment 2026 - 580 Vacancies",
+      shortTitle: "DRDO Trade Apprentice 2026 (580 Posts • ITI Pass)",
+      category: "iti",
+      organization: "Defence Research & Development Organisation (DRDO)",
+      postDate: "21 Nov 2026",
+      lastDate: "20 Dec 2026",
+      isOpen: true,
+      totalVacancy: "580 Posts",
+      badge: "Defence Apprentice",
+      badgeType: "hot",
+      qualification: "ITI Certificate in Relevant Engineering / Technical Trade",
+      ageLimit: "18 to 27 Years",
+      applyLink: "https://drdo.gov.in",
+      officialWebsite: "https://drdo.gov.in",
+      description: "रक्षा अनुसंधान एवं विकास संगठन (DRDO) की प्रयोगशालाओं में आईटीआई पास युवाओं हेतु 1 वर्षीय अप्रेंटिसशिप।",
+      links: [{ title: "DRDO अप्रेंटिस आवेदन करें", url: "https://drdo.gov.in", type: "primary" }]
+    },
+    {
+      id: "iocl-apprentice-2026",
+      title: "Indian Oil IOCL Trade & Technician Apprentice Online Form 2026 - 1,720 Posts",
+      shortTitle: "IOCL Trade Apprentice 2026 (1,720 Posts • ITI Pass)",
+      category: "iti",
+      organization: "Indian Oil Corporation Limited (IOCL)",
+      postDate: "21 Nov 2026",
+      lastDate: "26 Dec 2026",
+      isOpen: true,
+      totalVacancy: "1,720 Posts",
+      badge: "PSU Apprentice",
+      badgeType: "hot",
+      qualification: "10th + ITI in Relevant Trade from Recognized NCVT/SCVT Institute",
+      ageLimit: "18 to 24 Years",
+      applyLink: "https://iocl.com",
+      officialWebsite: "https://iocl.com",
+      description: "इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) की विभिन्न रिफाइनरियों में ट्रेड अप्रेंटिस के 1,720 पदों पर ऑनलाइन आवेदन।",
+      links: [{ title: "IOCL अप्रेंटिस आवेदन लिंक", url: "https://iocl.com", type: "primary" }]
+    },
+    {
+      id: "iti-admission-2026-27",
+      title: "Govt & Private ITI Admission Online Registration & Choice Filling 2026-27",
+      shortTitle: "Govt ITI Admission Form 2026-27 (NCVT / SCVT)",
+      category: "iti",
+      organization: "State Directorate of Skill Development",
+      postDate: "22 Nov 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "State Govt & Private ITI Seats",
+      badge: "Admission Open",
+      badgeType: "hot",
+      qualification: "8th / 10th Pass",
+      ageLimit: "Min 14 Years",
+      applyLink: "https://www.ncvtmis.gov.in",
+      officialWebsite: "https://dgt.gov.in",
+      description: "शासकीय एवं निजी आईटीआई संस्थानों में इंजीनियरिंग व गैर-इंजीनियरिंग ट्रेडों में प्रवेश प्रक्रिया।",
+      links: [{ title: "आईटीआई एडमिशन रजिस्ट्रेशन करें", url: "https://www.ncvtmis.gov.in", type: "primary" }]
+    },
+    {
+      id: "iti-ekyc-verification-2026",
+      title: "NCVT MIS ITI Trainee Profile & E-KYC Verification Portal 2026",
+      shortTitle: "NCVT MIS Trainee Verification & E-KYC Link 2026",
+      category: "iti",
+      organization: "NCVT MIS / DGT Portal",
+      postDate: "22 Nov 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Mandatory for all ITI Batches",
+      badge: "E-KYC Live",
+      badgeType: "hot",
+      qualification: "Enrolled ITI Trainees",
+      ageLimit: "All Students",
+      applyLink: "https://www.ncvtmis.gov.in",
+      officialWebsite: "https://www.ncvtmis.gov.in",
+      description: "एनसीवीटी एमआईएस पोर्टल पर आईटीआई छात्रों का प्रोफाइल व आधार ई-केवाईसी सत्यापन।",
+      links: [{ title: "NCVT MIS ई-केवाईसी करें", url: "https://www.ncvtmis.gov.in", type: "primary" }]
+    }
+  ],
+
+  scholarships: [
+    {
+      id: "nsp-national-scholarship-2026",
+      title: "National Scholarship Portal (NSP 2026-27) Pre-Matric & Post-Matric Online Registration",
+      shortTitle: "NSP National Scholarship 2026-27 (Central Schemes Apply)",
+      category: "scholarship",
+      organization: "Ministry of Electronics & IT / Central Govt",
+      postDate: "22 Nov 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "All Eligible SC, ST, OBC, Minority & General Students",
+      badge: "National Scheme",
+      badgeType: "hot",
+      qualification: "1st Class to Ph.D. Level (Recognized School / College / University)",
+      ageLimit: "Regular Students Enrolled in OTR System",
+      applyLink: "https://scholarships.gov.in",
+      officialWebsite: "https://scholarships.gov.in",
+      detailedFee: [{ category: "NSP पोर्टल रजिस्ट्रेशन", fee: "₹0/- (निशुल्क)", note: "OTR पूर्णतः फ्री है" }],
+      description: "नेशनल स्कॉलरशिप पोर्टल (NSP) पर भारत सरकार के मंत्रालयों की प्री-मैट्रिक एवं पोस्ट-मैट्रिक छात्रवृत्ति योजनाओं हेतु ऑनलाइन रजिस्ट्रेशन।",
+      links: [{ title: "NSP आधिकारिक पोर्टल पर आवेदन करें", url: "https://scholarships.gov.in", type: "primary" }]
+    },
+    {
+      id: "up-scholarship-2026",
+      title: "UP Scholarship 2026-27 Pre-Matric & Post-Matric Online Application Form",
+      shortTitle: "UP Scholarship 2026-27 (Class 9th, 10th, 11th, 12th & Degree)",
+      category: "scholarship",
+      organization: "Social Welfare Department, Uttar Pradesh",
+      postDate: "22 Nov 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "All UP Students (Pre & Post Matric)",
+      badge: "UP Welfare",
+      badgeType: "hot",
+      qualification: "Class 9th to Post-Graduation Enrolled in UP Institutions",
+      ageLimit: "Regular Students",
+      applyLink: "https://scholarship.up.gov.in",
+      officialWebsite: "https://scholarship.up.gov.in",
+      description: "उत्तर प्रदेश समाज कल्याण विभाग द्वारा कक्षा 9वीं से लेकर उच्च शिक्षा (डिप्लोमा, स्नातक, परास्नातक) के विद्यार्थियों हेतु छात्रवृत्ति।",
+      links: [{ title: "यूपी स्कॉलरशिप ऑनलाइन फॉर्म भरें", url: "https://scholarship.up.gov.in", type: "primary" }]
+    },
+    {
+      id: "hdfc-parivartan-scholarship-2026",
+      title: "HDFC Bank Parivartan ECS Scholarship 2026-27 - Get Upto ₹75,000 Financial Grant",
+      shortTitle: "HDFC Parivartan Scholarship 2026-27 (Upto ₹75,000 Aid)",
+      category: "scholarship",
+      organization: "HDFC Bank CSR Programme",
+      postDate: "22 Nov 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "School Students (Class 1-12) & Higher Education / Diploma Students",
+      badge: "₹75,000 Aid",
+      badgeType: "hot",
+      qualification: "School (Class 1 to 12), Diploma, ITI, Undergraduate or Postgraduate Students with at least 55% Marks",
+      ageLimit: "School & College Regular Students",
+      applyLink: "https://www.hdfcbank.com",
+      officialWebsite: "https://www.hdfcbank.com",
+      description: "एचडीएफसी बैंक परिवर्तन ईसीएस छात्रवृत्ति के तहत आर्थिक रूप से कमजोर एवं मेधावी छात्रों को ₹15,000 से लेकर ₹75,000 तक की छात्रवृत्ति सीधे बैंक खाते में प्रदान की जाती है।",
+      links: [{ title: "HDFC परिवर्तन छात्रवृत्ति आवेदन करें", url: "https://www.hdfcbank.com", type: "primary" }]
+    },
+    {
+      id: "reliance-scholarship-2026",
+      title: "Reliance Foundation Undergraduate & Postgraduate Scholarship 2026-27 (Upto ₹2 Lakh)",
+      shortTitle: "Reliance Foundation Scholarship 2026-27 (Upto ₹2 Lakh)",
+      category: "scholarship",
+      organization: "Reliance Foundation",
+      postDate: "22 Nov 2026",
+      lastDate: "15 Dec 2026",
+      isOpen: true,
+      totalVacancy: "5,000 Meritorious Undergraduates Across India",
+      badge: "₹2 Lakh Aid",
+      badgeType: "hot",
+      qualification: "First Year Regular Full-Time Undergraduate Students (Any Stream) with Min 60% in 12th Board",
+      ageLimit: "Regular First-Year Degree Students",
+      applyLink: "https://www.reliancefoundation.org",
+      officialWebsite: "https://www.reliancefoundation.org",
+      description: "रिलायंस फाउंडेशन द्वारा प्रथम वर्ष के स्नातक छात्रों को उनके पूरे डिग्री पाठ्यक्रम के दौरान ₹2,00,000 तक की वित्तीय सहायता प्रदान की जाती है।",
+      links: [{ title: "रिलायंस स्कॉलरशिप फॉर्म भरें", url: "https://www.reliancefoundation.org", type: "primary" }]
+    },
+    {
+      id: "tata-capital-pankh-2026",
+      title: "Tata Capital Pankh Scholarship Programme 2026-27 (Get Upto ₹50,000 for Higher Studies)",
+      shortTitle: "Tata Capital Pankh Scholarship 2026-27 (Upto ₹50,000 Aid)",
+      category: "scholarship",
+      organization: "Tata Capital Limited (CSR Initiative)",
+      postDate: "22 Nov 2026",
+      lastDate: "28 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Students of Class 11, 12, Diploma, Polytechnic & Graduation",
+      badge: "Tata CSR",
+      badgeType: "hot",
+      qualification: "Class 11, 12 or General/Professional Degree Students with at least 60% Marks in Previous Year",
+      ageLimit: "School / College Students",
+      applyLink: "https://www.tatacapital.com",
+      officialWebsite: "https://www.tatacapital.com",
+      description: "टाटा कैपिटल पंख छात्रवृत्ति कार्यक्रम द्वारा जरूरतमंद छात्रों को स्कूल व कॉलेज की 80% तक फीस अथवा अधिकतम ₹50,000 की वित्तीय सहायता।",
+      links: [{ title: "टाटा पंख स्कॉलरशिप आवेदन करें", url: "https://www.tatacapital.com", type: "primary" }]
+    },
+    {
+      id: "mp-ladli-laxmi-scholarship-2026",
+      title: "MP Ladli Laxmi Yojana 2.0 Scholarship & Educational Incentive Online Application",
+      shortTitle: "MP Ladli Laxmi Yojana 2.0 (College Admission ₹25,000 Grant)",
+      category: "scholarship",
+      organization: "Women & Child Development Department, Madhya Pradesh",
+      postDate: "22 Nov 2026",
+      lastDate: "15 Jan 2027",
+      isOpen: true,
+      totalVacancy: "All Registered Ladli Daughters Admitted in College",
+      badge: "Govt Scheme",
+      badgeType: "hot",
+      qualification: "Daughters Registered under Ladli Laxmi Scheme Passing 12th & Entering Higher Education",
+      ageLimit: "Registered Girl Beneficiaries",
+      applyLink: "https://ladlilaxmi.mp.gov.in",
+      officialWebsite: "https://ladlilaxmi.mp.gov.in",
+      description: "मध्य प्रदेश सरकार द्वारा लाड़ली लक्ष्मी योजना 2.0 के अंतर्गत कॉलेज में प्रवेश लेने वाली लाड़ली बेटियों को ₹25,000 की प्रोत्साहन राशि दो समान किस्तों में दी जाती है।",
+      links: [{ title: "लाड़ली लक्ष्मी योजना 2.0 छात्रवृत्ति फॉर्म भरें", url: "https://ladlilaxmi.mp.gov.in", type: "primary" }]
+    },
+    {
+      id: "state-post-matric-scholarship-2026",
+      title: "State Govt Post-Matric Scholarship for SC / ST / OBC / EWS Students 2026-27",
+      shortTitle: "State Post-Matric Scholarship 2026-27 (College Tuition Fees Paid)",
+      category: "scholarship",
+      organization: "State Backward Classes & Tribal Welfare Departments",
+      postDate: "22 Nov 2026",
+      lastDate: "15 Jan 2027",
+      isOpen: true,
+      totalVacancy: "All Enrolled Post-Matric Students",
+      badge: "State Welfare",
+      badgeType: "hot",
+      qualification: "Post-Matric (Diploma, ITI, UG, PG, B.Tech, MBBS, B.Ed)",
+      ageLimit: "Regular College Students",
+      applyLink: "https://scholarships.gov.in",
+      officialWebsite: "https://scholarships.gov.in",
+      description: "राज्य सरकारों द्वारा अनुसूचित जाति, जनजाति, अन्य पिछड़ा वर्ग एवं आर्थिक रूप से कमजोर वर्ग के विद्यार्थियों की पूरी कॉलेज फीस प्रतिपूर्ति।",
+      links: [{ title: "पोस्ट मैट्रिक छात्रवृत्ति पोर्टल", url: "https://scholarships.gov.in", type: "primary" }]
+    },
+    {
+      id: "mmvy-medhavi-scholarship-2026",
+      title: "Mukhyamantri Medhavi Vidyarthi Yojana (MMVY 2026-27) 100% College Tuition Fee Waiver",
+      shortTitle: "Medhavi Chhatra Yojana (MMVY 2026-27 • 100% Fee Waiver)",
+      category: "scholarship",
+      organization: "State Department of Technical & Higher Education",
+      postDate: "22 Nov 2026",
+      lastDate: "30 Dec 2026",
+      isOpen: true,
+      totalVacancy: "All Eligible Meritorious Students",
+      badge: "100% Fees Paid",
+      badgeType: "hot",
+      qualification: "12th Board 70%+ Admitted in College/Degree",
+      ageLimit: "Regular Students",
+      applyLink: "https://scholarshipportal.mp.nic.in",
+      officialWebsite: "https://scholarshipportal.mp.nic.in",
+      description: "मुख्यमंत्री मेधावी विद्यार्थी योजना के तहत कॉलेज की 100% ट्यूशन फीस राज्य सरकार द्वारा वहन की जाती है।",
+      links: [{ title: "मेधावी विद्यार्थी योजना फॉर्म भरें", url: "https://scholarshipportal.mp.nic.in", type: "primary" }]
+    }
+  ],
+
+  officialNotifications: [
+    { id: "notice-iaf-afcat-01-2027-pdf", title: "Air Force AFCAT 01/2027 Official Notification PDF Bulletin (317 Officer Posts)", category: "notifications", postDate: "25 Nov 2026", fileType: "PDF", org: "Indian Air Force", downloadUrl: "https://afcat.cdac.in" },
+    { id: "notice-rrb-ntpc-cbtst-schedule-pdf", title: "Railway RRB NTPC UG CBTST Typing Test Schedule & City Intimation Guidelines Notice", category: "notifications", postDate: "24 Nov 2026", fileType: "PDF", org: "Railway Recruitment Board", downloadUrl: "https://www.rrbcdg.gov.in" },
+    { id: "notice-bssc-steno-exam-pdf", title: "Bihar BSSC Stenographer City Intimation Slip & Exam Date Official Notice", category: "notifications", postDate: "24 Nov 2026", fileType: "PDF", org: "BSSC Patna", downloadUrl: "https://bssc.bihar.gov.in" },
+    { id: "notice-iocl-apprentice-1720-pdf", title: "IOCL 1,720 Trade & Technician Apprentice All India Detailed Notification PDF", category: "notifications", postDate: "24 Nov 2026", fileType: "PDF", org: "IOCL India", downloadUrl: "https://iocl.com" },
+    { id: "notice-ongc-apprentice-2236-pdf", title: "ONGC 2,236 Apprentice Engagement Information Brochure & Sector-Wise Seats PDF", category: "notifications", postDate: "23 Nov 2026", fileType: "PDF", org: "ONGC India", downloadUrl: "https://ongcindia.com" },
+    { id: "notice-mp-police-constable-pdf", title: "MPESB MP Police Constable 7,500 Posts Official Revised Examination Date Notice 2026", category: "notifications", postDate: "23 Nov 2026", fileType: "PDF", org: "MPESB Bhopal", downloadUrl: "https://esb.mp.gov.in" },
+    { id: "notice-mp-police-asi-answerkey-pdf", title: "MP Police ASI & Subedar (655 Posts) Official Answer Key & Candidate Response Sheet Notice", category: "notifications", postDate: "23 Nov 2026", fileType: "PDF", org: "MPESB Bhopal", downloadUrl: "https://esb.mp.gov.in" },
+    { id: "notice-rrc-nr-pdf", title: "RRC Northern Railway Trade Apprentice 2026 Official Notification PDF (4,651 Posts)", category: "notifications", postDate: "11 Nov 2026", fileType: "PDF", org: "Railway Recruitment Cell NR", downloadUrl: "https://www.rrcnr.org" },
+    { id: "notice-up-tgt-pdf", title: "UPSESSB UP TGT 2026 Detailed Information Bulletin & Extended Date Notice", category: "notifications", postDate: "20 Nov 2026", fileType: "PDF", org: "UPSESSB", downloadUrl: "https://upsessb.org" },
+    { id: "notice-htet-2026-pdf", title: "BSEH Haryana HTET 2026 Official Information Bulletin & Syllabus", category: "notifications", postDate: "18 Nov 2026", fileType: "PDF", org: "BSEH Bhiwani", downloadUrl: "https://bseh.org.in" },
+    { id: "notice-rrc-cr-pdf", title: "RRC Central Railway Trade Apprentice 2026 Official Notification PDF (2,861 Posts)", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "Railway Recruitment Cell", downloadUrl: "https://www.rrccr.com" },
+    { id: "notice-uksssc-police-pdf", title: "UKSSSC Uttarakhand Police Constable 2026 Official Recruitment Notification (1,694 Posts)", category: "notifications", postDate: "22 Nov 2026", fileType: "PDF", org: "UKSSSC", downloadUrl: "https://sssc.uk.gov.in" },
+    { id: "notice-uppsc-pcs-j-pdf", title: "UPPSC Civil Judge (PCS-J) 2026 Official Notification & Exam Scheme (365 Posts)", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPPSC", downloadUrl: "https://uppsc.up.nic.in" },
+    { id: "notice-upsssc-pet-pdf", title: "UPSSSC PET 2026 Official Scorecard & Normalized Cutoff Notice", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPSSSC", downloadUrl: "http://upsssc.gov.in" }
+  ]
+};
+
+// Helper function to extract all items across all categories
+function getAllItems() {
+  return [
+    ...SARKARI_DATA.jobs,
+    ...SARKARI_DATA.admitCards,
+    ...SARKARI_DATA.results,
+    ...SARKARI_DATA.answerKeys,
+    ...SARKARI_DATA.syllabus,
+    ...SARKARI_DATA.admissions,
+    ...(SARKARI_DATA.itiUpdates || []),
+    ...(SARKARI_DATA.scholarships || []),
+    ...(SARKARI_DATA.officialNotifications || [])
+  ];
+}
+
+// Helper function to find item by id
+function getItemById(id) {
+  const all = getAllItems();
+  return all.find(item => item.id === id);
+}
+
+// Parse English/Hindi date or date-range (returns end Date at 00:00:00, or null if not parseable)
+function parseDeadlineDate(dateStr) {
+  if (!dateStr || typeof dateStr !== 'string') return null;
+  let cleaned = dateStr
+    .replace(/\(.*?\)/g, ' ')
+    .replace(/\b(last\s*date|apply|starts|till|upto|up\s*to|extended|deadline)\b[:\-]*/gi, ' ')
+    .trim();
+
+  // Translate Hindi months to English
+  const hiMonths = {
+    'जनवरी': 'Jan', 'फरवरी': 'Feb', 'मार्च': 'Mar', 'अप्रैल': 'Apr',
+    'मई': 'May', 'जून': 'Jun', 'जुलाई': 'Jul', 'अगस्त': 'Aug',
+    'सितंबर': 'Sep', 'सितम्बर': 'Sep', 'अक्टूबर': 'Oct', 'नवंबर': 'Nov',
+    'नवम्बर': 'Nov', 'दिसंबर': 'Dec', 'दिसम्बर': 'Dec'
+  };
+  Object.keys(hiMonths).forEach(hi => {
+    cleaned = cleaned.replace(new RegExp(hi, 'g'), hiMonths[hi]);
+  });
+
+  // Handle DD/MM/YYYY or DD-MM-YYYY
+  const dmy = cleaned.match(/\b(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})\b/);
+  if (dmy) {
+    let yr = parseInt(dmy[3], 10);
+    if (yr < 100) yr += 2000;
+    const d = new Date(yr, parseInt(dmy[2], 10) - 1, parseInt(dmy[1], 10));
+    return isNaN(d.getTime()) ? null : d;
+  }
+
+  // Handle ranges like "01-30 Dec 2026" or "01 to 30 Dec 2026" -> use end day (30 Dec 2026)
+  const rangeMatch = cleaned.match(/\b\d{1,2}\s*(?:-|to|से)\s*(\d{1,2})\s+([A-Za-z]+)(?:\s+(\d{4}))?/i);
+  if (rangeMatch) {
+    const yr = rangeMatch[3] || new Date().getFullYear();
+    const parsed = Date.parse(`${rangeMatch[1]} ${rangeMatch[2]} ${yr}`);
+    if (!isNaN(parsed)) {
+      const d = new Date(parsed);
+      d.setHours(0, 0, 0, 0);
+      return d;
+    }
+  }
+
+  // Handle all "DD Month YYYY" or "DD Month" occurrences; take the LAST date if multiple
+  const matches = [...cleaned.matchAll(/\b(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})(?:\s+(\d{4}))?\b/gi)];
+  if (matches.length > 0) {
+    const last = matches[matches.length - 1];
+    const today = new Date();
+    let yr = last[3] ? parseInt(last[3], 10) : today.getFullYear();
+    const parsed = Date.parse(`${last[1]} ${last[2]} ${yr}`);
+    if (!isNaN(parsed)) {
+      const d = new Date(parsed);
+      if (!last[3] && today.getMonth() >= 9 && d.getMonth() <= 2) {
+        d.setFullYear(yr + 1);
+      }
+      d.setHours(0, 0, 0, 0);
+      return d;
+    }
+  }
+  return null;
+}
+
+// Function to check if an item is past / archived (strictly verifies actual calendar dates)
+function isItemExpiredOrPast(item) {
+  if (!item) return false;
+  if (item.isClosed === true || item.isExpired === true || item.isPast === true) return true;
+
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  // Check explicit deadline date for jobs, admissions, scholarships, answer-keys
+  const cat = (item.category || '').toLowerCase();
+  if (cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship' || cat === 'answer-key') {
+    let deadlineDate = parseDeadlineDate(item.lastDate);
+    if (!deadlineDate && Array.isArray(item.importantDates)) {
+      const lastEntry = item.importantDates.find(d => {
+        const lbl = (d.label || '').toLowerCase();
+        return lbl.includes('last') || lbl.includes('अंतिम') || lbl.includes('end');
+      });
+      if (lastEntry) deadlineDate = parseDeadlineDate(lastEntry.value);
+    }
+    if (deadlineDate && deadlineDate.getTime() < today.getTime()) {
+      return true;
+    }
+  }
+
+  // If explicitly open and deadline has NOT passed, it is active
+  if (item.isOpen === true) return false;
+  
+  // If it has upcoming start date or active exam schedule, it is active (not archived)
+  const combined = ((item.lastDate || '') + ' ' + (item.badge || '') + ' ' + (item.title || '')).toLowerCase();
+  if (combined.includes('starts') || combined.includes('शुरू') || combined.includes('cbt') || combined.includes('exam') || combined.includes('tier')) {
+    return false;
+  }
+
+  const archivePattern = /\b(archive|archived|पुराना विज्ञापन)\b/i;
+  if (archivePattern.test(combined)) {
+    return true;
+  }
+  
+  return false;
+}

@@ -1,0 +1,12 @@
+build/
+dist/
+scratch/
+__pycache__/
+*.pyc
+*.exe
+*.log
+*.spec
+*_crop.png
+rrc_test_banner.png
+sample_banner.png
+.netlify/
