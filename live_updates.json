@@ -17,7 +17,7 @@
     "officialWebsite": "https://india.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.793Z",
+    "discoveredAt": "2026-11-30T11:55:14.076Z",
     "description": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -50,7 +50,7 @@
     "officialWebsite": "https://india.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
     "description": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (30 November) — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -83,7 +83,7 @@
     "officialWebsite": "https://india.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
     "description": "JKSSB JE Recruitment 2026: Apply Online Begins for 458 Civil Posts; Check Eligibility & Direct Link Here — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -116,12 +116,78 @@
     "officialWebsite": "https://ssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
     "description": "SSC MTS Havaldar Final Vacancy 2026 (OUT): Check Category-Wise Vacancy Details at ssc.gov.in — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
         "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ssccpoexamdate2026outcheckre",
+    "title": "SSC CPO Exam Date 2026 Out, Check Re-Exam Schedule",
+    "shortTitle": "SSC CPO Exam Date 2026 Out, Check Re-Exam Schedule",
+    "category": "admit-card",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
+    "description": "SSC CPO Exam Date 2026 Out, Check Re-Exam Schedule — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-cgvyapamassistantteacheradmi",
+    "title": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: Download Hall Ticket PDF at cgssb.cgstate.gov.in",
+    "shortTitle": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: Dow...",
+    "category": "admit-card",
+    "organization": "MP Employees Selection Board (MP ESB)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://esb.mp.gov.in",
+    "officialWebsite": "https://esb.mp.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
+    "description": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: Download Hall Ticket PDF at cgssb.cgstate.gov.in — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
+        "url": "https://esb.mp.gov.in",
         "type": "primary"
       },
       {
@@ -149,7 +215,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
     "description": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -182,12 +248,1101 @@
     "officialWebsite": "https://uppbpb.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
     "description": "Nagaland Police Constable Recruitment 2026: Apply Online Last Date Tomorrow For 1137 Vacancies, Check Eligibility & Direct Link Here — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
         "url": "https://uppbpb.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbgroupdphysicaltestdate202",
+    "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
+    "shortTitle": "RRB Group D Physical Test Date 2026, Check Exam Sche...",
+    "category": "admit-card",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
+    "description": "RRB Group D Physical Test Date 2026, Check Exam Schedule — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ongcapprenticerecruitment202",
+    "title": "ONGC Apprentice Recruitment 2026: Apply Online Last Date for 3047 Posts, Check Direct Link Here",
+    "shortTitle": "ONGC Apprentice Recruitment 2026: Apply Online Last ...",
+    "category": "latest-jobs",
+    "organization": "Government Recruitment Board",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.077Z",
+    "description": "ONGC Apprentice Recruitment 2026: Apply Online Last Date for 3047 Posts, Check Direct Link Here — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-allahabadhighcourtroaroexamc",
+    "title": "Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip",
+    "shortTitle": "Allahabad High Court RO ARO Exam City 2026 Out at al...",
+    "category": "admit-card",
+    "organization": "Government Recruitment Board",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.078Z",
+    "description": "Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sbirajbhashaadhikarirecruitm",
+    "title": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts",
+    "shortTitle": "SBI Rajbhasha Adhikari Recruitment 2026 Notification...",
+    "category": "latest-jobs",
+    "organization": "State Bank of India (SBI)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://sbi.co.in/careers",
+    "officialWebsite": "https://sbi.co.in/careers",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.078Z",
+    "description": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts — State Bank of India (SBI) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (State Bank of India (SBI))",
+        "url": "https://sbi.co.in/careers",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscmtsfinalvacancy202617appl",
+    "title": "SSC MTS Final Vacancy 2026: एसएससी एमटीएस के 17 हजार से अधिक फाइनल वैकेंसी का नोटिफिकेशन जारी, ऐसे करें Apply",
+    "shortTitle": "SSC MTS Final Vacancy 2026: एसएससी एमटीएस के 17 हजार...",
+    "category": "latest-jobs",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "SSC MTS Final Vacancy 2026: एसएससी एमटीएस के 17 हजार से अधिक फाइनल वैकेंसी का नोटिफिकेशन जारी, ऐसे करें Apply — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-uppscpcs2024",
+    "title": "UPPSC PCS 2024: भर्ती पर हाई कोर्ट का फैसला, याचिकाकर्ताओ...",
+    "shortTitle": "UPPSC PCS 2024: भर्ती पर हाई कोर्ट का फैसला, याचिकाक...",
+    "category": "latest-jobs",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "UPPSC PCS 2024: भर्ती पर हाई कोर्ट का फैसला, याचिकाकर्ताओ... — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-uppcs2024",
+    "title": "UP PCS 2024 परीक्षा रद्द, इलाहाबाद हाईकोर्ट का बड़ा फैसला, ट्रेनिंग कर रहे चयनित अभ्‍यर्थि‍यों पर संकट",
+    "shortTitle": "UP PCS 2024 परीक्षा रद्द, इलाहाबाद हाईकोर्ट का बड़ा ...",
+    "category": "latest-jobs",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "UP PCS 2024 परीक्षा रद्द, इलाहाबाद हाईकोर्ट का बड़ा फैसला, ट्रेनिंग कर रहे चयनित अभ्‍यर्थि‍यों पर संकट — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-cgvyapamassistantteacheradmi",
+    "title": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: छत्तीसगढ़ असिस्टेंट टीचर एडमिट कार्ड जारी, cgssb.cgstate.gov.in से डाउनलोड करें प्रवेश पत्र",
+    "shortTitle": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: छत्...",
+    "category": "admit-card",
+    "organization": "MP Employees Selection Board (MP ESB)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://esb.mp.gov.in",
+    "officialWebsite": "https://esb.mp.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: छत्तीसगढ़ असिस्टेंट टीचर एडमिट कार्ड जारी, cgssb.cgstate.gov.in से डाउनलोड करें प्रवेश पत्र — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
+        "url": "https://esb.mp.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ugcnetadmitcard2026ntadirect",
+    "title": "UGC NET Admit Card 2026: NTA कब जारी करेगा यूजीसी नेट का एडमिट कार्ड, इस वेबसाइट पर मिलेगा Direct Link",
+    "shortTitle": "UGC NET Admit Card 2026: NTA कब जारी करेगा यूजीसी ने...",
+    "category": "admit-card",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "UGC NET Admit Card 2026: NTA कब जारी करेगा यूजीसी नेट का एडमिट कार्ड, इस वेबसाइट पर मिलेगा Direct Link — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-biharstetanswerkey2026",
+    "title": "Bihar STET Answer Key 2026: बिहार एसटीईटी उत्तर कुंजी जल्द, ऑब्जेक्शन दर्ज करने का मिलेगा मौका",
+    "shortTitle": "Bihar STET Answer Key 2026: बिहार एसटीईटी उत्तर कुंज...",
+    "category": "answer-key",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "Bihar STET Answer Key 2026: बिहार एसटीईटी उत्तर कुंजी जल्द, ऑब्जेक्शन दर्ज करने का मिलेगा मौका — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-mppoliceconstableadmitcard20",
+    "title": "MP Police Constable Admit Card 2026: एमपी कांस्टेबल एडमिट कार्ड esb.mp.gov.in पर होगा जारी, परीक्षा 9 दिसंबर को",
+    "shortTitle": "MP Police Constable Admit Card 2026: एमपी कांस्टेबल ...",
+    "category": "admit-card",
+    "organization": "MP Employees Selection Board (MP ESB)",
+    "postDate": "29 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://esb.mp.gov.in",
+    "officialWebsite": "https://esb.mp.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.388Z",
+    "description": "MP Police Constable Admit Card 2026: एमपी कांस्टेबल एडमिट कार्ड esb.mp.gov.in पर होगा जारी, परीक्षा 9 दिसंबर को — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
+        "url": "https://esb.mp.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-agniveerresult2026finalmerit",
+    "title": "Agniveer Result 2026 Final Merit List 2026 PDF: इंडियन आर्मी अग्निवीर फाइनल मेरिट लिस्ट जारी, ये रहा डायरेक्ट लिंक",
+    "shortTitle": "Agniveer Result 2026 Final Merit List 2026 PDF: इंडि...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "29 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.389Z",
+    "description": "Agniveer Result 2026 Final Merit List 2026 PDF: इंडियन आर्मी अग्निवीर फाइनल मेरिट लिस्ट जारी, ये रहा डायरेक्ट लिंक — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-punjabpoliceconstableadmitca",
+    "title": "Punjab Police Constable Admit Card 2026: पंजाब पुलिस कांस्टेबल डॉक्यूमेंट्स वेरिफिकेशन एडमिट कार्ड जारी, यहां से करें डाउनलोड",
+    "shortTitle": "Punjab Police Constable Admit Card 2026: पंजाब पुलिस...",
+    "category": "admit-card",
+    "organization": "State Police Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://uppbpb.gov.in",
+    "officialWebsite": "https://uppbpb.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.389Z",
+    "description": "Punjab Police Constable Admit Card 2026: पंजाब पुलिस कांस्टेबल डॉक्यूमेंट्स वेरिफिकेशन एडमिट कार्ड जारी, यहां से करें डाउनलोड — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
+        "url": "https://uppbpb.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-nmmsupresult202627districtwi",
+    "title": "NMMS UP Result 2026-27 - District-Wise Merit List PDF @entdata.co.in",
+    "shortTitle": "NMMS UP Result 2026-27 - District-Wise Merit List PD...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.644Z",
+    "description": "NMMS UP Result 2026-27 - District-Wise Merit List PDF @entdata.co.in — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-topmbacollegesaftercat2026cu",
+    "title": "Top MBA Colleges After CAT 2026: Cutoff & Fees",
+    "shortTitle": "Top MBA Colleges After CAT 2026: Cutoff & Fees",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.644Z",
+    "description": "Top MBA Colleges After CAT 2026: Cutoff & Fees — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-indianarmyagniveerresult2026",
+    "title": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF",
+    "shortTitle": "Indian Army Agniveer Result 2026 Out at joinindianar...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.644Z",
+    "description": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsebsimultalaawasiyavidyalay",
+    "title": "BSEB Simultala Awasiya Vidyalaya Class 6 pre result 2026 declared; main entrance exam on December 23",
+    "shortTitle": "BSEB Simultala Awasiya Vidyalaya Class 6 pre result ...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.644Z",
+    "description": "BSEB Simultala Awasiya Vidyalaya Class 6 pre result 2026 declared; main entrance exam on December 23 — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-nmmsharyanaresult202526outch",
+    "title": "NMMS Haryana Result 2025-26 Out: Check Merit List PDF, Direct Link @scertharyana.gov.in",
+    "shortTitle": "NMMS Haryana Result 2025-26 Out: Check Merit List PD...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.644Z",
+    "description": "NMMS Haryana Result 2025-26 Out: Check Merit List PDF, Direct Link @scertharyana.gov.in — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-cat2026answerkeyprovisionalk",
+    "title": "CAT 2026 answer key: Provisional key likely in first week of December",
+    "shortTitle": "CAT 2026 answer key: Provisional key likely in first...",
+    "category": "answer-key",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.645Z",
+    "description": "CAT 2026 answer key: Provisional key likely in first week of December — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-airforceagniveerresult2027at",
+    "title": "Airforce Agniveer Result 2027 at iafrecruitment.edcil.co.in: Download Intake 2 Merit List PDF Link shortly",
+    "shortTitle": "Airforce Agniveer Result 2027 at iafrecruitment.edci...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.645Z",
+    "description": "Airforce Agniveer Result 2027 at iafrecruitment.edcil.co.in: Download Intake 2 Merit List PDF Link shortly — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-nmmspunjab202627provisionala",
+    "title": "NMMS Punjab 2026-27: Provisional Answer Key Out, Result, Merit List",
+    "shortTitle": "NMMS Punjab 2026-27: Provisional Answer Key Out, Res...",
+    "category": "results",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.645Z",
+    "description": "NMMS Punjab 2026-27: Provisional Answer Key Out, Result, Merit List — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-dusoladmitcard2026outdatedow",
+    "title": "DU SOL Admit Card 2026 (Out): Date, Download Hall Ticket For Dec & Jan Exam at sol.du.ac.in",
+    "shortTitle": "DU SOL Admit Card 2026 (Out): Date, Download Hall Ti...",
+    "category": "admit-card",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.645Z",
+    "description": "DU SOL Admit Card 2026 (Out): Date, Download Hall Ticket For Dec & Jan Exam at sol.du.ac.in — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-nirfranking2026forengineerin",
+    "title": "NIRF Ranking 2026 for Engineering Colleges in India - Release Date, Top Colleges",
+    "shortTitle": "NIRF Ranking 2026 for Engineering Colleges in India ...",
+    "category": "latest-jobs",
+    "organization": "Government Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://india.gov.in",
+    "officialWebsite": "https://india.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.645Z",
+    "description": "NIRF Ranking 2026 for Engineering Colleges in India - Release Date, Top Colleges — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
+        "url": "https://india.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbntpcgraduateapplicationst",
+    "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
+    "shortTitle": "RRB NTPC Graduate Application Status 2026 Out, Check...",
+    "category": "latest-jobs",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.905Z",
+    "description": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026 — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscmtsandhavaldarresult2026s",
+    "title": "SSC MTS and Havaldar result 2026 soon? Final vacancies increase to 8,859, check Delhi and Mumbai figures",
+    "shortTitle": "SSC MTS and Havaldar result 2026 soon? Final vacanci...",
+    "category": "results",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.905Z",
+    "description": "SSC MTS and Havaldar result 2026 soon? Final vacancies increase to 8,859, check Delhi and Mumbai figures — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscmts2025finalvacancylistre",
+    "title": "SSC MTS 2025 Final Vacancy List Released; Total Posts Increased to 8,859",
+    "shortTitle": "SSC MTS 2025 Final Vacancy List Released; Total Post...",
+    "category": "latest-jobs",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.905Z",
+    "description": "SSC MTS 2025 Final Vacancy List Released; Total Posts Increased to 8,859 — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbparamedicalanswerkey2026a",
+    "title": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: Download Response Sheet PDF Link Soon",
+    "shortTitle": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: ...",
+    "category": "answer-key",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.905Z",
+    "description": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: Download Response Sheet PDF Link Soon — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-tslprbpolicesiquestionpaper2",
+    "title": "TSLPRB Police SI Question Paper 2026 Out, Download Telangana పోలీసు ఎస్.ఐ. Paper PDF",
+    "shortTitle": "TSLPRB Police SI Question Paper 2026 Out, Download T...",
+    "category": "latest-jobs",
+    "organization": "State Police Recruitment Board",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://uppbpb.gov.in",
+    "officialWebsite": "https://uppbpb.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.905Z",
+    "description": "TSLPRB Police SI Question Paper 2026 Out, Download Telangana పోలీసు ఎస్.ఐ. Paper PDF — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
+        "url": "https://uppbpb.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ibpsrrbclerkprelimscutoff202",
+    "title": "IBPS RRB Clerk Prelims Cut off 2026: Check Office Assistant Previous Years Cut Off Marks",
+    "shortTitle": "IBPS RRB Clerk Prelims Cut off 2026: Check Office As...",
+    "category": "results",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "30 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.905Z",
+    "description": "IBPS RRB Clerk Prelims Cut off 2026: Check Office Assistant Previous Years Cut Off Marks — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ssccpoanswerkey2026atsscgovi",
+    "title": "SSC CPO Answer Key 2026 at ssc.gov.in: Download CBT 2 Response Sheet PDF Link Soon",
+    "shortTitle": "SSC CPO Answer Key 2026 at ssc.gov.in: Download CBT ...",
+    "category": "answer-key",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "29 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.906Z",
+    "description": "SSC CPO Answer Key 2026 at ssc.gov.in: Download CBT 2 Response Sheet PDF Link Soon — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upsssccanesupervisoranswerke",
+    "title": "UPSSSC Cane Supervisor Answer Key 2026: Download Response Sheet PDF at upsssc.gov.in, Link Soon",
+    "shortTitle": "UPSSSC Cane Supervisor Answer Key 2026: Download Res...",
+    "category": "answer-key",
+    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
+    "postDate": "29 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsssc.gov.in",
+    "officialWebsite": "https://upsssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.906Z",
+    "description": "UPSSSC Cane Supervisor Answer Key 2026: Download Response Sheet PDF at upsssc.gov.in, Link Soon — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
+        "url": "https://upsssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ibpsrrbclerkprelimsadmitcard",
+    "title": "IBPS RRB Clerk Prelims Admit Card 2026 Out at ibps.in: Phase I Call Letter Direct Link Active",
+    "shortTitle": "IBPS RRB Clerk Prelims Admit Card 2026 Out at ibps.i...",
+    "category": "admit-card",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.906Z",
+    "description": "IBPS RRB Clerk Prelims Admit Card 2026 Out at ibps.in: Phase I Call Letter Direct Link Active — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ibpsrrbclerkprelimsadmitcard",
+    "title": "IBPS RRB Clerk Prelims Admit Card 2026 Out Today at ibps.in: Phase I Call Letter Direct Link Active Soon",
+    "shortTitle": "IBPS RRB Clerk Prelims Admit Card 2026 Out Today at ...",
+    "category": "admit-card",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "28 Nov 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-11-30T11:55:14.906Z",
+    "description": "IBPS RRB Clerk Prelims Admit Card 2026 Out Today at ibps.in: Phase I Call Letter Direct Link Active Soon — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
         "type": "primary"
       },
       {
@@ -231,138 +1386,6 @@
     ]
   },
   {
-    "id": "psn-ongcapprenticerecruitment202",
-    "title": "ONGC Apprentice Recruitment 2026: Apply Online Last Date for 3047 Posts, Check Direct Link Here",
-    "shortTitle": "ONGC Apprentice Recruitment 2026: Apply Online Last ...",
-    "category": "latest-jobs",
-    "organization": "Government Recruitment Board",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
-    "description": "ONGC Apprentice Recruitment 2026: Apply Online Last Date for 3047 Posts, Check Direct Link Here — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbgroupdphysicaltestdate202",
-    "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
-    "shortTitle": "RRB Group D Physical Test Date 2026, Check Exam Sche...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
-    "description": "RRB Group D Physical Test Date 2026, Check Exam Schedule — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-allahabadhighcourtroaroexamc",
-    "title": "Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip",
-    "shortTitle": "Allahabad High Court RO ARO Exam City 2026 Out at al...",
-    "category": "admit-card",
-    "organization": "Government Recruitment Board",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
-    "description": "Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-sbirajbhashaadhikarirecruitm",
-    "title": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts",
-    "shortTitle": "SBI Rajbhasha Adhikari Recruitment 2026 Notification...",
-    "category": "latest-jobs",
-    "organization": "State Bank of India (SBI)",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://sbi.co.in/careers",
-    "officialWebsite": "https://sbi.co.in/careers",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:00.794Z",
-    "description": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts — State Bank of India (SBI) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (State Bank of India (SBI))",
-        "url": "https://sbi.co.in/careers",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-cgpdtmupperdivisionclerkrecr",
     "title": "CGPDTM Upper Division Clerk Recruitment 2026 – Apply Offline",
     "shortTitle": "CGPDTM Upper Division Clerk Recruitment 2026 – Apply...",
@@ -386,237 +1409,6 @@
       {
         "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
         "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-cgvyapamassistantteacheradmi",
-    "title": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: छत्तीसगढ़ असिस्टेंट टीचर एडमिट कार्ड जारी, cgssb.cgstate.gov.in से डाउनलोड करें प्रवेश पत्र",
-    "shortTitle": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: छत्...",
-    "category": "admit-card",
-    "organization": "MP Employees Selection Board (MP ESB)",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://esb.mp.gov.in",
-    "officialWebsite": "https://esb.mp.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: छत्तीसगढ़ असिस्टेंट टीचर एडमिट कार्ड जारी, cgssb.cgstate.gov.in से डाउनलोड करें प्रवेश पत्र — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
-        "url": "https://esb.mp.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-uppcs2024",
-    "title": "UP PCS 2024 परीक्षा रद्द, इलाहाबाद हाईकोर्ट का बड़ा फैसला, ट्रेनिंग कर रहे चयनित अभ्‍यर्थि‍यों पर संकट",
-    "shortTitle": "UP PCS 2024 परीक्षा रद्द, इलाहाबाद हाईकोर्ट का बड़ा ...",
-    "category": "latest-jobs",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "UP PCS 2024 परीक्षा रद्द, इलाहाबाद हाईकोर्ट का बड़ा फैसला, ट्रेनिंग कर रहे चयनित अभ्‍यर्थि‍यों पर संकट — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-biharstetanswerkey2026",
-    "title": "Bihar STET Answer Key 2026: बिहार एसटीईटी उत्तर कुंजी जल्द, ऑब्जेक्शन दर्ज करने का मिलेगा मौका",
-    "shortTitle": "Bihar STET Answer Key 2026: बिहार एसटीईटी उत्तर कुंज...",
-    "category": "answer-key",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "Bihar STET Answer Key 2026: बिहार एसटीईटी उत्तर कुंजी जल्द, ऑब्जेक्शन दर्ज करने का मिलेगा मौका — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-sscmtsfinalvacancy202617appl",
-    "title": "SSC MTS Final Vacancy 2026: एसएससी एमटीएस के 17 हजार से अधिक फाइनल वैकेंसी का नोटिफिकेशन जारी, ऐसे करें Apply",
-    "shortTitle": "SSC MTS Final Vacancy 2026: एसएससी एमटीएस के 17 हजार...",
-    "category": "latest-jobs",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "SSC MTS Final Vacancy 2026: एसएससी एमटीएस के 17 हजार से अधिक फाइनल वैकेंसी का नोटिफिकेशन जारी, ऐसे करें Apply — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-mppoliceconstableadmitcard20",
-    "title": "MP Police Constable Admit Card 2026: एमपी कांस्टेबल एडमिट कार्ड esb.mp.gov.in पर होगा जारी, परीक्षा 9 दिसंबर को",
-    "shortTitle": "MP Police Constable Admit Card 2026: एमपी कांस्टेबल ...",
-    "category": "admit-card",
-    "organization": "MP Employees Selection Board (MP ESB)",
-    "postDate": "29 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://esb.mp.gov.in",
-    "officialWebsite": "https://esb.mp.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "MP Police Constable Admit Card 2026: एमपी कांस्टेबल एडमिट कार्ड esb.mp.gov.in पर होगा जारी, परीक्षा 9 दिसंबर को — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
-        "url": "https://esb.mp.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-agniveerresult2026finalmerit",
-    "title": "Agniveer Result 2026 Final Merit List 2026 PDF: इंडियन आर्मी अग्निवीर फाइनल मेरिट लिस्ट जारी, ये रहा डायरेक्ट लिंक",
-    "shortTitle": "Agniveer Result 2026 Final Merit List 2026 PDF: इंडि...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "29 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "Agniveer Result 2026 Final Merit List 2026 PDF: इंडियन आर्मी अग्निवीर फाइनल मेरिट लिस्ट जारी, ये रहा डायरेक्ट लिंक — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-punjabpoliceconstableadmitca",
-    "title": "Punjab Police Constable Admit Card 2026: पंजाब पुलिस कांस्टेबल डॉक्यूमेंट्स वेरिफिकेशन एडमिट कार्ड जारी, यहां से करें डाउनलोड",
-    "shortTitle": "Punjab Police Constable Admit Card 2026: पंजाब पुलिस...",
-    "category": "admit-card",
-    "organization": "State Police Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://uppbpb.gov.in",
-    "officialWebsite": "https://uppbpb.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.124Z",
-    "description": "Punjab Police Constable Admit Card 2026: पंजाब पुलिस कांस्टेबल डॉक्यूमेंट्स वेरिफिकेशन एडमिट कार्ड जारी, यहां से करें डाउनलोड — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
-        "url": "https://uppbpb.gov.in",
         "type": "primary"
       },
       {
@@ -693,171 +1485,6 @@
     ]
   },
   {
-    "id": "psn-dusoladmitcard2026outdatedow",
-    "title": "DU SOL Admit Card 2026 (Out): Date, Download Hall Ticket For Dec & Jan Exam at sol.du.ac.in",
-    "shortTitle": "DU SOL Admit Card 2026 (Out): Date, Download Hall Ti...",
-    "category": "admit-card",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.372Z",
-    "description": "DU SOL Admit Card 2026 (Out): Date, Download Hall Ticket For Dec & Jan Exam at sol.du.ac.in — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-indianarmyagniveerresult2026",
-    "title": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF",
-    "shortTitle": "Indian Army Agniveer Result 2026 Out at joinindianar...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.373Z",
-    "description": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-bsebsimultalaawasiyavidyalay",
-    "title": "BSEB Simultala Awasiya Vidyalaya Class 6 pre result 2026 declared; main entrance exam on December 23",
-    "shortTitle": "BSEB Simultala Awasiya Vidyalaya Class 6 pre result ...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.373Z",
-    "description": "BSEB Simultala Awasiya Vidyalaya Class 6 pre result 2026 declared; main entrance exam on December 23 — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-nmmspunjab202627provisionala",
-    "title": "NMMS Punjab 2026-27: Provisional Answer Key Out, Result, Merit List",
-    "shortTitle": "NMMS Punjab 2026-27: Provisional Answer Key Out, Res...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.373Z",
-    "description": "NMMS Punjab 2026-27: Provisional Answer Key Out, Result, Merit List — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-airforceagniveerresult2027at",
-    "title": "Airforce Agniveer Result 2027 at iafrecruitment.edcil.co.in: Download Intake 2 Merit List PDF Link shortly",
-    "shortTitle": "Airforce Agniveer Result 2027 at iafrecruitment.edci...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.373Z",
-    "description": "Airforce Agniveer Result 2027 at iafrecruitment.edcil.co.in: Download Intake 2 Merit List PDF Link shortly — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-aibe22certificateofpractice2",
     "title": "AIBE 22 Certificate of Practice 2026: How to Get COP",
     "shortTitle": "AIBE 22 Certificate of Practice 2026: How to Get COP",
@@ -891,39 +1518,6 @@
     ]
   },
   {
-    "id": "psn-nirfranking2026forengineerin",
-    "title": "NIRF Ranking 2026 for Engineering Colleges in India - Release Date, Top Colleges",
-    "shortTitle": "NIRF Ranking 2026 for Engineering Colleges in India ...",
-    "category": "latest-jobs",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.373Z",
-    "description": "NIRF Ranking 2026 for Engineering Colleges in India - Release Date, Top Colleges — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-biharsimultalaawasiyavidyala",
     "title": "Bihar Simultala Awasiya Vidyalaya Result 2026 Out at biharsimultala.com; Check Mains Paper Timing & Pattern",
     "shortTitle": "Bihar Simultala Awasiya Vidyalaya Result 2026 Out at...",
@@ -943,39 +1537,6 @@
     "isJustIn": true,
     "discoveredAt": "2026-11-30T10:15:01.373Z",
     "description": "Bihar Simultala Awasiya Vidyalaya Result 2026 Out at biharsimultala.com; Check Mains Paper Timing & Pattern — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-nmmsharyanaresult202526outch",
-    "title": "NMMS Haryana Result 2025-26 Out: Check Merit List PDF, Direct Link @scertharyana.gov.in",
-    "shortTitle": "NMMS Haryana Result 2025-26 Out: Check Merit List PD...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.373Z",
-    "description": "NMMS Haryana Result 2025-26 Out: Check Merit List PDF, Direct Link @scertharyana.gov.in — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
@@ -1046,237 +1607,6 @@
       {
         "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
         "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbntpcgraduateapplicationst",
-    "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
-    "shortTitle": "RRB NTPC Graduate Application Status 2026 Out, Check...",
-    "category": "latest-jobs",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.605Z",
-    "description": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026 — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbparamedicalanswerkey2026a",
-    "title": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: Download Response Sheet PDF Link Soon",
-    "shortTitle": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: ...",
-    "category": "answer-key",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.605Z",
-    "description": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: Download Response Sheet PDF Link Soon — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-tslprbpolicesiquestionpaper2",
-    "title": "TSLPRB Police SI Question Paper 2026 Out, Download Telangana పోలీసు ఎస్.ఐ. Paper PDF",
-    "shortTitle": "TSLPRB Police SI Question Paper 2026 Out, Download T...",
-    "category": "latest-jobs",
-    "organization": "State Police Recruitment Board",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://uppbpb.gov.in",
-    "officialWebsite": "https://uppbpb.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.605Z",
-    "description": "TSLPRB Police SI Question Paper 2026 Out, Download Telangana పోలీసు ఎస్.ఐ. Paper PDF — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
-        "url": "https://uppbpb.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ssccpoanswerkey2026atsscgovi",
-    "title": "SSC CPO Answer Key 2026 at ssc.gov.in: Download CBT 2 Response Sheet PDF Link Soon",
-    "shortTitle": "SSC CPO Answer Key 2026 at ssc.gov.in: Download CBT ...",
-    "category": "answer-key",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "29 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.605Z",
-    "description": "SSC CPO Answer Key 2026 at ssc.gov.in: Download CBT 2 Response Sheet PDF Link Soon — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upsssccanesupervisoranswerke",
-    "title": "UPSSSC Cane Supervisor Answer Key 2026: Download Response Sheet PDF at upsssc.gov.in, Link Soon",
-    "shortTitle": "UPSSSC Cane Supervisor Answer Key 2026: Download Res...",
-    "category": "answer-key",
-    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
-    "postDate": "29 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsssc.gov.in",
-    "officialWebsite": "https://upsssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.606Z",
-    "description": "UPSSSC Cane Supervisor Answer Key 2026: Download Response Sheet PDF at upsssc.gov.in, Link Soon — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
-        "url": "https://upsssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ibpsrrbclerkprelimsadmitcard",
-    "title": "IBPS RRB Clerk Prelims Admit Card 2026 Out at ibps.in: Phase I Call Letter Direct Link Active",
-    "shortTitle": "IBPS RRB Clerk Prelims Admit Card 2026 Out at ibps.i...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.606Z",
-    "description": "IBPS RRB Clerk Prelims Admit Card 2026 Out at ibps.in: Phase I Call Letter Direct Link Active — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-sscmtsandhavaldarresult2026s",
-    "title": "SSC MTS and Havaldar result 2026 soon? Final vacancies increase to 8,859, check Delhi and Mumbai figures",
-    "shortTitle": "SSC MTS and Havaldar result 2026 soon? Final vacanci...",
-    "category": "results",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "30 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T10:15:01.606Z",
-    "description": "SSC MTS and Havaldar result 2026 soon? Final vacancies increase to 8,859, check Delhi and Mumbai figures — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
         "type": "primary"
       },
       {
@@ -2296,336 +2626,6 @@
     "isJustIn": true,
     "discoveredAt": "2026-11-30T04:01:10.965Z",
     "description": "GSSSB Laboratory Technician Recruitment 2026: Notification Out for 227 Vacancies, Check Eligibility and Other Details Here — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upsmfacresult2026anmgnmupsmf",
-    "title": "UPSMFAC Result 2026: ANM, GNM और पैरामेडिकल रिजल्ट upsmfac.org पर होंगे घोषित, ये मिलेगा यूपी स्टेट मेडिकल फैकल्टी स्कोरकार्ड लिंक",
-    "shortTitle": "UPSMFAC Result 2026: ANM, GNM और पैरामेडिकल रिजल्ट u...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T04:01:11.294Z",
-    "description": "UPSMFAC Result 2026: ANM, GNM और पैरामेडिकल रिजल्ट upsmfac.org पर होंगे घोषित, ये मिलेगा यूपी स्टेट मेडिकल फैकल्टी स्कोरकार्ड लिंक — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-hbseexamdate2027out1012",
-    "title": "HBSE Exam Date 2027 OUT: हरियाणा बोर्ड 10वीं और 12वीं की परीक्षा तारीखें घोषित, मार्च के पहले हफ्ते से शुरू होंगे एग्जाम",
-    "shortTitle": "HBSE Exam Date 2027 OUT: हरियाणा बोर्ड 10वीं और 12वी...",
-    "category": "admit-card",
-    "organization": "Government Recruitment Board",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T04:01:11.294Z",
-    "description": "HBSE Exam Date 2027 OUT: हरियाणा बोर्ड 10वीं और 12वीं की परीक्षा तारीखें घोषित, मार्च के पहले हफ्ते से शुरू होंगे एग्जाम — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-gate2027mocktestlinksactivat",
-    "title": "GATE 2027 mock test links activated at gate2027.iitm.ac.in; check admit card and city slip details",
-    "shortTitle": "GATE 2027 mock test links activated at gate2027.iitm...",
-    "category": "admit-card",
-    "organization": "Government Recruitment Board",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T04:01:11.554Z",
-    "description": "GATE 2027 mock test links activated at gate2027.iitm.ac.in; check admit card and city slip details — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-jeemain2027examdateoutntajee",
-    "title": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 Schedule Released, Where to Check",
-    "shortTitle": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 Sch...",
-    "category": "admit-card",
-    "organization": "Government Recruitment Board",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T04:01:11.554Z",
-    "description": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 Schedule Released, Where to Check — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ibpsrrbclerkadmitcard2026out",
-    "title": "IBPS RRB Clerk Admit Card 2026 Out @ibps.in, Download Prelims Hall Ticket PDF",
-    "shortTitle": "IBPS RRB Clerk Admit Card 2026 Out @ibps.in, Downloa...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "28 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T04:01:11.827Z",
-    "description": "IBPS RRB Clerk Admit Card 2026 Out @ibps.in, Download Prelims Hall Ticket PDF — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-appscadoresult2026acceptedan",
-    "title": "APPSC ADO Result 2026 Accepted and Rejected Applications List Out, Download PDF at appsc.gov.in",
-    "shortTitle": "APPSC ADO Result 2026 Accepted and Rejected Applicat...",
-    "category": "results",
-    "organization": "Government Recruitment Board",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T04:01:11.828Z",
-    "description": "APPSC ADO Result 2026 Accepted and Rejected Applications List Out, Download PDF at appsc.gov.in — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ukpscexamcalendar202627revis",
-    "title": "UKPSC Exam Calendar 2026-27 Revised: Check New Dates for RO/ARO, JE, AE & More Posts",
-    "shortTitle": "UKPSC Exam Calendar 2026-27 Revised: Check New Dates...",
-    "category": "latest-jobs",
-    "organization": "Union Public Service Commission (UPSC)",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsc.gov.in",
-    "officialWebsite": "https://upsc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T02:23:32.813Z",
-    "description": "UKPSC Exam Calendar 2026-27 Revised: Check New Dates for RO/ARO, JE, AE & More Posts — Union Public Service Commission (UPSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
-        "url": "https://upsc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upcominggovernmentexams20262",
-    "title": "Upcoming Government Exams 2026-2027: Latest Updates on UPSC, SSC, Bank, Railway, TET, Defence Exams",
-    "shortTitle": "Upcoming Government Exams 2026-2027: Latest Updates ...",
-    "category": "latest-jobs",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T02:23:32.813Z",
-    "description": "Upcoming Government Exams 2026-2027: Latest Updates on UPSC, SSC, Bank, Railway, TET, Defence Exams — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-trairecruitment2026applyonli",
-    "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
-    "shortTitle": "TRAI Recruitment 2026 - Apply Online for Section Off...",
-    "category": "latest-jobs",
-    "organization": "Government Recruitment Board",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T02:23:32.814Z",
-    "description": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
-        "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ugcnetdecember2026examcityug",
-    "title": "UGC NET December 2026 Exam City को कब तक बदला जा सकते हैं? ugcnet.nta.nic.in देखें लास्ट डेट",
-    "shortTitle": "UGC NET December 2026 Exam City को कब तक बदला जा सकत...",
-    "category": "latest-jobs",
-    "organization": "Government Recruitment Board",
-    "postDate": "27 Nov 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://india.gov.in",
-    "officialWebsite": "https://india.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-11-30T02:23:33.212Z",
-    "description": "UGC NET December 2026 Exam City को कब तक बदला जा सकते हैं? ugcnet.nta.nic.in देखें लास्ट डेट — Government Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Government Recruitment Board)",
