@@ -51,14 +51,31 @@ function parseRssItems(xml) {
   return items;
 }
 
+function getTodayIST() {
+  const now = new Date();
+  const istMs = now.getTime() + (5.5 * 60 * 60 * 1000);
+  const ist = new Date(istMs);
+  return new Date(Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate()));
+}
+
+function isJunkOrSpeculative(title) {
+  const t = (title || '').toLowerCase();
+  const junkPatterns = [
+    'aaj ki sarkari naukri', 'कहीं आपसे छूट', 'सरकारी नौकरी की', 'देरी क्यों',
+    'कब आएगा', 'कब होगा जारी', 'expected soon', 'rumour', 'top 5 ', 'top 10 ',
+    'sarkari naukri update:', 'live updates:', 'check expected'
+  ];
+  return junkPatterns.some(p => t.includes(p));
+}
+
 function categorizeItem(title) {
   const t = title.toLowerCase();
   if (t.includes('result') || t.includes('रिजल्ट') || t.includes('merit list') || t.includes('cutoff') || t.includes('cut off') || t.includes('score card')) return 'results';
-  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('call letter')) return 'admit-card';
+  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('call letter') || t.includes('exam date') || t.includes('exam schedule') || t.includes('physical test date')) return 'admit-card';
   if (t.includes('answer key') || t.includes('उत्तर कुंजी') || t.includes('response sheet')) return 'answer-key';
   if (t.includes('syllabus') || t.includes('पाठ्यक्रम') || t.includes('exam pattern')) return 'syllabus';
   if (t.includes('scholarship') || t.includes('छात्रवृत्ति')) return 'scholarship';
-  if (t.includes('iti') || t.includes('ncvt') || t.includes('scvt') || t.includes('apprentice')) return 'iti';
+  if (t.includes('ncvt') || t.includes('scvt') || t.includes('iti admission') || t.includes('iti result')) return 'iti';
   if (t.includes('admission') || t.includes('प्रवेश') || t.includes('neet') || t.includes('cuet')) return 'admission';
   return 'latest-jobs';
 }
@@ -83,46 +100,76 @@ function extractOfficialDetails(title) {
   return { org: 'Government Recruitment Board', url: 'https://india.gov.in' };
 }
 
-function extractVerifiedLastDate(text) {
-  if (!text) return null;
+function parseDeadlineDate(dateStr) {
+  if (!dateStr || typeof dateStr !== 'string') return null;
+  let cleaned = dateStr
+    .replace(/\(.*?\)/g, ' ')
+    .replace(/\b(last\s*date|apply|starts|till|upto|up\s*to|extended|deadline)\b[:\-]*/gi, ' ')
+    .trim();
+
+  const hiMonths = {
+    'जनवरी': 'Jan', 'फरवरी': 'Feb', 'मार्च': 'Mar', 'अप्रैल': 'Apr',
+    'मई': 'May', 'जून': 'Jun', 'जुलाई': 'Jul', 'अगस्त': 'Aug',
+    'सितंबर': 'Sep', 'सितम्बर': 'Sep', 'अक्टूबर': 'Oct', 'नवंबर': 'Nov',
+    'नवम्बर': 'Nov', 'दिसंबर': 'Dec', 'दिसम्बर': 'Dec'
+  };
+  Object.keys(hiMonths).forEach(hi => {
+    cleaned = cleaned.replace(new RegExp(hi, 'g'), hiMonths[hi]);
+  });
+
+  const dmy = cleaned.match(/\b(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})\b/);
+  if (dmy) {
+    let yr = parseInt(dmy[3], 10);
+    if (yr < 100) yr += 2000;
+    const d = new Date(Date.UTC(yr, parseInt(dmy[2], 10) - 1, parseInt(dmy[1], 10)));
+    return isNaN(d.getTime()) ? null : d;
+  }
+
   const monthMap = {
     jan: 0, january: 0, feb: 1, february: 1, mar: 2, march: 2,
     apr: 3, april: 3, may: 4, jun: 5, june: 5, jul: 6, july: 6,
     aug: 7, august: 7, sep: 8, sept: 8, september: 8,
     oct: 9, october: 9, nov: 10, november: 10, dec: 11, december: 11
   };
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const candidates = [];
+  const today = getTodayIST();
+  const matches = [...cleaned.matchAll(/\b(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})(?:\s*,?\s*(20\d{2}))?\b/gi)];
+  if (matches.length > 0) {
+    const last = matches[matches.length - 1];
+    const mon = monthMap[last[2].toLowerCase()];
+    if (mon === undefined) return null;
+    const day = parseInt(last[1], 10);
+    const yr = last[3] ? parseInt(last[3], 10) : ((today.getUTCMonth() >= 9 && mon <= 2) ? today.getUTCFullYear() + 1 : today.getUTCFullYear());
+    const d = new Date(Date.UTC(yr, mon, day));
+    return isNaN(d.getTime()) ? null : d;
+  }
+  return null;
+}
 
-  const reDate = /\b([0-2]?[1-9]|[123]0|31)\s*(?:st|nd|rd|th)?\s+(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)(?:\s*,?\s*(20\d{2}))?\b/gi;
+// Only extract a lastDate when it appears in an explicit application-deadline phrase (never exam dates!)
+function extractVerifiedLastDate(text) {
+  if (!text) return null;
+  const deadlineRegex = /(?:last\s*date(?:\s*to\s*apply)?|apply\s*(?:online\s*)?(?:till|by|before|upto|up\s*to)|closing\s*date|deadline|extended\s*(?:to|till)|अंतिम\s*(?:तिथि|तारीख))[\s:–-]*([0-3]?\d\s*(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?|जनवरी|फरवरी|मार्च|अप्रैल|मई|जून|जुलाई|अगस्त|सितंबर|सितम्बर|अक्टूबर|नवंबर|नवम्बर|दिसंबर)(?:\s*,?\s*20\d{2})?|[0-3]?\d[\/\-][01]?\d[\/\-]20\d{2})/gi;
+  const today = getTodayIST();
+  const candidates = [];
   let m;
-  while ((m = reDate.exec(text)) !== null) {
-    const mon = monthMap[m[2].toLowerCase()];
-    if (mon === undefined) continue;
-    const day = parseInt(m[1], 10);
-    const yr = m[3] ? parseInt(m[3], 10) : ((today.getMonth() >= 9 && mon <= 2) ? today.getFullYear() + 1 : today.getFullYear());
-    const d = new Date(yr, mon, day);
-    if (!isNaN(d.getTime()) && d.getTime() >= today.getTime()) {
+  while ((m = deadlineRegex.exec(text)) !== null) {
+    const d = parseDeadlineDate(m[1]);
+    if (d && d.getTime() >= today.getTime()) {
       candidates.push(d);
     }
   }
   if (candidates.length === 0) return null;
-  candidates.sort((a, b) => b.getTime() - a.getTime());
-  return candidates[0].toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+  candidates.sort((a, b) => a.getTime() - b.getTime());
+  return candidates[0].toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 
 function isDateExpired(dateStr) {
   if (!dateStr || typeof dateStr !== 'string') return false;
   const lower = dateStr.toLowerCase();
   if (lower.includes('अधिसूचना') || lower.includes('check') || lower.includes('soon')) return false;
-  const parsed = Date.parse(dateStr.replace(/\(.*?\)/g, '').trim());
-  if (!isNaN(parsed)) {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-    return parsed < today.getTime();
-  }
-  return false;
+  const d = parseDeadlineDate(dateStr);
+  if (!d) return false;
+  return d.getTime() < getTodayIST().getTime();
 }
 
 async function run() {
@@ -145,6 +192,7 @@ async function run() {
         const xml = await res.text();
         const parsed = parseRssItems(xml);
         for (const item of parsed) {
+          if (isJunkOrSpeculative(item.title)) continue;
           const cat = categorizeItem(item.title);
           const { org, url } = extractOfficialDetails(item.title);
           const slug = item.title.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 28);
@@ -198,11 +246,16 @@ async function run() {
     if (k && !map.has(k)) map.set(k, item);
   }
   for (const item of existing) {
+    if (isJunkOrSpeculative(item.title)) continue;
     const k = normKey(item);
     if (k && !map.has(k)) {
+      const expired = isDateExpired(item.lastDate);
       map.set(k, {
         ...item,
-        isOpen: isDateExpired(item.lastDate) ? false : item.isOpen
+        isOpen: expired ? false : item.isOpen,
+        isExpired: expired ? true : item.isExpired,
+        isJustIn: expired ? false : item.isJustIn,
+        badge: expired ? 'Closed / समाप्त' : item.badge
       });
     }
   }
