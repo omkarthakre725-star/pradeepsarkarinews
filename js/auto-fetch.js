@@ -99,6 +99,16 @@ function parseRssXmlItems(xmlText) {
   }
 }
 
+function isJunkOrSpeculativeTitle(title) {
+  const t = (title || '').toLowerCase();
+  const junkPatterns = [
+    'aaj ki sarkari naukri', 'कहीं आपसे छूट', 'सरकारी नौकरी की', 'देरी क्यों',
+    'कब आएगा', 'कब होगा जारी', 'expected soon', 'rumour', 'top 5 ', 'top 10 ',
+    'sarkari naukri update:', 'live updates:', 'check expected'
+  ];
+  return junkPatterns.some(p => t.includes(p));
+}
+
 // Automatic Categorization based on title keywords
 function categorizeItem(title) {
   const t = title.toLowerCase();
@@ -106,7 +116,7 @@ function categorizeItem(title) {
   if (t.includes('result') || t.includes('रिजल्ट') || t.includes('merit list') || t.includes('cut off') || t.includes('cutoff') || t.includes('score card')) {
     return 'results';
   }
-  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('exam date') || t.includes('call letter')) {
+  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('exam date') || t.includes('exam schedule') || t.includes('physical test date') || t.includes('call letter')) {
     return 'admit-card';
   }
   if (t.includes('answer key') || t.includes('उत्तर कुंजी') || t.includes('response sheet') || t.includes('objection')) {
@@ -118,7 +128,7 @@ function categorizeItem(title) {
   if (t.includes('scholarship') || t.includes('छात्रवृत्ति') || t.includes('pankh') || t.includes('medhavi')) {
     return 'scholarship';
   }
-  if (t.includes('iti') || t.includes('trade apprentice') || t.includes('ncvt') || t.includes('scvt')) {
+  if (t.includes('ncvt') || t.includes('scvt') || t.includes('iti admission') || t.includes('iti result')) {
     return 'iti';
   }
   if (t.includes('admission') || t.includes('प्रवेश') || t.includes('counselling') || t.includes('allotment') || t.includes('neet') || t.includes('cuet')) {
@@ -255,17 +265,20 @@ async function fetchLiveSarkariUpdates(force = false) {
         if (Array.isArray(items) && items.length > 0) {
           items.forEach(it => {
             const cleanTitle = (it.title || '').trim();
+            if (isJunkOrSpeculativeTitle(cleanTitle)) return;
             const cleanBadge = (it.badge || '').replace(/auto-live/gi, 'New Notice').replace(/⚡\s*auto-live/gi, 'New Alert');
             const verifiedLastDate = resolveVerifiedLastDate(it) || it.lastDate;
             const expired = isDateExpired(verifiedLastDate);
+            const hasValidDate = typeof parseDeadlineDate === 'function' ? !!parseDeadlineDate(verifiedLastDate) : false;
             
             autoItems.push({
               ...it,
               title: cleanTitle,
               shortTitle: cleanTitle.length > 55 ? cleanTitle.substring(0, 52) + '...' : cleanTitle,
               lastDate: verifiedLastDate,
-              badge: cleanBadge || 'Latest Alert',
-              isOpen: expired ? false : it.isOpen,
+              badge: expired ? 'Closed / समाप्त' : (cleanBadge || 'Latest Alert'),
+              isOpen: (!expired && hasValidDate) ? it.isOpen : false,
+              isExpired: expired ? true : it.isExpired,
               isAutoFetched: true
             });
           });
@@ -315,7 +328,7 @@ async function fetchLiveSarkariUpdates(force = false) {
         rssFetchedAny = true;
         feedItems.forEach((item, idx) => {
           const cleanTitle = (item.title || '').replace(/\s*-\s*[^-]+$/, '').trim();
-          if (cleanTitle.length > 10) {
+          if (cleanTitle.length > 10 && !isJunkOrSpeculativeTitle(cleanTitle)) {
             const cat = categorizeItem(cleanTitle);
             const { org, url } = extractOfficialDetails(cleanTitle);
             const slug = cleanTitle.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 28);
@@ -327,7 +340,7 @@ async function fetchLiveSarkariUpdates(force = false) {
               organization: org,
               postDate: new Date(item.pubDate || Date.now()).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }),
               lastDate: 'अधिसूचना देखें (Check Notice)',
-              isOpen: cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship',
+              isOpen: false,
               totalVacancy: 'अधिसूचना अनुसार',
               badge: '⚡ New Alert',
               qualification: detectQualification(cleanTitle, item.description || ''),

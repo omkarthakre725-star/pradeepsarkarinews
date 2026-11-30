@@ -12,7 +12,6 @@ const SARKARI_DATA = {
     { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "job-details.html?id=iocl-apprentice-1720-2026", isNew: true },
     { text: "ONGC Apprentice Recruitment 2026-27: 2,236 Posts Apply Online - Last Date 14 Dec 2026", link: "job-details.html?id=ongc-apprentice-2236-2026", isNew: true },
     { text: "MP Police Constable (7,500 Posts): Revised Exam Date Starting 09 Dec 2026 - Check Official Notice at esb.mp.gov.in", link: "job-details.html?id=mp-police-constable-7500-admit-card", isNew: true },
-    { text: "UP TGT Teacher Bharti 2026: 17,735 Posts Application Last Date Extended to 28 Nov 2026 - Exam 23-24 Dec", link: "job-details.html?id=up-tgt-teacher-2026", isNew: true },
     { text: "BSF Constable Tradesman CBT 2026: Computer Based Exam on 02 Dec in 3 Shifts - Admit Card Live", link: "job-details.html?id=bsf-tradesman-2026-admit-card", isNew: true }
   ],
 
@@ -56,16 +55,6 @@ const SARKARI_DATA = {
       category: "latest-jobs",
       deadline: "Last Date: 02 Dec 2026",
       isExtended: false
-    },
-    {
-      id: "up-tgt-teacher-2026",
-      title: "UP TGT Teacher 2026",
-      tag: "17,735 Posts • B.Ed / Graduation",
-      status: "Apply Online",
-      color: "gradient-indigo",
-      category: "latest-jobs",
-      deadline: "Last Date: 28 Nov 2026",
-      isExtended: true
     },
     {
       id: "mp-nhm-staff-nurse-2026",
@@ -628,6 +617,12 @@ function isItemExpiredOrPast(item) {
     if (deadlineDate && deadlineDate.getTime() < today.getTime()) {
       return true;
     }
+  }
+
+  // Application explicitly closed -> expired for latest-jobs
+  const ldLower = (item.lastDate || '').toLowerCase();
+  if (cat === 'latest-jobs' && (ldLower.includes('application closed') || ldLower.includes('आवेदन बंद') || ldLower.includes('registration closed'))) {
+    return true;
   }
 
   // If explicitly open and deadline has NOT passed, it is active
