@@ -238,22 +238,27 @@ def get_all_active_updates():
     items = []
     seen_ids = set()
 
-    # 1. Parse from js/data.js (Use Node.js for 100% faithful JS object evaluation if available)
+    # 1. Parse from js/data.js + data-latest-jobs.js + data-admit-cards.js + data-results.js
     parsed_via_node = False
     if os.path.exists(DATA_JS_FILE):
         try:
             import subprocess
             node_cmd = """
 const fs = require('fs');
-let c = fs.readFileSync('js/data.js', 'utf8').replace('const SARKARI_DATA =', 'global.SARKARI_DATA =');
-eval(c);
+const vm = require('vm');
+const ctx = {};
+const files = ['js/data.js', 'js/data-latest-jobs.js', 'js/data-admit-cards.js', 'js/data-results.js']
+  .filter(f => fs.existsSync(f))
+  .map(f => fs.readFileSync(f, 'utf8'));
+vm.runInNewContext(files.join('\\n') + ';this.D = SARKARI_DATA;', ctx);
 const result = [];
 const sections = ['jobs', 'admitCards', 'results', 'answerKeys', 'syllabus', 'admissions', 'itiUpdates', 'scholarships'];
 sections.forEach(sec => {
-  if (Array.isArray(global.SARKARI_DATA[sec])) {
-    global.SARKARI_DATA[sec].forEach(item => {
+  if (Array.isArray(ctx.D[sec])) {
+    ctx.D[sec].forEach(item => {
       if (item && item.id) {
-        result.push(item);
+        const exp = typeof ctx.isItemExpiredOrPast === 'function' ? ctx.isItemExpiredOrPast(item) : false;
+        if (!exp && !item.isExpired) result.push(item);
       }
     });
   }
@@ -644,8 +649,22 @@ def send_telegram_message(text, reply_markup=None):
 
     return False
 
+def normalize_vacancy_key(title):
+    """Create a canonical fingerprint so the same vacancy with slightly different wording is NEVER posted twice"""
+    t = str(title or '').lower()
+    t = re.sub(r'202[0-9][-–/0-9]*', ' ', t)
+    t = re.sub(r'[^a-z0-9\u0900-\u097F]', ' ', t)
+    stop_words = {
+        'recruitment', 'online', 'apply', 'posts', 'post', 'form', 'out', 'for', 'the', 'and',
+        'with', 'check', 'latest', 'notification', 'vacancy', 'vacancies', 'bharti', 'भर्ती',
+        'आवेदन', 'जारी', 'ऑनलाइन', 'new', 'date', 'last', 'exam', 'begins', 'released', 'declared'
+    }
+    words = [w for w in t.split() if len(w) > 1 and w not in stop_words]
+    return "key:" + "_".join(words[:5])
+
+
 def broadcast_active_updates(max_posts=25, reset_sent=False):
-    """Broadcast all active jobs, admit cards, and results to the Telegram channel"""
+    """Broadcast ONLY brand-new active jobs, admit cards, and results (never repeats same vacancy)"""
     items = get_all_active_updates()
     sent_ids = set() if reset_sent else load_sent_posts()
 
@@ -653,8 +672,11 @@ def broadcast_active_updates(max_posts=25, reset_sent=False):
     posted_count = 0
 
     for it in items:
+        if it.get("isExpired"):
+            continue
         item_id = it.get("id")
-        if not item_id or item_id in sent_ids:
+        title_key = normalize_vacancy_key(it.get("title", ""))
+        if not item_id or item_id in sent_ids or (title_key != "key:" and title_key in sent_ids):
             continue
 
         print(f"[*] Posting [{posted_count + 1}/{max_posts}]: {it.get('title')[:50]}...")
@@ -662,8 +684,10 @@ def broadcast_active_updates(max_posts=25, reset_sent=False):
 
         if success:
             sent_ids.add(item_id)
+            if title_key != "key:":
+                sent_ids.add(title_key)
             posted_count += 1
-            print(f"    [✓] Posted to Telegram (with HD Banner)!")
+            print(f"    [✓] Posted to Telegram!")
             time.sleep(2.5)
         else:
             print(f"    [X] Failed to post.")
