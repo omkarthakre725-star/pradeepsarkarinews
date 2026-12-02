@@ -35,6 +35,184 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "upsc-nda-1-2027",
+      title: "UPSC NDA & NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts",
+      shortTitle: "UPSC NDA 1 2027 Online Form (394 Posts • 12th Pass)",
+      category: "latest-jobs",
+      organization: "Union Public Service Commission (UPSC)",
+      postDate: "02 Dec 2026",
+      lastDate: "22 Dec 2026",
+      isOpen: true,
+      totalVacancy: "394 Posts (NDA Army: 208, Navy: 42, Air Force: 120, Naval Academy: 24)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy & Naval Academy: 12th with Physics & Maths)",
+      ageLimit: "Born between 02 July 2008 and 01 July 2011 (16.5 to 19.5 Years)",
+      applyLink: "https://upsconline.nic.in",
+      admitCardLink: "https://upsc.gov.in",
+      officialWebsite: "https://upsc.gov.in",
+      categoryVacancy: {
+        ur: "NDA Army: 208",
+        obc: "Air Force: 120",
+        ews: "Navy: 42",
+        sc: "Naval Academy: 24",
+        st: "Male & Female Both",
+        total: "394 Posts"
+      },
+      detailedFee: [
+        {"category": "General / OBC / EWS (Male)", "fee": "₹100/-", "note": "ऑनलाइन नेट बैंकिंग / UPI / कार्ड द्वारा"},
+        {"category": "SC / ST / Female / JCO-NCO-OR Wards", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः निशुल्क आवेदन"}
+      ],
+      applicationFee: {
+        genObc: "₹100/-",
+        scStPh: "₹0/- (निशुल्क)",
+        female: "₹0/- (निशुल्क)"
+      },
+      timelineHub: {
+        admitCardRelease: "मार्च/अप्रैल 2027 (परीक्षा से 7-10 दिन पूर्व)",
+        examStartDate: "11 अप्रैल 2027 (लिखित परीक्षा)",
+        examEndDate: "22 Dec 2026",
+        answerKeyDate: "परीक्षा के बाद",
+        resultExpected: "मई 2027"
+      },
+      importantDates: [
+        {"label": "अधिसूचना जारी एवं आवेदन प्रारंभ", "value": "02 दिसंबर 2026"},
+        {"label": "ऑनलाइन आवेदन की अंतिम तिथि", "value": "22 दिसंबर 2026 (शाम 06:00 बजे तक)"},
+        {"label": "लिखित परीक्षा तिथि (NDA-I 2027)", "value": "11 अप्रैल 2027"}
+      ],
+      selectionProcess: [
+        "चरण 1: UPSC लिखित परीक्षा (Mathematics 300 अंक + GAT 600 अंक = कुल 900 अंक)",
+        "चरण 2: SSB इंटरव्यू एवं साइकोलॉजिकल टेस्ट (900 अंक)",
+        "चरण 3: दस्तावेज सत्यापन एवं मेडिकल परीक्षण"
+      ],
+      description: "संघ लोक सेवा आयोग (UPSC) द्वारा राष्ट्रीय रक्षा अकादमी (NDA-I) एवं नौसेना अकादमी (NA) परीक्षा 2027 के अंतर्गत 394 पदों पर ऑनलाइन आवेदन 02 दिसंबर से 22 दिसंबर 2026 (शाम 6:00 बजे) तक आमंत्रित किए गए हैं।",
+      links: [
+        {"title": "UPSC NDA 1 2027 ऑनलाइन आवेदन करें", "url": "https://upsconline.nic.in", "type": "primary"},
+        {"title": "UPSC आधिकारिक वेबसाइट", "url": "https://upsc.gov.in", "type": "outline"}
+      ]
+    },
+    {
+      id: "upsc-cds-1-2027",
+      title: "UPSC CDS (I) Combined Defence Services Recruitment 2027 - 451 Posts",
+      shortTitle: "UPSC CDS 1 2027 Online Form (451 Posts • Graduate)",
+      category: "latest-jobs",
+      organization: "Union Public Service Commission (UPSC)",
+      postDate: "02 Dec 2026",
+      lastDate: "22 Dec 2026",
+      isOpen: true,
+      totalVacancy: "451 Posts (IMA: 100, INA: 26, AFA: 32, OTA Men: 275, OTA Women: 18)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "IMA/OTA: Bachelor's Degree in Any Stream; INA: Engineering Degree; AFA: Degree with Physics & Maths at 10+2 or B.E./B.Tech",
+      ageLimit: "IMA/INA: 19-24 Years | AFA: 20-24 Years | OTA: 19-25 Years",
+      applyLink: "https://upsconline.nic.in",
+      admitCardLink: "https://upsc.gov.in",
+      officialWebsite: "https://upsc.gov.in",
+      categoryVacancy: {
+        ur: "IMA: 100 Posts",
+        obc: "OTA Men: 275",
+        ews: "OTA Women: 18",
+        sc: "AFA: 32 Posts",
+        st: "INA: 26 Posts",
+        total: "451 Posts"
+      },
+      detailedFee: [
+        {"category": "General / OBC (Male)", "fee": "₹200/-", "note": "ऑनलाइन भुगतान"},
+        {"category": "Female / SC / ST Candidates", "fee": "₹0/- (निशुल्क)", "note": "कोई शुल्क नहीं"}
+      ],
+      applicationFee: {
+        genObc: "₹200/-",
+        scStPh: "₹0/- (निशुल्क)",
+        female: "₹0/- (निशुल्क)"
+      },
+      timelineHub: {
+        admitCardRelease: "अप्रैल 2027 प्रथम सप्ताह",
+        examStartDate: "11 अप्रैल 2027",
+        examEndDate: "22 Dec 2026",
+        answerKeyDate: "परीक्षा के बाद",
+        resultExpected: "मई 2027"
+      },
+      importantDates: [
+        {"label": "अधिसूचना एवं ऑनलाइन आवेदन शुरू", "value": "02 दिसंबर 2026"},
+        {"label": "आवेदन की अंतिम तिथि", "value": "22 दिसंबर 2026 (शाम 06:00 बजे तक)"},
+        {"label": "परीक्षा तिथि (CDS-I 2027)", "value": "11 अप्रैल 2027"}
+      ],
+      selectionProcess: [
+        "चरण 1: UPSC लिखित परीक्षा",
+        "चरण 2: SSB इंटरव्यू एवं व्यक्तित्व परीक्षण",
+        "चरण 3: मेडिकल जांच एवं अंतिम मेरिट सूची"
+      ],
+      description: "संघ लोक सेवा आयोग (UPSC) द्वारा सम्मिलित रक्षा सेवा परीक्षा (CDS-I 2027) के माध्यम से IMA, INA, AFA एवं OTA में 451 अधिकारी पदों पर भर्ती। आवेदन की अंतिम तिथि 22 दिसंबर 2026 है।",
+      links: [
+        {"title": "UPSC CDS 1 2027 ऑनलाइन आवेदन करें", "url": "https://upsconline.nic.in", "type": "primary"},
+        {"title": "UPSC आधिकारिक पोर्टल", "url": "https://upsc.gov.in", "type": "outline"}
+      ]
+    },
+    {
+      id: "bpsc-aedo-935-2026",
+      title: "BPSC Assistant Education Development Officer (AEDO) Recruitment 2026 (Advt. 16/2026) - 935 Posts",
+      shortTitle: "BPSC AEDO Bharti 2026 (935 Posts • Graduate)",
+      category: "latest-jobs",
+      organization: "Bihar Public Service Commission (BPSC)",
+      postDate: "01 Dec 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "935 Posts (Education Department, Govt of Bihar)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree (Graduation) in Any Discipline from a Recognized University",
+      ageLimit: "21 to 42 Years (Relaxation as per Bihar Govt Rules)",
+      applyLink: "https://bpsconline.bihar.gov.in",
+      admitCardLink: "https://www.bpsc.bihar.gov.in",
+      officialWebsite: "https://www.bpsc.bihar.gov.in",
+      applicationFee: {
+        genObc: "₹100/-",
+        scStPh: "₹100/- (निदेशानुसार)",
+        female: "₹100/-"
+      },
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "01 दिसंबर 2026"},
+        {"label": "फीस भुगतान अंतिम तिथि", "value": "30 दिसंबर 2026"},
+        {"label": "ऑनलाइन आवेदन की अंतिम तिथि", "value": "31 दिसंबर 2026"}
+      ],
+      description: "बिहार लोक सेवा आयोग (BPSC) द्वारा शिक्षा विभाग के अंतर्गत सहायक शिक्षा विकास अधिकारी (AEDO) के 935 पदों पर ऑनलाइन आवेदन आमंत्रित किए गए हैं।",
+      links: [
+        {"title": "BPSC AEDO ऑनलाइन आवेदन करें", "url": "https://bpsconline.bihar.gov.in", "type": "primary"},
+        {"title": "BPSC आधिकारिक वेबसाइट", "url": "https://www.bpsc.bihar.gov.in", "type": "outline"}
+      ]
+    },
+    {
+      id: "jkssb-je-civil-458-2026",
+      title: "JKSSB Junior Engineer (Civil) Recruitment 2026 (Advt. 11/2026) - 458 Posts",
+      shortTitle: "JKSSB JE Civil Bharti 2026 (458 Posts • Diploma/Degree)",
+      category: "latest-jobs",
+      organization: "Jammu and Kashmir Services Selection Board (JKSSB)",
+      postDate: "30 Nov 2026",
+      lastDate: "29 Dec 2026",
+      isOpen: true,
+      totalVacancy: "458 Posts (Jal Shakti: 282, PWD R&B: 176)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "3-Year Diploma / Degree in Civil Engineering or AMIE (J&K Domicile)",
+      ageLimit: "18 to 40 Years as on 01/01/2026",
+      applyLink: "https://jkssb.nic.in",
+      admitCardLink: "https://jkssb.nic.in",
+      officialWebsite: "https://jkssb.nic.in",
+      applicationFee: {
+        genObc: "₹600/-",
+        scStPh: "₹500/-",
+        female: "श्रेणी अनुसार"
+      },
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन शुरू", "value": "30 नवंबर 2026"},
+        {"label": "ऑनलाइन आवेदन अंतिम तिथि", "value": "29 दिसंबर 2026"}
+      ],
+      description: "जम्मू और कश्मीर सेवा चयन बोर्ड (JKSSB) द्वारा जल शक्ति एवं पीडब्ल्यूडी विभाग में जूनियर इंजीनियर (सिविल) के 458 पदों पर भर्ती।",
+      links: [
+        {"title": "JKSSB JE ऑनलाइन आवेदन करें", "url": "https://jkssb.nic.in", "type": "primary"}
+      ]
+    },
+    {
       id: "iaf-afcat-01-2027",
       title: "Air Force AFCAT 01/2027 Recruitment (Flying & Ground Duty Branch) - 317 Posts",
       shortTitle: "Air Force AFCAT 01/2027 Entry (317 Posts • Apply 01-30 Dec)",

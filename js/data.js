@@ -6,7 +6,10 @@
 
 const SARKARI_DATA = {
   breakingNews: [
-    { text: "Air Force AFCAT 01/2027 (317 Posts) Official Notification Out - Online Form 01 to 30 Dec 2026", link: "job-details.html?id=iaf-afcat-01-2027", isNew: true },
+    { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "job-details.html?id=upsc-nda-1-2027", isNew: true },
+    { text: "UPSC CDS 1 2027 (451 Posts) Official Notification Out - Apply Online Till 22 Dec 2026", link: "job-details.html?id=upsc-cds-1-2027", isNew: true },
+    { text: "BPSC AEDO Recruitment 2026 (935 Posts) Apply Online 01 to 31 Dec 2026 at bpsconline.bihar.gov.in", link: "job-details.html?id=bpsc-aedo-935-2026", isNew: true },
+    { text: "Air Force AFCAT 01/2027 (317 Posts) Online Form Live - Apply 01 to 30 Dec 2026", link: "job-details.html?id=iaf-afcat-01-2027", isNew: true },
     { text: "Railway RRB NTPC UG Level 2 & 3 CBTST Typing Test Admit Card & City Slip Released - Check at rrbcdg.gov.in", link: "job-details.html?id=rrb-ntpc-ug-cbtst-admit-card-2026", isNew: true },
     { text: "Bihar BSSC Stenographer 2026 Exam City Slip Live - Exam on 08 Dec 2026 at bssc.bihar.gov.in", link: "job-details.html?id=bssc-steno-city-slip-2026", isNew: true },
     { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "job-details.html?id=iocl-apprentice-1720-2026", isNew: true },
@@ -16,6 +19,36 @@ const SARKARI_DATA = {
   ],
 
   featuredHighlights: [
+    {
+      id: "upsc-nda-1-2027",
+      title: "UPSC NDA 1 2027",
+      tag: "394 Posts • 12th Pass (Army/Navy/AF)",
+      status: "Apply Online",
+      color: "gradient-rose",
+      category: "latest-jobs",
+      deadline: "Last Date: 22 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "upsc-cds-1-2027",
+      title: "UPSC CDS 1 2027",
+      tag: "451 Posts • Graduate Defence",
+      status: "Apply Online",
+      color: "gradient-emerald",
+      category: "latest-jobs",
+      deadline: "Last Date: 22 Dec 2026",
+      isExtended: false
+    },
+    {
+      id: "bpsc-aedo-935-2026",
+      title: "BPSC AEDO Bharti 2026",
+      tag: "935 Posts • Any Graduate",
+      status: "Apply Online",
+      color: "gradient-purple",
+      category: "latest-jobs",
+      deadline: "Last Date: 31 Dec 2026",
+      isExtended: false
+    },
     {
       id: "iaf-afcat-01-2027",
       title: "Air Force AFCAT 01/2027",
