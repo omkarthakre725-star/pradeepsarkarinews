@@ -6,6 +6,7 @@
 
 const SARKARI_DATA = {
   breakingNews: [
+    { text: "NTA UGC NET Dec 2026 Exam Schedule (14-18 & 21 Dec 2026) & City Slip Live at ugcnet.nta.nic.in", link: "job-details.html?id=ugc-net-dec-2026-admit", isNew: true },
     { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "job-details.html?id=upsc-nda-1-2027", isNew: true },
     { text: "UPSC CDS 1 2027 (451 Posts) Official Notification Out - Apply Online Till 22 Dec 2026", link: "job-details.html?id=upsc-cds-1-2027", isNew: true },
     { text: "BPSC AEDO Recruitment 2026 (935 Posts) Apply Online 01 to 31 Dec 2026 at bpsconline.bihar.gov.in", link: "job-details.html?id=bpsc-aedo-935-2026", isNew: true },

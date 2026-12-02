@@ -34,6 +34,40 @@
 
 SARKARI_DATA.admitCards = [
     {
+      id: "ugc-net-dec-2026-admit",
+      title: "NTA UGC NET December 2026 Exam Schedule, City Intimation Slip & Admit Card",
+      shortTitle: "NTA UGC NET Dec 2026 Exam (14-18 & 21 Dec 2026)",
+      category: "admit-card",
+      organization: "National Testing Agency (NTA)",
+      postDate: "02 Dec 2026",
+      lastDate: "Exam Date: 14-18 & 21 Dec 2026",
+      isOpen: true,
+      totalVacancy: "87 Subjects • JRF & Assistant Professor",
+      badge: "Exam: 14-21 Dec",
+      badgeType: "hot",
+      qualification: "Master's Degree with 55% Marks (50% Reserved)",
+      ageLimit: "JRF Max 30 Yrs, Assistant Professor No Age Limit",
+      applyLink: "https://ugcnet.nta.nic.in",
+      admitCardLink: "https://ugcnet.nta.nic.in",
+      officialWebsite: "https://ugcnet.nta.nic.in",
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 3-4 दिन पूर्व (10 दिसंबर 2026 से)",
+        examStartDate: "14 से 18 दिसंबर एवं 21 दिसंबर 2026",
+        examEndDate: "21 Dec 2026",
+        answerKeyDate: "दिसंबर 2026 अंत",
+        resultExpected: "जनवरी 2027"
+      },
+      importantDates: [
+        { label: "CBT परीक्षा तिथियां", value: "14, 15, 16, 17, 18 व 21 दिसंबर 2026" },
+        { label: "एग्जाम सिटी स्लिप", value: "ugcnet.nta.nic.in पर लाइव" },
+        { label: "शिफ्ट समय", value: "Shift-1: 9 AM-12 PM | Shift-2: 3 PM-6 PM" }
+      ],
+      description: "नेशनल टेस्टिंग एजेंसी (NTA) द्वारा यूजीसी नेट दिसंबर 2026 की परीक्षा 14 से 18 दिसंबर और 21 दिसंबर 2026 को दो पालियों में आयोजित की जाएगी। विषयवार परीक्षा तिथि एवं सिटी स्लिप ugcnet.nta.nic.in पर जारी हो चुकी है।",
+      links: [
+        { title: "UGC NET एग्जाम सिटी व एडमिट कार्ड देखें", url: "https://ugcnet.nta.nic.in", type: "primary" }
+      ]
+    },
+    {
       id: "rrb-ntpc-ug-cbtst-admit-card-2026",
       title: "Railway RRB NTPC Undergraduate (Level 2 & 3) CBTST Typing Skill Test Admit Card & City Slip 2026",
       shortTitle: "RRB NTPC UG CBTST Typing Admit Card & City Slip Out",
@@ -354,8 +388,8 @@ SARKARI_DATA.admitCards = [
     },
     {
       id: "csir-ugc-net-dec-2026-admit",
-      title: "Joint CSIR-UGC NET December 2026 Examination Schedule & City Intimation Slip",
-      shortTitle: "CSIR UGC NET Dec 2026 Schedule (19, 22 & 27 Dec 2026)",
+      title: "Joint CSIR-UGC NET (Science) December 2026 Examination Schedule & City Slip",
+      shortTitle: "CSIR NET (Science) Dec 2026 (19, 22 & 27 Dec 2026)",
       category: "admit-card",
       organization: "National Testing Agency (NTA / CSIR)",
       postDate: "21 Nov 2026",
@@ -366,9 +400,9 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "M.Sc / Integrated BS-MS with 55% Marks",
       ageLimit: "JRF Max 30 Yrs, LS No Upper Age Limit",
-      applyLink: "https://csirnet.nta.ac.in",
-      admitCardLink: "https://csirnet.nta.ac.in",
-      officialWebsite: "https://csirnet.nta.ac.in",
+      applyLink: "https://csirnet.nta.nic.in",
+      admitCardLink: "https://csirnet.nta.nic.in",
+      officialWebsite: "https://csirnet.nta.nic.in",
       timelineHub: {
         admitCardRelease: "परीक्षा से 4 दिन पूर्व (15 दिसंबर 2026 से)",
         examStartDate: "19, 22 एवं 27 दिसंबर 2026",
