@@ -254,7 +254,9 @@ function getVacancyPopularityScore(item) {
   const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.organization || '')).toLowerCase();
 
   // Mega application volume & active student demand in India:
-  if (text.includes('rrc') || text.includes('trade apprentice') || text.includes('railway apprentice')) {
+  if (text.includes('nda') || text.includes('cds')) {
+    score += 162; // UPSC NDA & CDS
+  } else if (text.includes('rrc') || text.includes('trade apprentice') || text.includes('railway apprentice')) {
     score += 155; // Railway Apprentice 10th+ITI
   } else if (text.includes('ugc net') || text.includes('csir net')) {
     score += 152; // NTA UGC NET
