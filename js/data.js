@@ -20,10 +20,10 @@ const SARKARI_DATA = {
       id: "iaf-afcat-01-2027",
       title: "Air Force AFCAT 01/2027",
       tag: "317 Posts • Flying & Ground Duty",
-      status: "Notice Out",
+      status: "Apply Online",
       color: "gradient-indigo",
       category: "latest-jobs",
-      deadline: "Apply: 01-30 Dec 2026",
+      deadline: "Last Date: 30 Dec 2026",
       isExtended: false
     },
     {
@@ -44,16 +44,6 @@ const SARKARI_DATA = {
       color: "gradient-blue",
       category: "latest-jobs",
       deadline: "Last Date: 11 Dec 2026",
-      isExtended: false
-    },
-    {
-      id: "railway-rrc-cr-apprentice-2026",
-      title: "RRC Central Railway 2026",
-      tag: "2,861 Posts • 10th + ITI Pass",
-      status: "Apply Online",
-      color: "gradient-teal",
-      category: "latest-jobs",
-      deadline: "Last Date: 02 Dec 2026",
       isExtended: false
     },
     {
@@ -122,8 +112,9 @@ const SARKARI_DATA = {
       category: "answer-key",
       organization: "Madhya Pradesh Employees Selection Board (MPESB Bhopal)",
       postDate: "23 Nov 2026",
-      lastDate: "Objection Till 26 Nov 2026",
-      badge: "Answer Key Live",
+      lastDate: "Objection Closed (26 Nov 2026)",
+      isExpired: true,
+      badge: "Answer Key",
       badgeType: "hot",
       links: [{ title: "MP Police ASI उत्तर कुंजी व आपत्ति दर्ज करें", url: "https://esb.mp.gov.in" }]
     },
@@ -134,7 +125,8 @@ const SARKARI_DATA = {
       category: "answer-key",
       organization: "Supreme Court of India",
       postDate: "21 Nov 2026",
-      lastDate: "Objection Till 26 Nov 2026",
+      lastDate: "Objection Closed (26 Nov 2026)",
+      isExpired: true,
       badge: "Answer Key",
       badgeType: "hot",
       links: [{ title: "SCI JCA आंसर की देखें", url: "https://sci.gov.in" }]
@@ -233,7 +225,8 @@ const SARKARI_DATA = {
       organization: "Railway Recruitment Cell, Central Railway",
       postDate: "03 Nov 2026",
       lastDate: "02 Dec 2026",
-      isOpen: true,
+      isOpen: false,
+      isExpired: true,
       totalVacancy: "2,861 Posts",
       badge: "10th + ITI",
       badgeType: "hot",
@@ -603,10 +596,13 @@ function isItemExpiredOrPast(item) {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
 
-  // Check explicit deadline date for jobs, admissions, scholarships, answer-keys
+  // Check explicit deadline/exam date for jobs, admissions, scholarships, answer-keys, admit-cards
   const cat = (item.category || '').toLowerCase();
-  if (cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship' || cat === 'answer-key') {
+  if (cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship' || cat === 'answer-key' || cat === 'admit-card' || cat === 'iti') {
     let deadlineDate = parseDeadlineDate(item.lastDate);
+    if (!deadlineDate && item.timelineHub && item.timelineHub.examEndDate) {
+      deadlineDate = parseDeadlineDate(item.timelineHub.examEndDate);
+    }
     if (!deadlineDate && Array.isArray(item.importantDates)) {
       const lastEntry = item.importantDates.find(d => {
         const lbl = (d.label || '').toLowerCase();
