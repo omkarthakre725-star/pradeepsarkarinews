@@ -134,11 +134,18 @@ try {{
         problems.push(label + ' (' + (it.id || 'unknown') + ') में गलत applyLink है');
       }}
       if (label === 'Latest Jobs' && it.isOpen === true) {{
-        const cleaned = (it.lastDate || '').replace(/\\(.*?\\)/g, '').trim();
-        const parsed = Date.parse(cleaned);
-        if (!isNaN(parsed) && parsed < today) {{
+        const parsed = typeof ctx.parseDeadlineDate === 'function' ? ctx.parseDeadlineDate(it.lastDate) : null;
+        if (parsed && parsed.getTime() < today) {{
           problems.push('Expired job अभी भी Open दिख रही है: ' + it.id + ' (' + it.lastDate + ')');
         }}
+      }}
+    }}
+  }}
+  if (Array.isArray(ctx.SARKARI_DATA.featuredHighlights)) {{
+    for (const h of ctx.SARKARI_DATA.featuredHighlights) {{
+      const hd = typeof ctx.parseDeadlineDate === 'function' ? ctx.parseDeadlineDate(h.deadline) : null;
+      if (hd && hd.getTime() < today) {{
+        problems.push('Top Highlight कार्ड की तारीख एक्सपायर हो चुकी है: ' + h.id + ' (' + h.deadline + ')');
       }}
     }}
   }}
