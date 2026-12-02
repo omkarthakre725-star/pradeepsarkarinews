@@ -8,6 +8,9 @@
 /css/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+/js/data*.js
+  Cache-Control: public, max-age=60, must-revalidate
+
 /js/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
