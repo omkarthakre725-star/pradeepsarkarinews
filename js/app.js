@@ -314,21 +314,23 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
 
   // Partition into Active Updates (TOP) and Past / Expired Updates (BOTTOM)
   // Ensures older posts are NEVER deleted, allowing students to scroll down for past records!
+  const deadlineCategories = new Set(['latest-jobs', 'admission', 'scholarship']);
   const activeItems = filtered.filter(item => {
     if (isItemExpiredOrPast(item)) return false;
-    
-    // User instruction: "jo date samajh na aae to vacancy dikhana hi mat galat date mat dikhana or ye bhi mat dikhana ki form chalu hai"
-    // 1. If an item is an open application, it MUST have a clear, specific, verified calendar date!
-    if (isFormOpen(item)) {
-      if (!hasClearSpecificDate(item)) return false; // Hide completely if date is not clear / not understood!
-    } else {
-      // 2. If it is not open, it must have a clear announced exam schedule or start date
-      const text = ((item.lastDate || '') + ' ' + (item.badge || '')).toLowerCase();
-      const hasSchedule = hasClearSpecificDate(item) || 
-                          text.includes('jan') || text.includes('feb') || text.includes('mar') || 
-                          text.includes('starts') || text.includes('शुरू') || text.includes('cbt') || text.includes('exam') ||
-                          text.includes('tier') || text.includes('dec');
-      if (!hasSchedule) return false; // Hide completely!
+
+    // Only enforce strict application deadline date on job/admission/scholarship sections.
+    // Results, Admit Cards, Answer Keys, Syllabus, ITI & Notifications don't have "last dates" and must always show!
+    if (deadlineCategories.has(categoryType)) {
+      if (isFormOpen(item)) {
+        if (!hasClearSpecificDate(item)) return false;
+      } else {
+        const text = ((item.lastDate || '') + ' ' + (item.badge || '')).toLowerCase();
+        const hasSchedule = hasClearSpecificDate(item) ||
+                            text.includes('jan') || text.includes('feb') || text.includes('mar') ||
+                            text.includes('starts') || text.includes('शुरू') || text.includes('cbt') ||
+                            text.includes('exam') || text.includes('tier') || text.includes('dec') || text.includes('apr');
+        if (!hasSchedule) return false;
+      }
     }
     return true;
   });
