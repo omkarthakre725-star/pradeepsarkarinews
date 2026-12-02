@@ -17,7 +17,7 @@
     "officialWebsite": "https://www.rrbapply.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-02T19:49:56.201Z",
+    "discoveredAt": "2026-12-02T21:53:42.883Z",
     "description": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -50,7 +50,7 @@
     "officialWebsite": "https://upsssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-02T19:49:56.579Z",
+    "discoveredAt": "2026-12-02T21:53:43.217Z",
     "description": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्ट upsssc.gov.in पर घोषित, ये रहा Direct Link — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -83,7 +83,7 @@
     "officialWebsite": "https://cisfrectt.cisf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-02T19:49:56.579Z",
+    "discoveredAt": "2026-12-02T21:53:43.217Z",
     "description": "CISF Constable Answer Key 2026: कांस्टेबल भर्ती परीक्षा की उत्तर कुंजी कब आएगी? यहां चेक करें लेटेस्ट अपडेट — Central Industrial Security Force (CISF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -116,12 +116,45 @@
     "officialWebsite": "https://upsc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-02T19:49:56.906Z",
+    "discoveredAt": "2026-12-02T21:53:43.541Z",
     "description": "ICMAI CMA admit card 2026 released at icmai.in for December exams, check Foundation, Intermediate and Fin — Union Public Service Commission (UPSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
         "url": "https://upsc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upanmfinalresult2026outdownl",
+    "title": "UP ANM Final Result 2026 OUT: Download Female Health Worker Merit List PDF at upsssc.gov.in",
+    "shortTitle": "UP ANM Final Result 2026 OUT: Download Female Health...",
+    "category": "results",
+    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
+    "postDate": "01 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsssc.gov.in",
+    "officialWebsite": "https://upsssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-02T21:53:43.541Z",
+    "description": "UP ANM Final Result 2026 OUT: Download Female Health Worker Merit List PDF at upsssc.gov.in — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
+        "url": "https://upsssc.gov.in",
         "type": "primary"
       },
       {
@@ -149,12 +182,78 @@
     "officialWebsite": "https://upsssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-02T19:49:57.323Z",
+    "discoveredAt": "2026-12-02T21:53:43.808Z",
     "description": "UPSSSC Cane Supervisor answer key 2026 out at upsssc.gov.in: Direct link to download mains exam PDF here — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
         "url": "https://upsssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-slprbassampoliceasianswerkey",
+    "title": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here",
+    "shortTitle": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam...",
+    "category": "answer-key",
+    "organization": "State Police Recruitment Board",
+    "postDate": "02 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://uppbpb.gov.in",
+    "officialWebsite": "https://uppbpb.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-02T21:53:43.808Z",
+    "description": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
+        "url": "https://uppbpb.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-cds1notification2027checkeli",
+    "title": "CDS 1 Notification 2027: Check Eligibility, Age Limit, Exam Date and Other Details, Apply Online Link Active Shortly at upsc.gov.in",
+    "shortTitle": "CDS 1 Notification 2027: Check Eligibility, Age Limi...",
+    "category": "admit-card",
+    "organization": "Union Public Service Commission (UPSC)",
+    "postDate": "02 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsc.gov.in",
+    "officialWebsite": "https://upsc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-02T21:53:43.809Z",
+    "description": "CDS 1 Notification 2027: Check Eligibility, Age Limit, Exam Date and Other Details, Apply Online Link Active Shortly at upsc.gov.in — Union Public Service Commission (UPSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
+        "url": "https://upsc.gov.in",
         "type": "primary"
       },
       {
@@ -254,72 +353,6 @@
       {
         "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
         "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-slprbassampoliceasianswerkey",
-    "title": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here",
-    "shortTitle": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam...",
-    "category": "answer-key",
-    "organization": "State Police Recruitment Board",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://uppbpb.gov.in",
-    "officialWebsite": "https://uppbpb.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T19:49:57.323Z",
-    "description": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
-        "url": "https://uppbpb.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upanmfinalresult2026outdownl",
-    "title": "UP ANM Final Result 2026 OUT: Download Female Health Worker Merit List PDF at upsssc.gov.in",
-    "shortTitle": "UP ANM Final Result 2026 OUT: Download Female Health...",
-    "category": "results",
-    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
-    "postDate": "01 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsssc.gov.in",
-    "officialWebsite": "https://upsssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T17:48:52.042Z",
-    "description": "UP ANM Final Result 2026 OUT: Download Female Health Worker Merit List PDF at upsssc.gov.in — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
-        "url": "https://upsssc.gov.in",
         "type": "primary"
       },
       {
@@ -1211,39 +1244,6 @@
       {
         "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
         "url": "https://uppbpb.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-cds1notification2027checkeli",
-    "title": "CDS 1 Notification 2027: Check Eligibility, Age Limit, Exam Date and Other Details, Apply Online Link Active Shortly at upsc.gov.in",
-    "shortTitle": "CDS 1 Notification 2027: Check Eligibility, Age Limi...",
-    "category": "admit-card",
-    "organization": "Union Public Service Commission (UPSC)",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsc.gov.in",
-    "officialWebsite": "https://upsc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T15:12:58.305Z",
-    "description": "CDS 1 Notification 2027: Check Eligibility, Age Limit, Exam Date and Other Details, Apply Online Link Active Shortly at upsc.gov.in — Union Public Service Commission (UPSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
-        "url": "https://upsc.gov.in",
         "type": "primary"
       },
       {
