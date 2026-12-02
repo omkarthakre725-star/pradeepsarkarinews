@@ -92,6 +92,14 @@ def check_pdf_and_live_json(problems):
             data = json.load(f)
         if not isinstance(data, list) or len(data) == 0:
             problems.append("live_updates.json खाली है (Auto-Updater डेटा नहीं मिला)।")
+        else:
+            ist = timezone(timedelta(hours=5, minutes=30))
+            today_ist = datetime.now(ist).date()
+            for item in data:
+                if item.get("category") in ("latest-jobs", "admission", "scholarship") and item.get("isOpen") is True:
+                    ld = str(item.get("lastDate", "")).strip()
+                    if not ld or "अधिसूचना" in ld or "check" in ld.lower():
+                        problems.append(f"live_updates.json में बिना वेरिफाइड तारीख के Open जॉब है: {item.get('id')}")
     except Exception as e:
         problems.append(f"live_updates.json पढ़ने में एरर: {e}")
 

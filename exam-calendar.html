@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yearly Exam & Upcoming Vacancy Calendar 2026-27 - Pradeep Sarkari News</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="description" content="Complete Yearly Exam & Upcoming Sarkari Vacancy Calendar 2026-27: Check UPSC Annual Calendar 2027, SSC, Railway, NDA, CDS, Civil Services, CAPF & State Govt notification and exam dates in advance.">
+  <meta name="keywords" content="Exam Calendar 2026-27, UPSC Annual Calendar 2027, Upcoming Govt Jobs 2027, SSC Exam Calendar, Sarkari Vacancy Calendar, Pradeep Sarkari News">
+  <link rel="canonical" href="https://pradeepsarkarinews.com/exam-calendar.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yearly Exam & Upcoming Vacancy Calendar 2026-27 - Pradeep Sarkari News">
+  <meta property="og:description" content="Pehle se dekhein aane wali sabhi sarkari bhartiyon aur parikshaon ki official notification, last date aur exam calendar.">
+  <meta property="og:url" content="https://pradeepsarkarinews.com/exam-calendar.html">
+  <meta property="og:image" content="https://pradeepsarkarinews.com/assets/icons/icon-512.png">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="shortcut icon" href="assets/icons/app_icon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .cal-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #fff;
+      padding: 26px 22px;
+      border-radius: 14px;
+      margin: 18px 0;
+      box-shadow: var(--shadow-md);
+      border: 1px solid #3b82f6;
+    }
+    .cal-controls {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+    .cal-filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .cal-btn {
+      padding: 7px 14px;
+      border-radius: 20px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .cal-btn.active, .cal-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .cal-select, .cal-search {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-size: 0.85rem;
+      font-weight: 600;
+      outline: none;
+    }
+    .cal-month-block {
+      margin-bottom: 24px;
+    }
+    .cal-month-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(90deg, var(--primary), #1d4ed8);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px 10px 0 0;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-top: none;
+      border-radius: 0 0 10px 10px;
+      padding: 14px;
+    }
+    .cal-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--primary-light);
+      border-radius: 10px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cal-card.status-active { border-left-color: #16a34a; }
+    .cal-card.status-upcoming { border-left-color: #2563eb; }
+    .cal-card.status-exam { border-left-color: #d97706; }
+    .cal-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 12px;
+    }
+    .cal-badge.active { background: #dcfce7; color: #166534; }
+    .cal-badge.upcoming { background: #dbeafe; color: #1e40af; }
+    .cal-badge.exam { background: #fef3c7; color: #92400e; }
+    .cal-dates-list {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .cal-dates-list strong { color: var(--text-main); }
+    .cal-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 7px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .cal-link-btn:hover { opacity: 0.92; }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-left">
+        <span style="font-size:0.84rem; color:#e2e8f0; font-weight:600;">
+          <i class="fas fa-calendar-alt" style="color:#f59e0b;"></i> Yearly Vacancy & Exam Calendar 2026-27
+        </span>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-legal-icons">
+          <a href="index.html" class="corner-icon-link"><i class="fas fa-home"></i><span>Home</span></a>
+          <a href="about.html" class="corner-icon-link"><i class="fas fa-info-circle"></i><span>About</span></a>
+          <a href="contact.html" class="corner-icon-link"><i class="fas fa-envelope"></i><span>Contact</span></a>
+        </div>
+        <button id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Dark/Light Mode" style="margin-left:4px;">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header-main" style="padding: 14px 0;">
+    <div class="container header-row">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon" style="width: 44px; height: 44px; background: #ffffff; padding: 3px; overflow: hidden;">
+          <img src="assets/logo-icon.png" alt="Pradeep Sarkari News Logo" style="width: 100%; height: 100%; object-fit: contain;">
+        </div>
+        <div class="brand-titles">
+          <a href="index.html" class="brand-name" style="font-size: 1.4rem;">
+            PRADEEP SARKARI <span class="highlight">NEWS</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <a href="index.html" class="col-action-btn" style="background:var(--primary); color:white; padding:8px 16px;">
+          <i class="fas fa-arrow-left"></i> Back to Home Portal
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom: 70px;">
+    <section class="cal-hero">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
+        <div>
+          <span style="background:#f59e0b; color:#0f172a; font-size:0.72rem; font-weight:900; padding:3px 10px; border-radius:12px; text-transform:uppercase;">
+            📅 Official & Tentative Schedule
+          </span>
+          <h1 style="margin:8px 0 6px; font-size:1.55rem; font-weight:900;">
+            वार्षिक आगामी भर्ती एवं परीक्षा कैलेंडर (2026 – 2027)
+          </h1>
+          <p style="margin:0; font-size:0.9rem; color:#cbd5e1; max-width:720px; line-height:1.6;">
+            यहाँ आप पहले से देख सकते हैं कि <strong>दिसंबर 2026 से नवंबर 2027</strong> तक UPSC, SSC, Defence और राज्य बोर्ड की कौन-कौन सी नई भर्तियाँ आने वाली हैं, आवेदन कब शुरू होंगे और परीक्षा कब होगी।
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <div style="background:rgba(255,255,255,0.12); padding:10px 14px; border-radius:10px; text-align:center;">
+            <div id="statActiveCount" style="font-size:1.35rem; font-weight:900; color:#4ade80;">0</div>
+            <div style="font-size:0.74rem; color:#e2e8f0;">🟢 Active Forms</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.12); padding:10px 14px; border-radius:10px; text-align:center;">
+            <div id="statUpcomingCount" style="font-size:1.35rem; font-weight:900; color:#93c5fd;">0</div>
+            <div style="font-size:0.74rem; color:#e2e8f0;">🔵 Upcoming 2027</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cal-controls">
+      <div class="cal-filter-group" id="boardFilters">
+        <button class="cal-btn active" data-board="all">All Boards</button>
+        <button class="cal-btn" data-board="UPSC">UPSC</button>
+        <button class="cal-btn" data-board="SSC">SSC</button>
+        <button class="cal-btn" data-board="Defence">Defence / Air Force</button>
+        <button class="cal-btn" data-board="Railway / PSU">Railway / PSU</button>
+        <button class="cal-btn" data-board="State Govt">State Govt</button>
+      </div>
+      <div class="cal-filter-group">
+        <select id="monthSelect" class="cal-select" aria-label="Filter by Month">
+          <option value="all">All Months (Dec 2026 - Nov 2027)</option>
+          <option value="December 2026">December 2026</option>
+          <option value="January 2027">January 2027</option>
+          <option value="February 2027">February 2027</option>
+          <option value="March 2027">March 2027</option>
+          <option value="April 2027">April 2027</option>
+          <option value="May 2027">May 2027</option>
+          <option value="June - November 2027">June – November 2027</option>
+        </select>
+        <input type="text" id="calSearchInput" class="cal-search" placeholder="Search exam (NDA, IAS, SSC...)">
+      </div>
+    </section>
+
+    <div id="calendarContainer"></div>
+
+    <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:10px; padding:14px 18px; font-size:0.82rem; color:var(--text-muted); line-height:1.6;">
+      <strong>📌 नोट:</strong> यहाँ दी गई सभी आगामी तिथियाँ संबंधित आयोगों (जैसे UPSC Annual Calendar 2027 एवं SSC Calendar 2026-27) के आधिकारिक / संभावित कैलेंडर पर आधारित हैं। आयोग द्वारा तिथि में कोई भी संशोधन होने पर पोर्टल पर तुरंत अपडेट किया जाता है।
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026-27 <strong>Pradeep Sarkari News</strong>. All Rights Reserved.</div>
+        <div><a href="index.html" style="color:#93c5fd;">Home</a> • <a href="privacy-policy.html" style="color:#93c5fd;">Privacy Policy</a> • <a href="contact.html" style="color:#93c5fd;">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const CALENDAR_DATA = [
+      // DECEMBER 2026 (ACTIVE NOW)
+      { month: "December 2026", title: "UPSC NDA & NA (I) Examination 2027 (394 Posts)", board: "UPSC", org: "Union Public Service Commission", notifyDate: "02 Dec 2026", lastDate: "22 Dec 2026", examDate: "11 Apr 2027", status: "active", link: "job-details.html?id=upsc-nda-1-2027" },
+      { month: "December 2026", title: "UPSC CDS (I) Examination 2027 (451 Posts)", board: "UPSC", org: "Union Public Service Commission", notifyDate: "02 Dec 2026", lastDate: "22 Dec 2026", examDate: "11 Apr 2027", status: "active", link: "job-details.html?id=upsc-cds-1-2027" },
+      { month: "December 2026", title: "Indian Air Force AFCAT 01/2027 (317 Posts)", board: "Defence", org: "Indian Air Force (IAF)", notifyDate: "25 Nov 2026", lastDate: "30 Dec 2026", examDate: "Feb 2027", status: "active", link: "job-details.html?id=iaf-afcat-01-2027" },
+      { month: "December 2026", title: "BPSC AEDO Recruitment 2026 (935 Posts)", board: "State Govt", org: "Bihar PSC (BPSC)", notifyDate: "01 Dec 2026", lastDate: "31 Dec 2026", examDate: "To Be Announced", status: "active", link: "job-details.html?id=bpsc-aedo-935-2026" },
+      { month: "December 2026", title: "JKSSB Junior Engineer Civil 2026 (458 Posts)", board: "State Govt", org: "JKSSB", notifyDate: "30 Nov 2026", lastDate: "29 Dec 2026", examDate: "To Be Announced", status: "active", link: "job-details.html?id=jkssb-je-civil-458-2026" },
+      { month: "December 2026", title: "IOCL Trade & Technician Apprentice 2026 (1,720 Posts)", board: "Railway / PSU", org: "Indian Oil (IOCL)", notifyDate: "24 Nov 2026", lastDate: "15 Dec 2026", examDate: "Merit Based", status: "active", link: "job-details.html?id=iocl-apprentice-1720-2026" },
+      { month: "December 2026", title: "ONGC Apprentice Recruitment 2026-27 (2,236 Posts)", board: "Railway / PSU", org: "ONGC India", notifyDate: "23 Nov 2026", lastDate: "14 Dec 2026", examDate: "Merit Based", status: "active", link: "job-details.html?id=ongc-apprentice-2236-2026" },
+      { month: "December 2026", title: "RRC Northern Railway Apprentice 2026 (4,651 Posts)", board: "Railway / PSU", org: "RRC Northern Railway", notifyDate: "11 Nov 2026", lastDate: "11 Dec 2026", examDate: "Merit Based", status: "active", link: "job-details.html?id=railway-rrc-nr-apprentice-2026" },
+      { month: "December 2026", title: "UPPSC Civil Judge (PCS-J) 2026 (365 Posts)", board: "State Govt", org: "UPPSC Prayagraj", notifyDate: "21 Nov 2026", lastDate: "21 Dec 2026", examDate: "To Be Announced", status: "active", link: "job-details.html?id=uppsc-pcs-j-pre-2026" },
+      { month: "December 2026", title: "UKSSSC Uttarakhand Police Constable 2026 (1,694 Posts)", board: "State Govt", org: "UKSSSC", notifyDate: "22 Nov 2026", lastDate: "25 Dec 2026", examDate: "To Be Announced", status: "active", link: "job-details.html?id=uksssc-police-constable-2026" },
+
+      // JANUARY 2027
+      { month: "January 2027", title: "UPSC Civil Services (IAS/IPS) & IFoS Prelims 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "13 Jan 2027", lastDate: "02 Feb 2027", examDate: "23 May 2027", status: "upcoming", link: "https://upsc.gov.in" },
+      { month: "January 2027", title: "UPSC Combined Geo-Scientist (Prelims) 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "02 Sep 2026", lastDate: "Closed", examDate: "10 Jan 2027", status: "exam", link: "https://upsc.gov.in" },
+      { month: "January 2027", title: "UPSC Engineering Services (IES Prelims) 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "16 Sep 2026", lastDate: "Closed", examDate: "31 Jan 2027", status: "exam", link: "https://upsc.gov.in" },
+      { month: "January 2027", title: "SSC GD Constable 2027 CBT Exam", board: "SSC", org: "Staff Selection Commission", notifyDate: "Sep 2026", lastDate: "Closed", examDate: "Jan – Mar 2027 (Tentative)", status: "exam", link: "https://ssc.gov.in" },
+      { month: "January 2027", title: "SSC CGL 2026 Tier-II Examination", board: "SSC", org: "Staff Selection Commission", notifyDate: "Released", lastDate: "Closed", examDate: "18 – 20 Jan 2027", status: "exam", link: "job-details.html?id=ssc-cgl-2026-notification" },
+
+      // FEBRUARY 2027
+      { month: "February 2027", title: "UPSC IES / ISS Examination 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "10 Feb 2027", lastDate: "02 Mar 2027", examDate: "18 Jun 2027", status: "upcoming", link: "https://upsc.gov.in" },
+      { month: "February 2027", title: "UPSC CAPF (Assistant Commandants) 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "17 Feb 2027", lastDate: "09 Mar 2027", examDate: "04 Jul 2027", status: "upcoming", link: "https://upsc.gov.in" },
+      { month: "February 2027", title: "Air Force AFCAT 01/2027 Online CBT Exam", board: "Defence", org: "Indian Air Force", notifyDate: "25 Nov 2026", lastDate: "30 Dec 2026", examDate: "Feb 2027", status: "exam", link: "job-details.html?id=iaf-afcat-01-2027" },
+
+      // MARCH 2027
+      { month: "March 2027", title: "UPSC Combined Medical Services (CMS) 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "03 Mar 2027", lastDate: "23 Mar 2027", examDate: "18 Jul 2027", status: "upcoming", link: "https://upsc.gov.in" },
+
+      // APRIL 2027
+      { month: "April 2027", title: "UPSC NDA & NA (I) 2027 Written Examination", board: "UPSC", org: "Union Public Service Commission", notifyDate: "02 Dec 2026", lastDate: "22 Dec 2026", examDate: "11 Apr 2027 (Sunday)", status: "exam", link: "job-details.html?id=upsc-nda-1-2027" },
+      { month: "April 2027", title: "UPSC CDS (I) 2027 Written Examination", board: "UPSC", org: "Union Public Service Commission", notifyDate: "02 Dec 2026", lastDate: "22 Dec 2026", examDate: "11 Apr 2027 (Sunday)", status: "exam", link: "job-details.html?id=upsc-cds-1-2027" },
+
+      // MAY 2027
+      { month: "May 2027", title: "UPSC NDA & NA (II) Examination 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "12 May 2027", lastDate: "01 Jun 2027", examDate: "19 Sep 2027", status: "upcoming", link: "https://upsc.gov.in" },
+      { month: "May 2027", title: "UPSC CDS (II) Examination 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "19 May 2027", lastDate: "08 Jun 2027", examDate: "19 Sep 2027", status: "upcoming", link: "https://upsc.gov.in" },
+      { month: "May 2027", title: "UPSC Civil Services (IAS) Prelims 2027 Exam", board: "UPSC", org: "Union Public Service Commission", notifyDate: "13 Jan 2027", lastDate: "02 Feb 2027", examDate: "23 May 2027 (Sunday)", status: "exam", link: "https://upsc.gov.in" },
+
+      // JUNE - NOVEMBER 2027
+      { month: "June - November 2027", title: "UPSC Engineering Services (Mains) & IES/ISS 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "Official Calendar", lastDate: "Prelims Qualified", examDate: "18 Jun 2027", status: "exam", link: "https://upsc.gov.in" },
+      { month: "June - November 2027", title: "UPSC CAPF (ACs) 2027 Examination", board: "UPSC", org: "Union Public Service Commission", notifyDate: "17 Feb 2027", lastDate: "09 Mar 2027", examDate: "04 Jul 2027", status: "exam", link: "https://upsc.gov.in" },
+      { month: "June - November 2027", title: "UPSC Civil Services (Mains) 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "13 Jan 2027", lastDate: "Prelims Qualified", examDate: "20 Aug 2027 (5 Days)", status: "exam", link: "https://upsc.gov.in" },
+      { month: "June - November 2027", title: "UPSC NDA (II) & CDS (II) 2027 Written Exam", board: "UPSC", org: "Union Public Service Commission", notifyDate: "May 2027", lastDate: "Jun 2027", examDate: "19 Sep 2027 (Sunday)", status: "exam", link: "https://upsc.gov.in" },
+      { month: "June - November 2027", title: "UPSC Indian Forest Service (IFoS Mains) 2027", board: "UPSC", org: "Union Public Service Commission", notifyDate: "13 Jan 2027", lastDate: "Prelims Qualified", examDate: "21 Nov 2027", status: "exam", link: "https://upsc.gov.in" }
+    ];
+
+    let selectedBoard = 'all';
+    let selectedMonth = 'all';
+    let searchQuery = '';
+
+    function renderCalendar() {
+      const container = document.getElementById('calendarContainer');
+      const filtered = CALENDAR_DATA.filter(item => {
+        if (selectedBoard !== 'all' && item.board !== selectedBoard) return false;
+        if (selectedMonth !== 'all' && item.month !== selectedMonth) return false;
+        if (searchQuery && !(`${item.title} ${item.org} ${item.board}`.toLowerCase().includes(searchQuery))) return false;
+        return true;
+      });
+
+      document.getElementById('statActiveCount').textContent = CALENDAR_DATA.filter(i => i.status === 'active').length;
+      document.getElementById('statUpcomingCount').textContent = CALENDAR_DATA.filter(i => i.status === 'upcoming').length;
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div style="background:var(--bg-card); padding:30px; text-align:center; border-radius:12px; border:1px solid var(--border-color); color:var(--text-muted);">कोई मिलान परीक्षा/भर्ती नहीं मिली।</div>';
+        return;
+      }
+
+      const grouped = new Map();
+      filtered.forEach(item => {
+        if (!grouped.has(item.month)) grouped.set(item.month, []);
+        grouped.get(item.month).push(item);
+      });
+
+      let html = '';
+      grouped.forEach((items, monthName) => {
+        html += `
+          <div class="cal-month-block">
+            <div class="cal-month-title">
+              <span><i class="far fa-calendar-alt"></i> ${monthName}</span>
+              <span style="font-size:0.78rem; background:rgba(255,255,255,0.2); padding:2px 10px; border-radius:12px;">${items.length} Updates</span>
+            </div>
+            <div class="cal-grid">
+              ${items.map(it => {
+                const badgeClass = it.status === 'active' ? 'active' : (it.status === 'upcoming' ? 'upcoming' : 'exam');
+                const badgeLabel = it.status === 'active' ? '🟢 Active Now' : (it.status === 'upcoming' ? '🔵 Upcoming Notification' : '🟠 Exam Scheduled');
+                const isExternal = it.link.startsWith('http');
+                return `
+                  <div class="cal-card status-${it.status}">
+                    <div>
+                      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+                        <span class="cal-badge ${badgeClass}">${badgeLabel}</span>
+                        <span style="font-size:0.74rem; font-weight:700; color:var(--text-muted);">${it.board}</span>
+                      </div>
+                      <h3 style="margin:0 0 8px; font-size:0.96rem; font-weight:800; color:var(--text-main); line-height:1.4;">${it.title}</h3>
+                      <div class="cal-dates-list">
+                        <div>📢 <strong>Notification:</strong> ${it.notifyDate}</div>
+                        <div>⏳ <strong>Last Date:</strong> ${it.lastDate}</div>
+                        <div>📝 <strong>Exam Date:</strong> ${it.examDate}</div>
+                      </div>
+                    </div>
+                    <a href="${it.link}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''} class="cal-link-btn">
+                      <span>${it.status === 'active' ? 'Apply / Full Details' : 'Official Portal / Schedule'}</span>
+                      <i class="fas ${isExternal ? 'fa-external-link-alt' : 'fa-arrow-right'}"></i>
+                    </a>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      });
+      container.innerHTML = html;
+    }
+
+    document.querySelectorAll('#boardFilters .cal-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#boardFilters .cal-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedBoard = btn.getAttribute('data-board');
+        renderCalendar();
+      });
+    });
+
+    document.getElementById('monthSelect').addEventListener('change', (e) => {
+      selectedMonth = e.target.value;
+      renderCalendar();
+    });
+
+    document.getElementById('calSearchInput').addEventListener('input', (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      renderCalendar();
+    });
+
+    // Theme toggle
+    const savedTheme = localStorage.getItem('psn_theme') || 'light';
+    if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    document.getElementById('themeToggleBtn')?.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('psn_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('psn_theme', 'dark');
+      }
+    });
+
+    renderCalendar();
+  </script>
+</body>
+</html>
