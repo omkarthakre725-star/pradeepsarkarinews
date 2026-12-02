@@ -62,8 +62,10 @@ function isJunkOrSpeculative(title) {
   const t = (title || '').toLowerCase();
   const junkPatterns = [
     'aaj ki sarkari naukri', 'कहीं आपसे छूट', 'सरकारी नौकरी की', 'देरी क्यों',
-    'कब आएगा', 'कब होगा जारी', 'expected soon', 'rumour', 'top 5 ', 'top 10 ',
-    'sarkari naukri update:', 'live updates:', 'check expected'
+    'कब आएगा', 'कब होगा जारी', 'आज जारी हो सकता है', 'हो सकता है',
+    'परीक्षा रद्द', 'रिजल्ट रद्द', 'हाईकोर्ट', 'सुनहरा मौका',
+    'expected soon', 'may be released', 'likely today', 'rumour',
+    'top 5 ', 'top 10 ', 'sarkari naukri update:', 'live updates:', 'check expected'
   ];
   return junkPatterns.some(p => t.includes(p));
 }
