@@ -63,8 +63,8 @@ function isJunkOrSpeculative(title) {
   const junkPatterns = [
     'aaj ki sarkari naukri', 'कहीं आपसे छूट', 'सरकारी नौकरी की', 'देरी क्यों',
     'कब आएगा', 'कब होगा जारी', 'आज जारी हो सकता है', 'हो सकता है',
-    'परीक्षा रद्द', 'रिजल्ट रद्द', 'हाईकोर्ट', 'सुनहरा मौका',
-    'expected soon', 'may be released', 'likely today', 'rumour',
+    'परीक्षा रद्द', 'रिजल्ट रद्द', 'हाईकोर्ट', 'सुनहरा मौका', 'कैलेंडर', 'calendar',
+    'expected soon', 'may be released', 'likely today', 'rumour', 'cancelled', 'postponed',
     'top 5 ', 'top 10 ', 'sarkari naukri update:', 'live updates:', 'check expected'
   ];
   return junkPatterns.some(p => t.includes(p));
@@ -197,6 +197,7 @@ async function run() {
           if (isJunkOrSpeculative(item.title)) continue;
           const cat = categorizeItem(item.title);
           const { org, url } = extractOfficialDetails(item.title);
+          if (org === 'Government Recruitment Board') continue; // Strict: ignore unrecognized/generic blog items
           const slug = item.title.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 28);
           const formattedDate = new Date(item.pubDate).toLocaleDateString('en-GB', {
             day: '2-digit',
@@ -206,6 +207,10 @@ async function run() {
           const verifiedLastDate = extractVerifiedLastDate(`${item.title} ${item.description || ''}`);
           const lowerFull = `${item.title} ${item.description || ''}`.toLowerCase();
           const hasClosed = ['closed', 'ended', 'expired', 'admit card', 'result', 'city intimation'].some(k => lowerFull.includes(k));
+          // STRICT RULE: Never add a latest-job/admission/scholarship without a verified future deadline date
+          if ((cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship') && (!verifiedLastDate || hasClosed)) {
+            continue;
+          }
           const isOpen = (cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship') && !!verifiedLastDate && !hasClosed;
           fetchedItems.push({
             id: `psn-${slug || Date.now()}`,
