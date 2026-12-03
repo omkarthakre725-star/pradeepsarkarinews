@@ -1,3 +1,2 @@
 # Google AdSense ads.txt for Pradeep Sarkari News (pradeepsarkarinews.com)
-# Replace pub-0000000000000000 with your actual AdSense Publisher ID upon approval
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1343125613058746, DIRECT, f08c47fec0942fa0
