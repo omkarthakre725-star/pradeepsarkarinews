@@ -28,6 +28,9 @@
       padding: 0;
       user-select: none; /* Prevents text selection for anti-cheating */
     }
+    input, textarea {
+      user-select: text;
+    }
 
     body {
       background-color: #f1f5f9;
@@ -414,6 +417,41 @@
       gap: 10px;
       margin-bottom: 16px;
     }
+    .passage-word {
+      padding: 2px 6px;
+      margin: 2px 1px;
+      border-radius: 5px;
+      display: inline-block;
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+      transition: background-color 0.1s ease;
+    }
+    .passage-word.current {
+      background-color: #fde047 !important;
+      color: #1e293b !important;
+      font-weight: 800;
+      box-shadow: 0 0 0 2px #eab308, 0 2px 6px rgba(234, 179, 8, 0.35);
+    }
+    .passage-word.correct {
+      background-color: rgba(16, 185, 129, 0.16);
+      color: #059669;
+      font-weight: 600;
+    }
+    .passage-word.wrong {
+      background-color: rgba(239, 68, 68, 0.16);
+      color: #dc2626;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+    .passage-word.has-typo {
+      background-color: #fecaca !important;
+      color: #b91c1c !important;
+      box-shadow: 0 0 0 2px #ef4444 !important;
+    }
+    #examTypingInputBox.typo-warning {
+      border-color: #ef4444 !important;
+      background-color: rgba(239, 68, 68, 0.04);
+      color: #dc2626;
+    }
 
     /* SCREEN 4: GRAND RESULT & VERIFIED QUESTION REVIEW */
     #examGrandResultConsole {
@@ -786,15 +824,15 @@
 
     <!-- Input Box -->
     <div style="background:white; border:1.5px solid #cbd5e1; border-radius:10px; padding:20px;">
-      <input 
-        type="text" 
-        id="examTypingInputBox" 
-        style="width:100%; padding:14px; font-size:1.25rem; font-weight:700; border:2px solid #3b82f6; border-radius:8px;"
+      <textarea
+        id="examTypingInputBox"
+        rows="3"
+        style="width:100%; min-height:100px; max-height:160px; padding:14px; font-size:1.18rem; font-weight:700; line-height:1.7; font-family:'Noto Sans Devanagari','Inter',sans-serif; border:2px solid #3b82f6; border-radius:8px; resize:none; overflow-y:auto; outline:none;"
         placeholder="यहाँ टाइप करना शुरू करें..."
         onkeydown="CPCT_EXAM.handleExamTypingKeydown(event)"
         oninput="CPCT_EXAM.handleExamTypingInput(event)"
         autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
-      >
+      ></textarea>
       <div style="margin-top:8px; font-size:0.8rem; color:#64748b;">
         💡 <b>निर्देश:</b> प्रत्येक शब्द टाइप करने के बाद स्पेस बार (Space Bar) दबाएँ। समय शेष रहने पर 500 शब्द समाप्त होने के बाद गद्यांश स्वतः रिपीट होगा।
       </div>
@@ -946,10 +984,10 @@
   </div>
 
   <!-- Scripts (Deferred for Rapid 1-2s Load) -->
-  <script src="js/cpct-passages.js" defer></script>
-  <script src="js/cpct-typing.js" defer></script>
-  <script src="js/cpct-exam-questions.js" defer></script>
-  <script src="js/cpct-exam-engine.js" defer></script>
+  <script src="js/cpct-passages.js?v=20261203" defer></script>
+  <script src="js/cpct-typing.js?v=20261203" defer></script>
+  <script src="js/cpct-exam-questions.js?v=20261203" defer></script>
+  <script src="js/cpct-exam-engine.js?v=20261203" defer></script>
 
 </body>
 </html>
