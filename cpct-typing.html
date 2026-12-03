@@ -488,30 +488,31 @@
     }
 
     .passage-word {
-      padding: 2px 5px;
-      margin: 0 1px;
-      border-radius: 4px;
+      padding: 2px 6px;
+      margin: 2px 1px;
+      border-radius: 5px;
       display: inline-block;
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
       transition: background-color 0.1s ease;
     }
     .passage-word.current {
-      background-color: #fef08a;
-      color: #854d0e;
+      background-color: #fde047 !important;
+      color: #1e293b !important;
       font-weight: 800;
-      box-shadow: 0 0 0 2px #eab308;
+      box-shadow: 0 0 0 2px #eab308, 0 2px 6px rgba(234, 179, 8, 0.35);
     }
     [data-theme="dark"] .passage-word.current {
-      background-color: #854d0e;
-      color: #fef08a;
+      background-color: #ca8a04 !important;
+      color: #ffffff !important;
       box-shadow: 0 0 0 2px #facc15;
     }
     .passage-word.correct {
-      background-color: rgba(16, 185, 129, 0.15);
+      background-color: rgba(16, 185, 129, 0.16);
       color: #059669;
       font-weight: 600;
     }
     .passage-word.wrong {
-      background-color: rgba(239, 68, 68, 0.15);
+      background-color: rgba(239, 68, 68, 0.16);
       color: #dc2626;
       text-decoration: line-through;
       font-weight: 600;
@@ -519,6 +520,7 @@
     .passage-word.has-typo {
       background-color: #fecaca !important;
       color: #b91c1c !important;
+      box-shadow: 0 0 0 2px #ef4444 !important;
     }
 
     .typing-input-card {
@@ -531,14 +533,20 @@
     }
     .live-input-box {
       width: 100%;
-      padding: 16px;
-      font-size: 1.3rem;
+      min-height: 105px;
+      max-height: 160px;
+      padding: 14px 16px;
+      font-size: 1.18rem;
       font-weight: 700;
+      line-height: 1.7;
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
       border: 2px solid var(--primary-light);
       border-radius: 12px;
       background: var(--bg-card);
       color: var(--text-main);
       box-shadow: 0 4px 12px rgba(59, 130, 246, 0.12);
+      resize: none;
+      overflow-y: auto;
       transition: all 0.2s;
     }
     .live-input-box:focus {
@@ -1368,16 +1376,16 @@
 
         <!-- Typing Box Area -->
         <div class="typing-input-card">
-          <input 
-            type="text" 
-            id="typingInputBox" 
-            class="live-input-box" 
+          <textarea
+            id="typingInputBox"
+            rows="3"
+            class="live-input-box"
             placeholder="यहाँ टाइप करना शुरू करें... (पहला अक्षर दबाते ही टाइमर शुरू होगा)"
-            autocomplete="off" 
-            autocorrect="off" 
-            autocapitalize="off" 
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
             spellcheck="false"
-          >
+          ></textarea>
           <div class="typing-hint-row">
             <div>
               💡 <b>टिप:</b> प्रत्येक शब्द के बाद <kbd style="background:#e2e8f0; padding:2px 6px; border-radius:4px; font-weight:800;">Space Bar</kbd> दबाएँ। पूरा गद्यांश समाप्त होने पर स्वतः रिपीट होगा!
@@ -1751,8 +1759,8 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="js/cpct-passages.js"></script>
-  <script src="js/cpct-typing.js"></script>
+  <script src="js/cpct-passages.js?v=20261203"></script>
+  <script src="js/cpct-typing.js?v=20261203"></script>
 
 </body>
 </html>
