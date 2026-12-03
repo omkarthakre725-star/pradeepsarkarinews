@@ -48,7 +48,8 @@ const CPCT_ENGINE = {
     fontSize: 'normal',
     remingtonEnabled: false,
     loopCount: 1,
-    rafStatsPending: false
+    rafStatsPending: false,
+    committedPrefix: ''
   },
 
   // Smart Remington Gail key mappings
@@ -279,6 +280,7 @@ const CPCT_ENGINE = {
     this.state.startTime = null;
     this.state.endTime = null;
     this.state.loopCount = 1;
+    this.state.committedPrefix = '';
     this.chhotiEePending = false;
 
     document.getElementById('cpctSetupScreen').style.display = 'none';
@@ -386,17 +388,27 @@ const CPCT_ENGINE = {
 
     if (e.key === 'Backspace') {
       this.chhotiEePending = false;
+      const prefixLen = (this.state.committedPrefix || '').length;
+      if (input.selectionStart <= prefixLen && input.selectionEnd <= prefixLen) {
+        e.preventDefault();
+        return;
+      }
       this.state.backspaceCount++;
       return;
     }
 
     if (e.key === ' ' || e.key === 'Enter') {
       e.preventDefault();
-      const currentTyped = input.value.trim();
+      const prefix = this.state.committedPrefix || '';
+      const currentTyped = input.value.slice(prefix.length).trim();
       if (currentTyped.length === 0) return;
 
       this.commitCurrentWord(currentTyped);
-      input.value = '';
+      this.state.committedPrefix = prefix + currentTyped + ' ';
+      input.value = this.state.committedPrefix;
+      input.selectionStart = input.selectionEnd = input.value.length;
+      input.scrollTop = input.scrollHeight;
+      input.classList.remove('typo-warning');
     }
   },
 
@@ -410,10 +422,12 @@ const CPCT_ENGINE = {
 
   // Combines Remington Gail vowels, matras (ो, ौ, ॉ, ि, ्र, र्) & half-letters into proper Unicode Devanagari
   insertRemingtonText: function(input, text, keyCode) {
-    const start = input.selectionStart;
-    const end = input.selectionEnd;
+    const prefixLen = (this.state.committedPrefix || '').length;
+    const start = Math.max(prefixLen, input.selectionStart);
+    const end = Math.max(prefixLen, input.selectionEnd);
     const val = input.value;
-    const before = val.substring(0, start);
+    const prefix = val.substring(0, prefixLen);
+    const before = val.substring(prefixLen, start);
     const after = val.substring(end);
 
     if (before.length > 0) {
@@ -422,17 +436,17 @@ const CPCT_ENGINE = {
       // 1. 'k' (ा): Half-consonant + ा -> Full consonant (also handles '्ि' + ा -> 'ि'), अ + ा -> आ
       if (keyCode === 'k') {
         if (before.endsWith('्ि')) {
-          input.value = before.slice(0, -2) + 'ि' + after;
+          input.value = prefix + before.slice(0, -2) + 'ि' + after;
           input.selectionStart = input.selectionEnd = start - 1;
           return;
         }
         if (lastChar === '्') {
-          input.value = before.slice(0, -1) + after;
+          input.value = prefix + before.slice(0, -1) + after;
           input.selectionStart = input.selectionEnd = start - 1;
           return;
         }
         if (lastChar === 'अ') {
-          input.value = before.slice(0, -1) + 'आ' + after;
+          input.value = prefix + before.slice(0, -1) + 'आ' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
@@ -441,17 +455,17 @@ const CPCT_ENGINE = {
       // 2. Matra combinations: ा + े -> ो, ा + ै -> औ/ौ, ा + ॅ -> ॉ, आ + े -> ओ, आ + ै -> औ, ए + े -> ऐ
       if (text === 'े') {
         if (lastChar === 'ा') {
-          input.value = before.slice(0, -1) + 'ो' + after;
+          input.value = prefix + before.slice(0, -1) + 'ो' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
         if (lastChar === 'आ') {
-          input.value = before.slice(0, -1) + 'ओ' + after;
+          input.value = prefix + before.slice(0, -1) + 'ओ' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
         if (lastChar === 'ए') {
-          input.value = before.slice(0, -1) + 'ऐ' + after;
+          input.value = prefix + before.slice(0, -1) + 'ऐ' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
@@ -459,26 +473,26 @@ const CPCT_ENGINE = {
 
       if (text === 'ै') {
         if (lastChar === 'ा') {
-          input.value = before.slice(0, -1) + 'ौ' + after;
+          input.value = prefix + before.slice(0, -1) + 'ौ' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
         if (lastChar === 'आ') {
-          input.value = before.slice(0, -1) + 'औ' + after;
+          input.value = prefix + before.slice(0, -1) + 'औ' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
       }
 
       if (text === 'ॅ' && lastChar === 'ा') {
-        input.value = before.slice(0, -1) + 'ॉ' + after;
+        input.value = prefix + before.slice(0, -1) + 'ॉ' + after;
         input.selectionStart = input.selectionEnd = start;
         return;
       }
 
       // 3. उ + ू -> ऊ
       if (text === 'ू' && lastChar === 'उ') {
-        input.value = before.slice(0, -1) + 'ऊ' + after;
+        input.value = prefix + before.slice(0, -1) + 'ऊ' + after;
         input.selectionStart = input.selectionEnd = start;
         return;
       }
@@ -486,12 +500,12 @@ const CPCT_ENGINE = {
       // 4. 'z' (्र पदेन): insert before 'ि' if word ends with 'ि' (e.g. त्रि), or avoid double halant
       if (keyCode === 'z') {
         if (lastChar === 'ि') {
-          input.value = before.slice(0, -1) + '्रि' + after;
+          input.value = prefix + before.slice(0, -1) + '्रि' + after;
           input.selectionStart = input.selectionEnd = start + 2;
           return;
         }
         if (lastChar === '्') {
-          input.value = before + 'र' + after;
+          input.value = prefix + before + 'र' + after;
           input.selectionStart = input.selectionEnd = start + 1;
           return;
         }
@@ -500,7 +514,7 @@ const CPCT_ENGINE = {
       // 5. 'Z' (र् रेफ): place 'र्' BEFORE the last consonant (and its trailing matras), e.g. कर्म, धर्म, वर्ष, सूर्य
       if (keyCode === 'Z') {
         if (lastChar === 'इ') {
-          input.value = before.slice(0, -1) + 'ई' + after;
+          input.value = prefix + before.slice(0, -1) + 'ई' + after;
           input.selectionStart = input.selectionEnd = start;
           return;
         }
@@ -513,7 +527,7 @@ const CPCT_ENGINE = {
         if (idx > 0 && /[\u0915-\u0939\u0958-\u095F]/.test(before[idx - 1])) {
           idx--;
           // If preceded by halant + consonant (conjunct), step back to start of conjunct? Keep before last base consonant
-          const updated = before.slice(0, idx) + 'र्' + before.slice(idx) + after;
+          const updated = prefix + before.slice(0, idx) + 'र्' + before.slice(idx) + after;
           input.value = updated;
           input.selectionStart = input.selectionEnd = start + 2;
           return;
@@ -531,7 +545,27 @@ const CPCT_ENGINE = {
     }
 
     const input = e.target;
-    const currentTyped = input.value.normalize('NFC');
+    const prefix = this.state.committedPrefix || '';
+    if (input.value.length < prefix.length) {
+      input.value = prefix;
+    }
+
+    const rawSegment = input.value.slice(prefix.length);
+    // Mobile / IME keyboards often insert space via `input` instead of `keydown`
+    if (/[ \n\r]$/.test(rawSegment)) {
+      const committedWord = rawSegment.trim();
+      if (committedWord.length > 0) {
+        this.commitCurrentWord(committedWord);
+        this.state.committedPrefix = prefix + committedWord + ' ';
+      }
+      input.value = this.state.committedPrefix;
+      input.selectionStart = input.selectionEnd = input.value.length;
+      input.scrollTop = input.scrollHeight;
+      input.classList.remove('typo-warning');
+      return;
+    }
+
+    const currentTyped = rawSegment.normalize('NFC');
     const targetWord = (this.state.passageWords[this.state.currentWordIndex] || '').normalize('NFC');
 
     const cleanTarget = targetWord.replace(/[.,:;।?!]/g, '');
@@ -608,15 +642,18 @@ const CPCT_ENGINE = {
     const container = document.getElementById('passageWordsContainer');
     if (!container || !element) return;
 
-    const containerRect = container.getBoundingClientRect();
-    const elementRect = element.getBoundingClientRect();
-    const relativeTop = elementRect.top - containerRect.top;
-    const targetScroll = container.scrollTop + relativeTop - (container.clientHeight / 2) + (element.clientHeight / 2);
+    const elTop = element.offsetTop;
+    const elHeight = element.offsetHeight || 32;
+    const viewTop = container.scrollTop;
+    const viewHeight = container.clientHeight;
 
-    container.scrollTo({
-      top: Math.max(0, targetScroll),
-      behavior: 'smooth'
-    });
+    // Auto-scroll smoothly when moving to a new line near the bottom or above the viewport
+    if (elTop + elHeight > viewTop + viewHeight - 50 || elTop < viewTop + 12) {
+      container.scrollTo({
+        top: Math.max(0, elTop - 42),
+        behavior: 'smooth'
+      });
+    }
   },
 
   startTimer: function() {
@@ -683,8 +720,11 @@ const CPCT_ENGINE = {
     });
 
     const currentInput = document.getElementById('typingInputBox');
-    if (currentInput && currentInput.value.trim().length > 0) {
-      totalCharsTyped += currentInput.value.length;
+    if (currentInput) {
+      const activeSegment = currentInput.value.slice((this.state.committedPrefix || '').length).trim();
+      if (activeSegment.length > 0) {
+        totalCharsTyped += activeSegment.length;
+      }
     }
 
     const grossWords = totalCharsTyped / 5;
