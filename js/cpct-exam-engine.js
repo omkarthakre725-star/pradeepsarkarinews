@@ -527,6 +527,7 @@ const CPCT_EXAM = {
     this.state.engTyping.words = passage.text.split(/\s+/).filter(w => w.length > 0);
     this.state.engTyping.currentIndex = 0;
     this.state.engTyping.typedWords = [];
+    this.state.engTyping.committedPrefix = '';
     this.state.engTyping.timerSeconds = 15 * 60;
     this.state.engTyping.started = false;
     this.state.engTyping.active = true;
@@ -575,42 +576,63 @@ const CPCT_EXAM = {
     CPCT_ENGINE.playKeySound();
 
     const inp = e.target;
+    const prefix = tState.committedPrefix || '';
 
-    // Remington Hindi Handling for Stage 3
-    if (isHin && !e.ctrlKey && !e.altKey && e.key.length === 1 && e.key !== ' ') {
-      const k = e.key;
-      if (k === 'f') {
+    // Prevent Backspace from erasing already-committed words
+    if (e.key === 'Backspace') {
+      if (isHin) this.state.hinTyping.chhotiEePending = false;
+      if (inp.selectionStart <= prefix.length && inp.selectionEnd <= prefix.length) {
         e.preventDefault();
+        return;
+      }
+      return;
+    }
+
+    // Remington Hindi Handling for Stage 3 (Zero English leakage)
+    if (isHin && !e.ctrlKey && !e.altKey && !e.metaKey && e.key.length === 1 && e.key !== ' ') {
+      if (/^[0-9\-()%]$/.test(e.key)) {
+        return;
+      }
+      let k = e.key;
+      if (/^[a-zA-Z]$/.test(k)) {
+        k = e.shiftKey ? k.toUpperCase() : k.toLowerCase();
+      }
+      e.preventDefault();
+      if (k === 'f') {
         this.state.hinTyping.chhotiEePending = true;
         return;
       }
+      CPCT_ENGINE.state.committedPrefix = prefix;
       if (CPCT_ENGINE.remingtonConsonants[k]) {
-        e.preventDefault();
         let charToInsert = CPCT_ENGINE.remingtonConsonants[k];
         if (this.state.hinTyping.chhotiEePending) {
           charToInsert = charToInsert + 'ि';
           this.state.hinTyping.chhotiEePending = false;
         }
-        CPCT_ENGINE.insertTextAtCursor(inp, charToInsert);
+        CPCT_ENGINE.insertRemingtonText(inp, charToInsert, k);
         this.handleExamTypingInput(e);
         return;
       }
       if (CPCT_ENGINE.remingtonMatras[k]) {
-        e.preventDefault();
-        CPCT_ENGINE.insertTextAtCursor(inp, CPCT_ENGINE.remingtonMatras[k]);
+        CPCT_ENGINE.insertRemingtonText(inp, CPCT_ENGINE.remingtonMatras[k], k);
         this.handleExamTypingInput(e);
         return;
       }
+      return;
     }
 
-    // Space advances to next word
+    // Space advances to next word while keeping all typed words visible in the box
     if (e.key === ' ' || e.key === 'Enter') {
       e.preventDefault();
-      const val = inp.value.trim();
+      const val = inp.value.slice(prefix.length).trim();
       if (val.length === 0) return;
 
       this.commitExamTypingWord(val, isEng ? 'eng' : 'hin');
-      inp.value = '';
+      tState.committedPrefix = prefix + val + ' ';
+      inp.value = tState.committedPrefix;
+      inp.selectionStart = inp.selectionEnd = inp.value.length;
+      inp.scrollTop = inp.scrollHeight;
+      inp.classList.remove('typo-warning');
     }
   },
 
@@ -620,12 +642,35 @@ const CPCT_EXAM = {
     if (!tState.active) return;
 
     const inp = document.getElementById('examTypingInputBox');
-    const curVal = (inp ? inp.value : '').normalize('NFC');
+    const prefix = tState.committedPrefix || '';
+    if (inp && inp.value.length < prefix.length) {
+      inp.value = prefix;
+    }
+
+    const rawSegment = inp ? inp.value.slice(prefix.length) : '';
+    if (/[ \n\r]$/.test(rawSegment)) {
+      const committed = rawSegment.trim();
+      if (committed.length > 0) {
+        this.commitExamTypingWord(committed, isEng ? 'eng' : 'hin');
+        tState.committedPrefix = prefix + committed + ' ';
+      }
+      if (inp) {
+        inp.value = tState.committedPrefix;
+        inp.selectionStart = inp.selectionEnd = inp.value.length;
+        inp.scrollTop = inp.scrollHeight;
+        inp.classList.remove('typo-warning');
+      }
+      return;
+    }
+
+    const curVal = rawSegment.normalize('NFC');
     const targetWord = (tState.words[tState.currentIndex] || '').normalize('NFC');
+    const cleanTarget = targetWord.replace(/[.,:;।?!]/g, '');
+    const cleanTyped = curVal.replace(/[.,:;।?!]/g, '');
 
     const curSpan = document.getElementById(`etw_${tState.currentIndex}`);
     if (curSpan) {
-      if (curVal && !targetWord.startsWith(curVal)) {
+      if (cleanTyped && !cleanTarget.startsWith(cleanTyped) && !targetWord.startsWith(curVal)) {
         curSpan.classList.add('has-typo');
         if (inp) inp.classList.add('typo-warning');
       } else {
@@ -674,12 +719,14 @@ const CPCT_EXAM = {
     const container = document.getElementById('examPassageContainer');
     if (!container || !element) return;
 
-    const containerRect = container.getBoundingClientRect();
-    const elementRect = element.getBoundingClientRect();
-    const relTop = elementRect.top - containerRect.top;
-    const targetScroll = container.scrollTop + relTop - (container.clientHeight / 2) + (element.clientHeight / 2);
+    const elTop = element.offsetTop;
+    const elHeight = element.offsetHeight || 32;
+    const viewTop = container.scrollTop;
+    const viewHeight = container.clientHeight;
 
-    container.scrollTo({ top: Math.max(0, targetScroll), behavior: 'smooth' });
+    if (elTop + elHeight > viewTop + viewHeight - 50 || elTop < viewTop + 12) {
+      container.scrollTo({ top: Math.max(0, elTop - 42), behavior: 'smooth' });
+    }
   },
 
   startExamTypingTimer: function(stageKey) {
@@ -784,6 +831,7 @@ const CPCT_EXAM = {
     this.state.hinTyping.words = passage.text.split(/\s+/).filter(w => w.length > 0);
     this.state.hinTyping.currentIndex = 0;
     this.state.hinTyping.typedWords = [];
+    this.state.hinTyping.committedPrefix = '';
     this.state.hinTyping.timerSeconds = 15 * 60;
     this.state.hinTyping.started = false;
     this.state.hinTyping.active = true;
