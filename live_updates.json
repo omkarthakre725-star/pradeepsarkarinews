@@ -17,7 +17,7 @@
     "officialWebsite": "https://www.rrbapply.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:35.249Z",
+    "discoveredAt": "2026-12-04T03:37:27.701Z",
     "description": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -50,7 +50,7 @@
     "officialWebsite": "https://upsssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:35.613Z",
+    "discoveredAt": "2026-12-04T03:37:28.056Z",
     "description": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्ट upsssc.gov.in पर घोषित, ये रहा Direct Link — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -83,12 +83,276 @@
     "officialWebsite": "https://esb.mp.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:35.901Z",
+    "discoveredAt": "2026-12-04T03:37:28.331Z",
     "description": "MP Police Constable Admit Card 2026 OUT: Download hall ticket for 7,500 posts — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
         "url": "https://esb.mp.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsftradesmananswerkey2026atr",
+    "title": "BSF Tradesman Answer Key 2026 at rectt.bsf.gov.in: Download Constable Exam Response Sheet PDF- Link Active Shortly",
+    "shortTitle": "BSF Tradesman Answer Key 2026 at rectt.bsf.gov.in: D...",
+    "category": "answer-key",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "03 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.601Z",
+    "description": "BSF Tradesman Answer Key 2026 at rectt.bsf.gov.in: Download Constable Exam Response Sheet PDF- Link Active Shortly — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upsc2027examdatevacancyeligi",
+    "title": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pattern",
+    "shortTitle": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pat...",
+    "category": "admit-card",
+    "organization": "Union Public Service Commission (UPSC)",
+    "postDate": "02 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsc.gov.in",
+    "officialWebsite": "https://upsc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.601Z",
+    "description": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pattern — Union Public Service Commission (UPSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
+        "url": "https://upsc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upsssccanesupervisoranswerke",
+    "title": "UPSSSC Cane Supervisor answer key 2026 out at upsssc.gov.in: Direct link to download mains exam PDF here",
+    "shortTitle": "UPSSSC Cane Supervisor answer key 2026 out at upsssc...",
+    "category": "answer-key",
+    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
+    "postDate": "01 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsssc.gov.in",
+    "officialWebsite": "https://upsssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.602Z",
+    "description": "UPSSSC Cane Supervisor answer key 2026 out at upsssc.gov.in: Direct link to download mains exam PDF here — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
+        "url": "https://upsssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ssccpoanswerkey2026downloadt",
+    "title": "SSC CPO Answer Key 2026: Download Tier 1 Response Sheet PDF at ssc.gov.in- Link Active Shortly",
+    "shortTitle": "SSC CPO Answer Key 2026: Download Tier 1 Response Sh...",
+    "category": "answer-key",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "03 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.602Z",
+    "description": "SSC CPO Answer Key 2026: Download Tier 1 Response Sheet PDF at ssc.gov.in- Link Active Shortly — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upsupertetanswerkey2026downl",
+    "title": "UP Super TET Answer Key 2026: Download December 3 (Shift 1 and 2 ) Response Sheet PDF at upessc.up.gov.in - Link Active Shortly",
+    "shortTitle": "UP Super TET Answer Key 2026: Download December 3 (S...",
+    "category": "answer-key",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "03 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.602Z",
+    "description": "UP Super TET Answer Key 2026: Download December 3 (Shift 1 and 2 ) Response Sheet PDF at upessc.up.gov.in - Link Active Shortly — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsftradesmanadmitcard2026out",
+    "title": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF",
+    "shortTitle": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.i...",
+    "category": "admit-card",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "01 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.602Z",
+    "description": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-slprbassampoliceasianswerkey",
+    "title": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here",
+    "shortTitle": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam...",
+    "category": "answer-key",
+    "organization": "State Police Recruitment Board",
+    "postDate": "02 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://uppbpb.gov.in",
+    "officialWebsite": "https://uppbpb.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.602Z",
+    "description": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
+        "url": "https://uppbpb.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbntpcgraduatelevelexamdate",
+    "title": "RRB NTPC Graduate Level Exam Date 2026 Out: Download (CEN 06/2026) CBT 1 Exam Schedule And Admit Card Update",
+    "shortTitle": "RRB NTPC Graduate Level Exam Date 2026 Out: Download...",
+    "category": "admit-card",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "03 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-04T03:37:28.602Z",
+    "description": "RRB NTPC Graduate Level Exam Date 2026 Out: Download (CEN 06/2026) CBT 1 Exam Schedule And Admit Card Update — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
         "type": "primary"
       },
       {
@@ -165,171 +429,6 @@
     ]
   },
   {
-    "id": "psn-bsftradesmananswerkey2026atr",
-    "title": "BSF Tradesman Answer Key 2026 at rectt.bsf.gov.in: Download Constable Exam Response Sheet PDF- Link Active Shortly",
-    "shortTitle": "BSF Tradesman Answer Key 2026 at rectt.bsf.gov.in: D...",
-    "category": "answer-key",
-    "organization": "Border Security Force (BSF)",
-    "postDate": "03 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rectt.bsf.gov.in",
-    "officialWebsite": "https://rectt.bsf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:36.235Z",
-    "description": "BSF Tradesman Answer Key 2026 at rectt.bsf.gov.in: Download Constable Exam Response Sheet PDF- Link Active Shortly — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
-        "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upsc2027examdatevacancyeligi",
-    "title": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pattern",
-    "shortTitle": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pat...",
-    "category": "admit-card",
-    "organization": "Union Public Service Commission (UPSC)",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsc.gov.in",
-    "officialWebsite": "https://upsc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:36.235Z",
-    "description": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pattern — Union Public Service Commission (UPSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
-        "url": "https://upsc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upsssccanesupervisoranswerke",
-    "title": "UPSSSC Cane Supervisor answer key 2026 out at upsssc.gov.in: Direct link to download mains exam PDF here",
-    "shortTitle": "UPSSSC Cane Supervisor answer key 2026 out at upsssc...",
-    "category": "answer-key",
-    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
-    "postDate": "01 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsssc.gov.in",
-    "officialWebsite": "https://upsssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:36.235Z",
-    "description": "UPSSSC Cane Supervisor answer key 2026 out at upsssc.gov.in: Direct link to download mains exam PDF here — Uttar Pradesh Subordinate Services (UPSSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
-        "url": "https://upsssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upsupertetanswerkey2026downl",
-    "title": "UP Super TET Answer Key 2026: Download December 3 (Shift 1 and 2 ) Response Sheet PDF at upessc.up.gov.in - Link Active Shortly",
-    "shortTitle": "UP Super TET Answer Key 2026: Download December 3 (S...",
-    "category": "answer-key",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "03 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:36.235Z",
-    "description": "UP Super TET Answer Key 2026: Download December 3 (Shift 1 and 2 ) Response Sheet PDF at upessc.up.gov.in - Link Active Shortly — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-bsftradesmanadmitcard2026out",
-    "title": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF",
-    "shortTitle": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.i...",
-    "category": "admit-card",
-    "organization": "Border Security Force (BSF)",
-    "postDate": "01 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rectt.bsf.gov.in",
-    "officialWebsite": "https://rectt.bsf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-04T01:06:36.236Z",
-    "description": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
-        "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-upssscanmfinalresult2026decl",
     "title": "UPSSSC ANM final result 2026 declared: 5,261 candidates selected, check category-wise cut-offs",
     "shortTitle": "UPSSSC ANM final result 2026 declared: 5,261 candida...",
@@ -353,105 +452,6 @@
       {
         "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
         "url": "https://upsssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ssccpoanswerkey2026downloadt",
-    "title": "SSC CPO Answer Key 2026: Download Tier 1 Response Sheet PDF at ssc.gov.in- Link Active Shortly",
-    "shortTitle": "SSC CPO Answer Key 2026: Download Tier 1 Response Sh...",
-    "category": "answer-key",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "03 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-03T22:43:05.200Z",
-    "description": "SSC CPO Answer Key 2026: Download Tier 1 Response Sheet PDF at ssc.gov.in- Link Active Shortly — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-slprbassampoliceasianswerkey",
-    "title": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here",
-    "shortTitle": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam...",
-    "category": "answer-key",
-    "organization": "State Police Recruitment Board",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://uppbpb.gov.in",
-    "officialWebsite": "https://uppbpb.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-03T22:43:05.200Z",
-    "description": "SLPRB Assam Police ASI Answer Key 2026 at slprbassam.in: Download Assistant Sub-Inspector PDF Direct Link Here — State Police Recruitment Board की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
-        "url": "https://uppbpb.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbntpcgraduatelevelexamdate",
-    "title": "RRB NTPC Graduate Level Exam Date 2026 Out: Download (CEN 06/2026) CBT 1 Exam Schedule And Admit Card Update",
-    "shortTitle": "RRB NTPC Graduate Level Exam Date 2026 Out: Download...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "03 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-03T22:43:05.200Z",
-    "description": "RRB NTPC Graduate Level Exam Date 2026 Out: Download (CEN 06/2026) CBT 1 Exam Schedule And Admit Card Update — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
         "type": "primary"
       },
       {
