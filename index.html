@@ -896,12 +896,12 @@
 
   <!-- Core JavaScript Files (Deferred for Ultra-Fast <2 Second Page Load) -->
   <script src="js/data.js?v=20261202" defer></script>
-  <script src="js/data-latest-jobs.js?v=20261202" defer></script>
+  <script src="js/data-latest-jobs.js?v=20261204b" defer></script>
   <script src="js/data-admit-cards.js?v=20261202" defer></script>
   <script src="js/data-results.js?v=20261202" defer></script>
   <script src="js/auto-fetch.js?v=20261202" defer></script>
   <script src="js/tools.js?v=20261202" defer></script>
-  <script src="js/app.js?v=20261202" defer></script>
+  <script src="js/app.js?v=20261204b" defer></script>
   <script>
     // Lazy-load heavy optional modules (276 KB) after page is interactive
     (function() {
@@ -920,8 +920,8 @@
         if (heavyLoaded) return Promise.resolve();
         heavyLoaded = true;
         return Promise.all([
-          loadScript('js/test-questions.js'),
-          loadScript('js/test-series.js'),
+          loadScript('js/test-questions.js?v=20261204b'),
+          loadScript('js/test-series.js?v=20261204b'),
           loadScript('js/ebook-store.js')
         ]);
       }
