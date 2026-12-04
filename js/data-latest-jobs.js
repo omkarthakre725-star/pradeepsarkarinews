@@ -35,6 +35,193 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "rbi-grade-a-officers-2026",
+      title: "Reserve Bank of India (RBI) Grade A Officers Recruitment 2026 (40+ Posts)",
+      shortTitle: "RBI Grade A Officers Online Form 2026 (40+ Posts)",
+      category: "latest-jobs",
+      organization: "Reserve Bank of India (RBI)",
+      postDate: "04 Dec 2026",
+      startDate: "04 Dec 2026",
+      lastDate: "24 Dec 2026",
+      isOpen: true,
+      totalVacancy: "40+ Posts (Direct Recruit - General & Specialized Streams)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "Bachelor's / Master's Degree in Relevant Discipline with Minimum 60% Marks (50% for SC/ST/PwBD)",
+      ageLimit: "21 to 30 Years (Age Relaxation as per RBI Rules)",
+      applyLink: "https://opportunities.rbi.org.in",
+      admitCardLink: "https://opportunities.rbi.org.in",
+      officialWebsite: "https://rbi.org.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹850/-", "note": "ऑनलाइन डेबिट/क्रेडिट कार्ड, नेट बैंकिंग या UPI द्वारा"},
+        {"category": "SC / ST / PwBD", "fee": "₹100/-", "note": "केवल इंटिमेशन शुल्क (Intimation Charges)"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "04 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "24 Dec 2026 (06:00 PM)"},
+        {"label": "शुल्क भुगतान अंतिम तिथि", "value": "24 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 (परीक्षा से 7 दिन पूर्व)",
+        examStartDate: "जनवरी / फरवरी 2027 (Phase-I)",
+        resultExpected: "मार्च 2027"
+      },
+      description: "भारतीय रिजर्व बैंक (RBI) ने ग्रेड 'A' ऑफिसर (Direct Recruit) पदों पर भर्ती हेतु आधिकारिक अधिसूचना जारी कर दी है। योग्य स्नातक एवं परास्नातक उम्मीदवार 24 दिसंबर 2026 तक ऑनलाइन आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://opportunities.rbi.org.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://rbi.org.in", type: "outline" }
+      ]
+    },
+    {
+      id: "punjab-sind-bank-so-2026",
+      title: "Punjab & Sind Bank Specialist Officers (SO) Recruitment 2026 (171 Posts)",
+      shortTitle: "Punjab & Sind Bank SO Online Form 2026 (171 Posts)",
+      category: "latest-jobs",
+      organization: "Punjab & Sind Bank (PSB)",
+      postDate: "04 Dec 2026",
+      startDate: "28 Nov 2026",
+      lastDate: "15 Dec 2026",
+      isOpen: true,
+      totalVacancy: "171 Posts (Manager MMGS-II, Senior Manager MMGS-III, Chief Manager SMGS-IV)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "Graduation / B.E. / B.Tech / CA / MBA / Law Degree in Relevant Stream with Experience",
+      ageLimit: "25 to 42 Years (Post-wise as per Official Notification)",
+      applyLink: "https://punjabandsindbank.co.in",
+      admitCardLink: "https://punjabandsindbank.co.in",
+      officialWebsite: "https://punjabandsindbank.co.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹1003/-", "note": "₹850 + GST ऑनलाइन माध्यम से"},
+        {"category": "SC / ST / PwBD", "fee": "₹177/-", "note": "₹150 + GST ऑनलाइन माध्यम से"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "28 Nov 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "15 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 (अनुमानित)",
+        examStartDate: "जनवरी 2027 (ऑनलाइन परीक्षा / साक्षात्कार)",
+        resultExpected: "फरवरी 2027"
+      },
+      description: "पंजाब एंड सिंध बैंक (PSB) ने स्पेशलिस्ट ऑफिसर (MMGS II, III, IV) के 171 पदों पर भर्ती के लिए आवेदन आमंत्रित किए हैं। आवेदन की अंतिम तिथि 15 दिसंबर 2026 है।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://punjabandsindbank.co.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://punjabandsindbank.co.in", type: "outline" }
+      ]
+    },
+    {
+      id: "bhu-non-teaching-nursing-2026",
+      title: "BHU Non-Teaching & Nursing Officer Recruitment 2026 (601 Posts)",
+      shortTitle: "BHU Nursing Officer & Non-Teaching 2026 (601 Posts)",
+      category: "latest-jobs",
+      organization: "Banaras Hindu University (BHU)",
+      postDate: "04 Dec 2026",
+      startDate: "25 Nov 2026",
+      lastDate: "15 Dec 2026",
+      isOpen: true,
+      totalVacancy: "601 Posts (381 Nursing Officer & Various Group A, B, C Non-Teaching Posts)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "B.Sc Nursing / GNM / Graduation / 12th Pass (Post-wise Eligibility)",
+      ageLimit: "18 to 40 Years (Age Relaxation as per BHU & Govt Rules)",
+      applyLink: "https://www.bhu.ac.in",
+      admitCardLink: "https://www.bhu.ac.in",
+      officialWebsite: "https://www.bhu.ac.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS (Group A)", "fee": "₹1000/-", "note": "Group B & C के लिए ₹500/-"},
+        {"category": "SC / ST / PwBD / Female", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः निशुल्क आवेदन"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "25 Nov 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "15 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027",
+        examStartDate: "जनवरी / फरवरी 2027",
+        resultExpected: "मार्च 2027"
+      },
+      description: "काशी हिंदू विश्वविद्यालय (BHU) द्वारा नर्सिंग ऑफिसर (381 पद) एवं विभिन्न नॉन-टीचिंग पदों सहित कुल 601 रिक्तियों के लिए ऑनलाइन आवेदन 15 दिसंबर 2026 तक आमंत्रित किए गए हैं।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://www.bhu.ac.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://www.bhu.ac.in", type: "outline" }
+      ]
+    },
+    {
+      id: "jk-bank-apprentice-2026",
+      title: "J&K Bank Apprentice Recruitment 2026 (614 Posts - Graduate)",
+      shortTitle: "J&K Bank Apprentice Online Form 2026 (614 Posts)",
+      category: "latest-jobs",
+      organization: "Jammu & Kashmir Bank",
+      postDate: "04 Dec 2026",
+      startDate: "01 Dec 2026",
+      lastDate: "21 Dec 2026",
+      isOpen: true,
+      totalVacancy: "614 Posts (Graduates from J&K and Ladakh)",
+      badge: "New Bharti",
+      badgeType: "new",
+      qualification: "Graduation in Any Stream from a Recognized University",
+      ageLimit: "20 to 28 Years",
+      applyLink: "https://www.jkbank.com",
+      admitCardLink: "https://www.jkbank.com",
+      officialWebsite: "https://www.jkbank.com",
+      detailedFee: [
+        {"category": "General / OBC", "fee": "₹700/-", "note": "ऑनलाइन भुगतान"},
+        {"category": "SC / ST / EWS", "fee": "₹500/-", "note": "ऑनलाइन भुगतान"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "01 Dec 2026"},
+        {"label": "NAPS पंजीकरण अंतिम तिथि (Last Date)", "value": "21 Dec 2026"},
+        {"label": "ऑनलाइन फॉर्म सबमिट अंतिम तिथि", "value": "26 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027",
+        examStartDate: "जनवरी 2027",
+        resultExpected: "फरवरी 2027"
+      },
+      description: "जम्मू और कश्मीर बैंक (J&K Bank) ने अप्रेंटिस के 614 पदों पर भर्ती हेतु अधिसूचना जारी की है। स्नातक उम्मीदवार 21 दिसंबर 2026 तक NAPS पोर्टल एवं बैंक वेबसाइट के माध्यम से आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://www.jkbank.com", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://www.jkbank.com", type: "outline" }
+      ]
+    },
+    {
+      id: "uksssc-group-c-patwari-2026",
+      title: "UKSSSC Group-C Recruitment 2026 (Patwari, Lekhpal & Graduate Level - 293 Posts)",
+      shortTitle: "UKSSSC Patwari & Lekhpal Group-C 2026 (293 Posts)",
+      category: "latest-jobs",
+      organization: "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+      postDate: "04 Dec 2026",
+      startDate: "11 Dec 2026",
+      lastDate: "10 Jan 2027",
+      isOpen: true,
+      totalVacancy: "293 Posts (Patwari, Lekhpal, VDO & Graduate Level Group-C)",
+      badge: "Upcoming / New",
+      badgeType: "new",
+      qualification: "Bachelor's Degree (Graduation) from a Recognized University",
+      ageLimit: "21 to 28 / 42 Years (Post-wise)",
+      applyLink: "https://sssc.uk.gov.in",
+      admitCardLink: "https://sssc.uk.gov.in",
+      officialWebsite: "https://sssc.uk.gov.in",
+      detailedFee: [
+        {"category": "General / Uttarakhand OBC", "fee": "₹300/-", "note": "ऑनलाइन शुल्क"},
+        {"category": "SC / ST / EWS / Divyang", "fee": "₹150/-", "note": "ऑनलाइन शुल्क"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "11 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "10 Jan 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "मार्च 2027 (अनुमानित)",
+        examStartDate: "अप्रैल 2027 (अनुमानित)",
+        resultExpected: "मई 2027"
+      },
+      description: "उत्तराखंड अधीनस्थ सेवा चयन आयोग (UKSSSC) ने पटवारी, लेखपाल एवं स्नातक स्तरीय ग्रुप-C के 293 पदों पर भर्ती का विज्ञापन जारी किया है। ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक चलेंगे।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन 11 Dec से)", url: "https://sssc.uk.gov.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://sssc.uk.gov.in", type: "outline" }
+      ]
+    },
+    {
       id: "upsc-nda-1-2027",
       title: "UPSC NDA & NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts",
       shortTitle: "UPSC NDA 1 2027 Online Form (394 Posts • 12th Pass)",

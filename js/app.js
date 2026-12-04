@@ -411,11 +411,13 @@ function renderSingleItemHtml(item, isPast = false) {
   } else {
     // Open Form: Display Last Date & Extended tag if extended (Never "form chalu hai")
     const extPill = isExtended ? `<span class="extended-tag"><i class="fas fa-hourglass-half"></i> Extended</span>` : '';
-    const hasPrefix = /^(last|exam|result|admit|date|अंतिम|परीक्षा)/i.test(cleanDate) || cleanDate.includes(':');
+    const displayDate = cleanDate || item.lastDate || 'आधिकारिक पोर्टल देखें';
+    const hasPrefix = /^(last|exam|result|admit|date|अंतिम|परीक्षा|आवेदन|अधिसूचना)/i.test(displayDate) || displayDate.includes(':');
     const datePrefix = hasPrefix ? '' : 'Last: ';
+    const startPrefix = item.startDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Start: ${item.startDate} •</span>` : '';
     dateBadgeHtml = `
       <span class="last-date-badge ${isExtended ? 'extended' : ''}" title="आवेदन / परीक्षा तिथि" style="word-break: normal;">
-        <i class="far fa-calendar-alt"></i> ${datePrefix}<strong>${cleanDate}</strong> ${extPill}
+        <i class="far fa-calendar-alt"></i> ${startPrefix}${datePrefix}<strong>${displayDate}</strong> ${extPill}
       </span>
     `;
   }

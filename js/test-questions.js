@@ -3320,49 +3320,201 @@ const CBT_EXAM_CATALOG = {
  * Rotates questions daily based on calendar date (YYYY-MM-DD)
  * Supports versioning (testIndex 0 = free test, testIndex 1+ = re-test)
  */
+/**
+ * Deterministic PRNG helper for daily rotation
+ */
+function psnDailyRng(seedObj) {
+  seedObj.v = (seedObj.v * 9301 + 49297) % 233280;
+  return seedObj.v / 233280;
+}
+
+/**
+ * Generates fresh date-seeded Maths / Quant / Reasoning questions every day
+ * so questions genuinely change daily (new numbers, series, and answers).
+ */
+function generateDailyDynamicQuestions(subjectId, seedObj, maxCount = 5) {
+  const id = (subjectId || '').toLowerCase();
+  const pickInt = (min, max) => min + Math.floor(psnDailyRng(seedObj) * (max - min + 1));
+  const out = [];
+
+  if (id.includes('maths') || id.includes('quant')) {
+    // 1. Percentage
+    const pct = [10, 15, 20, 25, 30, 40][pickInt(0, 5)];
+    const base = pickInt(4, 18) * 50;
+    const ans1 = (pct * base) / 100;
+    out.push({
+      q: `${base} का ${pct}% कितना होगा?\nWhat is ${pct}% of ${base}?`,
+      a: `${ans1}`, b: `${ans1 + 15}`, c: `${Math.max(5, ans1 - 10)}`, d: `${ans1 + 30}`,
+      ans: "A",
+      exp: `${base} × ${pct} / 100 = ${ans1}`
+    });
+
+    // 2. Profit & Loss
+    const cp = pickInt(4, 15) * 100;
+    const profitPct = [10, 12, 15, 20, 25][pickInt(0, 4)];
+    const sp = cp + (cp * profitPct) / 100;
+    out.push({
+      q: `एक वस्तु ₹${cp} में खरीदी गई और ${profitPct}% लाभ पर बेची गई। विक्रय मूल्य (SP) क्या होगा?\nAn article is bought for ₹${cp} and sold at ${profitPct}% profit. Find SP.`,
+      a: `₹${sp - 20}`, b: `₹${sp}`, c: `₹${sp + 25}`, d: `₹${sp + 50}`,
+      ans: "B",
+      exp: `SP = ${cp} × (100 + ${profitPct}) / 100 = ₹${sp}`
+    });
+
+    // 3. Simple Interest
+    const p = pickInt(2, 9) * 1000;
+    const r = pickInt(4, 10);
+    const t = pickInt(2, 5);
+    const si = (p * r * t) / 100;
+    out.push({
+      q: `₹${p} पर ${r}% वार्षिक दर से ${t} वर्ष का साधारण ब्याज (SI) कितना होगा?\nFind Simple Interest on ₹${p} at ${r}% p.a. for ${t} years.`,
+      a: `₹${si + 100}`, b: `₹${si - 50}`, c: `₹${si}`, d: `₹${si + 200}`,
+      ans: "C",
+      exp: `SI = (${p} × ${r} × ${t}) / 100 = ₹${si}`
+    });
+
+    // 4. Speed-Time-Distance
+    const speed = pickInt(4, 12) * 10;
+    const hrs = pickInt(2, 6);
+    const dist = speed * hrs;
+    out.push({
+      q: `एक ट्रेन ${speed} किमी/घंटा की चाल से ${hrs} घंटे में कितनी दूरी तय करेगी?\nHow much distance will a train cover in ${hrs} hours at ${speed} km/h?`,
+      a: `${dist - 20} km`, b: `${dist + 30} km`, c: `${dist + 10} km`, d: `${dist} km`,
+      ans: "D",
+      exp: `दूरी = चाल × समय = ${speed} × ${hrs} = ${dist} km`
+    });
+
+    // 5. Average
+    const a1 = pickInt(12, 30), a2 = a1 + 4, a3 = a1 + 8, a4 = a1 + 12, a5 = a1 + 16;
+    const avg = a3;
+    out.push({
+      q: `संख्याओं ${a1}, ${a2}, ${a3}, ${a4}, ${a5} का औसत (Average) क्या होगा?`,
+      a: `${avg}`, b: `${avg + 2}`, c: `${avg - 2}`, d: `${avg + 4}`,
+      ans: "A",
+      exp: `क्रमागत संख्याओं का औसत बीच की संख्या = ${avg}`
+    });
+  } else if (id.includes('reasoning') || id.includes('clerical')) {
+    // 1. Arithmetic Progression Series
+    const s0 = pickInt(3, 15);
+    const diff = pickInt(4, 11);
+    const seq = [0, 1, 2, 3, 4].map(k => s0 + k * diff);
+    out.push({
+      q: `श्रृंखला पूरी करें: ${seq[0]}, ${seq[1]}, ${seq[2]}, ${seq[3]}, ?\nComplete the series: ${seq[0]}, ${seq[1]}, ${seq[2]}, ${seq[3]}, ?`,
+      a: `${seq[4] - 2}`, b: `${seq[4]}`, c: `${seq[4] + 3}`, d: `${seq[4] + 5}`,
+      ans: "B",
+      exp: `प्रत्येक पद में +${diff} जुड़ रहा है: ${seq[3]} + ${diff} = ${seq[4]}`
+    });
+
+    // 2. Increasing Difference Series
+    const b0 = pickInt(2, 10);
+    const step = pickInt(2, 5);
+    const n1 = b0, n2 = n1 + step, n3 = n2 + step * 2, n4 = n3 + step * 3, n5 = n4 + step * 4;
+    out.push({
+      q: `अगली संख्या ज्ञात करें: ${n1}, ${n2}, ${n3}, ${n4}, ?`,
+      a: `${n5 + 2}`, b: `${n5 - 3}`, c: `${n5}`, d: `${n5 + 6}`,
+      ans: "C",
+      exp: `अंतर क्रमशः +${step}, +${step * 2}, +${step * 3}, +${step * 4} है। अतः ${n4} + ${step * 4} = ${n5}`
+    });
+
+    // 3. Letter Shift Coding
+    const shift = pickInt(1, 3);
+    const words = ["CAT", "DOG", "PEN", "SUN", "MAP", "BOX"];
+    const w = words[pickInt(0, words.length - 1)];
+    const encode = (str, sh) => str.split('').map(ch => String.fromCharCode(((ch.charCodeAt(0) - 65 + sh) % 26) + 65)).join('');
+    const coded = encode(w, shift);
+    const targetW = words[(words.indexOf(w) + 1) % words.length];
+    const targetAns = encode(targetW, shift);
+    out.push({
+      q: `यदि किसी कूट भाषा में ${w} को ${coded} लिखा जाता है, तो ${targetW} को क्या लिखा जाएगा?`,
+      a: `${encode(targetW, shift + 1)}`, b: `${encode(targetW, shift + 2)}`, c: `${encode(targetW, Math.max(1, shift - 1))}`, d: `${targetAns}`,
+      ans: "D",
+      exp: `प्रत्येक अक्षर में +${shift} आगे बढ़ाया गया है -> ${targetAns}`
+    });
+  }
+
+  return out.slice(0, maxCount);
+}
+
+/**
+ * Shuffles options A/B/C/D deterministically so correct answer position also rotates daily
+ */
+function shuffleQuestionOptions(q, seedObj) {
+  const keys = ['A', 'B', 'C', 'D'];
+  const vals = [
+    { k: 'A', v: q.a },
+    { k: 'B', v: q.b },
+    { k: 'C', v: q.c },
+    { k: 'D', v: q.d }
+  ];
+  for (let i = vals.length - 1; i > 0; i--) {
+    const j = Math.floor(psnDailyRng(seedObj) * (i + 1));
+    [vals[i], vals[j]] = [vals[j], vals[i]];
+  }
+  const newAnsIdx = vals.findIndex(item => item.k === q.ans);
+  return {
+    ...q,
+    a: vals[0].v,
+    b: vals[1].v,
+    c: vals[2].v,
+    d: vals[3].v,
+    ans: keys[newAnsIdx >= 0 ? newAnsIdx : 0]
+  };
+}
+
 function getDailyCBTExam(category, testIndex = 0) {
   const cat = category || 'ssc';
   const examDef = CBT_EXAM_CATALOG[cat] || CBT_EXAM_CATALOG['ssc'];
-  
-  // Date seed
+
+  // Date seed (local calendar YYYY-MM-DD + testIndex)
   const today = new Date();
   const dateStr = today.getFullYear() + "-" + (today.getMonth() + 1) + "-" + today.getDate() + "-v" + testIndex;
-  
+
   let hash = 0;
   for (let i = 0; i < dateStr.length; i++) {
     hash = ((hash << 5) - hash) + dateStr.charCodeAt(i);
     hash |= 0;
   }
-  let seed = Math.abs(hash);
+  const seedObj = { v: Math.abs(hash) || 12345 };
 
   const flatQuestions = [];
   const subjectList = [];
 
   examDef.subjects.forEach((sub, sIdx) => {
+    const targetCount = sub.questions.length; // 15 per subject
     subjectList.push({
       subjectId: sub.subjectId,
       subjectName: sub.subjectName,
       startIndex: flatQuestions.length,
-      count: sub.questions.length
+      count: targetCount
     });
 
-    // Seeded shuffle of the 15 questions for this subject
-    const shuffled = [...sub.questions];
-    for (let i = shuffled.length - 1; i > 0; i--) {
-      seed = (seed * 9301 + 49297) % 233280;
-      const rnd = seed / 233280;
-      const j = Math.floor(rnd * (i + 1));
-      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    // Generate date-seeded fresh Maths/Reasoning questions where applicable
+    const dynamicQs = generateDailyDynamicQuestions(sub.subjectId, seedObj, 5);
+    const staticPool = [...sub.questions];
+
+    // Seeded shuffle of static pool
+    for (let i = staticPool.length - 1; i > 0; i--) {
+      const j = Math.floor(psnDailyRng(seedObj) * (i + 1));
+      [staticPool[i], staticPool[j]] = [staticPool[j], staticPool[i]];
     }
 
-    shuffled.forEach((q, qIdx) => {
+    // Combine dynamic fresh daily questions + remaining static questions to keep exact targetCount (15)
+    const combined = [...dynamicQs, ...staticPool.slice(0, Math.max(0, targetCount - dynamicQs.length))];
+
+    // Final shuffle of the 15 questions & their options
+    for (let i = combined.length - 1; i > 0; i--) {
+      const j = Math.floor(psnDailyRng(seedObj) * (i + 1));
+      [combined[i], combined[j]] = [combined[j], combined[i]];
+    }
+
+    combined.forEach((q, qIdx) => {
+      const optShuffled = shuffleQuestionOptions(q, seedObj);
       flatQuestions.push({
-        ...q,
+        ...optShuffled,
         subjectId: sub.subjectId,
         subjectName: sub.subjectName,
         subjectIndex: sIdx,
         questionIndexInSection: qIdx + 1,
-        totalInSection: shuffled.length,
+        totalInSection: combined.length,
         overallIndex: flatQuestions.length + 1
       });
     });

@@ -175,9 +175,8 @@ function initiateCBTTest(category) {
     return;
   }
 
-  // Mark free test as used for today
+  // Do not lock daily free pass until user submits/completes a test
   if (lastFreeDate !== todayStr) {
-    localStorage.setItem(TEST_SERIES_CONFIG.freeDailyKey, todayStr);
     currentTestState.testIndex = 0;
   } else {
     // If it was unlocked via ₹15 payment
@@ -467,6 +466,12 @@ function confirmQuitTest() {
 function renderCBTResultView() {
   clearInterval(currentTestState.timerInterval);
   currentTestState.testActive = false;
+
+  // Mark today's free test as used once the user completes/submits a test
+  if (currentTestState.testIndex === 0) {
+    const todayStr = new Date().toISOString().slice(0, 10);
+    localStorage.setItem(TEST_SERIES_CONFIG.freeDailyKey, todayStr);
+  }
 
   const modalBox = document.querySelector('.psn-test-card-box');
   if (!modalBox) return;
