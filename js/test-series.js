@@ -36,15 +36,19 @@ function openTestSeriesModal(preSelectedCat = null) {
   const existing = document.getElementById('testSeriesModal');
   if (existing) existing.remove();
 
+  const modalHtml = `
+    <div id="testSeriesModal" class="psn-test-modal-overlay" onclick="handleTestModalBackdrop(event)">
+      <div class="psn-test-card-box">
+        <button class="psn-test-close-btn" onclick="closeTestSeriesModal()">&times;</button>`;
+
   if (preSelectedCat) {
+    document.body.insertAdjacentHTML('beforeend', modalHtml + `</div></div>`);
+    document.body.style.overflow = 'hidden';
     initiateCBTTest(preSelectedCat);
     return;
   }
 
-  const modalHtml = `
-    <div id="testSeriesModal" class="psn-test-modal-overlay" onclick="handleTestModalBackdrop(event)">
-      <div class="psn-test-card-box">
-        <button class="psn-test-close-btn" onclick="closeTestSeriesModal()">&times;</button>
+  const fullModalHtml = modalHtml + `
         
         <div class="psn-test-header">
           <div class="psn-test-top-pill">⚡ OFFICIAL CBT MOCK TEST SERIES • परीक्षा हॉल जैसा असली अनुभव</div>
@@ -135,7 +139,7 @@ function openTestSeriesModal(preSelectedCat = null) {
     </div>
   `;
 
-  document.body.insertAdjacentHTML('beforeend', modalHtml);
+  document.body.insertAdjacentHTML('beforeend', fullModalHtml);
   document.body.style.overflow = 'hidden';
 }
 

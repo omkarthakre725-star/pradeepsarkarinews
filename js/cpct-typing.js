@@ -573,7 +573,11 @@ const CPCT_ENGINE = {
 
     const currentSpan = document.getElementById(`pw_${this.state.currentWordIndex}`);
     if (currentSpan) {
-      if (cleanTyped && !cleanTarget.startsWith(cleanTyped) && !targetWord.startsWith(currentTyped)) {
+      // In Hindi typing, half-letters/matras/reph shouldn't flash red mid-word before completion
+      const isTypo = (this.state.language === 'english')
+        ? (cleanTyped && !cleanTarget.startsWith(cleanTyped) && !targetWord.startsWith(currentTyped))
+        : (cleanTyped.length > cleanTarget.length + 3);
+      if (isTypo) {
         input.classList.add('typo-warning');
         currentSpan.classList.add('has-typo');
       } else {

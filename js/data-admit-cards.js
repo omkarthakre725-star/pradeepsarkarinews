@@ -64,7 +64,8 @@ SARKARI_DATA.admitCards = [
       ],
       description: "नेशनल टेस्टिंग एजेंसी (NTA) द्वारा यूजीसी नेट दिसंबर 2026 की परीक्षा 14 से 18 दिसंबर और 21 दिसंबर 2026 को दो पालियों में आयोजित की जाएगी। विषयवार परीक्षा तिथि एवं सिटी स्लिप ugcnet.nta.nic.in पर जारी हो चुकी है।",
       links: [
-        { title: "UGC NET एग्जाम सिटी व एडमिट कार्ड देखें", url: "https://ugcnet.nta.nic.in", type: "primary" }
+        { title: "UGC NET एग्जाम सिटी व एडमिट कार्ड (NTA NIC)", url: "https://ugcnet.nta.nic.in", type: "primary" },
+        { title: "UGC NET वैकल्पिक पोर्टल (NTA AC)", url: "https://ugcnet.nta.ac.in", type: "outline" }
       ]
     },
     {

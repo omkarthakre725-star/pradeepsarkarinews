@@ -238,6 +238,9 @@ const CPCT_EXAM = {
 
     this.enterFullscreen();
 
+    // Shuffle CPCT 75 questions on EVERY attempt so questions/order always change
+    this.shuffleExamQuestions();
+
     // Switch View
     document.getElementById('examInstructionsScreen').style.display = 'none';
     document.getElementById('examCBTConsole').style.display = 'flex';
@@ -256,6 +259,23 @@ const CPCT_EXAM = {
 
     // Start 75 Min Countdown Timer
     this.startCBTTimer();
+  },
+
+  shuffleExamQuestions: function() {
+    if (typeof CPCT_EXAM_QUESTIONS === 'undefined' || !Array.isArray(CPCT_EXAM_QUESTIONS)) return;
+    const prevFirstId = localStorage.getItem('psn_cpct_last_first_q') || '';
+    for (let attempt = 0; attempt < 3; attempt++) {
+      for (let i = CPCT_EXAM_QUESTIONS.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = CPCT_EXAM_QUESTIONS[i];
+        CPCT_EXAM_QUESTIONS[i] = CPCT_EXAM_QUESTIONS[j];
+        CPCT_EXAM_QUESTIONS[j] = tmp;
+      }
+      if (CPCT_EXAM_QUESTIONS[0] && CPCT_EXAM_QUESTIONS[0].id !== prevFirstId) break;
+    }
+    if (CPCT_EXAM_QUESTIONS[0]) {
+      localStorage.setItem('psn_cpct_last_first_q', CPCT_EXAM_QUESTIONS[0].id);
+    }
   },
 
   startCBTTimer: function() {
@@ -670,7 +690,12 @@ const CPCT_EXAM = {
 
     const curSpan = document.getElementById(`etw_${tState.currentIndex}`);
     if (curSpan) {
-      if (cleanTyped && !cleanTarget.startsWith(cleanTyped) && !targetWord.startsWith(curVal)) {
+      // In Hindi (Remington/IME), half-letters/matras/reph change intermediate characters,
+      // so never mark mid-word typing red unless typed length far exceeds target length.
+      const isTypo = isEng
+        ? (cleanTyped && !cleanTarget.startsWith(cleanTyped) && !targetWord.startsWith(curVal))
+        : (cleanTyped.length > cleanTarget.length + 3);
+      if (isTypo) {
         curSpan.classList.add('has-typo');
         if (inp) inp.classList.add('typo-warning');
       } else {
