@@ -1375,7 +1375,41 @@
           },
           "jobLocation": {
             "@type": "Place",
-            "address": { "@type": "PostalAddress", "addressCountry": "IN" }
+            "address": (() => {
+              const locStr = ((item.title || '') + ' ' + (item.organization || '')).toLowerCase();
+              if (locStr.includes('mp ') || locStr.includes('madhya pradesh') || locStr.includes('cpct')) {
+                return { "@type": "PostalAddress", "streetAddress": "All India / Madhya Pradesh Govt Centers", "addressLocality": "Bhopal", "addressRegion": "Madhya Pradesh", "postalCode": "462001", "addressCountry": "IN" };
+              }
+              if (locStr.includes('up ') || locStr.includes('uppsc') || locStr.includes('upsssc') || locStr.includes('uttar pradesh') || locStr.includes('bhu')) {
+                return { "@type": "PostalAddress", "streetAddress": "Uttar Pradesh Govt Recruitment Centers", "addressLocality": "Lucknow", "addressRegion": "Uttar Pradesh", "postalCode": "226001", "addressCountry": "IN" };
+              }
+              if (locStr.includes('bihar') || locStr.includes('bpsc') || locStr.includes('bssc')) {
+                return { "@type": "PostalAddress", "streetAddress": "Bihar Govt Recruitment Centers", "addressLocality": "Patna", "addressRegion": "Bihar", "postalCode": "800001", "addressCountry": "IN" };
+              }
+              if (locStr.includes('rajasthan') || locStr.includes('rsmssb') || locStr.includes('rpsc')) {
+                return { "@type": "PostalAddress", "streetAddress": "Rajasthan Govt Recruitment Centers", "addressLocality": "Jaipur", "addressRegion": "Rajasthan", "postalCode": "302001", "addressCountry": "IN" };
+              }
+              if (locStr.includes('haryana') || locStr.includes('htet') || locStr.includes('hssc')) {
+                return { "@type": "PostalAddress", "streetAddress": "Haryana Govt Recruitment Centers", "addressLocality": "Panchkula", "addressRegion": "Haryana", "postalCode": "134109", "addressCountry": "IN" };
+              }
+              if (locStr.includes('uttarakhand') || locStr.includes('uksssc')) {
+                return { "@type": "PostalAddress", "streetAddress": "Uttarakhand Govt Recruitment Centers", "addressLocality": "Dehradun", "addressRegion": "Uttarakhand", "postalCode": "248001", "addressCountry": "IN" };
+              }
+              if (locStr.includes('j&k') || locStr.includes('jkssb') || locStr.includes('jammu')) {
+                return { "@type": "PostalAddress", "streetAddress": "Jammu & Kashmir Govt Recruitment Centers", "addressLocality": "Jammu", "addressRegion": "Jammu and Kashmir", "postalCode": "180001", "addressCountry": "IN" };
+              }
+              return { "@type": "PostalAddress", "streetAddress": "All India Government Recruitment Centers", "addressLocality": "New Delhi", "addressRegion": "Delhi", "postalCode": "110001", "addressCountry": "IN" };
+            })()
+          },
+          "baseSalary": {
+            "@type": "MonetaryAmount",
+            "currency": "INR",
+            "value": {
+              "@type": "QuantitativeValue",
+              "minValue": 21700,
+              "maxValue": 69100,
+              "unitText": "MONTH"
+            }
           }
         }
       ];
