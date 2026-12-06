@@ -17,7 +17,7 @@
     "officialWebsite": "https://www.rrbapply.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-06T16:41:19.988Z",
+    "discoveredAt": "2026-12-06T17:40:02.865Z",
     "description": "RRB NTPC Graduate Exam Date 2026 Out, Check Official Schedule and Shifts — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -50,7 +50,7 @@
     "officialWebsite": "https://www.ibps.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-06T16:41:20.318Z",
+    "discoveredAt": "2026-12-06T17:40:03.255Z",
     "description": "IBPS क्लर्क सीएसए 16वीं प्रारंभिक परीक्षा का रिजल्ट जल्द — Institute of Banking Personnel Selection (IBPS) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -83,7 +83,7 @@
     "officialWebsite": "https://ctet.nic.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-06T16:41:20.318Z",
+    "discoveredAt": "2026-12-06T17:40:03.255Z",
     "description": "CTET Admit Card 2026 Date: इस डेट को जारी होगा सीटीईटी का एडमिट कार्ड, 12 और 13 दिसंबर को होनी है परीक्षा — Central Board of Secondary Education (CBSE) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -116,8 +116,74 @@
     "officialWebsite": "https://ssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-06T16:41:20.905Z",
+    "discoveredAt": "2026-12-06T17:40:03.898Z",
     "description": "UPESSC issues UP primary teacher answer key 2026; challenge by Dec 11 — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-crpfadmitcard2026outdownload",
+    "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
+    "shortTitle": "CRPF Admit Card 2026 Out, Download PET PST Hall Tick...",
+    "category": "admit-card",
+    "organization": "Central Reserve Police Force (CRPF)",
+    "postDate": "06 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rect.crpf.gov.in",
+    "officialWebsite": "https://rect.crpf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-06T17:40:03.899Z",
+    "description": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date — Central Reserve Police Force (CRPF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Central Reserve Police Force (CRPF))",
+        "url": "https://rect.crpf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upsupertetanswerkey2026outdo",
+    "title": "UP Super TET Answer Key 2026 (OUT): Download PRT Response Sheet PDF at upessc.up.gov.in",
+    "shortTitle": "UP Super TET Answer Key 2026 (OUT): Download PRT Res...",
+    "category": "answer-key",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "04 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-06T17:40:03.899Z",
+    "description": "UP Super TET Answer Key 2026 (OUT): Download PRT Response Sheet PDF at upessc.up.gov.in — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
@@ -151,39 +217,6 @@
     "isJustIn": true,
     "discoveredAt": "2026-12-06T16:41:20.905Z",
     "description": "CRPF Tradesman Admit Card 2026 Out at rect.crpf.gov.in, Physical Date and Download Link — Central Reserve Police Force (CRPF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Central Reserve Police Force (CRPF))",
-        "url": "https://rect.crpf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-crpfadmitcard2026outdownload",
-    "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
-    "shortTitle": "CRPF Admit Card 2026 Out, Download PET PST Hall Tick...",
-    "category": "admit-card",
-    "organization": "Central Reserve Police Force (CRPF)",
-    "postDate": "06 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rect.crpf.gov.in",
-    "officialWebsite": "https://rect.crpf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-06T16:41:20.905Z",
-    "description": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date — Central Reserve Police Force (CRPF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Central Reserve Police Force (CRPF))",
@@ -254,39 +287,6 @@
       {
         "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
         "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upsupertetanswerkey2026outdo",
-    "title": "UP Super TET Answer Key 2026 (OUT): Download PRT Response Sheet PDF at upessc.up.gov.in",
-    "shortTitle": "UP Super TET Answer Key 2026 (OUT): Download PRT Res...",
-    "category": "answer-key",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "04 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-06T15:40:08.773Z",
-    "description": "UP Super TET Answer Key 2026 (OUT): Download PRT Response Sheet PDF at upessc.up.gov.in — Staff Selection Commission (SSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
         "type": "primary"
       },
       {
