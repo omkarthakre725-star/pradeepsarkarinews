@@ -81,23 +81,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "mp-nhm-staff-nurse-2026",
-      title: "MP NHM Staff Nurse 2026-27",
-      tag: "301 Posts • GNM / B.Sc Nursing",
+      id: "up-police-si-1668-2026",
+      title: "UP Police Sub Inspector 2026",
+      tag: "1,668 Posts • Graduate Pass",
       status: "Apply Online",
       color: "gradient-rose",
       category: "latest-jobs",
-      deadline: "Last Date: 05 Dec 2026",
+      deadline: "Last Date: 04 Jan 2027",
       isExtended: false
     },
     {
-      id: "dvc-executive-trainee-2026",
-      title: "DVC Executive Trainee 2026",
-      tag: "108 Posts • B.E. / B.Tech PSU",
+      id: "rbi-grade-a-officers-2026",
+      title: "RBI Grade A Officers 2026",
+      tag: "40+ Posts • Graduate / PG",
       status: "Apply Online",
       color: "gradient-teal",
       category: "latest-jobs",
-      deadline: "Last Date: 06 Dec 2026",
+      deadline: "Last Date: 24 Dec 2026",
       isExtended: false
     },
     {

@@ -35,6 +35,117 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "up-police-si-1668-2026",
+      title: "UP Police Sub Inspector (SI) Recruitment 2026 (1,668 Posts)",
+      shortTitle: "UP Police SI Online Form 2026 (1,668 Posts • Graduate)",
+      category: "latest-jobs",
+      organization: "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)",
+      postDate: "06 Dec 2026",
+      startDate: "05 Dec 2026",
+      lastDate: "04 Jan 2027",
+      isOpen: true,
+      totalVacancy: "1,668 Posts (Sub Inspector Civil Police & Equivalent)",
+      badge: "Mega Bharti",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree in Any Stream from a Recognized University in India",
+      ageLimit: "21 to 28 Years (Age Relaxation as per UP Govt Rules)",
+      applyLink: "https://uppbpb.gov.in",
+      admitCardLink: "https://uppbpb.gov.in",
+      officialWebsite: "https://uppbpb.gov.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹500/-", "note": "ऑनलाइन डेबिट/क्रेडिट कार्ड, नेट बैंकिंग या UPI द्वारा"},
+        {"category": "SC / ST / Female", "fee": "₹400/-", "note": "ऑनलाइन माध्यम से देय"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "05 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "04 Jan 2027"},
+        {"label": "शुल्क भुगतान अंतिम तिथि", "value": "04 Jan 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "फरवरी / मार्च 2027 (परीक्षा से 7 दिन पूर्व)",
+        examStartDate: "मार्च 2027 (अनुमानित)",
+        resultExpected: "मई 2027"
+      },
+      description: "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने सब-इंस्पेक्टर (SI) के 1,668 पदों पर सीधी भर्ती हेतु ऑनलाइन आवेदन शुरू कर दिए हैं। स्नातक पास उम्मीदवार 04 जनवरी 2027 तक आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://uppbpb.gov.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://uppbpb.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "iocl-panipat-apprentice-2026",
+      title: "IOCL Panipat Refinery Apprentice Recruitment 2026 (324 Posts)",
+      shortTitle: "IOCL Panipat Apprentice Online Form 2026 (324 Posts)",
+      category: "latest-jobs",
+      organization: "Indian Oil Corporation Limited (IOCL)",
+      postDate: "06 Dec 2026",
+      startDate: "01 Dec 2026",
+      lastDate: "20 Dec 2026",
+      isOpen: true,
+      totalVacancy: "324 Posts (Trade & Technician Apprentice - Attendant Operator, Fitter, Boiler)",
+      badge: "New Bharti",
+      badgeType: "hot",
+      qualification: "12th Pass / B.Sc / ITI / Diploma in Relevant Engineering Trade",
+      ageLimit: "18 to 24 Years (Relaxation for SC/ST/OBC as per Govt Rules)",
+      applyLink: "https://iocl.com",
+      admitCardLink: "https://iocl.com",
+      officialWebsite: "https://iocl.com",
+      detailedFee: [
+        {"category": "All Categories (Gen / OBC / EWS / SC / ST)", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः निशुल्क ऑनलाइन आवेदन"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "01 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "20 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "दिसंबर 2026 अंत / जनवरी 2027",
+        examStartDate: "जनवरी 2027",
+        resultExpected: "फरवरी 2027"
+      },
+      description: "इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) पानीपत रिफाइनरी ने ट्रेड एवं टेक्नीशियन अप्रेंटिस के 324 पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। अंतिम तिथि 20 दिसंबर 2026 है।",
+      links: [
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://iocl.com", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://iocl.com", type: "outline" }
+      ]
+    },
+    {
+      id: "nsc-various-posts-2026",
+      title: "National Seeds Corporation (NSC) Recruitment 2026-27 (177 Posts)",
+      shortTitle: "NSC Management Trainee & Officer 2026-27 (177 Posts)",
+      category: "latest-jobs",
+      organization: "National Seeds Corporation Limited (NSCL)",
+      postDate: "06 Dec 2026",
+      startDate: "09 Dec 2026",
+      lastDate: "08 Jan 2027",
+      isOpen: true,
+      totalVacancy: "177 Posts (Management Trainee, Trainee, Junior Officer & Various Posts)",
+      badge: "Upcoming / New",
+      badgeType: "new",
+      qualification: "Graduation / B.Sc (Agriculture) / MBA / Diploma (Post-wise Eligibility)",
+      ageLimit: "18 to 30 Years (Post-wise)",
+      applyLink: "https://www.indiaseeds.com",
+      admitCardLink: "https://www.indiaseeds.com",
+      officialWebsite: "https://www.indiaseeds.com",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹500/-", "note": "ऑनलाइन भुगतान"},
+        {"category": "SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः निशुल्क आवेदन"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "09 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "08 Jan 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 अंत",
+        examStartDate: "फरवरी 2027 (CBT परीक्षा)",
+        resultExpected: "मार्च 2027"
+      },
+      description: "राष्ट्रीय बीज निगम (NSCL) द्वारा मैनेजमेंट ट्रेनी, जूनियर ऑफिसर एवं अन्य 177 पदों पर भर्ती हेतु विज्ञापन जारी किया गया है। ऑनलाइन आवेदन 09 दिसंबर 2026 से 08 जनवरी 2027 तक चलेंगे।",
+      links: [
+        { title: "Apply Online (आवेदन 09 Dec से)", url: "https://www.indiaseeds.com", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://www.indiaseeds.com", type: "outline" }
+      ]
+    },
+    {
       id: "rbi-grade-a-officers-2026",
       title: "Reserve Bank of India (RBI) Grade A Officers Recruitment 2026 (40+ Posts)",
       shortTitle: "RBI Grade A Officers Online Form 2026 (40+ Posts)",
@@ -815,10 +926,10 @@ SARKARI_DATA.jobs = [
       organization: "National Health Mission, Madhya Pradesh (NHM MP)",
       postDate: "20 Nov 2026",
       lastDate: "05 Dec 2026",
-      isOpen: true,
+      isOpen: false,
       totalVacancy: "301 Posts (Contractual Staff Nurse Male & Female)",
-      badge: "Medical Form",
-      badgeType: "hot",
+      badge: "Closed",
+      badgeType: "closed",
       qualification: "10+2 with Physics, Chemistry, Biology + GNM (General Nursing and Midwifery) OR B.Sc Nursing from Recognized Institute with Valid Registration in MP Nursing Council",
       ageLimit: "21 to 43 Years (Female/SC/ST/OBC +5 Years Relaxation)",
       applyLink: "https://mponline.gov.in",
