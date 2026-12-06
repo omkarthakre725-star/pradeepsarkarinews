@@ -343,6 +343,20 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
   // 2. Tier 2: Open, but deadline date is not yet announced / ongoing / vague
   // 3. Tier 1: Not open / Upcoming / Pending forms (shown below open forms)
   // 4. Within each tier: Highest application volume / popularity first (SSC GD, BSF, NTPC, Agniveer)
+  const nowMs = Date.now();
+  const threeDaysMs = 3 * 24 * 60 * 60 * 1000;
+  const getFreshTimestamp = (item) => {
+    if (item.discoveredAt) {
+      const d = Date.parse(item.discoveredAt);
+      if (!isNaN(d)) return d;
+    }
+    if (item.postDate) {
+      const d = Date.parse(item.postDate);
+      if (!isNaN(d)) return d;
+    }
+    return 0;
+  };
+
   activeItems.sort((a, b) => {
     const aOpen = isFormOpen(a) ? 1 : 0;
     const bOpen = isFormOpen(b) ? 1 : 0;
@@ -354,6 +368,18 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
 
     if (tierA !== tierB) {
       return tierB - tierA; // Open forms with clear dates ALWAYS appear on top!
+    }
+
+    // Freshness boost: newly added / auto-fetched items (last 3 days or isJustIn) appear FIRST!
+    const tsA = getFreshTimestamp(a);
+    const tsB = getFreshTimestamp(b);
+    const freshA = (a.isJustIn || (tsA > 0 && (nowMs - tsA) <= threeDaysMs)) ? 1 : 0;
+    const freshB = (b.isJustIn || (tsB > 0 && (nowMs - tsB) <= threeDaysMs)) ? 1 : 0;
+    if (freshA !== freshB) {
+      return freshB - freshA;
+    }
+    if (freshA === 1 && tsA !== tsB) {
+      return tsB - tsA; // Newest first among recent jobs
     }
 
     const popA = getVacancyPopularityScore(a);
