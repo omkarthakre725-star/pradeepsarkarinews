@@ -97,8 +97,8 @@ SARKARI_DATA.results = [
       badgeType: "hot",
       qualification: "10th / 12th / Graduation",
       ageLimit: "18 to 40 Years",
-      applyLink: "http://upsssc.gov.in",
-      officialWebsite: "http://upsssc.gov.in",
+      applyLink: "https://upsssc.gov.in",
+      officialWebsite: "https://upsssc.gov.in",
       timelineHub: {
         admitCardRelease: "परीक्षा पूर्व जारी",
         examStartDate: "परीक्षा संपन्न",
@@ -116,8 +116,8 @@ SARKARI_DATA.results = [
       ],
       description: "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग (UPSSSC) द्वारा प्रारंभिक अर्हता परीक्षा (PET 2026) का आधिकारिक परिणाम एवं नॉर्मलाइज्ड स्कोरकार्ड जारी कर दिया गया है। अभ्यर्थी अपने रोल नंबर अथवा रजिस्ट्रेशन नंबर से स्कोरकार्ड डाउनलोड कर सकते हैं।",
       links: [
-        { title: "UPSSSC PET 2026 रिजल्ट व स्कोरकार्ड देखें", url: "http://upsssc.gov.in", type: "primary" },
-        { title: "UPSSSC आधिकारिक पोर्टल", url: "http://upsssc.gov.in", type: "outline" }
+        { title: "UPSSSC PET 2026 रिजल्ट व स्कोरकार्ड देखें", url: "https://upsssc.gov.in", type: "primary" },
+        { title: "UPSSSC आधिकारिक पोर्टल", url: "https://upsssc.gov.in", type: "outline" }
       ]
     },
     {
@@ -134,8 +134,8 @@ SARKARI_DATA.results = [
       badgeType: "hot",
       qualification: "Diploma in Pharmacy / Computer Science",
       ageLimit: "18 to 40 Years",
-      applyLink: "http://upsssc.gov.in",
-      officialWebsite: "http://upsssc.gov.in",
+      applyLink: "https://upsssc.gov.in",
+      officialWebsite: "https://upsssc.gov.in",
       timelineHub: {
         admitCardRelease: "समाप्त",
         examStartDate: "परीक्षा संपन्न",
@@ -149,7 +149,7 @@ SARKARI_DATA.results = [
       ],
       description: "यूपीएसएसएससी द्वारा पशु चिकित्सा फार्मासिस्ट, कंप्यूटर ऑपरेटर एवं पशुधन प्रसार अधिकारी भर्ती का अंतिम परिणाम घोषित।",
       links: [
-        { title: "UPSSSC मेरिट सूची पीडीएफ डाउनलोड करें", url: "http://upsssc.gov.in", type: "primary" }
+        { title: "UPSSSC मेरिट सूची पीडीएफ डाउनलोड करें", url: "https://upsssc.gov.in", type: "primary" }
       ]
     },
     {

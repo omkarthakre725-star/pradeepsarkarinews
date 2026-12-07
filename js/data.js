@@ -16,7 +16,7 @@ const SARKARI_DATA = {
     { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "job-details.html?id=iocl-apprentice-1720-2026", isNew: true },
     { text: "ONGC Apprentice Recruitment 2026-27: 2,236 Posts Apply Online - Last Date 14 Dec 2026", link: "job-details.html?id=ongc-apprentice-2236-2026", isNew: true },
     { text: "MP Police Constable (7,500 Posts): Revised Exam Date Starting 09 Dec 2026 - Check Official Notice at esb.mp.gov.in", link: "job-details.html?id=mp-police-constable-7500-admit-card", isNew: true },
-    { text: "BSF Constable Tradesman CBT 2026: Computer Based Exam on 02 Dec in 3 Shifts - Admit Card Live", link: "job-details.html?id=bsf-tradesman-2026-admit-card", isNew: true }
+    { text: "CBSE CTET Dec 2026 Exam on 12 & 13 Dec 2026 - Exam City Slip Live at ctet.nic.in", link: "https://ctet.nic.in", isNew: true }
   ],
 
   featuredHighlights: [
@@ -134,8 +134,288 @@ const SARKARI_DATA = {
 
   // Latest Jobs, Admit Cards और Results अब अलग-अलग फाइलों में हैं:
   // js/data-latest-jobs.js | js/data-admit-cards.js | js/data-results.js
-  jobs: [],
-  admitCards: [],
+  jobs: [
+    {
+      id: "upsc-nda-1-2027",
+      title: "UPSC National Defence Academy & Naval Academy (NDA/NA I) Recruitment 2027 - 394 Posts",
+      shortTitle: "UPSC NDA 1 2027 Online Form (394 Posts)",
+      category: "latest-jobs",
+      organization: "Union Public Service Commission (UPSC)",
+      postDate: "02 Dec 2026",
+      startDate: "02 Dec 2026",
+      lastDate: "22 Dec 2026",
+      isOpen: true,
+      totalVacancy: "394 Posts",
+      badge: "🔥 Apply Online",
+      badgeType: "hot",
+      qualification: "12th Class (10+2) Pass / Appearing (Physics & Maths for Air Force/Navy)",
+      ageLimit: "02 Jul 2008 to 01 Jul 2011",
+      applyLink: "https://upsconline.nic.in",
+      officialWebsite: "https://upsc.gov.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "02 Dec 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "22 Dec 2026" },
+        { label: "परीक्षा तिथि (Exam Date)", value: "11 Apr 2027" }
+      ]
+    },
+    {
+      id: "upsc-cds-1-2027",
+      title: "UPSC Combined Defence Services (CDS I) Examination 2027 - 451 Officer Posts",
+      shortTitle: "UPSC CDS 1 2027 Online Form (451 Posts)",
+      category: "latest-jobs",
+      organization: "Union Public Service Commission (UPSC)",
+      postDate: "02 Dec 2026",
+      startDate: "02 Dec 2026",
+      lastDate: "22 Dec 2026",
+      isOpen: true,
+      totalVacancy: "451 Posts",
+      badge: "🔥 Apply Online",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree / B.E. / B.Tech (Academy Wise)",
+      ageLimit: "19 to 25 Years",
+      applyLink: "https://upsconline.nic.in",
+      officialWebsite: "https://upsc.gov.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "02 Dec 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "22 Dec 2026" },
+        { label: "परीक्षा तिथि (Exam Date)", value: "11 Apr 2027" }
+      ]
+    },
+    {
+      id: "bpsc-aedo-935-2026",
+      title: "BPSC Assistant Education Development Officer (AEDO) Recruitment 2026 - 935 Posts",
+      shortTitle: "BPSC AEDO Recruitment 2026 (935 Posts)",
+      category: "latest-jobs",
+      organization: "Bihar Public Service Commission (BPSC)",
+      postDate: "01 Dec 2026",
+      startDate: "01 Dec 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "935 Posts",
+      badge: "✨ New Bharti",
+      badgeType: "new",
+      qualification: "Bachelor's Degree in Any Stream from Recognized University",
+      ageLimit: "21 to 37 Years (Relaxation as per rules)",
+      applyLink: "https://bpsconline.bihar.gov.in",
+      officialWebsite: "https://bpsc.bihar.gov.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "01 Dec 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "31 Dec 2026" }
+      ]
+    },
+    {
+      id: "iaf-afcat-01-2027",
+      title: "Indian Air Force AFCAT 01/2027 Flying & Ground Duty Officer Recruitment - 317 Posts",
+      shortTitle: "Air Force AFCAT 01/2027 Online Form (317 Posts)",
+      category: "latest-jobs",
+      organization: "Indian Air Force (IAF)",
+      postDate: "01 Dec 2026",
+      startDate: "01 Dec 2026",
+      lastDate: "30 Dec 2026",
+      isOpen: true,
+      totalVacancy: "317 Posts",
+      badge: "✈️ Officer Entry",
+      badgeType: "hot",
+      qualification: "Graduate / B.Tech with 60% Marks (10+2 Physics & Maths)",
+      ageLimit: "20 to 26 Years",
+      applyLink: "https://afcat.cdac.in",
+      officialWebsite: "https://afcat.cdac.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "01 Dec 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "30 Dec 2026" }
+      ]
+    },
+    {
+      id: "iocl-apprentice-1720-2026",
+      title: "IOCL Trade, Technician & Graduate Apprentice Recruitment 2026 - 1,720 Posts",
+      shortTitle: "IOCL Apprentice 2026 (1,720 Posts)",
+      category: "latest-jobs",
+      organization: "Indian Oil Corporation Limited (IOCL)",
+      postDate: "24 Nov 2026",
+      startDate: "24 Nov 2026",
+      lastDate: "15 Dec 2026",
+      isOpen: true,
+      totalVacancy: "1,720 Posts",
+      badge: "⚡ Closing Soon",
+      badgeType: "trending",
+      qualification: "10th + ITI / Diploma / Graduate in Relevant Trade",
+      ageLimit: "18 to 24 Years",
+      applyLink: "https://iocl.com",
+      officialWebsite: "https://iocl.com",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "24 Nov 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "15 Dec 2026" }
+      ]
+    },
+    {
+      id: "up-police-si-1668-2026",
+      title: "UP Police Sub Inspector (SI) & Platoon Commander Recruitment 2026 - 1,668 Posts",
+      shortTitle: "UP Police SI Recruitment 2026 (1,668 Posts)",
+      category: "latest-jobs",
+      organization: "UP Police Recruitment & Promotion Board (UPPRPB)",
+      postDate: "04 Dec 2026",
+      startDate: "04 Dec 2026",
+      lastDate: "04 Jan 2027",
+      isOpen: true,
+      totalVacancy: "1,668 Posts",
+      badge: "🔥 Mega Bharti",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree (Graduation) in Any Stream",
+      ageLimit: "21 to 28 Years",
+      applyLink: "https://uppbpb.gov.in",
+      officialWebsite: "https://uppbpb.gov.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "04 Dec 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "04 Jan 2027" }
+      ]
+    },
+    {
+      id: "rbi-grade-a-officers-2026",
+      title: "Reserve Bank of India (RBI) Grade A Officers Recruitment 2026 - 40+ Posts",
+      shortTitle: "RBI Grade A Officers 2026 Online Form",
+      category: "latest-jobs",
+      organization: "Reserve Bank of India (RBI)",
+      postDate: "02 Dec 2026",
+      startDate: "02 Dec 2026",
+      lastDate: "24 Dec 2026",
+      isOpen: true,
+      totalVacancy: "40+ Posts",
+      badge: "🏦 Banking",
+      badgeType: "new",
+      qualification: "Graduate / Post Graduate in Relevant Discipline",
+      ageLimit: "21 to 30 Years",
+      applyLink: "https://opportunities.rbi.org.in",
+      officialWebsite: "https://rbi.org.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "02 Dec 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "24 Dec 2026" }
+      ]
+    },
+    {
+      id: "sbi-sco-manager-2026",
+      title: "State Bank of India (SBI) Specialist Cadre Officer (SCO) Manager Recruitment 2026",
+      shortTitle: "SBI SCO Manager 2026 (20 Posts)",
+      category: "latest-jobs",
+      organization: "State Bank of India (SBI)",
+      postDate: "20 Nov 2026",
+      startDate: "20 Nov 2026",
+      lastDate: "10 Dec 2026",
+      isOpen: true,
+      totalVacancy: "20 Posts",
+      badge: "⏰ Last 3 Days",
+      badgeType: "hot",
+      qualification: "B.E./B.Tech / MBA / PGDM with Experience",
+      ageLimit: "25 to 38 Years",
+      applyLink: "https://sbi.co.in/careers",
+      officialWebsite: "https://sbi.co.in/careers",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "20 Nov 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "10 Dec 2026" }
+      ]
+    },
+    {
+      id: "nlc-graduate-executive-2026",
+      title: "NLC India Graduate Executive Trainee (GET) Recruitment 2026 - 143 Posts",
+      shortTitle: "NLC Graduate Executive 2026 (143 Posts)",
+      category: "latest-jobs",
+      organization: "NLC India Limited",
+      postDate: "24 Nov 2026",
+      startDate: "24 Nov 2026",
+      lastDate: "14 Dec 2026",
+      isOpen: true,
+      totalVacancy: "143 Posts",
+      badge: "⚡ Apply Online",
+      badgeType: "trending",
+      qualification: "B.E. / B.Tech Engineering Degree in Relevant Branch",
+      ageLimit: "Max 30 Years",
+      applyLink: "https://www.nlcindia.in",
+      officialWebsite: "https://www.nlcindia.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "24 Nov 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "14 Dec 2026" }
+      ]
+    },
+    {
+      id: "uppsc-pcs-j-pre-2026",
+      title: "UPPSC Civil Judge (Junior Division) PCS-J Recruitment 2026 - 365 Posts",
+      shortTitle: "UPPSC Civil Judge (PCS-J) 2026 (365 Posts)",
+      category: "latest-jobs",
+      organization: "Uttar Pradesh Public Service Commission (UPPSC)",
+      postDate: "21 Nov 2026",
+      startDate: "21 Nov 2026",
+      lastDate: "21 Dec 2026",
+      isOpen: true,
+      totalVacancy: "365 Posts",
+      badge: "⚖️ Judiciary",
+      badgeType: "new",
+      qualification: "Bachelor's Degree in Law (LLB)",
+      ageLimit: "22 to 35 Years",
+      applyLink: "https://uppsc.up.nic.in",
+      officialWebsite: "https://uppsc.up.nic.in",
+      importantDates: [
+        { label: "आवेदन प्रारंभ (Start Date)", value: "21 Nov 2026" },
+        { label: "अंतिम तिथि (Last Date)", value: "21 Dec 2026" }
+      ]
+    }
+  ],
+  admitCards: [
+    {
+      id: "ugc-net-dec-2026-admit",
+      title: "NTA UGC NET December 2026 Exam Schedule & City Intimation Slip",
+      shortTitle: "UGC NET Dec 2026 Exam Date & City Slip",
+      category: "admit-card",
+      organization: "National Testing Agency (NTA)",
+      postDate: "05 Dec 2026",
+      lastDate: "Exam: 14-21 Dec 2026",
+      isOpen: true,
+      badge: "🎫 Admit Card",
+      badgeType: "hot",
+      applyLink: "https://ugcnet.nta.nic.in",
+      officialWebsite: "https://ugcnet.nta.nic.in"
+    },
+    {
+      id: "mp-police-constable-7500-admit-card",
+      title: "MP Police Constable (7,500 Posts) Revised Exam Date & Admit Card 2026",
+      shortTitle: "MP Police Constable 7,500 Admit Card 2026",
+      category: "admit-card",
+      organization: "MP Employees Selection Board (MPESB)",
+      postDate: "04 Dec 2026",
+      lastDate: "Exam Starts: 09 Dec 2026",
+      isOpen: true,
+      badge: "🎫 Exam 09 Dec",
+      badgeType: "hot",
+      applyLink: "https://esb.mp.gov.in",
+      officialWebsite: "https://esb.mp.gov.in"
+    },
+    {
+      id: "bssc-steno-city-slip-2026",
+      title: "Bihar BSSC Stenographer 2026 Exam City Slip & Admit Card",
+      shortTitle: "BSSC Stenographer Admit Card 2026",
+      category: "admit-card",
+      organization: "Bihar Staff Selection Commission (BSSC)",
+      postDate: "02 Dec 2026",
+      lastDate: "Exam: 08 Dec 2026",
+      isOpen: true,
+      badge: "🎫 Exam Tomorrow",
+      badgeType: "hot",
+      applyLink: "https://bssc.bihar.gov.in",
+      officialWebsite: "https://bssc.bihar.gov.in"
+    },
+    {
+      id: "rrb-ntpc-ug-cbtst-admit-card-2026",
+      title: "Railway RRB NTPC UG Level 2 & 3 CBTST Typing Test Admit Card 2026",
+      shortTitle: "RRB NTPC UG Typing Admit Card 2026",
+      category: "admit-card",
+      organization: "Railway Recruitment Board (RRB)",
+      postDate: "04 Dec 2026",
+      lastDate: "Admit Card Live",
+      isOpen: true,
+      badge: "🚆 Live Now",
+      badgeType: "new",
+      applyLink: "https://www.rrbcdg.gov.in",
+      officialWebsite: "https://www.rrbcdg.gov.in"
+    }
+  ],
   results: [],
 
   answerKeys: [
@@ -538,7 +818,7 @@ const SARKARI_DATA = {
     { id: "notice-rrc-cr-pdf", title: "RRC Central Railway Trade Apprentice 2026 Official Notification PDF (2,861 Posts)", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "Railway Recruitment Cell", downloadUrl: "https://www.rrccr.com" },
     { id: "notice-uksssc-police-pdf", title: "UKSSSC Uttarakhand Police Constable 2026 Official Recruitment Notification (1,694 Posts)", category: "notifications", postDate: "22 Nov 2026", fileType: "PDF", org: "UKSSSC", downloadUrl: "https://sssc.uk.gov.in" },
     { id: "notice-uppsc-pcs-j-pdf", title: "UPPSC Civil Judge (PCS-J) 2026 Official Notification & Exam Scheme (365 Posts)", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPPSC", downloadUrl: "https://uppsc.up.nic.in" },
-    { id: "notice-upsssc-pet-pdf", title: "UPSSSC PET 2026 Official Scorecard & Normalized Cutoff Notice", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPSSSC", downloadUrl: "http://upsssc.gov.in" }
+    { id: "notice-upsssc-pet-pdf", title: "UPSSSC PET 2026 Official Scorecard & Normalized Cutoff Notice", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPSSSC", downloadUrl: "https://upsssc.gov.in" }
   ]
 };
 
