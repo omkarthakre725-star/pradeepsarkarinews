@@ -136,7 +136,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="job-details.html?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -452,7 +452,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item ${isPast ? 'archived-item' : ''}" id="item-${item.id}">
       <span class="item-bullet" style="${isPast ? 'color:var(--text-muted);' : ''}">${isPast ? '●' : '➤'}</span>
       <div class="item-content">
-        <a class="item-link" href="job-details.html?id=${item.id}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
+        <a class="item-link" href="/job-details?id=${item.id}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -632,7 +632,7 @@ function setupModal() {
 
 function openJobDetailModal(id) {
   // Direct navigation without popup
-  window.location.href = `job-details.html?id=${encodeURIComponent(id)}`;
+  window.location.href = `/job-details?id=${encodeURIComponent(id)}`;
 }
 
 function closeJobDetailModal() {
@@ -733,7 +733,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="job-details.html?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -941,7 +941,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="job-details.html?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>

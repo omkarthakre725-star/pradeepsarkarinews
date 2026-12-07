@@ -832,7 +832,7 @@ const CPCT_ENGINE = {
       }
     }
 
-    const shareText = `🎯 मैंने Pradeep Sarkari News पर ऑल इंडिया CPCT टाइपिंग टेस्ट दिया!%0A👤 नाम: ${this.state.candidateName}%0A⚡ नेट स्पीड: ${metrics.netWpm} WPM%0A🎯 एक्यूरेसी: ${metrics.accuracy}%%%0A🏆 परिणाम: ${isPassed ? 'QUALIFIED (सफल)' : 'PARTICIPATED'}%0A👉 100% फ्री में टेस्ट दें: ${window.location.origin}/cpct-typing.html`;
+    const shareText = `🎯 मैंने Pradeep Sarkari News पर ऑल इंडिया CPCT टाइपिंग टेस्ट दिया!%0A👤 नाम: ${this.state.candidateName}%0A⚡ नेट स्पीड: ${metrics.netWpm} WPM%0A🎯 एक्यूरेसी: ${metrics.accuracy}%%%0A🏆 परिणाम: ${isPassed ? 'QUALIFIED (सफल)' : 'PARTICIPATED'}%0A👉 100% फ्री में टेस्ट दें: ${window.location.origin}/cpct-typing`;
     const shareBtn = document.getElementById('certShareWhatsappBtn');
     if (shareBtn) {
       shareBtn.href = `https://api.whatsapp.com/send?text=${shareText}`;
