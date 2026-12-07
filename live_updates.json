@@ -8,7 +8,7 @@
     "postDate": "07 Dec 2026",
     "lastDate": "अधिसूचना देखें (Check Notice)",
     "isOpen": false,
-    "totalVacancy": "1,265 Posts",
+    "totalVacancy": "Check Official Notification",
     "badge": "⚡ JUST IN / अभी-अभी जारी",
     "badgeType": "hot",
     "qualification": "10th / 12th / Graduate (Refer to official notice)",
@@ -17,7 +17,7 @@
     "officialWebsite": "https://www.rrbapply.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:54.503Z",
+    "discoveredAt": "2026-12-07T14:57:25.454Z",
     "description": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -50,7 +50,7 @@
     "officialWebsite": "https://bssc.bihar.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:55.374Z",
+    "discoveredAt": "2026-12-07T14:57:25.849Z",
     "description": "BSSC Stenographer Answer Key 2026: बिहार स्टेनोग्राफर भर्ती की आंसर-की और रिस्पॉन्स शीट bssc.bihar.gov.in पर जल्द जारी, देखें — Bihar Staff Selection Commission (BSSC) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -83,45 +83,12 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:55.375Z",
+    "discoveredAt": "2026-12-07T14:57:25.849Z",
     "description": "BSF Tradesman Answer Key 2026 OUT: बीएसएफ ट्रेड्समैन आंसर की जारी, ये रहा Response Sheet PDF लिंक — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
         "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-mppoliceconstableadmitcard20",
-    "title": "MP Police Constable Admit Card 2026: इस डायरेक्ट लिंक से डाउनलोड करें एडमिट कार्ड PDF",
-    "shortTitle": "MP Police Constable Admit Card 2026: इस डायरेक्ट लिं...",
-    "category": "admit-card",
-    "organization": "MP Employees Selection Board (MP ESB)",
-    "postDate": "07 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://esb.mp.gov.in",
-    "officialWebsite": "https://esb.mp.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:55.375Z",
-    "description": "MP Police Constable Admit Card 2026: इस डायरेक्ट लिंक से डाउनलोड करें एडमिट कार्ड PDF — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
-        "url": "https://esb.mp.gov.in",
         "type": "primary"
       },
       {
@@ -149,8 +116,74 @@
     "officialWebsite": "https://www.ibps.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:55.375Z",
+    "discoveredAt": "2026-12-07T14:57:25.849Z",
     "description": "IBPS Clerk Result 2026: जल्द आ सकता है बड़ा अपडेट — Institute of Banking Personnel Selection (IBPS) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
+        "url": "https://www.ibps.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-mppoliceconstableadmitcard20",
+    "title": "MP Police Constable Admit Card 2026: इस डायरेक्ट लिंक से डाउनलोड करें एडमिट कार्ड PDF",
+    "shortTitle": "MP Police Constable Admit Card 2026: इस डायरेक्ट लिं...",
+    "category": "admit-card",
+    "organization": "MP Employees Selection Board (MP ESB)",
+    "postDate": "07 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://esb.mp.gov.in",
+    "officialWebsite": "https://esb.mp.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-07T14:57:25.849Z",
+    "description": "MP Police Constable Admit Card 2026: इस डायरेक्ट लिंक से डाउनलोड करें एडमिट कार्ड PDF — MP Employees Selection Board (MP ESB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
+        "url": "https://esb.mp.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ibpssomainsresult2026downloa",
+    "title": "IBPS SO Mains Result 2026: Download Specialist Officer Score Card PDF at ibps.in - Link Active Shortly",
+    "shortTitle": "IBPS SO Mains Result 2026: Download Specialist Offic...",
+    "category": "results",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "postDate": "07 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.ibps.in",
+    "officialWebsite": "https://www.ibps.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-07T14:57:26.203Z",
+    "description": "IBPS SO Mains Result 2026: Download Specialist Officer Score Card PDF at ibps.in - Link Active Shortly — Institute of Banking Personnel Selection (IBPS) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
@@ -182,7 +215,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.652Z",
+    "discoveredAt": "2026-12-07T14:57:26.565Z",
     "description": "BSF Constable Tradesman Answer Key 2026 Out at rectt.bsf.gov.in: Know how to download response sheet and raise objections — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -215,7 +248,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.652Z",
+    "discoveredAt": "2026-12-07T14:57:26.565Z",
     "description": "BSF Tradesman Answer Key 2026 out today: Response Sheet Link Active @rectt.bsf.gov.in; Check details here — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -248,7 +281,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.653Z",
+    "discoveredAt": "2026-12-07T14:57:26.566Z",
     "description": "BSF Tradesman Answer Key 2026 Out, Response Sheet & Login — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -281,7 +314,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.653Z",
+    "discoveredAt": "2026-12-07T14:57:26.566Z",
     "description": "BSF Constable Tradesman 2026 Answer Key Released at rectt.bsf.gov.in — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -314,7 +347,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.654Z",
+    "discoveredAt": "2026-12-07T14:57:26.566Z",
     "description": "BSF Tradesman Answer Key 2026 Out at rectt.bsf.gov.in: Download Constable Tradesman Response Sheet & Raise Objection — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -347,7 +380,7 @@
     "officialWebsite": "https://rectt.bsf.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.654Z",
+    "discoveredAt": "2026-12-07T14:57:26.566Z",
     "description": "BSF Constable Tradesman Result 2026: Check Written Exam Result, Merit List PDF — Border Security Force (BSF) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -380,7 +413,7 @@
     "officialWebsite": "https://www.rrbapply.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-07T14:04:56.655Z",
+    "discoveredAt": "2026-12-07T14:57:26.566Z",
     "description": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT — Railway Recruitment Board (RRB) की आधिकारिक सूचना, पात्रता व आवेदन लिंक।",
     "links": [
       {
@@ -4311,68 +4344,6 @@
       {
         "title": "आधिकारिक पोर्टल (National Portal of India)",
         "url": "https://india.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-nitiaayogassistantwelfar",
-    "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
-    "shortTitle": "NITI Aayog Assistant Welfare Officer Recruitment 202...",
-    "category": "latest-jobs",
-    "organization": "Directorate General of Training (DGT / NCVT)",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": true,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "ITI Certificate in Relevant Trade",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.ncvtmis.gov.in",
-    "officialWebsite": "https://www.ncvtmis.gov.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "NCVT MIS ITI",
-    "verificationBadge": "✅ NCVT MIS ITI आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T10:55:18.090463",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline — Directorate General of Training (DGT / NCVT) की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (NCVT MIS ITI)",
-        "url": "https://www.ncvtmis.gov.in",
         "type": "primary"
       },
       {
