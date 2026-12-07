@@ -1297,8 +1297,9 @@
 
     function updateJobSEOAndSchema(item) {
       const pageUrl = `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(item.id)}`;
-      const titleText = `${item.title} - Pradeep Sarkari News`;
-      const descText = `${item.title} (${item.organization || 'Govt of India'}). Total Posts: ${item.totalVacancy || 'Check Notice'}. Last Date: ${item.lastDate || 'Check Official Portal'}. Eligibility: ${item.qualification || 'Check Notification'}.`;
+      const dateHook = (item.lastDate && !/check|अधिसूचना|closed/i.test(item.lastDate)) ? ` (Last Date: ${item.lastDate})` : '';
+      const titleText = `${item.title}${dateHook} — Direct Link & Full Details`;
+      const descText = `${item.title}: Check Official Notification, ${item.totalVacancy || 'Vacancy Details'}, Last Date (${item.lastDate || 'Official Notice'}), Age Limit, Fee, Eligibility & Direct Apply Online Link on Pradeep Sarkari News.`;
 
       const setMeta = (id, attr, val) => {
         const el = document.getElementById(id);
@@ -1450,7 +1451,7 @@
         return;
       }
 
-      document.title = `${item.title} - Pradeep Sarkari News`;
+      document.title = `${item.title}${(item.lastDate && !/check|अधिसूचना|closed/i.test(item.lastDate)) ? ` (Last Date: ${item.lastDate})` : ''} — Direct Link | Pradeep Sarkari News`;
       updateJobSEOAndSchema(item);
       const bcCat = document.getElementById('breadcrumbCategory');
       if (bcCat) bcCat.textContent = item.category ? item.category.toUpperCase() : 'RECRUITMENT';
