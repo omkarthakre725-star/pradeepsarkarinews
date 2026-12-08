@@ -744,6 +744,7 @@ button {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+  align-items: start;
 }
 
 /* Desktop Mode: 3 columns side-by-side in order: Admit Card, Result, Latest Job */
@@ -1167,6 +1168,7 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 18px;
+  align-items: start;
 }
 
 @media (min-width: 640px) {
