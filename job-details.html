@@ -46,6 +46,7 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <link rel="dns-prefetch" href="https://www.amazon.in">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://www.amazon.in">
@@ -1229,9 +1230,24 @@
   <script src="js/data-admit-cards.js?v=20261208" defer></script>
   <script src="js/data-results.js?v=20261208" defer></script>
   <script src="js/auto-fetch.js?v=20261208" defer></script>
-  <script src="js/test-questions.js?v=20261208" defer></script>
-  <script src="js/test-series.js?v=20261208" defer></script>
-  <script src="js/ebook-store.js?v=20261208" defer></script>
+  <script>
+    // Lazy-load optional heavy modules (~290 KB) after page is interactive for <1s load
+    window.addEventListener('load', () => {
+      const loadOpt = () => {
+        ['js/test-questions.js?v=20261208', 'js/test-series.js?v=20261208', 'js/ebook-store.js?v=20261208'].forEach(src => {
+          const s = document.createElement('script');
+          s.src = src;
+          s.async = false;
+          document.body.appendChild(s);
+        });
+      };
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadOpt, { timeout: 1200 });
+      } else {
+        setTimeout(loadOpt, 800);
+      }
+    });
+  </script>
   <script>
     function shareCurrentJob(platform) {
       const title = (document.getElementById('postTitle')?.textContent || document.title).trim();
@@ -2063,6 +2079,60 @@
         closingPara = `इस अपडेट से जुड़ी अगली तिथि व विस्तृत कार्यक्रम (<strong>${lastDate}</strong>) की घोषणा <strong>${org}</strong> द्वारा आधिकारिक पोर्टल <strong>${portalHost}</strong> पर की जाएगी। हम समय-समय पर इस पेज को नवीनतम सूचना के साथ अपडेट करते रहते हैं ताकि आपको भटकना न पड़े।`;
       }
 
+      let stepsHeading = `${title} — आवेदन करने की चरणबद्ध प्रक्रिया (Step-by-Step Guide)`;
+      let stepsList = [];
+      if (cat === 'admit-card') {
+        stepsHeading = `${title} — एडमिट कार्ड डाउनलोड करने के आसान चरण`;
+        stepsList = [
+          `सबसे पहले <strong>${org}</strong> के आधिकारिक पोर्टल <strong>${portalHost}</strong> पर जाएं (या ऊपर दिए गए डायरेक्ट एडमिट कार्ड लिंक पर क्लिक करें)।`,
+          `होमपेज पर "Admit Card / Hall Ticket / Exam City Slip" सेक्शन में <strong>${title}</strong> का लिंक चुनें।`,
+          `अपना रजिस्ट्रेशन नंबर, रोल नंबर या जन्मतिथि (DOB) और कैप्चा कोड दर्ज करके सबमिट करें।`,
+          `स्क्रीन पर एडमिट कार्ड खुलने के बाद अपना नाम, परीक्षा केंद्र, दिनांक व समय जांचें और कम से कम 2 प्रिंटआउट निकाल लें।`
+        ];
+      } else if (cat === 'results') {
+        stepsHeading = `${title} — रिजल्ट व मेरिट लिस्ट चेक करने की प्रक्रिया`;
+        stepsList = [
+          `आधिकारिक वेबसाइट <strong>${portalHost}</strong> पर जाएं या ऊपर दिए गए "Check Result" बटन का उपयोग करें।`,
+          `Result / Merit List सेक्शन में जाकर <strong>${title}</strong> के PDF या स्कोरकार्ड लिंक को खोलें।`,
+          `PDF में अपना रोल नंबर/नाम खोजें (Ctrl+F) या लॉगिन करके अपना स्कोरकार्ड व नॉर्मलाइज्ड मार्क्स देखें।`,
+          `चयनित होने की स्थिति में आगे के डॉक्यूमेंट वेरिफिकेशन (DV) या मेडिकल राउंड के लिए स्कोरकार्ड सेव कर लें।`
+        ];
+      } else if (cat === 'answer-key') {
+        stepsHeading = `${title} — उत्तर कुंजी व रिस्पॉन्स शीट मिलान विधि`;
+        stepsList = [
+          `<strong>${org}</strong> की आधिकारिक वेबसाइट <strong>${portalHost}</strong> पर जाकर Answer Key टैब खोलें।`,
+          `अपना रोल नंबर और पासवर्ड/जन्मतिथि दर्ज करके लॉगिन करें और Candidate Response Sheet डाउनलोड करें।`,
+          `आधिकारिक उत्तर कुंजी से अपने सही व गलत उत्तरों का मिलान करके संभावित अंकों की गणना करें।`,
+          `किसी प्रश्न पर आपत्ति होने पर निर्धारित तिथि (<strong>${lastDate}</strong>) से पहले प्रमाणित स्रोत के साथ ऑब्जेक्शन दर्ज करें।`
+        ];
+      } else {
+        stepsList = [
+          `आवेदन से पूर्व <strong>${org}</strong> द्वारा जारी आधिकारिक अधिसूचना में पात्रता (<strong>${qual}</strong>) व आयु सीमा (<strong>${age}</strong>) की पुष्टि करें।`,
+          `<strong>${portalHost}</strong> पर जाकर One-Time Registration (OTR) / न्यू रजिस्ट्रेशन पूरा करें और 10वीं की अंकसूची के अनुसार विवरण भरें।`,
+          `निर्धारित साइज में नवीनतम पासपोर्ट फोटो, स्पष्ट हस्ताक्षर और आवश्यक शैक्षणिक/श्रेणी प्रमाण-पत्र अपलोड करें।`,
+          `शुल्क भुगतान के बाद फॉर्म को अंतिम रूप से सबमिट करें और अंतिम तिथि (<strong>${lastDate}</strong>) से पहले Confirmation PDF सुरक्षित रख लें।`
+        ];
+      }
+
+      const faqs = [
+        {
+          q: `${title} के लिए कुल कितने पद और कौन-कौन आवेदन कर सकता है?`,
+          a: `<strong>${org}</strong> द्वारा जारी इस अपडेट में कुल पद/विवरण <strong>${posts}</strong> है। इसके लिए <strong>${qual}</strong> योग्यता रखने वाले पात्र अभ्यर्थी आवेदन/प्रक्रिया में भाग ले सकते हैं।`
+        },
+        {
+          q: `${title} की अंतिम तिथि या महत्वपूर्ण तारीख क्या है?`,
+          a: `इस प्रक्रिया से जुड़ी मुख्य अंतिम/निर्धारित तिथि <strong>${lastDate}</strong> है। किसी भी संभावित बदलाव या विस्तार की पुष्टि के लिए <strong>${portalHost}</strong> अवश्य देखें।`
+        },
+        {
+          q: `${title} के लिए आयु सीमा (Age Limit) क्या रखी गई है?`,
+          a: `नोटिफिकेशन के अनुसार आयु सीमा <strong>${age}</strong> निर्धारित है। आरक्षित श्रेणियों (OBC/SC/ST/PwBD) को सरकारी नियमों के अनुसार ऊपरी आयु में छूट दी जाती है।`
+        },
+        {
+          q: `${title} का आधिकारिक पोर्टल और सत्यापित लिंक कौन-सा है?`,
+          a: `आप ऊपर दिए गए डायरेक्ट लिंक्स या सीधे <strong>${org}</strong> की आधिकारिक वेबसाइट <strong>${portalHost}</strong> पर जाकर बिना किसी मध्यस्थ के अपनी प्रक्रिया पूरी कर सकते हैं।`
+        }
+      ];
+
       box.innerHTML = `
         <h2 class="content-box-heading" style="margin-bottom:12px;">
           <i class="fas fa-newspaper"></i> ${title} — संपूर्ण विश्लेषण व अभ्यर्थियों के लिए महत्वपूर्ण जानकारी
@@ -2073,9 +2143,32 @@
         <p style="font-size:0.93rem; line-height:1.8; color:var(--text-muted); margin-bottom:12px;">
           ${midPara}
         </p>
-        <p style="font-size:0.93rem; line-height:1.8; color:var(--text-muted); margin-bottom:0;">
+        <p style="font-size:0.93rem; line-height:1.8; color:var(--text-muted); margin-bottom:18px;">
           ${closingPara}
         </p>
+
+        <div style="border-top:1px solid var(--border-color); padding-top:16px; margin-bottom:18px;">
+          <h3 style="font-size:1.02rem; font-weight:800; color:var(--primary-dark); margin-bottom:10px;">
+            <i class="fas fa-list-ol" style="color:#2563eb;"></i> ${stepsHeading}
+          </h3>
+          <ol style="font-size:0.89rem; line-height:1.75; color:var(--text-main); padding-left:20px; margin:0; display:flex; flex-direction:column; gap:6px;">
+            ${stepsList.map(st => `<li>${st}</li>`).join('')}
+          </ol>
+        </div>
+
+        <div style="border-top:1px solid var(--border-color); padding-top:16px;">
+          <h3 style="font-size:1.02rem; font-weight:800; color:var(--primary-dark); margin-bottom:10px;">
+            <i class="fas fa-question-circle" style="color:#dc2626;"></i> ${title} — महत्वपूर्ण प्रश्नोत्तर (FAQ)
+          </h3>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            ${faqs.map((f, idx) => `
+              <details style="background:var(--bg-subtle); border:1px solid var(--border-color); border-radius:8px; padding:10px 14px;" ${idx === 0 ? 'open' : ''}>
+                <summary style="font-weight:700; font-size:0.88rem; color:var(--text-main); cursor:pointer;">${f.q}</summary>
+                <p style="font-size:0.84rem; line-height:1.65; color:var(--text-muted); margin:6px 0 0 0;">${f.a}</p>
+              </details>
+            `).join('')}
+          </div>
+        </div>
       `;
     }
 
