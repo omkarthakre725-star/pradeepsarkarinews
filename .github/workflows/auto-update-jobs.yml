@@ -2,8 +2,10 @@ name: Auto-Update Live Govt Jobs & Dates
 
 on:
   schedule:
-    # Runs automatically every 1 hour (UTC)
-    - cron: '0 * * * *'
+    # Runs automatically 3 times a day (IST): 08:30 AM, 02:00 PM, 07:30 PM
+    - cron: '0 3 * * *'
+    - cron: '30 8 * * *'
+    - cron: '0 14 * * *'
   workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
 
 permissions:
@@ -39,5 +41,5 @@ jobs:
         run: |
           git config --local user.email "bot@pradeepsarkarinews.com"
           git config --local user.name "PSN Auto-Updater Bot"
-          git add live_updates.json android-app/app/src/main/assets/www/live_updates.json sent_telegram_posts.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "⚡ Auto-sync latest govt jobs & Telegram alerts" && git push)
+          git add live_updates.json android-app/app/src/main/assets/www/live_updates.json sent_telegram_posts.json js/data-latest-jobs.js sitemap.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "⚡ Auto-sync latest govt jobs, dates & sitemap" && git push)
