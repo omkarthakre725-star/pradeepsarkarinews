@@ -495,9 +495,16 @@ function renderSingleItemHtml(item, isPast = false) {
 
 function renderServicesList() {
   const container = document.getElementById('colServicesList');
-  if (!container || !SARKARI_DATA.certificatesAndServices) return;
+  if (!container) return;
+  const services = SARKARI_DATA.certificatesAndServices || [];
+  if (services.length === 0) {
+    container.innerHTML = '';
+    toggleColumnAndSectionVisibility(container, false);
+    return;
+  }
+  toggleColumnAndSectionVisibility(container, true);
 
-  container.innerHTML = SARKARI_DATA.certificatesAndServices.map(service => `
+  container.innerHTML = services.map(service => `
     <li class="col-item">
       <span class="item-bullet">➤</span>
       <div class="item-content">
@@ -510,7 +517,7 @@ function renderServicesList() {
         </div>
       </div>
       <div class="item-action-btns">
-        <a href="${service.link}" target="_blank" class="bookmark-job-btn" style="color:var(--primary-light);">
+        <a href="${service.link}" target="_blank" rel="noopener noreferrer" class="bookmark-job-btn" style="color:var(--primary-light);">
           <i class="fas fa-external-link-alt"></i>
         </a>
       </div>

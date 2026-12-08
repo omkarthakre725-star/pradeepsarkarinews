@@ -819,6 +819,17 @@ const SARKARI_DATA = {
     { id: "notice-uksssc-police-pdf", title: "UKSSSC Uttarakhand Police Constable 2026 Official Recruitment Notification (1,694 Posts)", category: "notifications", postDate: "22 Nov 2026", fileType: "PDF", org: "UKSSSC", downloadUrl: "https://sssc.uk.gov.in" },
     { id: "notice-uppsc-pcs-j-pdf", title: "UPPSC Civil Judge (PCS-J) 2026 Official Notification & Exam Scheme (365 Posts)", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPPSC", downloadUrl: "https://uppsc.up.nic.in" },
     { id: "notice-upsssc-pet-pdf", title: "UPSSSC PET 2026 Official Scorecard & Normalized Cutoff Notice", category: "notifications", postDate: "21 Nov 2026", fileType: "PDF", org: "UPSSSC", downloadUrl: "https://upsssc.gov.in" }
+  ],
+
+  certificatesAndServices: [
+    { title: "Aadhaar Card Download, Status & PVC Order (UIDAI)", link: "https://myaadhaar.uidai.gov.in", tag: "UIDAI Official" },
+    { title: "PAN Card New Apply, Correction & Reprint (Protean/NSDL)", link: "https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html", tag: "Income Tax / PAN" },
+    { title: "DigiLocker Verified Marksheet & Certificate Download", link: "https://www.digilocker.gov.in", tag: "Govt Locker" },
+    { title: "Voter ID Card New Registration & Download (ECI)", link: "https://voters.eci.gov.in", tag: "Election Commission" },
+    { title: "Ayushman Bharat Health Card (PM-JAY) Check & Download", link: "https://beneficiary.nha.gov.in", tag: "Health Card" },
+    { title: "Passport Seva Online Application & Appointment Status", link: "https://www.passportindia.gov.in", tag: "MEA India" },
+    { title: "e-Shram Card Registration & UAN Update Portal", link: "https://eshram.gov.in", tag: "Labour Ministry" },
+    { title: "UMANG Unified Govt Services & PF Passbook Portal", link: "https://web.umang.gov.in", tag: "Digital India" }
   ]
 };
 
