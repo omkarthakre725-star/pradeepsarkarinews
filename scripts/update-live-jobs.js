@@ -62,12 +62,39 @@ function isJunkOrSpeculative(title) {
   const t = (title || '').toLowerCase();
   const junkPatterns = [
     'aaj ki sarkari naukri', 'कहीं आपसे छूट', 'सरकारी नौकरी की', 'देरी क्यों',
-    'कब आएगा', 'कब होगा जारी', 'आज जारी हो सकता है', 'हो सकता है',
+    'कब आएगा', 'कब होगा जारी', 'आज जारी हो सकता है', 'हो सकता है', 'आ सकता है',
     'परीक्षा रद्द', 'रिजल्ट रद्द', 'हाईकोर्ट', 'सुनहरा मौका', 'कैलेंडर', 'calendar',
-    'expected soon', 'may be released', 'likely today', 'rumour', 'cancelled', 'postponed',
-    'top 5 ', 'top 10 ', 'sarkari naukri update:', 'live updates:', 'check expected'
+    'expected soon', 'may be released', 'likely today', 'rumour', 'rumor', 'fake', 'cancelled', 'postponed',
+    'top 5 ', 'top 10 ', 'sarkari naukri update:', 'live updates:', 'check expected',
+    'expected cutoff', 'expected cut off', 'kitne number', 'कितने नंबर', 'kya sach', 'answer key soon', 'result soon'
   ];
-  return junkPatterns.some(p => t.includes(p));
+  if (junkPatterns.some(p => t.includes(p))) return true;
+  // Reject outdated year items (2023/2024/2025) unless it's a current 2026 cycle
+  if (/\b(2023|2024|2025)\b/.test(t) && !t.includes('2026') && !t.includes('2027')) return true;
+  return false;
+}
+
+function isConfirmedRelease(title, cat) {
+  if (cat !== 'admit-card' && cat !== 'results' && cat !== 'answer-key') return true;
+  const t = (title || '').toLowerCase();
+  const confirmKeywords = [
+    'out', 'released', 'declared', 'issued', 'available', 'download', 'link active',
+    'schedule', 'exam date', 'city slip', 'city intimation', 'merit list', 'scorecard', 'score card',
+    'जारी', 'घोषित', 'डाउनलोड', 'लिंक', 'तिथि', 'शेड्यूल', 'आंसर की', 'रिस्पॉन्स शीट'
+  ];
+  return confirmKeywords.some(k => t.includes(k));
+}
+
+function extractTotalVacancy(text) {
+  if (!text) return 'Check Official Notification';
+  const m = text.match(/\b(\d{1,3}(?:,\d{3})+|\d{2,6})\s*(?:\+?\s*)?(?:posts?|vacanc(?:y|ies)|seats?|पद|पदों)\b/i);
+  if (m) {
+    const rawNum = parseInt(m[1].replace(/,/g, ''), 10);
+    if (rawNum > 0 && rawNum <= 500000) {
+      return `${rawNum.toLocaleString('en-IN')} Posts`;
+    }
+  }
+  return 'Check Official Notification';
 }
 
 function categorizeItem(title) {
@@ -85,8 +112,14 @@ function categorizeItem(title) {
 function extractOfficialDetails(title) {
   const t = title.toLowerCase();
   if (t.includes('upsssc')) return { org: 'Uttar Pradesh Subordinate Services (UPSSSC)', url: 'https://upsssc.gov.in' };
+  if (t.includes('uppsc')) return { org: 'Uttar Pradesh Public Service Commission (UPPSC)', url: 'https://uppsc.up.nic.in' };
   if (t.includes('bssc')) return { org: 'Bihar Staff Selection Commission (BSSC)', url: 'https://bssc.bihar.gov.in' };
   if (t.includes('bpsc')) return { org: 'Bihar Public Service Commission (BPSC)', url: 'https://bpsc.bihar.gov.in' };
+  if (t.includes('rpsc')) return { org: 'Rajasthan Public Service Commission (RPSC)', url: 'https://rpsc.rajasthan.gov.in' };
+  if (t.includes('rssb') || t.includes('rsmssb')) return { org: 'Rajasthan Staff Selection Board (RSSB)', url: 'https://rssb.rajasthan.gov.in' };
+  if (t.includes('uksssc')) return { org: 'Uttarakhand Subordinate Service Selection Commission (UKSSSC)', url: 'https://sssc.uk.gov.in' };
+  if (t.includes('jkssb')) return { org: 'Jammu & Kashmir Services Selection Board (JKSSB)', url: 'https://jkssb.nic.in' };
+  if (t.includes('hssc')) return { org: 'Haryana Staff Selection Commission (HSSC)', url: 'https://hssc.gov.in' };
   if (t.includes('mp police') || t.includes('mpesb') || t.includes('vyapam')) return { org: 'MP Employees Selection Board (MP ESB)', url: 'https://esb.mp.gov.in' };
   if (t.includes('railway') || t.includes('rrb') || t.includes('rrc')) return { org: 'Railway Recruitment Board (RRB)', url: 'https://www.rrbapply.gov.in' };
   if (t.includes('ssc') || t.includes('staff selection')) return { org: 'Staff Selection Commission (SSC)', url: 'https://ssc.gov.in' };
@@ -94,8 +127,18 @@ function extractOfficialDetails(title) {
   if (t.includes('bsf')) return { org: 'Border Security Force (BSF)', url: 'https://rectt.bsf.gov.in' };
   if (t.includes('cisf')) return { org: 'Central Industrial Security Force (CISF)', url: 'https://cisfrectt.cisf.gov.in' };
   if (t.includes('crpf')) return { org: 'Central Reserve Police Force (CRPF)', url: 'https://rect.crpf.gov.in' };
+  if (t.includes('afcat') || t.includes('air force') || t.includes('iaf')) return { org: 'Indian Air Force (IAF)', url: 'https://afcat.cdac.in' };
+  if (t.includes('indian navy') || t.includes('agniveer navy')) return { org: 'Indian Navy', url: 'https://www.joinindiannavy.gov.in' };
+  if (t.includes('indian army') || t.includes('agniveer army')) return { org: 'Indian Army', url: 'https://joinindianarmy.nic.in' };
+  if (t.includes('drdo')) return { org: 'Defence Research & Development Organisation (DRDO)', url: 'https://www.drdo.gov.in' };
+  if (t.includes('isro')) return { org: 'Indian Space Research Organisation (ISRO)', url: 'https://www.isro.gov.in/Careers.html' };
+  if (t.includes('iocl')) return { org: 'Indian Oil Corporation Limited (IOCL)', url: 'https://iocl.com' };
+  if (t.includes('ongc')) return { org: 'Oil and Natural Gas Corporation (ONGC)', url: 'https://ongcindia.com' };
+  if (t.includes('rbi')) return { org: 'Reserve Bank of India (RBI)', url: 'https://opportunities.rbi.org.in' };
   if (t.includes('sbi')) return { org: 'State Bank of India (SBI)', url: 'https://sbi.co.in/careers' };
   if (t.includes('ibps')) return { org: 'Institute of Banking Personnel Selection (IBPS)', url: 'https://www.ibps.in' };
+  if (t.includes('aiims')) return { org: 'All India Institute of Medical Sciences (AIIMS)', url: 'https://www.aiimsexams.ac.in' };
+  if (t.includes('ugc net') || t.includes('nta') || t.includes('cuet') || t.includes('neet')) return { org: 'National Testing Agency (NTA)', url: 'https://www.nta.ac.in' };
   if (t.includes('ncvt') || t.includes('iti')) return { org: 'Directorate General of Training (NCVT MIS)', url: 'https://www.ncvtmis.gov.in' };
   if (t.includes('police')) return { org: 'State Police Recruitment Board', url: 'https://uppbpb.gov.in' };
   if (t.includes('cbse') || t.includes('ctet')) return { org: 'Central Board of Secondary Education (CBSE)', url: 'https://ctet.nic.in' };
@@ -196,6 +239,7 @@ async function run() {
         for (const item of parsed) {
           if (isJunkOrSpeculative(item.title)) continue;
           const cat = categorizeItem(item.title);
+          if (!isConfirmedRelease(item.title, cat)) continue;
           const { org, url } = extractOfficialDetails(item.title);
           if (org === 'Government Recruitment Board') continue; // Strict: ignore unrecognized/generic blog items
           const slug = item.title.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 28);
@@ -211,6 +255,7 @@ async function run() {
           if ((cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship') && (!verifiedLastDate || hasClosed)) {
             continue;
           }
+          const totalVacancy = extractTotalVacancy(`${item.title} ${item.description || ''}`);
           const isOpen = (cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship') && !!verifiedLastDate && !hasClosed;
           fetchedItems.push({
             id: `psn-${slug || Date.now()}`,
@@ -221,7 +266,7 @@ async function run() {
             postDate: formattedDate,
             lastDate: verifiedLastDate || 'अधिसूचना देखें (Check Notice)',
             isOpen: isOpen,
-            totalVacancy: 'Check Official Notification',
+            totalVacancy: totalVacancy,
             badge: '⚡ JUST IN / अभी-अभी जारी',
             badgeType: 'hot',
             qualification: '10th / 12th / Graduate (Refer to official notice)',
@@ -271,6 +316,36 @@ async function run() {
   fs.writeFileSync(LIVE_JSON_PATH, JSON.stringify(finalList, null, 2), 'utf8');
   if (fs.existsSync(path.dirname(ANDROID_LIVE_JSON_PATH))) {
     fs.writeFileSync(ANDROID_LIVE_JSON_PATH, JSON.stringify(finalList, null, 2), 'utf8');
+  }
+
+  // Auto-mark expired jobs in js/data-latest-jobs.js as isOpen: false
+  const jobsJsPath = path.join(ROOT_DIR, 'js', 'data-latest-jobs.js');
+  if (fs.existsSync(jobsJsPath)) {
+    let jobsTxt = fs.readFileSync(jobsJsPath, 'utf8');
+    let jobsChanged = 0;
+    jobsTxt = jobsTxt.replace(/(lastDate:\s*["']([^"']+)["']\s*,\s*\r?\n\s*isOpen:\s*)true/g, (full, prefix, ldVal) => {
+      if (isDateExpired(ldVal)) {
+        jobsChanged++;
+        return `${prefix}false`;
+      }
+      return full;
+    });
+    if (jobsChanged > 0) {
+      fs.writeFileSync(jobsJsPath, jobsTxt, 'utf8');
+      console.log(`🔒 Auto-closed ${jobsChanged} expired job(s) in js/data-latest-jobs.js.`);
+    }
+  }
+
+  // Auto-update sitemap.xml <lastmod> to today's IST date so Google sees daily active updates
+  const sitemapPath = path.join(ROOT_DIR, 'sitemap.xml');
+  if (fs.existsSync(sitemapPath)) {
+    const todayIso = getTodayIST().toISOString().slice(0, 10);
+    const smOrig = fs.readFileSync(sitemapPath, 'utf8');
+    const smNew = smOrig.replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, `<lastmod>${todayIso}</lastmod>`);
+    if (smNew !== smOrig) {
+      fs.writeFileSync(sitemapPath, smNew, 'utf8');
+      console.log(`🗺️ Updated sitemap.xml lastmod dates to ${todayIso}.`);
+    }
   }
 
   console.log(`✅ Updated live_updates.json: ${finalList.length} total items (${fetchedItems.length} fetched from RSS).`);
