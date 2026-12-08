@@ -1,6 +1,6 @@
 /**
  * Pradeep Sarkari News - Comprehensive Notification-Grade Job Database
- * 100% Verified with Official Portals, Sarkari Result & Live 2026-27 Notifications.
+ * 100% Verified with Official Portals & Live 2026-27 Notifications.
  * Current Session: 2026 - 2027
  */
 

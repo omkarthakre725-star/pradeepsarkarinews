@@ -295,6 +295,19 @@ function getVacancyPopularityScore(item) {
   return score;
 }
 
+function toggleColumnAndSectionVisibility(container, hasItems) {
+  const colBox = container ? container.closest('.sarkari-col') : null;
+  if (!colBox) return;
+  colBox.style.display = hasItems ? '' : 'none';
+
+  const parentSection = colBox.closest('section');
+  if (parentSection) {
+    const allCols = Array.from(parentSection.querySelectorAll('.sarkari-col'));
+    const anyVisible = allCols.some(c => c.style.display !== 'none');
+    parentSection.style.display = anyVisible ? '' : 'none';
+  }
+}
+
 function renderColumnList(containerId, items, categoryType, searchQuery = '') {
   const container = document.getElementById(containerId);
   if (!container) return;
@@ -310,7 +323,8 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
   }
 
   if (filtered.length === 0) {
-    container.innerHTML = `<li class="col-item" style="color:var(--text-muted); font-size:0.85rem; justify-content:center; padding:18px 10px;">No updates found.</li>`;
+    container.innerHTML = '';
+    toggleColumnAndSectionVisibility(container, false);
     return;
   }
 
@@ -337,6 +351,13 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
     return true;
   });
   const pastItems = filtered.filter(item => isItemExpiredOrPast(item));
+
+  if (activeItems.length === 0 && pastItems.length === 0) {
+    container.innerHTML = '';
+    toggleColumnAndSectionVisibility(container, false);
+    return;
+  }
+  toggleColumnAndSectionVisibility(container, true);
 
   // Sort Active Updates (User instruction: "jo form sahi me open hai or last date clear hai usko upar dikhao baki sab niche"):
   // 1. Tier 3: Open AND Clear specific deadline date (shown at the VERY TOP)
