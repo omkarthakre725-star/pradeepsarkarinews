@@ -16,41 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setupScrollTop();
   updateLiveTime();
   removeNetlifyPoweredByBadge();
-  initCookieConsentBanner();
 });
-
-function getJobDetailUrl(item) {
-  if (!item || !item.id) return '/job-details';
-  const idStr = String(item.id);
-  const isHttp = typeof window !== 'undefined' && window.location && window.location.protocol.startsWith('http');
-  const isStaticCurated = isHttp && !idStr.startsWith('psn-') && !item.isAutoFetched && !item.isCustomAdmin;
-  if (isStaticCurated) {
-    return `/jobs/${encodeURIComponent(idStr)}`;
-  }
-  return `/job-details?id=${encodeURIComponent(idStr)}`;
-}
-
-function initCookieConsentBanner() {
-  try {
-    if (localStorage.getItem('psn_cookie_consent')) return;
-    const banner = document.createElement('div');
-    banner.id = 'psnCookieConsent';
-    banner.style.cssText = 'position:fixed;bottom:14px;left:14px;right:14px;max-width:680px;margin:0 auto;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:99990;box-shadow:0 10px 30px rgba(0,0,0,0.35);font-size:0.82rem;line-height:1.45;';
-    banner.innerHTML = `
-      <div style="flex:1;min-width:220px;">
-        हम बेहतर अनुभव और Google AdSense विज्ञापनों के लिए कुकीज़ का उपयोग करते हैं। <a href="/privacy-policy" style="color:#60a5fa;text-decoration:underline;font-weight:700;">Privacy Policy</a>
-      </div>
-      <div style="display:flex;gap:8px;align-items:center;">
-        <button type="button" id="psnAcceptCookiesBtn" style="background:#16a34a;color:#fff;border:none;padding:7px 14px;border-radius:7px;font-weight:700;cursor:pointer;">Accept</button>
-      </div>
-    `;
-    document.body.appendChild(banner);
-    document.getElementById('psnAcceptCookiesBtn')?.addEventListener('click', () => {
-      localStorage.setItem('psn_cookie_consent', 'accepted');
-      banner.remove();
-    });
-  } catch (e) {}
-}
 
 /* ========================================================
    1. THEME TOGGLE (DARK / LIGHT MODE)
@@ -170,7 +136,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="${getJobDetailUrl(item)}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -187,30 +153,39 @@ function renderHotHighlights() {
 /* ========================================================
    5. RENDER COLUMNS (RESULTS, ADMIT CARD, JOBS, ETC.)
    ======================================================== */
-function mergeCategoryItems(category, manualList, customPosts, autoPosts) {
-  const manual = Array.isArray(manualList) ? manualList : [];
-  const custom = (customPosts || []).filter(p => p && p.category === category);
-  const auto = (autoPosts || []).filter(p => p && p.category === category);
-  if (typeof deduplicateSarkariItems === 'function') {
-    return deduplicateSarkariItems(auto, [...custom, ...manual]);
+function dedupeCategoryItems(items) {
+  const seenIds = new Set();
+  const seenTopics = new Set();
+  const out = [];
+  for (const it of items) {
+    if (!it || !it.id) continue;
+    if (seenIds.has(it.id)) continue;
+    const topic = (it.title || it.shortTitle || '').toLowerCase()
+      .replace(/\b(2025|2026|2027|out|today|released|declared|issued|check|download|pdf|link|active|notice|notification|apply|online|offline|recruitment|bharti|exam|date|schedule|answer|key|admit|card|result|merit|list|response|sheet|know|how|to|raise|objection|direct|here|for|at|in|on|the|and|with|from|vacancies|posts|form|live)\b/g, ' ')
+      .replace(/[^a-z0-9\u0900-\u097F]/g, '')
+      .slice(0, 26);
+    if (topic.length >= 8 && seenTopics.has(topic)) continue;
+    seenIds.add(it.id);
+    if (topic.length >= 8) seenTopics.add(topic);
+    out.push(it);
   }
-  return [...custom, ...manual, ...auto];
+  return out;
 }
 
 function renderAllColumns(filterCategory = 'all', searchQuery = '') {
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
   
-  // Combine all sources per category with strict ID, title, and topic deduplication
-  const allJobs = mergeCategoryItems('latest-jobs', SARKARI_DATA.jobs, customPosts, autoPosts);
-  const allAdmit = mergeCategoryItems('admit-card', SARKARI_DATA.admitCards, customPosts, autoPosts);
-  const allResults = mergeCategoryItems('results', SARKARI_DATA.results, customPosts, autoPosts);
-  const allKeys = mergeCategoryItems('answer-key', SARKARI_DATA.answerKeys, customPosts, autoPosts);
-  const allSyllabus = mergeCategoryItems('syllabus', SARKARI_DATA.syllabus, customPosts, autoPosts);
-  const allAdmission = mergeCategoryItems('admission', SARKARI_DATA.admissions, customPosts, autoPosts);
-  const allIti = mergeCategoryItems('iti', SARKARI_DATA.itiUpdates, customPosts, autoPosts);
-  const allScholarships = mergeCategoryItems('scholarship', SARKARI_DATA.scholarships, customPosts, autoPosts);
-  const allNotices = mergeCategoryItems('notifications', SARKARI_DATA.officialNotifications, customPosts, autoPosts);
+  // Curated SARKARI_DATA takes priority over duplicate RSS autoPosts so verified dates/vacancies win!
+  const allJobs = dedupeCategoryItems([...SARKARI_DATA.jobs, ...customPosts.filter(p => p.category === 'latest-jobs'), ...autoPosts.filter(p => p.category === 'latest-jobs')]);
+  const allAdmit = dedupeCategoryItems([...SARKARI_DATA.admitCards, ...customPosts.filter(p => p.category === 'admit-card'), ...autoPosts.filter(p => p.category === 'admit-card')]);
+  const allResults = dedupeCategoryItems([...SARKARI_DATA.results, ...customPosts.filter(p => p.category === 'results'), ...autoPosts.filter(p => p.category === 'results')]);
+  const allKeys = dedupeCategoryItems([...SARKARI_DATA.answerKeys, ...customPosts.filter(p => p.category === 'answer-key'), ...autoPosts.filter(p => p.category === 'answer-key')]);
+  const allSyllabus = dedupeCategoryItems([...SARKARI_DATA.syllabus, ...customPosts.filter(p => p.category === 'syllabus'), ...autoPosts.filter(p => p.category === 'syllabus')]);
+  const allAdmission = dedupeCategoryItems([...SARKARI_DATA.admissions, ...customPosts.filter(p => p.category === 'admission'), ...autoPosts.filter(p => p.category === 'admission')]);
+  const allIti = dedupeCategoryItems([...(SARKARI_DATA.itiUpdates || []), ...autoPosts.filter(p => p.category === 'iti')]);
+  const allScholarships = dedupeCategoryItems([...(SARKARI_DATA.scholarships || []), ...autoPosts.filter(p => p.category === 'scholarship')]);
+  const allNotices = dedupeCategoryItems([...(SARKARI_DATA.officialNotifications || []), ...autoPosts.filter(p => p.category === 'notifications')]);
 
   renderColumnList('colResultsList', allResults, 'results', searchQuery);
   renderColumnList('colAdmitCardList', allAdmit, 'admit-card', searchQuery);
@@ -495,17 +470,19 @@ function renderSingleItemHtml(item, isPast = false) {
 
   let dateBadgeHtml = '';
   if (isPast) {
-    dateBadgeHtml = `<span class="form-status-badge expired"><i class="fas fa-history"></i> Closed / समाप्त</span>`;
+    const pastDateLabel = cleanDate || item.postDate || '';
+    dateBadgeHtml = `<span class="form-status-badge expired"><i class="fas fa-history"></i> Closed${pastDateLabel ? ` (${pastDateLabel})` : ' / समाप्त'}</span>`;
   } else if (!isOpen) {
-    const scheduleText = item.lastDate || 'Not Open';
-    dateBadgeHtml = `<span class="form-status-badge not-open" style="font-weight:600;"><i class="fas fa-calendar-alt"></i> ${scheduleText}</span>`;
+    const fallbackPostDate = item.postDate ? `${item.postDate} • ` : '';
+    const scheduleText = cleanDate ? `Last: ${cleanDate}` : `${fallbackPostDate}${item.lastDate || 'Check Official Notice'}`;
+    dateBadgeHtml = `<span class="form-status-badge not-open" style="font-weight:600;"><i class="far fa-calendar-alt"></i> ${scheduleText}</span>`;
   } else {
     // Open Form: Display Last Date & Extended tag if extended (Never "form chalu hai")
     const extPill = isExtended ? `<span class="extended-tag"><i class="fas fa-hourglass-half"></i> Extended</span>` : '';
-    const displayDate = cleanDate || item.lastDate || 'आधिकारिक पोर्टल देखें';
+    const displayDate = cleanDate || item.lastDate || item.postDate || 'आधिकारिक पोर्टल देखें';
     const hasPrefix = /^(last|exam|result|admit|date|अंतिम|परीक्षा|आवेदन|अधिसूचना)/i.test(displayDate) || displayDate.includes(':');
     const datePrefix = hasPrefix ? '' : 'Last: ';
-    const startPrefix = item.startDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Start: ${item.startDate} •</span>` : '';
+    const startPrefix = item.startDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Start: ${item.startDate} •</span>` : (item.postDate && !cleanDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Date: ${item.postDate} •</span>` : '');
     dateBadgeHtml = `
       <span class="last-date-badge ${isExtended ? 'extended' : ''}" title="आवेदन / परीक्षा तिथि" style="word-break: normal;">
         <i class="far fa-calendar-alt"></i> ${startPrefix}${datePrefix}<strong>${displayDate}</strong> ${extPill}
@@ -517,7 +494,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item ${isPast ? 'archived-item' : ''}" id="item-${item.id}">
       <span class="item-bullet" style="${isPast ? 'color:var(--text-muted);' : ''}">${isPast ? '●' : '➤'}</span>
       <div class="item-content">
-        <a class="item-link" href="${getJobDetailUrl(item)}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
+        <a class="item-link" href="/job-details?id=${item.id}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -654,7 +631,7 @@ function filterViewByQualification(qualKey) {
   // Filter items in each column by qualification
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
-  const allJobs = mergeCategoryItems('latest-jobs', SARKARI_DATA.jobs, customPosts, autoPosts);
+  const allJobs = [...autoPosts.filter(p => p.category === 'latest-jobs'), ...customPosts.filter(p => p.category === 'latest-jobs'), ...SARKARI_DATA.jobs];
 
   const matched = allJobs.filter(j => {
     const qual = (j.qualification || '').toLowerCase();
@@ -704,7 +681,7 @@ function setupModal() {
 
 function openJobDetailModal(id) {
   // Direct navigation without popup
-  window.location.href = getJobDetailUrl({ id });
+  window.location.href = `/job-details?id=${encodeURIComponent(id)}`;
 }
 
 function closeJobDetailModal() {
@@ -805,7 +782,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="${getJobDetailUrl(item)}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -1013,7 +990,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${getJobDetailUrl(j)}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>
