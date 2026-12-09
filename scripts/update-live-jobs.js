@@ -276,7 +276,7 @@ async function run() {
             isOfficialVerified: true,
             isJustIn: true,
             discoveredAt: new Date().toISOString(),
-            description: `${item.title} — ${org} की आधिकारिक सूचना, पात्रता व आवेदन लिंक।`,
+            description: `${item.title} — ${org} द्वारा जारी आधिकारिक अपडेट (${formattedDate})। कुल पद/विवरण: ${totalVacancy}, अंतिम/निर्धारित तिथि: ${verifiedLastDate || 'आधिकारिक पोर्टल देखें'}। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।`,
             links: [
               { title: `आधिकारिक पोर्टल (${org})`, url: url, type: 'primary' },
               { title: 'National Portal of India', url: 'https://india.gov.in', type: 'outline' }
