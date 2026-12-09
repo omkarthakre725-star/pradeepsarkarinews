@@ -146,6 +146,7 @@ function openTestSeriesModal(preSelectedCat = null) {
 function closeTestSeriesModal() {
   clearInterval(currentTestState.timerInterval);
   currentTestState.testActive = false;
+  exitCBTFullscreen();
   const modal = document.getElementById('testSeriesModal');
   if (modal) modal.remove();
   document.body.style.overflow = 'auto';
@@ -154,13 +155,107 @@ function closeTestSeriesModal() {
 function handleTestModalBackdrop(e) {
   if (e.target.id === 'testSeriesModal') {
     if (currentTestState.testActive) {
-      if (confirm('⚠️ क्या आप वाकई चालू टेस्ट छोड़ना चाहते हैं? आपकी प्रगति सुरक्षित नहीं होगी।')) {
-        closeTestSeriesModal();
-      }
-    } else {
-      closeTestSeriesModal();
+      showCBTCheatingAlert('⚠️ परीक्षा के दौरान स्क्रीन से बाहर क्लिक करना प्रतिबंधित है! समाप्त करने के लिए "समाप्त करें" बटन दबाएं।');
+      return;
     }
+    closeTestSeriesModal();
   }
+}
+
+function enterCBTFullscreen() {
+  try {
+    const elem = document.documentElement;
+    if (elem.requestFullscreen) elem.requestFullscreen().catch(() => {});
+    else if (elem.webkitRequestFullscreen) elem.webkitRequestFullscreen();
+  } catch (e) {}
+}
+
+function exitCBTFullscreen() {
+  try {
+    if (document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    }
+  } catch (e) {}
+}
+
+function triggerCBTBlackoutShield() {
+  let shield = document.getElementById('psnTestBlackoutShield');
+  if (!shield) {
+    shield = document.createElement('div');
+    shield.id = 'psnTestBlackoutShield';
+    shield.style.cssText = 'position:fixed;inset:0;background:#000;z-index:2147483647;display:none;';
+    document.body.appendChild(shield);
+  }
+  shield.style.display = 'block';
+  setTimeout(() => { shield.style.display = 'none'; }, 800);
+}
+
+function showCBTCheatingAlert(msg) {
+  let banner = document.getElementById('psnTestCheatBanner');
+  if (!banner) {
+    banner = document.createElement('div');
+    banner.id = 'psnTestCheatBanner';
+    banner.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#dc2626;color:#fff;padding:10px 18px;border-radius:8px;font-weight:700;font-size:0.88rem;z-index:2147483646;box-shadow:0 8px 24px rgba(0,0,0,0.35);display:none;text-align:center;max-width:92%;';
+    document.body.appendChild(banner);
+  }
+  banner.textContent = msg;
+  banner.style.display = 'block';
+  clearTimeout(window._psnCheatTimer);
+  window._psnCheatTimer = setTimeout(() => { banner.style.display = 'none'; }, 3500);
+}
+
+function initCBTTestSecurity() {
+  if (window._psnTestSecBound) return;
+  window._psnTestSecBound = true;
+
+  document.addEventListener('contextmenu', (e) => {
+    if (!currentTestState || !currentTestState.testActive) return;
+    e.preventDefault();
+    showCBTCheatingAlert('राइट-क्लिक (Right Click) परीक्षा के दौरान पूर्णतः प्रतिबंधित है!');
+    return false;
+  });
+
+  ['copy', 'cut', 'paste'].forEach(ev => {
+    document.addEventListener(ev, (e) => {
+      if (!currentTestState || !currentTestState.testActive) return;
+      e.preventDefault();
+      return false;
+    });
+  });
+
+  document.addEventListener('selectstart', (e) => {
+    if (!currentTestState || !currentTestState.testActive) return;
+    if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+      e.preventDefault();
+      return false;
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (!currentTestState || !currentTestState.testActive) return;
+    if (e.key === 'PrintScreen' || e.code === 'PrintScreen') {
+      e.preventDefault();
+      triggerCBTBlackoutShield();
+      showCBTCheatingAlert('स्क्रीनशॉट (PrintScreen) लेना परीक्षा नियमों के तहत सख्त वर्जित है!');
+      return false;
+    }
+    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C'))) {
+      e.preventDefault();
+      showCBTCheatingAlert('डेवलपर टूल्स खोलना परीक्षा नियमों के तहत वर्जित है!');
+      return false;
+    }
+    if (e.ctrlKey && ['p', 'P', 's', 'S', 'u', 'U'].includes(e.key)) {
+      e.preventDefault();
+      showCBTCheatingAlert('पेज प्रिंट या सेव करना परीक्षा के दौरान प्रतिबंधित है!');
+      return false;
+    }
+  });
+
+  window.addEventListener('blur', () => {
+    if (!currentTestState || !currentTestState.testActive) return;
+    currentTestState.cheatCount = (currentTestState.cheatCount || 0) + 1;
+    showCBTCheatingAlert(`⚠️ चेतावनी (${currentTestState.cheatCount}/3): परीक्षा के दौरान दूसरी विंडो या ऐप में जाना वर्जित है!`);
+  });
 }
 
 // Check Daily Free Status or Trigger ₹15 Re-Test Gateway
@@ -300,9 +395,12 @@ function startCBTExam(category) {
     timerInterval: null,
     timeLeft: TEST_SERIES_CONFIG.secondsPerQuestion,
     testActive: true,
+    cheatCount: 0,
     testIndex: currentTestState.testIndex
   };
 
+  initCBTTestSecurity();
+  enterCBTFullscreen();
   renderCBTQuestionView();
 }
 
@@ -466,6 +564,7 @@ function confirmQuitTest() {
 function renderCBTResultView() {
   clearInterval(currentTestState.timerInterval);
   currentTestState.testActive = false;
+  exitCBTFullscreen();
 
   // Mark today's free test as used once the user completes/submits a test
   if (currentTestState.testIndex === 0) {
