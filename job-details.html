@@ -9,7 +9,7 @@
   <title>Job Complete Details - Pradeep Sarkari News</title>
 
   <!-- Dynamic SEO, Canonical & Viral Social Share Meta Tags -->
-  <meta name="robots" id="metaRobots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="description" id="metaDesc" content="Check complete official details, last date, eligibility, age limit, application fee, and direct apply link on Pradeep Sarkari News.">
   <link rel="canonical" id="canonicalLink" href="https://pradeepsarkarinews.com/job-details">
   <meta property="og:type" content="article">
@@ -435,6 +435,9 @@
     .btn-link-syllabus { background: #4f46e5; }
     .btn-link-syllabus:hover { background: #4338ca; }
   </style>
+  <!-- Google AdSense Verification & Auto Ads -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746"
+     crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -649,7 +652,7 @@
            ======================================================== -->
       <div class="home-form-banner" onclick="scrollToHomeFormService()">
         <div class="hfb-left">
-          <span class="hfb-tag"><i class="fas fa-info-circle"></i> ऑनलाइन फॉर्म सहायता (Optional)</span>
+          <span class="hfb-tag"><i class="fas fa-check-circle"></i> 100% सुरक्षित फॉर्म सहायता</span>
           <h3 class="hfb-title">🤝 फॉर्म भरने में मदद चाहिए? यहाँ संपर्क करें</h3>
           <p class="hfb-desc">यदि आपको ऑनलाइन फॉर्म भरने में किसी भी प्रकार की मदद चाहिए, तो सीधे व्हाट्सएप पर संपर्क करें।</p>
         </div>
@@ -1215,18 +1218,18 @@
 
       <div class="footer-bottom">
         <div>
-          © 2026-27 <strong>Pradeep Sarkari News</strong>. सर्वाधिकार सुरक्षित। (स्वतंत्र शैक्षिक एवं करियर सूचना पोर्टल — Non-Governmental)।
+          © 2026-27 <strong>Pradeep Sarkari News</strong>. सर्वाधिकार सुरक्षित। (100% कॉपीराइट मुक्त एवं स्वतंत्र शैक्षिक पोर्टल)।
         </div>
       </div>
     </div>
   </footer>
 
   <!-- Scripts (Deferred for Fast Load) -->
-  <script src="js/data.js?v=20261209" defer></script>
-  <script src="js/data-latest-jobs.js?v=20261209" defer></script>
-  <script src="js/data-admit-cards.js?v=20261209" defer></script>
-  <script src="js/data-results.js?v=20261209" defer></script>
-  <script src="js/auto-fetch.js?v=20261209" defer></script>
+  <script src="js/data.js?v=20261208" defer></script>
+  <script src="js/data-latest-jobs.js?v=20261208" defer></script>
+  <script src="js/data-admit-cards.js?v=20261208" defer></script>
+  <script src="js/data-results.js?v=20261208" defer></script>
+  <script src="js/auto-fetch.js?v=20261208" defer></script>
   <script>
     // Lazy-load optional heavy modules (~290 KB) after page is interactive for <1s load
     window.addEventListener('load', () => {
@@ -1295,19 +1298,6 @@
       const jobId = urlParams.get('id') || 'up-tgt-teacher-2026';
       loadJobDetails(jobId);
       initDetailResizer();
-      try {
-        if (!localStorage.getItem('psn_cookie_consent')) {
-          const b = document.createElement('div');
-          b.id = 'psnCookieConsent';
-          b.style.cssText = 'position:fixed;bottom:14px;left:14px;right:14px;max-width:680px;margin:0 auto;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:99990;box-shadow:0 10px 30px rgba(0,0,0,0.35);font-size:0.82rem;line-height:1.45;';
-          b.innerHTML = '<div style="flex:1;min-width:220px;">हम बेहतर अनुभव और Google AdSense विज्ञापनों के लिए कुकीज़ का उपयोग करते हैं। <a href="/privacy-policy" style="color:#60a5fa;text-decoration:underline;font-weight:700;">Privacy Policy</a></div><button type="button" id="psnAcceptCookiesBtn" style="background:#16a34a;color:#fff;border:none;padding:7px 14px;border-radius:7px;font-weight:700;cursor:pointer;">Accept</button>';
-          document.body.appendChild(b);
-          document.getElementById('psnAcceptCookiesBtn')?.addEventListener('click', () => {
-            localStorage.setItem('psn_cookie_consent', 'accepted');
-            b.remove();
-          });
-        }
-      } catch (e) {}
     });
 
     // Helper to safely extract numeric fee from string (e.g. '₹100/-' -> 100, '₹0/-' -> 0)
@@ -1323,10 +1313,7 @@
     }
 
     function updateJobSEOAndSchema(item) {
-      const isThinAuto = item.id && String(item.id).startsWith('psn-');
-      const pageUrl = isThinAuto
-        ? `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(item.id)}`
-        : `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(item.id)}`;
+      const pageUrl = `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(item.id)}`;
       const dateHook = (item.lastDate && !/check|अधिसूचना|closed/i.test(item.lastDate)) ? ` (Last Date: ${item.lastDate})` : '';
       const titleText = `${item.title}${dateHook} — Direct Link & Full Details`;
       const descText = `${item.title}: Check Official Notification, ${item.totalVacancy || 'Vacancy Details'}, Last Date (${item.lastDate || 'Official Notice'}), Age Limit, Fee, Eligibility & Direct Apply Online Link on Pradeep Sarkari News.`;
@@ -1335,7 +1322,6 @@
         const el = document.getElementById(id);
         if (el) el.setAttribute(attr, val);
       };
-      setMeta('metaRobots', 'content', isThinAuto ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1');
       setMeta('metaDesc', 'content', descText);
       setMeta('canonicalLink', 'href', pageUrl);
       setMeta('ogTitle', 'content', titleText);
@@ -1475,43 +1461,10 @@
       }
     }
 
-    async function loadJobDetails(id) {
-      let item = getItemById(id);
-
+    function loadJobDetails(id) {
+      const item = getItemById(id);
       if (!item) {
-        const titleEl = document.getElementById('postTitle');
-        if (titleEl) titleEl.textContent = "जानकारी लोड हो रही है... (Loading Details...)";
-
-        let liveItems = [];
-        const endpoints = ['live_updates.json'];
-        if (window.location.protocol.startsWith('file:') || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-          endpoints.push('https://pradeepsarkarinews.com/live_updates.json');
-        }
-        for (const ep of endpoints) {
-          try {
-            const res = await fetch(ep, { cache: 'no-cache' });
-            if (res.ok) {
-              const data = await res.json();
-              if (Array.isArray(data) && data.length > 0) {
-                liveItems = data;
-                break;
-              }
-            }
-          } catch (e) {}
-        }
-
-        if (liveItems.length > 0) {
-          item = getItemById(id, liveItems);
-        }
-        if (!item && typeof findBestMatchingItemBySlug === 'function') {
-          item = findBestMatchingItemBySlug(id, liveItems);
-        }
-      }
-
-      if (!item) {
-        const titleEl = document.getElementById('postTitle');
-        if (titleEl) titleEl.textContent = "Job Not Found or Link Expired";
-        if (typeof renderQualJobs === 'function') renderQualJobs('10th');
+        document.getElementById('postTitle').textContent = "Job Not Found or Link Expired";
         return;
       }
 
@@ -1641,27 +1594,44 @@
       // POPULATE ALL-IN-ONE COMPACT 1-BOX SUMMARY
       // ========================================================
       
-      // Box 1: Official Government Application Fee (strictly separated from any optional assistance)
+      // Box 1: Fee (Online Charge + 60 Rs Service Charge Added)
       const feeObj = item.applicationFee || {};
-      const detailedFee = Array.isArray(item.detailedFee) ? item.detailedFee : [];
-      const genFee = feeObj.genObc || (detailedFee[0] && detailedFee[0].fee) || 'आधिकारिक अधिसूचना देखें';
-      const scFee = feeObj.scStPh || (detailedFee[1] && detailedFee[1].fee) || 'नियमानुसार छूट / विज्ञापन देखें';
-      const femaleFee = feeObj.female || 'नियमानुसार / विज्ञापन देखें';
+      const genFee = feeObj.genObc || '₹100/-';
+      const scFee = feeObj.scStPh || '₹0/- (निशुल्क)';
+      const femaleFee = feeObj.female || '₹0/- (निशुल्क)';
 
+      const extraCharge = 60;
+      const genNum = extractFeeNum(genFee);
+      const scNum = extractFeeNum(scFee);
+      const femaleNum = extractFeeNum(femaleFee);
+
+      const genTotal = genNum + extraCharge;
+      const scTotal = scNum + extraCharge;
+      const femaleTotal = femaleNum + extraCharge;
+      
       const qFee = document.getElementById('quickFeeBox');
       if (qFee) {
         qFee.innerHTML = `
           <div style="margin-bottom:8px; border-bottom:1px dashed var(--border-color); padding-bottom:6px;">
             <div>• <strong>General / OBC / EWS:</strong> <span class="fee-badge-paid">${genFee}</span></div>
+            <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
+              ऑनलाइन शुल्क (${genFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-red); font-size:0.88rem;">कुल ₹${genTotal}/-</strong>
+            </div>
           </div>
           <div style="margin-bottom:8px; border-bottom:1px dashed var(--border-color); padding-bottom:6px;">
             <div>• <strong>SC / ST / PwD:</strong> <span class="fee-badge-free">${scFee}</span></div>
+            <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
+              ऑनलाइन शुल्क (${scFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-green); font-size:0.88rem;">कुल ₹${scTotal}/- मात्र</strong>
+            </div>
           </div>
           <div>
             <div>• <strong>महिलाएं (All Female):</strong> <span class="fee-badge-free">${femaleFee}</span></div>
+            <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
+              ऑनलाइन शुल्क (${femaleFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-green); font-size:0.88rem;">कुल ₹${femaleTotal}/- मात्र</strong>
+            </div>
           </div>
-          <div style="margin-top:8px; background:rgba(59,130,246,0.08); border:1px solid #93c5fd; border-radius:var(--radius-sm); padding:6px 8px; font-size:0.75rem; color:var(--text-muted);">
-            ℹ️ यह केवल आधिकारिक परीक्षा/आवेदन शुल्क है। भुगतान केवल संबंधित विभाग के आधिकारिक पोर्टल पर ही करें।
+          <div style="margin-top:8px; background:rgba(16,185,129,0.08); border:1px solid #10b981; border-radius:var(--radius-sm); padding:6px 8px; font-size:0.75rem;">
+            🏠 <strong>घर बैठे फॉर्म भरवाएं:</strong> सरकारी ऑनलाइन चार्ज + ₹60 फॉर्म डालने का चार्ज।
           </div>
         `;
       }
@@ -2131,6 +2101,10 @@
 
       const checklistPara = `आवेदन या परीक्षा प्रक्रिया के दौरान किसी भी तकनीकी त्रुटि से बचने के लिए पहले से एक डिजिटल फोल्डर तैयार रखें जिसमें आपकी 10वीं, 12वीं व उच्चतर योग्यता की स्पष्ट स्कैन मार्कशीट, आधार कार्ड, हालिया पासपोर्ट साइज रंगीन फोटो (सफेद बैकग्राउंड), सफेद कागज पर काले या नीले पेन से किए गए हस्ताक्षर, तथा नवीनतम जाति/EWS/निवास प्रमाण-पत्र शामिल हों। ध्यान रखें कि आवेदन पत्र में दर्ज नाम, पिता का नाम और जन्मतिथि आपकी 10वीं की मार्कशीट से अक्षरशः मेल खाने चाहिए, अन्यथा दस्तावेज सत्यापन के समय उम्मीदवारी निरस्त की जा सकती है।`;
 
+      const syllabusPrepPara = `परीक्षा की सटीक तैयारी के लिए <strong>${org}</strong> द्वारा निर्धारित विषय-वार पाठ्यक्रम (Syllabus) को छोटे-छोटे लक्ष्यों में बांटकर अध्ययन करें। सामान्यतः सरकारी भर्ती परीक्षाओं में सामान्य ज्ञान एवं करंट अफेयर्स (पिछले 6 से 8 माह की राष्ट्रीय व अंतरराष्ट्रीय घटनाएं), तार्किक अभियोग्यता (Reasoning), संख्यात्मक योग्यता (Quantitative Aptitude) तथा हिंदी/अंग्रेजी भाषा से प्रश्न पूछे जाते हैं। रोजाना कम से कम एक पूर्ण मॉक टेस्ट हल करें और अपने कमजोर टॉपिक को अलग से नोट करके दोबारा दोहराएं ताकि परीक्षा हॉल में समय प्रबंधन (Time Management) बेहतर रहे।`;
+
+      const portalSafetyPara = `किसी भी अनधिकृत वेबसाइट या अफवाहों पर भरोसा करने के बजाय हमेशा <strong>${org}</strong> के आधिकारिक पोर्टल <strong>${portalHost}</strong> से ही आवेदन शुल्क जमा करें और अपनी लॉगिन आईडी व पासवर्ड किसी के साथ साझा न करें। शुल्क भुगतान के बाद यदि बैंक से राशि कट जाए लेकिन फॉर्म पेंडिंग दिखे, तो तुरंत दोबारा पेमेंट करने के बजाय 24 से 48 घंटे तक ट्रांजैक्शन स्टेटस अपडेट होने का इंतजार करें या आधिकारिक हेल्पडेस्क ईमेल/हेल्पलाइन पर संपर्क करें।`;
+
       let stepsHeading = `${title} — आवेदन करने की चरणबद्ध प्रक्रिया (Step-by-Step Guide)`;
       let stepsList = [];
       if (cat === 'admit-card') {
@@ -2197,54 +2171,45 @@
         }
       ];
 
-      const itemDescHtml = item.description
-        ? `<p style="font-size:0.95rem; line-height:1.8; color:var(--text-main); margin-bottom:12px; font-weight:500;">${item.description}</p>`
-        : '';
-
-      const datesSummary = (Array.isArray(item.importantDates) && item.importantDates.length > 0)
-        ? `<div style="background:var(--bg-subtle); border:1px solid var(--border-color); border-radius:8px; padding:12px 14px; margin-bottom:14px;">
-             <div style="font-weight:800; font-size:0.92rem; color:var(--primary-dark); margin-bottom:6px;"><i class="far fa-calendar-check" style="color:var(--accent-red);"></i> ${title} — मुख्य तिथियां</div>
-             <ul style="margin:0; padding-left:18px; font-size:0.87rem; line-height:1.7; color:var(--text-main);">
-               ${item.importantDates.map(d => `<li><strong>${d.label}:</strong> ${d.value}</li>`).join('')}
-             </ul>
-           </div>`
-        : '';
-
-      const actualSelectionHtml = (Array.isArray(item.selectionProcess) && item.selectionProcess.length > 0)
-        ? `<ul style="margin:0 0 10px 0; padding-left:18px; font-size:0.89rem; line-height:1.75; color:var(--text-main);">
-             ${item.selectionProcess.map(s => `<li>${s}</li>`).join('')}
-           </ul>`
-        : `<p style="font-size:0.91rem; line-height:1.8; color:var(--text-muted); margin-bottom:10px;">${selectionPara}</p>`;
-
-      const editorialBoxHtml = `
-        <div style="margin-top:16px; background:var(--bg-subtle); border:1px solid var(--border-color); border-left:4px solid #2563eb; border-radius:8px; padding:12px 14px; font-size:0.82rem; color:var(--text-muted); line-height:1.6;">
-          <div><strong><i class="fas fa-user-check" style="color:#2563eb;"></i> संपादकीय समीक्षा (Editorial Review):</strong> Pradeep Sarkari News Editorial Desk</div>
-          <div><strong>प्रकाशित / अपडेट तिथि:</strong> ${postDate} • <strong>आधिकारिक स्रोत:</strong> <a href="${item.officialWebsite || item.applyLink || 'https://' + portalHost}" target="_blank" rel="noopener noreferrer" style="color:var(--primary-light); font-weight:700;">${portalHost}</a></div>
-          <div style="margin-top:4px;">नोट: किसी भी फॉर्म या शुल्क के भुगतान से पहले संबंधित विभाग की आधिकारिक अधिसूचना का मिलान अवश्य करें।</div>
-        </div>
-      `;
-
       box.innerHTML = `
         <h2 class="content-box-heading" style="margin-bottom:12px;">
-          <i class="fas fa-newspaper"></i> ${title} — संपूर्ण विवरण एवं महत्वपूर्ण जानकारी
+          <i class="fas fa-newspaper"></i> ${title} — संपूर्ण विश्लेषण व अभ्यर्थियों के लिए महत्वपूर्ण जानकारी
         </h2>
-        ${itemDescHtml}
         <p style="font-size:0.93rem; line-height:1.8; color:var(--text-main); margin-bottom:12px;">
           ${openings[v % openings.length]}
         </p>
         <p style="font-size:0.93rem; line-height:1.8; color:var(--text-muted); margin-bottom:12px;">
           ${midPara}
         </p>
-        ${datesSummary}
         <p style="font-size:0.93rem; line-height:1.8; color:var(--text-muted); margin-bottom:14px;">
           ${closingPara}
         </p>
 
         <div style="border-top:1px solid var(--border-color); padding-top:14px; margin-bottom:14px;">
           <h3 style="font-size:1.02rem; font-weight:800; color:var(--primary-dark); margin-bottom:8px;">
-            <i class="fas fa-award" style="color:#059669;"></i> चयन प्रक्रिया (Selection Process)
+            <i class="fas fa-award" style="color:#059669;"></i> चयन प्रक्रिया व तैयारी रणनीति (Selection Process &amp; Strategy)
           </h3>
-          ${actualSelectionHtml}
+          <p style="font-size:0.91rem; line-height:1.8; color:var(--text-muted); margin-bottom:10px;">
+            ${selectionPara}
+          </p>
+          <p style="font-size:0.91rem; line-height:1.8; color:var(--text-muted); margin-bottom:0;">
+            ${salaryAndGrowthPara}
+          </p>
+        </div>
+
+        <div style="border-top:1px solid var(--border-color); padding-top:14px; margin-bottom:14px;">
+          <h3 style="font-size:1.02rem; font-weight:800; color:var(--primary-dark); margin-bottom:8px;">
+            <i class="fas fa-folder-open" style="color:#d97706;"></i> दस्तावेज, सिलेबस तैयारी व सुरक्षा नियम (Preparation &amp; Safety Guide)
+          </h3>
+          <p style="font-size:0.91rem; line-height:1.8; color:var(--text-muted); margin-bottom:10px;">
+            ${checklistPara}
+          </p>
+          <p style="font-size:0.91rem; line-height:1.8; color:var(--text-muted); margin-bottom:10px;">
+            ${syllabusPrepPara}
+          </p>
+          <p style="font-size:0.91rem; line-height:1.8; color:var(--text-muted); margin-bottom:0;">
+            ${portalSafetyPara}
+          </p>
         </div>
 
         <div style="border-top:1px solid var(--border-color); padding-top:16px; margin-bottom:18px;">
@@ -2269,7 +2234,6 @@
             `).join('')}
           </div>
         </div>
-        ${editorialBoxHtml}
       `;
     }
 
@@ -2448,8 +2412,7 @@
       const container = document.getElementById('qualJobsContainer');
       if (!container) return;
 
-      const rawAllJobs = getAllItems();
-      const allJobs = typeof deduplicateSarkariItems === 'function' ? deduplicateSarkariItems(rawAllJobs) : rawAllJobs;
+      const allJobs = getAllItems();
       
       let filtered = allJobs.filter(job => {
         const q = (job.qualification || '').toLowerCase();
