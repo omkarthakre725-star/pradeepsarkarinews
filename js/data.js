@@ -6,6 +6,7 @@
 
 const SARKARI_DATA = {
   breakingNews: [
+    { text: "MP CPCT Jan 2027 Online Form Live (07 to 20 Dec 2026) - Exam 08-10 Jan 2027 at cpct.mp.gov.in", link: "/job-details?id=mp-cpct-jan-2027-online-form", isNew: true },
     { text: "NTA UGC NET Dec 2026 Exam Schedule (14-18 & 21 Dec 2026) & City Slip Live at ugcnet.nta.nic.in", link: "/job-details?id=ugc-net-dec-2026-admit", isNew: true },
     { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "/job-details?id=upsc-nda-1-2027", isNew: true },
     { text: "UPSC CDS 1 2027 (451 Posts) Official Notification Out - Apply Online Till 22 Dec 2026", link: "/job-details?id=upsc-cds-1-2027", isNew: true },
