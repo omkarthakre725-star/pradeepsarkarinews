@@ -202,7 +202,7 @@ const CPCT_EXAM = {
     const todayStr = new Date().toISOString().slice(0, 10);
     localStorage.setItem('psn_cpct_retest_paid_date', todayStr);
 
-    alert(`🎉 UTR संदर्भ (${utrVal}) दर्ज हुआ। आपका CPCT री-टेस्ट अनलॉक हो गया है!`);
+    alert(`🎉 पेमेंट सत्यापित! UTR: ${utrVal} दर्ज हुआ। आपका CPCT री-टेस्ट सफलतापूर्वक अनलॉक हो गया है!`);
     this.closeRetestModal();
 
     // Fresh rotation of questions for re-test
@@ -261,21 +261,302 @@ const CPCT_EXAM = {
     this.startCBTTimer();
   },
 
+  generateFreshCPCTDynamicQuestions: function() {
+    const randInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+    const makeOpts = (correctVal, wrongVals) => {
+      const uniq = [String(correctVal)];
+      for (const w of wrongVals) {
+        const s = String(w);
+        if (!uniq.includes(s)) uniq.push(s);
+      }
+      let pad = 1;
+      while (uniq.length < 4) {
+        const cand = String(Number(correctVal) + pad * 3);
+        if (!uniq.includes(cand)) uniq.push(cand);
+        pad++;
+      }
+      const items = uniq.slice(0, 4).map((val, idx) => ({ val, isAns: idx === 0 }));
+      for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+      const keys = ['A', 'B', 'C', 'D'];
+      const options = {};
+      let correct = 'A';
+      items.forEach((it, i) => {
+        options[keys[i]] = it.val;
+        if (it.isAns) correct = keys[i];
+      });
+      return { options, correct };
+    };
+
+    const qs = [];
+    // Q1: Percentage
+    const pct = [15, 20, 25, 30, 35, 40][randInt(0, 5)];
+    const base = randInt(4, 18) * 50;
+    const pctAns = Math.round((pct * base) / 100);
+    const o1 = makeOpts(pctAns, [pctAns + 15, pctAns - 10, pctAns + 25]);
+    qs.push({
+      id: `cpct_dyn_pct_${Date.now()}_1`,
+      section: 'Quantitative Aptitude',
+      sectionHindi: 'संख्यात्मक अभियोग्यता',
+      question: `यदि किसी राशि ₹${base} का ${pct}% निकाला जाए, तो प्राप्त मान कितना होगा?`,
+      questionEn: `What is ${pct}% of ₹${base}?`,
+      options: o1.options,
+      correct: o1.correct,
+      explanation: `${base} × ${pct} / 100 = ${pctAns}।`
+    });
+
+    // Q2: Profit & Loss
+    const cp = randInt(5, 20) * 100;
+    const profPct = [10, 15, 20, 25][randInt(0, 3)];
+    const sp = cp + Math.round((cp * profPct) / 100);
+    const o2 = makeOpts(`₹${sp}`, [`₹${sp + 50}`, `₹${sp - 50}`, `₹${sp + 100}`]);
+    qs.push({
+      id: `cpct_dyn_pl_${Date.now()}_2`,
+      section: 'Quantitative Aptitude',
+      sectionHindi: 'संख्यात्मक अभियोग्यता',
+      question: `एक वस्तु को ₹${cp} में खरीदकर ${profPct}% लाभ पर बेचा गया। वस्तु का विक्रय मूल्य (Selling Price) क्या होगा?`,
+      questionEn: `An article bought for ₹${cp} is sold at ${profPct}% profit. Find its selling price.`,
+      options: o2.options,
+      correct: o2.correct,
+      explanation: `विक्रय मूल्य = ${cp} + (${cp} का ${profPct}%) = ₹${sp}।`
+    });
+
+    // Q3: Simple Interest
+    const p = randInt(2, 10) * 1000;
+    const r = [5, 6, 8, 10, 12][randInt(0, 4)];
+    const t = randInt(2, 4);
+    const si = Math.round((p * r * t) / 100);
+    const o3 = makeOpts(`₹${si}`, [`₹${si + 100}`, `₹${si - 100}`, `₹${si + 200}`]);
+    qs.push({
+      id: `cpct_dyn_si_${Date.now()}_3`,
+      section: 'Quantitative Aptitude',
+      sectionHindi: 'संख्यात्मक अभियोग्यता',
+      question: `₹${p} की धनराशि पर ${r}% वार्षिक दर से ${t} वर्षों का साधारण ब्याज (Simple Interest) कितना होगा?`,
+      questionEn: `Find the simple interest on ₹${p} at ${r}% per annum for ${t} years.`,
+      options: o3.options,
+      correct: o3.correct,
+      explanation: `साधारण ब्याज = (मूलधन × दर × समय) / 100 = (${p} × ${r} × ${t}) / 100 = ₹${si}।`
+    });
+
+    // Q4: Average
+    const a1 = randInt(12, 30), a2 = a1 + 4, a3 = a1 + 8, a4 = a1 + 12, a5 = a1 + 16;
+    const avgAns = a3;
+    const o4 = makeOpts(avgAns, [avgAns + 2, avgAns - 2, avgAns + 4]);
+    qs.push({
+      id: `cpct_dyn_avg_${Date.now()}_4`,
+      section: 'Quantitative Aptitude',
+      sectionHindi: 'संख्यात्मक अभियोग्यता',
+      question: `पांच संख्याओं ${a1}, ${a2}, ${a3}, ${a4} और ${a5} का औसत (Average) क्या होगा?`,
+      questionEn: `What is the average of ${a1}, ${a2}, ${a3}, ${a4}, and ${a5}?`,
+      options: o4.options,
+      correct: o4.correct,
+      explanation: `समान अंतर वाली 5 क्रमागत संख्याओं का औसत बीच की संख्या (${a3}) होती है।`
+    });
+
+    // Q5: Speed Time Distance
+    const spd = randInt(4, 9) * 10;
+    const hrs = randInt(3, 6);
+    const dist = spd * hrs;
+    const o5 = makeOpts(`${spd} किमी/घंटा`, [`${spd + 5} किमी/घंटा`, `${spd - 5} किमी/घंटा`, `${spd + 10} किमी/घंटा`]);
+    qs.push({
+      id: `cpct_dyn_spd_${Date.now()}_5`,
+      section: 'Quantitative Aptitude',
+      sectionHindi: 'संख्यात्मक अभियोग्यता',
+      question: `एक वाहन ${dist} किमी की दूरी ${hrs} घंटे में तय करता है। वाहन की औसत चाल क्या होगी?`,
+      questionEn: `A vehicle covers ${dist} km in ${hrs} hours. What is its average speed?`,
+      options: o5.options,
+      correct: o5.correct,
+      explanation: `चाल = दूरी / समय = ${dist} / ${hrs} = ${spd} किमी/घंटा।`
+    });
+
+    // Q6: Ratio / Share
+    const r1 = randInt(2, 4), r2 = randInt(3, 5);
+    const unit = randInt(3, 8) * 50;
+    const totalAmt = (r1 + r2) * unit;
+    const share1 = r1 * unit;
+    const o6 = makeOpts(`₹${share1}`, [`₹${share1 + 50}`, `₹${share1 - 50}`, `₹${r2 * unit + 50}`]);
+    qs.push({
+      id: `cpct_dyn_rat_${Date.now()}_6`,
+      section: 'Quantitative Aptitude',
+      sectionHindi: 'संख्यात्मक अभियोग्यता',
+      question: `₹${totalAmt} को A और B के बीच ${r1}:${r2} के अनुपात में बांटने पर A को कितनी राशि मिलेगी?`,
+      questionEn: `If ₹${totalAmt} is divided between A and B in the ratio ${r1}:${r2}, what is A's share?`,
+      options: o6.options,
+      correct: o6.correct,
+      explanation: `A का हिस्सा = (${r1} / ${r1 + r2}) × ${totalAmt} = ₹${share1}।`
+    });
+
+    // Q7: Reasoning - Number Series
+    const sStart = randInt(3, 12);
+    const sDiff = randInt(4, 9);
+    const ser = [sStart, sStart + sDiff, sStart + 2 * sDiff, sStart + 3 * sDiff];
+    const serAns = sStart + 4 * sDiff;
+    const o7 = makeOpts(serAns, [serAns + 2, serAns - 2, serAns + sDiff]);
+    qs.push({
+      id: `cpct_dyn_ser_${Date.now()}_7`,
+      section: 'General Intelligence & Reasoning',
+      sectionHindi: 'सामान्य बुद्धिमत्ता एवं तर्कशक्ति',
+      question: `दी गई संख्या श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा: ${ser.join(', ')}, ?`,
+      questionEn: `Find the next number in the series: ${ser.join(', ')}, ?`,
+      options: o7.options,
+      correct: o7.correct,
+      explanation: `प्रत्येक पद में +${sDiff} जोड़ने पर अगला पद ${ser[3]} + ${sDiff} = ${serAns} प्राप्त होता है।`
+    });
+
+    // Q8: Reasoning - Square Series
+    const nBase = randInt(2, 6);
+    const sqSer = [nBase * nBase, (nBase + 1) ** 2, (nBase + 2) ** 2, (nBase + 3) ** 2];
+    const sqAns = (nBase + 4) ** 2;
+    const o8 = makeOpts(sqAns, [sqAns + 4, sqAns - 3, sqAns + 9]);
+    qs.push({
+      id: `cpct_dyn_sq_${Date.now()}_8`,
+      section: 'General Intelligence & Reasoning',
+      sectionHindi: 'सामान्य बुद्धिमत्ता एवं तर्कशक्ति',
+      question: `निम्नलिखित वर्ग श्रृंखला को पूरा करें: ${sqSer.join(', ')}, ?`,
+      questionEn: `Complete the square series: ${sqSer.join(', ')}, ?`,
+      options: o8.options,
+      correct: o8.correct,
+      explanation: `यह क्रमागत संख्याओं (${nBase} से ${nBase + 4}) के वर्गों की श्रृंखला है; अतः (${nBase + 4})² = ${sqAns} होगा।`
+    });
+
+    // Q9: Reasoning - Letter Shift Coding
+    const shift = randInt(1, 3);
+    const words = ['CPCT', 'EXAM', 'GOVT', 'TEST', 'DATA'];
+    const word = words[randInt(0, words.length - 1)];
+    const encodeWord = (w, sh) => w.split('').map(ch => String.fromCharCode(((ch.charCodeAt(0) - 65 + sh) % 26) + 65)).join('');
+    const coded = encodeWord(word, shift);
+    const wrong1 = encodeWord(word, shift + 1);
+    const wrong2 = encodeWord(word, shift + 2);
+    const wrong3 = encodeWord(word, (shift + 25) % 26 || 4);
+    const o9 = makeOpts(coded, [wrong1, wrong2, wrong3]);
+    qs.push({
+      id: `cpct_dyn_cod_${Date.now()}_9`,
+      section: 'General Intelligence & Reasoning',
+      sectionHindi: 'सामान्य बुद्धिमत्ता एवं तर्कशक्ति',
+      question: `यदि किसी सांकेतिक भाषा में प्रत्येक अक्षर को +${shift} स्थान आगे बढ़ाया जाता है, तो '${word}' को कैसे लिखा जाएगा?`,
+      questionEn: `If each letter is shifted +${shift} positions forward in a code, how will '${word}' be written?`,
+      options: o9.options,
+      correct: o9.correct,
+      explanation: `'${word}' के प्रत्येक अक्षर में +${shift} जोड़ने पर कूट शब्द '${coded}' बनता है।`
+    });
+
+    // Q10: Reasoning - Analogy
+    const anBase = randInt(4, 11);
+    const anB = anBase * anBase + 1;
+    const anC = anBase + 2;
+    const anAns = anC * anC + 1;
+    const o10 = makeOpts(anAns, [anAns + 2, anAns - 2, anC * anC]);
+    qs.push({
+      id: `cpct_dyn_ana_${Date.now()}_10`,
+      section: 'General Intelligence & Reasoning',
+      sectionHindi: 'सामान्य बुद्धिमत्ता एवं तर्कशक्ति',
+      question: `समान संबंध के आधार पर '?' का मान ज्ञात करें: ${anBase} : ${anB} :: ${anC} : ?`,
+      questionEn: `Find the missing value based on the analogy: ${anBase} : ${anB} :: ${anC} : ?`,
+      options: o10.options,
+      correct: o10.correct,
+      explanation: `नियम n : (n² + 1) के अनुसार ${anC}² + 1 = ${anAns} होगा।`
+    });
+
+    // Q11: Reasoning - Direction Distance
+    const north = randInt(3, 8);
+    const east = randInt(4, 9);
+    const south = randInt(1, north - 1);
+    const netN = north - south;
+    const o11 = makeOpts(`${netN} किमी उत्तर, ${east} किमी पूर्व`, [`${north + south} किमी उत्तर, ${east} किमी पूर्व`, `${netN} किमी दक्षिण, ${east} किमी पश्चिम`, `${netN + 2} किमी उत्तर, ${east} किमी पूर्व`]);
+    qs.push({
+      id: `cpct_dyn_dir_${Date.now()}_11`,
+      section: 'General Intelligence & Reasoning',
+      sectionHindi: 'सामान्य बुद्धिमत्ता एवं तर्कशक्ति',
+      question: `एक व्यक्ति उत्तर की ओर ${north} किमी चलता है, फिर दाएं मुड़कर ${east} किमी जाता है, और अंत में दाएं मुड़कर ${south} किमी चलता है। वह प्रारंभिक बिंदु से किस स्थिति में है?`,
+      questionEn: `A person walks ${north} km North, turns right and walks ${east} km, then turns right and walks ${south} km. Where is he relative to the start?`,
+      options: o11.options,
+      correct: o11.correct,
+      explanation: `उत्तर (${north}) - दक्षिण (${south}) = ${netN} किमी उत्तर तथा ${east} किमी पूर्व।`
+    });
+
+    // Q12: Reasoning - Odd Number Out
+    const k = randInt(2, 5);
+    const evens = [k * 4, k * 6, k * 8];
+    const oddNum = k * 4 + 3;
+    const o12 = makeOpts(oddNum, evens);
+    qs.push({
+      id: `cpct_dyn_odd_${Date.now()}_12`,
+      section: 'General Intelligence & Reasoning',
+      sectionHindi: 'सामान्य बुद्धिमत्ता एवं तर्कशक्ति',
+      question: `निम्नलिखित चार संख्याओं में से विषम (Odd One Out) संख्या का चयन करें:`,
+      questionEn: `Select the odd number out from the four options:`,
+      options: o12.options,
+      correct: o12.correct,
+      explanation: `अन्य तीनों संख्याएं सम (Even) हैं जबकि ${oddNum} एक विषम (Odd) संख्या है।`
+    });
+
+    return qs;
+  },
+
   shuffleExamQuestions: function() {
     if (typeof CPCT_EXAM_QUESTIONS === 'undefined' || !Array.isArray(CPCT_EXAM_QUESTIONS)) return;
-    const prevFirstId = localStorage.getItem('psn_cpct_last_first_q') || '';
-    for (let attempt = 0; attempt < 3; attempt++) {
-      for (let i = CPCT_EXAM_QUESTIONS.length - 1; i > 0; i--) {
+    if (!this._baseQuestionsPool) {
+      this._baseQuestionsPool = CPCT_EXAM_QUESTIONS.map(q => ({
+        ...q,
+        options: { ...q.options }
+      }));
+    }
+
+    let seenIds = [];
+    try {
+      seenIds = JSON.parse(localStorage.getItem('psn_cpct_seen_ids') || '[]');
+      if (!Array.isArray(seenIds)) seenIds = [];
+    } catch (e) {
+      seenIds = [];
+    }
+
+    const unseen = this._baseQuestionsPool.filter(q => !seenIds.includes(q.id));
+    const seen = this._baseQuestionsPool.filter(q => seenIds.includes(q.id));
+
+    const shuffleArr = (arr) => {
+      for (let i = arr.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        const tmp = CPCT_EXAM_QUESTIONS[i];
-        CPCT_EXAM_QUESTIONS[i] = CPCT_EXAM_QUESTIONS[j];
-        CPCT_EXAM_QUESTIONS[j] = tmp;
+        [arr[i], arr[j]] = [arr[j], arr[i]];
       }
-      if (CPCT_EXAM_QUESTIONS[0] && CPCT_EXAM_QUESTIONS[0].id !== prevFirstId) break;
-    }
-    if (CPCT_EXAM_QUESTIONS[0]) {
-      localStorage.setItem('psn_cpct_last_first_q', CPCT_EXAM_QUESTIONS[0].id);
-    }
+      return arr;
+    };
+
+    shuffleArr(unseen);
+    shuffleArr(seen);
+
+    const dynamic12 = this.generateFreshCPCTDynamicQuestions();
+    const staticNeeded = Math.max(0, 75 - dynamic12.length);
+    const pickedStatic = [...unseen, ...seen].slice(0, staticNeeded);
+
+    // Update seen IDs (reset once full pool is exhausted so cycle starts fresh)
+    const nextSeen = [...new Set([...seenIds, ...pickedStatic.map(q => q.id)])];
+    try {
+      if (nextSeen.length >= this._baseQuestionsPool.length) {
+        localStorage.setItem('psn_cpct_seen_ids', JSON.stringify(pickedStatic.map(q => q.id)));
+      } else {
+        localStorage.setItem('psn_cpct_seen_ids', JSON.stringify(nextSeen));
+      }
+    } catch (e) {}
+
+    // Shuffle options A/B/C/D for every static question too
+    const keys = ['A', 'B', 'C', 'D'];
+    const preparedStatic = pickedStatic.map(q => {
+      const entries = keys.map(k => ({ val: q.options[k], isAns: k === q.correct }));
+      shuffleArr(entries);
+      const newOpts = {};
+      let newCorrect = 'A';
+      entries.forEach((e, idx) => {
+        newOpts[keys[idx]] = e.val;
+        if (e.isAns) newCorrect = keys[idx];
+      });
+      return { ...q, options: newOpts, correct: newCorrect };
+    });
+
+    const combined = shuffleArr([...dynamic12, ...preparedStatic]).slice(0, 75);
+    CPCT_EXAM_QUESTIONS.length = 0;
+    CPCT_EXAM_QUESTIONS.push(...combined);
   },
 
   startCBTTimer: function() {

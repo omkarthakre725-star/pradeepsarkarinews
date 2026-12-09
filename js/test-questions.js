@@ -3425,7 +3425,7 @@ function generateDailyDynamicQuestions(subjectId, seedObj, maxCount = 5) {
     const targetAns = encode(targetW, shift);
     out.push({
       q: `यदि किसी कूट भाषा में ${w} को ${coded} लिखा जाता है, तो ${targetW} को क्या लिखा जाएगा?`,
-      a: `${encode(targetW, shift + 1)}`, b: `${encode(targetW, shift + 2)}`, c: `${encode(targetW, Math.max(1, shift - 1))}`, d: `${targetAns}`,
+      a: `${encode(targetW, shift + 1)}`, b: `${encode(targetW, shift + 2)}`, c: `${encode(targetW, shift + 3)}`, d: `${targetAns}`,
       ans: "D",
       exp: `प्रत्येक अक्षर में +${shift} आगे बढ़ाया गया है -> ${targetAns}`
     });
@@ -3464,9 +3464,14 @@ function getDailyCBTExam(category, testIndex = 0) {
   const cat = category || 'ssc';
   const examDef = CBT_EXAM_CATALOG[cat] || CBT_EXAM_CATALOG['ssc'];
 
-  // Date seed (local calendar YYYY-MM-DD + testIndex)
+  // Date + unique attempt sequence seed so EVERY new test start & every day gets fresh questions
+  let attemptSeq = 1;
+  try {
+    attemptSeq = parseInt(localStorage.getItem('psn_test_attempt_seq') || '0', 10) + 1;
+    localStorage.setItem('psn_test_attempt_seq', String(attemptSeq));
+  } catch (e) {}
   const today = new Date();
-  const dateStr = today.getFullYear() + "-" + (today.getMonth() + 1) + "-" + today.getDate() + "-v" + testIndex;
+  const dateStr = today.getFullYear() + "-" + (today.getMonth() + 1) + "-" + today.getDate() + "-v" + testIndex + "-a" + attemptSeq;
 
   let hash = 0;
   for (let i = 0; i < dateStr.length; i++) {
@@ -3487,8 +3492,8 @@ function getDailyCBTExam(category, testIndex = 0) {
       count: targetCount
     });
 
-    // Generate date-seeded fresh Maths/Reasoning questions where applicable
-    const dynamicQs = generateDailyDynamicQuestions(sub.subjectId, seedObj, 5);
+    // Generate date+attempt-seeded fresh Maths/Reasoning questions (up to 8 per subject)
+    const dynamicQs = generateDailyDynamicQuestions(sub.subjectId, seedObj, 8);
     const staticPool = [...sub.questions];
 
     // Seeded shuffle of static pool

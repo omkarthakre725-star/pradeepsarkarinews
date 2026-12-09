@@ -1131,5 +1131,380 @@ const CPCT_EXAM_QUESTIONS = [
     },
     "correct": "B",
     "explanation": "इसरो द्वारा विकसित व्योममित्र (Vyommitra) एक महिला ह्यूमनॉइड रोबोट है जो गगनयान के मानवरहित परीक्षण उड़ानों में जाएगी।"
+  },
+  {
+    "id": "cpct_76",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "यदि आप किसी ब्राउज़र में बिना इतिहास (History) और कुकीज़ सहेजे इंटरनेट चलाना चाहते हैं, तो Chrome/Edge में कौन-सा शॉर्टकट नया Incognito/InPrivate विंडो खोलता है?",
+    "questionEn": "Which shortcut opens a new Incognito window in Google Chrome to browse without saving history?",
+    "options": {
+      "A": "Ctrl + Shift + N",
+      "B": "Ctrl + Alt + N",
+      "C": "Ctrl + Shift + T",
+      "D": "Ctrl + H"
+    },
+    "correct": "A",
+    "explanation": "Google Chrome में 'Ctrl + Shift + N' से Incognito Window खुलती है, जबकि 'Ctrl + Shift + T' बंद किए गए टैब को वापस खोलता है।"
+  },
+  {
+    "id": "cpct_77",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "कंप्यूटर नेटवर्किंग में किसी डिवाइस की स्थायी भौतिक पहचान (Hardware Address) को किस नाम से जाना जाता है जो NIC कार्ड पर अंकित होती है?",
+    "questionEn": "In computer networking, what is the permanent physical hardware address burned onto a NIC called?",
+    "options": {
+      "A": "IP Address (32-bit)",
+      "B": "MAC Address (48-bit)",
+      "C": "DNS Name",
+      "D": "URL Path"
+    },
+    "correct": "B",
+    "explanation": "MAC (Media Access Control) Address 48-बिट (6 बाइट) का स्थायी फिजिकल एड्रेस होता है जो नेटवर्क इंटरफेस कार्ड (NIC) में फिक्स होता है।"
+  },
+  {
+    "id": "cpct_78",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "MS Excel में यदि किसी सेल में '=ROUND(45.678, 1)' फॉर्मूला लिखा जाए, तो परिणाम क्या प्राप्त होगा?",
+    "questionEn": "What will be the output of the MS Excel formula '=ROUND(45.678, 1)'?",
+    "options": {
+      "A": "45.6",
+      "B": "45.7",
+      "C": "46",
+      "D": "45.68"
+    },
+    "correct": "B",
+    "explanation": "ROUND(45.678, 1) दशमलव के बाद 1 अंक तक पूर्णांकित करता है; दूसरा अंक 7 (>=5) होने से उत्तर 45.7 होगा।"
+  },
+  {
+    "id": "cpct_79",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "प्रिंटर की गुणवत्ता (Print Quality) मापने के लिए किस मानक इकाई का प्रयोग किया जाता है?",
+    "questionEn": "Which standard unit is used to measure the print quality/resolution of a printer?",
+    "options": {
+      "A": "PPM (Pages Per Minute)",
+      "B": "DPI (Dots Per Inch)",
+      "C": "RPM (Revolutions Per Minute)",
+      "D": "BPS (Bits Per Second)"
+    },
+    "correct": "B",
+    "explanation": "प्रिंटर का रिज़ॉल्यूशन/गुणवत्ता DPI (Dots Per Inch) में मापी जाती है, जबकि प्रिंट गति PPM में मापी जाती है।"
+  },
+  {
+    "id": "cpct_80",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "MS Word में किसी शब्द के समानार्थी या विलोम शब्द (Synonyms/Antonyms) देखने के लिए कौन-सा बिल्ट-इन टूल प्रयोग होता है?",
+    "questionEn": "Which built-in MS Word tool is used to find synonyms and antonyms of a selected word?",
+    "options": {
+      "A": "Mail Merge",
+      "B": "Thesaurus (Shift + F7)",
+      "C": "Macro",
+      "D": "Track Changes"
+    },
+    "correct": "B",
+    "explanation": "MS Word के Review टैब में 'Thesaurus' (शॉर्टकट Shift + F7) किसी शब्द के पर्यायवाची और विलोम सुझाता है।"
+  },
+  {
+    "id": "cpct_81",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "OSI नेटवर्क मॉडल में डेटा को एन्क्रिप्ट (Encrypt) और कम्प्रेश (Compress) करने का कार्य मुख्य रूप से किस लेयर द्वारा किया जाता है?",
+    "questionEn": "In the OSI model, which layer is primarily responsible for data encryption and compression?",
+    "options": {
+      "A": "Transport Layer",
+      "B": "Network Layer",
+      "C": "Presentation Layer",
+      "D": "Physical Layer"
+    },
+    "correct": "C",
+    "explanation": "OSI मॉडल की छठी लेयर (Presentation Layer) डेटा फॉर्मेटिंग, एन्क्रिप्शन और कम्प्रेशन का कार्य करती है।"
+  },
+  {
+    "id": "cpct_82",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "यूनिकोड (Unicode) हिंदी टाइपिंग में मध्य प्रदेश CPCT परीक्षा के दौरान किस मानक कीबोर्ड लेआउट का उपयोग मुख्यतः किया जाता है?",
+    "questionEn": "Which Hindi keyboard layout is standard in MP CPCT Unicode typing examinations?",
+    "options": {
+      "A": "Kruti Dev 010 (Non-Unicode)",
+      "B": "Mangal Remington Gail / Inscript",
+      "C": "QWERTY Dvorak",
+      "D": "Chanakya Legacy"
+    },
+    "correct": "B",
+    "explanation": "CPCT परीक्षा में यूनिकोड आधारित Mangal फोंट के साथ Remington Gail और Inscript लेआउट का विकल्प दिया जाता है।"
+  },
+  {
+    "id": "cpct_83",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "कंप्यूटर बूट होते समय BIOS द्वारा हार्डवेयर की जांच करने की स्वचालित प्रक्रिया को क्या कहा जाता है?",
+    "questionEn": "What is the automated hardware check performed by BIOS when a computer boots up called?",
+    "options": {
+      "A": "POST (Power-On Self-Test)",
+      "B": "DHCP",
+      "C": "CMOS Reset",
+      "D": "Spooling"
+    },
+    "correct": "A",
+    "explanation": "कंप्यूटर ऑन होते ही BIOS सबसे पहले POST (Power-On Self-Test) चलाकर RAM, कीबोर्ड व अन्य हार्डवेयर की जांच करता है।"
+  },
+  {
+    "id": "cpct_84",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "MS Excel में किसी कॉलम या पंक्ति को हमेशा दृश्यमान रखने (ताकि स्क्रॉल करने पर हेडिंग न छिपे) के लिए कौन-सा विकल्प चुना जाता है?",
+    "questionEn": "Which feature in MS Excel keeps header rows or columns visible while scrolling through a sheet?",
+    "options": {
+      "A": "Split Window",
+      "B": "Freeze Panes",
+      "C": "Wrap Text",
+      "D": "Conditional Formatting"
+    },
+    "correct": "B",
+    "explanation": "View टैब के अंतर्गत 'Freeze Panes' विकल्प से टॉप रो या फर्स्ट कॉलम को स्क्रॉलिंग के दौरान लॉक किया जाता है।"
+  },
+  {
+    "id": "cpct_85",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "डेटा भंडारण की इकाइयों को छोटे से बड़े क्रम में व्यवस्थित करने पर 1 Petabyte (PB) किसके बराबर होता है?",
+    "questionEn": "In binary data storage units, 1 Petabyte (PB) is equal to how many Terabytes?",
+    "options": {
+      "A": "1024 Megabytes",
+      "B": "1024 Gigabytes",
+      "C": "1024 Terabytes",
+      "D": "1024 Exabytes"
+    },
+    "correct": "C",
+    "explanation": "1024 KB = 1 MB, 1024 MB = 1 GB, 1024 GB = 1 TB, और 1024 TB = 1 Petabyte (PB) होता है।"
+  },
+  {
+    "id": "cpct_86",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "ई-मेल भेजते समय यदि आप चाहते हैं कि प्राप्तकर्ता अन्य लोगों के ई-मेल पते न देख सकें, तो किस फील्ड का उपयोग करेंगे?",
+    "questionEn": "While sending an email, which field hides recipients' email addresses from one another?",
+    "options": {
+      "A": "To",
+      "B": "CC (Carbon Copy)",
+      "C": "BCC (Blind Carbon Copy)",
+      "D": "Subject"
+    },
+    "correct": "C",
+    "explanation": "BCC (Blind Carbon Copy) में डाले गए ई-मेल पते अन्य प्राप्तकर्ताओं को दिखाई नहीं देते।"
+  },
+  {
+    "id": "cpct_87",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "निम्नलिखित में से कौन-सा प्रोटोकॉल वेब पेज और ब्राउज़र के बीच डेटा को सुरक्षित (Encrypted) रूप से स्थानांतरित करता है?",
+    "questionEn": "Which protocol securely transfers encrypted web page data between a web server and a browser?",
+    "options": {
+      "A": "FTP",
+      "B": "HTTP",
+      "C": "HTTPS",
+      "D": "Telnet"
+    },
+    "correct": "C",
+    "explanation": "HTTPS (Hypertext Transfer Protocol Secure) SSL/TLS एन्क्रिप्शन के साथ ब्राउज़र व सर्वर के बीच सुरक्षित डेटा ट्रांसफर करता है।"
+  },
+  {
+    "id": "cpct_88",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "कंप्यूटर की किस पीढ़ी (Generation) में निर्वात नलिकाओं (Vacuum Tubes) के स्थान पर ट्रांजिस्टर (Transistors) का प्रयोग शुरू हुआ था?",
+    "questionEn": "In which generation of computers were Transistors introduced to replace Vacuum Tubes?",
+    "options": {
+      "A": "प्रथम पीढ़ी (First Generation)",
+      "B": "द्वितीय पीढ़ी (Second Generation)",
+      "C": "तृतीय पीढ़ी (Third Generation)",
+      "D": "चतुर्थ पीढ़ी (Fourth Generation)"
+    },
+    "correct": "B",
+    "explanation": "प्रथम पीढ़ी में Vacuum Tubes, द्वितीय में Transistors, तृतीय में IC (Integrated Circuits) और चतुर्थ में Microprocessor का उपयोग हुआ।"
+  },
+  {
+    "id": "cpct_89",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "Windows में किसी फाइल या फोल्डर को Recycle Bin में भेजे बिना हमेशा के लिए (Permanently) डिलीट करने की शॉर्टकट कुंजी क्या है?",
+    "questionEn": "What is the shortcut key in Windows to permanently delete a file without sending it to the Recycle Bin?",
+    "options": {
+      "A": "Ctrl + Delete",
+      "B": "Alt + Delete",
+      "C": "Shift + Delete",
+      "D": "Ctrl + Shift + D"
+    },
+    "correct": "C",
+    "explanation": "'Shift + Delete' दबाने से चयनित फाइल Recycle Bin में जाए बिना सीधे स्थायी रूप से डिलीट हो जाती है।"
+  },
+  {
+    "id": "cpct_90",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "MS Word डॉक्यूमेंट में सभी टेक्स्ट का एक साथ चयन (Select All) करने और उसे जस्टिफाई (Justify Alignment) करने के क्रमशः शॉर्टकट क्या हैं?",
+    "questionEn": "What are the shortcuts in MS Word to Select All text and apply Justify Alignment respectively?",
+    "options": {
+      "A": "Ctrl + A और Ctrl + E",
+      "B": "Ctrl + A और Ctrl + J",
+      "C": "Ctrl + S और Ctrl + L",
+      "D": "Ctrl + A और Ctrl + R"
+    },
+    "correct": "B",
+    "explanation": "Ctrl + A से पूरा डॉक्यूमेंट सिलेक्ट होता है और Ctrl + J से दोनों किनारों पर बराबर (Justify) अलाइनमेंट लागू होता है।"
+  },
+  {
+    "id": "cpct_91",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "MS Excel में सेल A1 से A10 तक केवल उन सेल्स की गिनती करने के लिए जिनमें संख्याएं (Numbers) लिखी हैं, किस फंक्शन का उपयोग होगा?",
+    "questionEn": "Which MS Excel function counts only cells containing numbers in the range A1 to A10?",
+    "options": {
+      "A": "=COUNTA(A1:A10)",
+      "B": "=COUNT(A1:A10)",
+      "C": "=SUM(A1:A10)",
+      "D": "=LEN(A1:A10)"
+    },
+    "correct": "B",
+    "explanation": "=COUNT() केवल संख्यात्मक मान वाले सेल्स गिनता है, जबकि =COUNTA() टेक्स्ट और नंबर दोनों वाले गैर-खाली सेल्स गिनता है।"
+  },
+  {
+    "id": "cpct_92",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "साइबर सुरक्षा में 'Phishing' हमले का मुख्य उद्देश्य क्या होता है?",
+    "questionEn": "In cybersecurity, what is the primary goal of a 'Phishing' attack?",
+    "options": {
+      "A": "कंप्यूटर के हार्डवेयर की गति बढ़ाना",
+      "B": "नकली वेबसाइट/ईमेल द्वारा यूज़र के पासवर्ड, OTP या बैंकिंग जानकारी चुराना",
+      "C": "ऑपरेटिंग सिस्टम को अपडेट करना",
+      "D": "हार्ड डिस्क को डिफ्रैगमेंट करना"
+    },
+    "correct": "B",
+    "explanation": "Phishing एक सोशल इंजीनियरिंग हमला है जिसमें धोखे से नकली ईमेल या वेब पेज भेजकर संवेदनशील लॉगिन/बैंकिंग विवरण चुराए जाते हैं।"
+  },
+  {
+    "id": "cpct_93",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "निम्नलिखित में से कौन-सा एक Open-Source ऑपरेटिंग सिस्टम का उदाहरण है जिसे बिना लाइसेंस शुल्क के उपयोग व संशोधित किया जा सकता है?",
+    "questionEn": "Which of the following is an example of an Open-Source operating system?",
+    "options": {
+      "A": "Microsoft Windows 11",
+      "B": "Apple macOS",
+      "C": "Linux (Ubuntu)",
+      "D": "MS-DOS"
+    },
+    "correct": "C",
+    "explanation": "Linux (जैसे Ubuntu, Fedora) एक Open-Source ऑपरेटिंग सिस्टम है, जबकि Windows और macOS प्रोप्राइटरी (Proprietary) OS हैं।"
+  },
+  {
+    "id": "cpct_94",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "कंप्यूटर स्क्रीन पर एक छोटी तस्वीर की सबसे छोटी इकाई क्या कहलाती है जिससे पूरा डिस्प्ले बनता है?",
+    "questionEn": "What is the smallest addressable picture element on a computer display screen called?",
+    "options": {
+      "A": "Bit",
+      "B": "Pixel",
+      "C": "Vector",
+      "D": "Nibble"
+    },
+    "correct": "B",
+    "explanation": "Pixel (Picture Element) किसी डिजिटल स्क्रीन पर इमेज की सबसे छोटी इकाई होती है।"
+  },
+  {
+    "id": "cpct_95",
+    "section": "Computer Proficiency",
+    "sectionHindi": "कंप्यूटर दक्षता",
+    "question": "MS Word में किसी डॉक्यूमेंट को प्रिंट करने से पहले उसका स्वरूप (Preview) देखने और प्रिंट करने के लिए किस शॉर्टकट का उपयोग होता है?",
+    "questionEn": "Which keyboard shortcut opens the Print & Print Preview screen in MS Word?",
+    "options": {
+      "A": "Ctrl + P",
+      "B": "Ctrl + F2",
+      "C": "Shift + P",
+      "D": "Alt + P"
+    },
+    "correct": "A",
+    "explanation": "Ctrl + P दबाने से Print डायलॉग और दाईं ओर Live Print Preview दोनों दिखाई देते हैं।"
+  },
+  {
+    "id": "cpct_96",
+    "section": "General Awareness",
+    "sectionHindi": "सामान्य ज्ञान एवं जागरूकता",
+    "question": "मध्य प्रदेश राज्य में 'ताम्र नगरी' (Copper City) के नाम से प्रसिद्ध मलाजखंड खदान किस जिले में स्थित है?",
+    "questionEn": "In Madhya Pradesh, the famous Malanjkhand copper mine is located in which district?",
+    "options": {
+      "A": "पन्ना",
+      "B": "बालाघाट",
+      "C": "सिंगरौली",
+      "D": "कटनी"
+    },
+    "correct": "B",
+    "explanation": "बालाघाट जिले का मलाजखंड भारत की प्रमुख तांबा (Copper) उत्पादक खदानों में से एक है, जबकि पन्ना हीरे के लिए प्रसिद्ध है।"
+  },
+  {
+    "id": "cpct_97",
+    "section": "General Awareness",
+    "sectionHindi": "सामान्य ज्ञान एवं जागरूकता",
+    "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत भारत के निर्वाचन आयोग (Election Commission of India) का प्रावधान किया गया है?",
+    "questionEn": "Under which Article of the Indian Constitution is the Election Commission of India established?",
+    "options": {
+      "A": "अनुच्छेद 280",
+      "B": "अनुच्छेद 324",
+      "C": "अनुच्छेद 352",
+      "D": "अनुच्छेद 148"
+    },
+    "correct": "B",
+    "explanation": "भारतीय संविधान का अनुच्छेद 324 निर्वाचन आयोग से संबंधित है, जबकि अनुच्छेद 280 वित्त आयोग से संबंधित है।"
+  },
+  {
+    "id": "cpct_98",
+    "section": "General Awareness",
+    "sectionHindi": "सामान्य ज्ञान एवं जागरूकता",
+    "question": "भारत में वस्तु एवं सेवा कर (GST) किस तिथि से पूरे देश में लागू किया गया था?",
+    "questionEn": "On which date was the Goods and Services Tax (GST) implemented across India?",
+    "options": {
+      "A": "1 अप्रैल 2017",
+      "B": "1 जुलाई 2017",
+      "C": "8 नवंबर 2016",
+      "D": "1 जनवरी 2018"
+    },
+    "correct": "B",
+    "explanation": "101वें संविधान संशोधन अधिनियम के तहत भारत में GST 1 जुलाई 2017 से लागू किया गया था।"
+  },
+  {
+    "id": "cpct_99",
+    "section": "General Awareness",
+    "sectionHindi": "सामान्य ज्ञान एवं जागरूकता",
+    "question": "मध्य प्रदेश की जीवन रेखा मानी जाने वाली नर्मदा नदी किस स्थान से उद्गमित होती है?",
+    "questionEn": "From which place does the Narmada River, known as the lifeline of Madhya Pradesh, originate?",
+    "options": {
+      "A": "जानापाव पहाड़ी (महू)",
+      "B": "अमरकंटक (अनूपपुर)",
+      "C": "मुलताई (बैतूल)",
+      "D": "महेश्वर (खरगोन)"
+    },
+    "correct": "B",
+    "explanation": "नर्मदा नदी का उद्गम अनूपपुर जिले के अमरकंटक पठार से होता है और यह पश्चिम की ओर बहते हुए खंभात की खाड़ी में गिरती है।"
+  },
+  {
+    "id": "cpct_100",
+    "section": "General Awareness",
+    "sectionHindi": "सामान्य ज्ञान एवं जागरूकता",
+    "question": "राष्ट्रीय मतदाता दिवस (National Voters' Day) भारत में प्रत्येक वर्ष किस तारीख को मनाया जाता है?",
+    "questionEn": "On which date is National Voters' Day celebrated every year in India?",
+    "options": {
+      "A": "15 जनवरी",
+      "B": "25 जनवरी",
+      "C": "26 जनवरी",
+      "D": "24 अक्टूबर"
+    },
+    "correct": "B",
+    "explanation": "भारतीय निर्वाचन आयोग की स्थापना (25 जनवरी 1950) के उपलक्ष्य में हर साल 25 जनवरी को राष्ट्रीय मतदाता दिवस मनाया जाता है।"
   }
 ];
