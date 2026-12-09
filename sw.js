@@ -3,7 +3,7 @@
  * Full Offline & Instant Load for Mobile App & Desktop PWA
  */
 
-const CACHE_NAME = 'psn-cache-v3.2';
+const CACHE_NAME = 'psn-cache-v3.3';
 const CORE_ASSETS = [
   './',
   'index.html',
