@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-adsense-account" content="ca-pub-1343125613058746">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746"
      crossorigin="anonymous"></script>
   <title>Contact Us (संपर्क करें) - Pradeep Sarkari News</title>
@@ -106,9 +107,6 @@
       border-color: var(--primary-light);
     }
   </style>
-  <!-- Google AdSense Verification & Auto Ads -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746"
-     crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -273,8 +271,8 @@
               </button>
             </form>
 
-            <div id="contactSuccessAlert" style="display:none; margin-top:14px; background:#dcfce7; border:1px solid #22c55e; color:#15803d; padding:12px; border-radius:var(--radius-sm); font-size:0.88rem; font-weight:700;">
-              <i class="fas fa-check-circle"></i> धन्यवाद! आपका संदेश सफलतापूर्वक दर्ज कर लिया गया है। हमारी टीम 24 घंटे के भीतर आपसे संपर्क करेगी।
+            <div id="contactSuccessAlert" style="display:none; margin-top:14px; background:#dcfce7; border:1px solid #22c55e; color:#15803d; padding:12px; border-radius:var(--radius-sm); font-size:0.88rem; font-weight:700; line-height:1.5;">
+              <i class="fas fa-check-circle"></i> आपका ईमेल ड्राफ्ट तैयार हो गया है। यदि आपका ईमेल ऐप स्वतः न खुले, तो कृपया सीधे <a href="mailto:pradeepthkre1223@gmail.com" style="color:#166534; text-decoration:underline;">pradeepthkre1223@gmail.com</a> पर ईमेल करें या <a id="contactWhatsappFallback" href="https://wa.me/917067822423" target="_blank" rel="noopener noreferrer" style="color:#166534; text-decoration:underline;">WhatsApp पर भेजें</a>।
             </div>
           </div>
 
@@ -380,10 +378,23 @@
 
     function handleContactSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('contactName').value;
-      document.getElementById('contactForm').style.display = 'none';
+      const name = (document.getElementById('contactName').value || '').trim();
+      const email = (document.getElementById('contactEmail').value || '').trim();
+      const category = (document.getElementById('contactCategory').value || 'Job Query').trim();
+      const message = (document.getElementById('contactMessage').value || '').trim();
+
+      const subject = `[${category}] ${name} - Pradeep Sarkari News`;
+      const body = `Name: ${name}\nEmail: ${email}\nCategory: ${category}\n\nMessage:\n${message}`;
+      const mailtoUrl = `mailto:pradeepthkre1223@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const waUrl = `https://wa.me/917067822423?text=${encodeURIComponent(body)}`;
+
+      const waFallback = document.getElementById('contactWhatsappFallback');
+      if (waFallback) waFallback.href = waUrl;
+
       const alertBox = document.getElementById('contactSuccessAlert');
-      alertBox.style.display = 'block';
+      if (alertBox) alertBox.style.display = 'block';
+
+      window.location.href = mailtoUrl;
     }
   </script>
 </body>

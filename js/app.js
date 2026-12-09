@@ -16,7 +16,41 @@ document.addEventListener('DOMContentLoaded', () => {
   setupScrollTop();
   updateLiveTime();
   removeNetlifyPoweredByBadge();
+  initCookieConsentBanner();
 });
+
+function getJobDetailUrl(item) {
+  if (!item || !item.id) return '/job-details';
+  const idStr = String(item.id);
+  const isHttp = typeof window !== 'undefined' && window.location && window.location.protocol.startsWith('http');
+  const isStaticCurated = isHttp && !idStr.startsWith('psn-') && !item.isAutoFetched && !item.isCustomAdmin;
+  if (isStaticCurated) {
+    return `/jobs/${encodeURIComponent(idStr)}`;
+  }
+  return `/job-details?id=${encodeURIComponent(idStr)}`;
+}
+
+function initCookieConsentBanner() {
+  try {
+    if (localStorage.getItem('psn_cookie_consent')) return;
+    const banner = document.createElement('div');
+    banner.id = 'psnCookieConsent';
+    banner.style.cssText = 'position:fixed;bottom:14px;left:14px;right:14px;max-width:680px;margin:0 auto;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:99990;box-shadow:0 10px 30px rgba(0,0,0,0.35);font-size:0.82rem;line-height:1.45;';
+    banner.innerHTML = `
+      <div style="flex:1;min-width:220px;">
+        हम बेहतर अनुभव और Google AdSense विज्ञापनों के लिए कुकीज़ का उपयोग करते हैं। <a href="/privacy-policy" style="color:#60a5fa;text-decoration:underline;font-weight:700;">Privacy Policy</a>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button type="button" id="psnAcceptCookiesBtn" style="background:#16a34a;color:#fff;border:none;padding:7px 14px;border-radius:7px;font-weight:700;cursor:pointer;">Accept</button>
+      </div>
+    `;
+    document.body.appendChild(banner);
+    document.getElementById('psnAcceptCookiesBtn')?.addEventListener('click', () => {
+      localStorage.setItem('psn_cookie_consent', 'accepted');
+      banner.remove();
+    });
+  } catch (e) {}
+}
 
 /* ========================================================
    1. THEME TOGGLE (DARK / LIGHT MODE)
@@ -136,7 +170,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="${getJobDetailUrl(item)}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -483,7 +517,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item ${isPast ? 'archived-item' : ''}" id="item-${item.id}">
       <span class="item-bullet" style="${isPast ? 'color:var(--text-muted);' : ''}">${isPast ? '●' : '➤'}</span>
       <div class="item-content">
-        <a class="item-link" href="/job-details?id=${item.id}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
+        <a class="item-link" href="${getJobDetailUrl(item)}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -670,7 +704,7 @@ function setupModal() {
 
 function openJobDetailModal(id) {
   // Direct navigation without popup
-  window.location.href = `/job-details?id=${encodeURIComponent(id)}`;
+  window.location.href = getJobDetailUrl({ id });
 }
 
 function closeJobDetailModal() {
@@ -771,7 +805,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="${getJobDetailUrl(item)}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -979,7 +1013,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${getJobDetailUrl(j)}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>

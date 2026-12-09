@@ -202,7 +202,7 @@ const CPCT_EXAM = {
     const todayStr = new Date().toISOString().slice(0, 10);
     localStorage.setItem('psn_cpct_retest_paid_date', todayStr);
 
-    alert(`🎉 पेमेंट सत्यापित! UTR: ${utrVal} दर्ज हुआ। आपका CPCT री-टेस्ट सफलतापूर्वक अनलॉक हो गया है!`);
+    alert(`🎉 UTR संदर्भ (${utrVal}) दर्ज हुआ। आपका CPCT री-टेस्ट अनलॉक हो गया है!`);
     this.closeRetestModal();
 
     // Fresh rotation of questions for re-test

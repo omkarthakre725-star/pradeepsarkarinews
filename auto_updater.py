@@ -471,8 +471,12 @@ def run_sync():
             except Exception:
                 clean_portal_url = "https://india.gov.in"
                 verified_board = "Govt Portal"
-                is_verified = True
-                verification_badge = "✅ आधिकारिक पोर्टल से 100% सत्यापित"
+                is_verified = False
+                verification_badge = "आधिकारिक पोर्टल से मिलान करें"
+
+            # Skip thin/unverified generic stubs without an official board portal URL
+            if clean_portal_url == "https://india.gov.in":
+                continue
 
             new_discovered_items.append({
                 "id": safe_id,
