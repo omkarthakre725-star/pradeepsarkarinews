@@ -1378,10 +1378,39 @@
       }
     }
 
-    function loadJobDetails(id) {
-      const item = getItemById(id);
+    async function loadJobDetails(id) {
+      let item = getItemById(id);
+
       if (!item) {
-        document.getElementById('postTitle').textContent = "Job Not Found or Link Expired";
+        const titleEl = document.getElementById('postTitle');
+        if (titleEl) titleEl.textContent = "जानकारी लोड हो रही है... (Loading Details...)";
+
+        let liveItems = [];
+        const endpoints = ['live_updates.json', 'https://pradeepsarkarinews.com/live_updates.json'];
+        for (const ep of endpoints) {
+          try {
+            const res = await fetch(ep, { cache: 'no-cache' });
+            if (res.ok) {
+              const data = await res.json();
+              if (Array.isArray(data) && data.length > 0) {
+                liveItems = data;
+                break;
+              }
+            }
+          } catch (e) {}
+        }
+
+        if (liveItems.length > 0) {
+          item = getItemById(id, liveItems);
+        }
+        if (!item && typeof findBestMatchingItemBySlug === 'function') {
+          item = findBestMatchingItemBySlug(id, liveItems);
+        }
+      }
+
+      if (!item) {
+        const titleEl = document.getElementById('postTitle');
+        if (titleEl) titleEl.textContent = "Job Not Found or Link Expired";
         return;
       }
 

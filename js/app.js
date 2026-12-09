@@ -153,20 +153,30 @@ function renderHotHighlights() {
 /* ========================================================
    5. RENDER COLUMNS (RESULTS, ADMIT CARD, JOBS, ETC.)
    ======================================================== */
+function mergeCategoryItems(category, manualList, customPosts, autoPosts) {
+  const manual = Array.isArray(manualList) ? manualList : [];
+  const custom = (customPosts || []).filter(p => p && p.category === category);
+  const auto = (autoPosts || []).filter(p => p && p.category === category);
+  if (typeof deduplicateSarkariItems === 'function') {
+    return deduplicateSarkariItems(auto, [...custom, ...manual]);
+  }
+  return [...custom, ...manual, ...auto];
+}
+
 function renderAllColumns(filterCategory = 'all', searchQuery = '') {
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
   
-  // Combine all sources per category, placing fresh auto-updates and custom posts on top!
-  const allJobs = [...autoPosts.filter(p => p.category === 'latest-jobs'), ...customPosts.filter(p => p.category === 'latest-jobs'), ...SARKARI_DATA.jobs];
-  const allAdmit = [...autoPosts.filter(p => p.category === 'admit-card'), ...customPosts.filter(p => p.category === 'admit-card'), ...SARKARI_DATA.admitCards];
-  const allResults = [...autoPosts.filter(p => p.category === 'results'), ...customPosts.filter(p => p.category === 'results'), ...SARKARI_DATA.results];
-  const allKeys = [...autoPosts.filter(p => p.category === 'answer-key'), ...customPosts.filter(p => p.category === 'answer-key'), ...SARKARI_DATA.answerKeys];
-  const allSyllabus = [...autoPosts.filter(p => p.category === 'syllabus'), ...customPosts.filter(p => p.category === 'syllabus'), ...SARKARI_DATA.syllabus];
-  const allAdmission = [...autoPosts.filter(p => p.category === 'admission'), ...customPosts.filter(p => p.category === 'admission'), ...SARKARI_DATA.admissions];
-  const allIti = [...autoPosts.filter(p => p.category === 'iti'), ...(SARKARI_DATA.itiUpdates || [])];
-  const allScholarships = [...autoPosts.filter(p => p.category === 'scholarship'), ...(SARKARI_DATA.scholarships || [])];
-  const allNotices = [...autoPosts.filter(p => p.category === 'notifications'), ...(SARKARI_DATA.officialNotifications || [])];
+  // Combine all sources per category with strict ID, title, and topic deduplication
+  const allJobs = mergeCategoryItems('latest-jobs', SARKARI_DATA.jobs, customPosts, autoPosts);
+  const allAdmit = mergeCategoryItems('admit-card', SARKARI_DATA.admitCards, customPosts, autoPosts);
+  const allResults = mergeCategoryItems('results', SARKARI_DATA.results, customPosts, autoPosts);
+  const allKeys = mergeCategoryItems('answer-key', SARKARI_DATA.answerKeys, customPosts, autoPosts);
+  const allSyllabus = mergeCategoryItems('syllabus', SARKARI_DATA.syllabus, customPosts, autoPosts);
+  const allAdmission = mergeCategoryItems('admission', SARKARI_DATA.admissions, customPosts, autoPosts);
+  const allIti = mergeCategoryItems('iti', SARKARI_DATA.itiUpdates, customPosts, autoPosts);
+  const allScholarships = mergeCategoryItems('scholarship', SARKARI_DATA.scholarships, customPosts, autoPosts);
+  const allNotices = mergeCategoryItems('notifications', SARKARI_DATA.officialNotifications, customPosts, autoPosts);
 
   renderColumnList('colResultsList', allResults, 'results', searchQuery);
   renderColumnList('colAdmitCardList', allAdmit, 'admit-card', searchQuery);
@@ -610,7 +620,7 @@ function filterViewByQualification(qualKey) {
   // Filter items in each column by qualification
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
-  const allJobs = [...autoPosts.filter(p => p.category === 'latest-jobs'), ...customPosts.filter(p => p.category === 'latest-jobs'), ...SARKARI_DATA.jobs];
+  const allJobs = mergeCategoryItems('latest-jobs', SARKARI_DATA.jobs, customPosts, autoPosts);
 
   const matched = allJobs.filter(j => {
     const qual = (j.qualification || '').toLowerCase();

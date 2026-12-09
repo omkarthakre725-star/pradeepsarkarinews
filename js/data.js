@@ -833,25 +833,223 @@ const SARKARI_DATA = {
   ]
 };
 
-// Helper function to extract all items across all categories
-function getAllItems() {
+// Safely read custom admin posts from localStorage
+if (typeof getCustomAdminPosts !== 'function') {
+  function getCustomAdminPosts() {
+    try {
+      if (typeof localStorage === 'undefined') return [];
+      const raw = localStorage.getItem('psn_custom_posts');
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+}
+
+const PSN_TOPIC_STOPWORDS = new Set([
+  'out', 'released', 'declared', 'issued', 'available', 'download', 'check', 'direct',
+  'link', 'active', 'today', 'latest', 'update', 'updates', 'official', 'portal',
+  'website', 'pdf', 'notice', 'notification', 'details', 'here', 'know', 'how',
+  'at', 'on', 'in', 'for', 'of', 'to', 'by', 'and', 'the', 'with', 'from', 'after',
+  'new', 'online', 'form', 'apply', 'begins', 'begin', 'starts', 'start', 'registration',
+  'open', 'opens', 'deadline', 'login', 'eligibility', 'announced', 'shifts', 'previous',
+  'year', 'questions', 'cbt', 'cbt1', 'cbt2', 'age', 'limit', 'process', 'steps',
+  'recruitment', 'bharti', 'vacancy', 'vacancies', 'post', 'posts', 'exam',
+  'exams', 'examination', 'all', 'india', 'govt', 'government', 'raise', 'objection',
+  'objections', 'response', 'sheet', 'merit', 'list', 'cutoff', 'cut', 'off', 'result',
+  'results', 'admit', 'card', 'answer', 'key', 'syllabus', 'pattern', 'scheduled',
+  'schedule', 'date', 'dates', 'hall', 'ticket', 'city', 'intimation', 'slip', 'status',
+  'final', 'revised', 'zone', 'wise', 'shortly', 'soon', 'expected', 'more', 'other',
+  'various', 'limited', 'board', 'commission', 'service', 'services', 'selection',
+  'national', 'central', 'state', 'combined', 'level', 'grade', 'group',
+  'competitive', 'just', '2026', '2027', '2025', 'hindi', 'english',
+  'जारी', 'घोषित', 'डाउनलोड', 'लिंक', 'देखें', 'करें', 'यहाँ', 'है', 'का', 'की', 'के',
+  'में', 'से', 'को', 'पर', 'और', 'एवं', 'व', 'आधिकारिक', 'वेबसाइट', 'पोर्टल',
+  'भर्ती', 'परीक्षा', 'ऑनलाइन', 'आवेदन', 'अंतिम', 'तिथि', 'रिजल्ट', 'एडमिट', 'कार्ड',
+  'उत्तर', 'कुंजी', 'आंसर', 'सिलेबस', 'पद', 'पदों', 'ऐसे', 'ये', 'रहा', 'कैसे', 'जानें'
+]);
+
+const PSN_DISTINGUISHING_MODIFIERS = [
+  'driver', 'tradesman', 'paramedical', 'water', 'ministerial', 'stenographer', 'steno',
+  'ug', 'graduate', 'prelims', 'mains', 'si', 'constable', 'assistant', 'manager',
+  'apprentice', 'je', 'panipat', 'korwa', 'nstl', 'station', 'nursing', 'forester',
+  'veterinary', 'pharmacist', 'lecturer', 'excise', 'pet', 'cpo', 'cgl', 'chsl', 'mts',
+  'alp', 'rpf', 'paper', 'tier', '10th', '12th'
+];
+
+function getSarkariTopicTokens(item) {
+  let raw = ((item && (item.title || item.shortTitle)) || '').toLowerCase();
+  raw = raw
+    .replace(/\b[a-z0-9-]+(?:\.[a-z0-9-]+)+\b/g, ' ')
+    .replace(/\bgssb\b/g, 'gsssb')
+    .replace(/\bub\b/g, 'assam')
+    .replace(/\bnda\s*\/?\s*na\b/g, 'nda')
+    .replace(/\b10\s*\+\s*2\b/g, '12th')
+    .replace(/\bdecember\b/g, 'dec')
+    .replace(/\bjanuary\b/g, 'jan')
+    .replace(/\bfebruary\b/g, 'feb')
+    .replace(/\bnovember\b/g, 'nov')
+    .replace(/\bassistant sub[- ]inspector\b/g, 'asi')
+    .replace(/[^a-z0-9\u0900-\u097F]+/g, ' ');
+  const allTokens = raw.split(/\s+/).filter(t => t && t.length > 1 && !/^\d{1,2}$/.test(t) && !PSN_TOPIC_STOPWORDS.has(t));
+  const asciiTokens = allTokens.filter(t => /^[a-z0-9]+$/.test(t));
+  return new Set(asciiTokens.length >= 2 ? asciiTokens : allTokens);
+}
+
+function getNormTitleKey(item) {
+  return ((item && (item.title || item.id)) || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\u0900-\u097F]/g, '')
+    .slice(0, 45);
+}
+
+function isDuplicateSarkariItem(a, b) {
+  if (!a || !b) return false;
+  if (a.id && b.id && a.id === b.id) return true;
+
+  const keyA = getNormTitleKey(a);
+  const keyB = getNormTitleKey(b);
+  if (keyA && keyB && keyA === keyB) return true;
+
+  // Keep items in intentionally distinct categories separate (e.g. Job vs Admit Card)
+  if (a.category && b.category && a.category !== b.category) return false;
+
+  const tokA = getSarkariTopicTokens(a);
+  const tokB = getSarkariTopicTokens(b);
+  const minLen = Math.min(tokA.size, tokB.size);
+  if (minLen < 2) return false;
+
+  for (const mod of PSN_DISTINGUISHING_MODIFIERS) {
+    const inA = tokA.has(mod);
+    const inB = tokB.has(mod);
+    if (inA !== inB) {
+      // Allow "BSF Tradesman" to match "BSF Constable Tradesman" in same answer-key/result category
+      const isBsfTradesmanAlias = (mod === 'constable') && tokA.has('tradesman') && tokB.has('tradesman');
+      if (!isBsfTradesmanAlias) return false;
+    }
+  }
+
+  let shared = 0;
+  tokA.forEach(t => { if (tokB.has(t)) shared++; });
+
+  const maxLen = Math.max(tokA.size, tokB.size);
+  if (shared >= 2 && (shared === minLen || (shared / maxLen) >= 0.68)) {
+    return true;
+  }
+  return false;
+}
+
+function deduplicateSarkariItems(items, priorityItems = []) {
+  const result = [];
+  const seenIds = new Set();
+  const seenKeys = new Set();
+
+  const tryAdd = (item) => {
+    if (!item) return;
+    if (item.id && seenIds.has(item.id)) return;
+    const normKey = getNormTitleKey(item);
+    if (normKey && seenKeys.has(normKey)) return;
+    if (result.some(existing => isDuplicateSarkariItem(existing, item))) return;
+
+    if (item.id) seenIds.add(item.id);
+    if (normKey) seenKeys.add(normKey);
+    result.push(item);
+  };
+
+  priorityItems.forEach(tryAdd);
+  items.forEach(tryAdd);
+  return result;
+}
+
+function getManualItems() {
   return [
-    ...SARKARI_DATA.jobs,
-    ...SARKARI_DATA.admitCards,
-    ...SARKARI_DATA.results,
-    ...SARKARI_DATA.answerKeys,
-    ...SARKARI_DATA.syllabus,
-    ...SARKARI_DATA.admissions,
+    ...(SARKARI_DATA.jobs || []),
+    ...(SARKARI_DATA.admitCards || []),
+    ...(SARKARI_DATA.results || []),
+    ...(SARKARI_DATA.answerKeys || []),
+    ...(SARKARI_DATA.syllabus || []),
+    ...(SARKARI_DATA.admissions || []),
     ...(SARKARI_DATA.itiUpdates || []),
     ...(SARKARI_DATA.scholarships || []),
     ...(SARKARI_DATA.officialNotifications || [])
   ];
 }
 
-// Helper function to find item by id
-function getItemById(id) {
-  const all = getAllItems();
-  return all.find(item => item.id === id);
+// Helper function to extract all items across all categories (Manual + Custom + Auto-Fetched, deduplicated by ID)
+function getAllItems() {
+  const manual = getManualItems();
+  const custom = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
+  const auto = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
+  const combined = [...manual, ...custom, ...auto];
+  const seenIds = new Set();
+  return combined.filter(it => {
+    if (!it || !it.id) return false;
+    if (seenIds.has(it.id)) return false;
+    seenIds.add(it.id);
+    return true;
+  });
+}
+
+function getAllItemsByCat(cat) {
+  const all = getAllItems().filter(it => it.category === cat);
+  return deduplicateSarkariItems(all);
+}
+
+// Helper function to find item by id (exact, case-insensitive, psn- prefix match, or slug-token fallback)
+function getItemById(id, extraItems = []) {
+  if (!id) return null;
+  const target = String(id).trim();
+  const targetLower = target.toLowerCase();
+  const all = [...getAllItems(), ...(Array.isArray(extraItems) ? extraItems : [])];
+
+  // 1. Exact ID match
+  let found = all.find(item => item && item.id === target);
+  if (found) return found;
+
+  // 2. Case-insensitive ID match
+  found = all.find(item => item && item.id && item.id.toLowerCase() === targetLower);
+  if (found) return found;
+
+  // 3. Prefix match for truncated psn- IDs (24-char Python vs 28-char Node slug)
+  if (targetLower.startsWith('psn-') && targetLower.length >= 16) {
+    found = all.find(item => {
+      if (!item || !item.id) return false;
+      const cid = item.id.toLowerCase();
+      return cid.startsWith('psn-') && cid.length >= 16 && (cid.startsWith(targetLower) || targetLower.startsWith(cid));
+    });
+    if (found) return found;
+  }
+
+  return null;
+}
+
+// Fallback resolver when an old psn- link was deduplicated or rotated out of live_updates.json
+function findBestMatchingItemBySlug(id, extraItems = []) {
+  if (!id) return null;
+  const slug = String(id).toLowerCase().replace(/^psn-(rss-)?/, '').replace(/[^a-z0-9]/g, '');
+  if (slug.length < 6) return null;
+
+  const all = [...getAllItems(), ...(Array.isArray(extraItems) ? extraItems : [])];
+  let bestItem = null;
+  let bestScore = 0;
+
+  for (const item of all) {
+    const tokens = Array.from(getSarkariTopicTokens(item)).filter(t => t.length >= 2 && /^[a-z0-9]+$/.test(t));
+    if (tokens.length === 0) continue;
+    let hits = 0;
+    for (const t of tokens) {
+      if (slug.includes(t)) hits++;
+    }
+    if (hits >= 2) {
+      const score = hits * 10 + (hits / tokens.length);
+      if (score > bestScore) {
+        bestScore = score;
+        bestItem = item;
+      }
+    }
+  }
+  return bestItem;
 }
 
 // Parse English/Hindi date or date-range (returns end Date at 00:00:00, or null if not parseable)

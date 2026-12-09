@@ -283,28 +283,47 @@ async function fetchLiveSarkariUpdates(force = false) {
   }
 
   if (autoItems.length > 0) {
-    // Deduplicate against existing items by normalized title key
-    const existingAuto = getCachedAutoUpdates();
-    const map = new Map();
+    // Cross-check against manual SARKARI_DATA + custom admin posts and deduplicate by ID, title, and topic
+    const manualItems = [
+      ...(typeof getManualItems === 'function' ? getManualItems() : []),
+      ...(typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [])
+    ];
     const getKey = (it) => (it.title || it.id || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097F]/g, '').slice(0, 45);
-    
-    existingAuto.forEach(it => {
+    const manualIds = new Set(manualItems.map(it => it.id).filter(Boolean));
+    const manualKeys = new Set(manualItems.map(getKey).filter(Boolean));
+    const isManualDup = (it) => {
       const k = getKey(it);
-      if (k) map.set(k, { ...it, isOpen: isDateExpired(it.lastDate) ? false : it.isOpen });
-    });
-    autoItems.forEach(it => {
-      const k = getKey(it);
-      if (k) {
-        if (!map.has(k)) totalNew++;
-        map.set(k, it);
-      }
-    });
+      if ((it.id && manualIds.has(it.id)) || (k && manualKeys.has(k))) return true;
+      return typeof isDuplicateSarkariItem === 'function' ? manualItems.some(m => isDuplicateSarkariItem(m, it)) : false;
+    };
 
-    const combined = Array.from(map.values()).slice(0, 80);
+    const existingAuto = getCachedAutoUpdates();
+    const existingKeys = new Set(existingAuto.map(getKey).filter(Boolean));
+    const existingIds = new Set(existingAuto.map(it => it.id).filter(Boolean));
+    const uniqueList = [];
+    const seenIds = new Set();
+    const seenKeys = new Set();
+
+    const tryCollect = (it, countAsNew) => {
+      if (!it || !it.id) return;
+      const k = getKey(it);
+      if (!k || seenIds.has(it.id) || seenKeys.has(k)) return;
+      if (isManualDup(it)) return;
+      if (typeof isDuplicateSarkariItem === 'function' && uniqueList.some(u => isDuplicateSarkariItem(u, it))) return;
+      if (countAsNew && !existingKeys.has(k) && !existingIds.has(it.id)) totalNew++;
+      seenIds.add(it.id);
+      seenKeys.add(k);
+      uniqueList.push({ ...it, isOpen: isDateExpired(it.lastDate) ? false : it.isOpen });
+    };
+
+    autoItems.forEach(it => tryCollect(it, true));
+    existingAuto.forEach(it => tryCollect(it, false));
+
+    const combined = uniqueList.slice(0, 150);
     localStorage.setItem('psn_auto_fetched_posts', JSON.stringify(combined));
     localStorage.setItem('psn_last_sync_time', now.toString());
 
-    if (totalNew > 0) {
+    if (totalNew > 0 && typeof showToast === 'function') {
       showToast(`⚡ ${totalNew} new verified updates synced!`);
     }
   }
@@ -336,31 +355,34 @@ function finishSyncUI() {
   }
 }
 
-// Retrieve cached auto-fetched items
+// Retrieve cached auto-fetched items (sanitized & deduplicated)
 function getCachedAutoUpdates() {
   try {
     const raw = localStorage.getItem('psn_auto_fetched_posts');
     if (!raw) return [];
     const parsed = JSON.parse(raw);
-    // Sanitize any legacy Auto-Live badges and fix mismatched links from cache
-    return parsed.map(item => {
-      let it = { ...item };
-      it.badge = (it.badge || '').replace(/auto-live/gi, 'New Notice').replace(/⚡\s*auto-live/gi, 'New Alert');
-      
-      const t = (it.title || '').toLowerCase();
-      // If ITI has an SSC link or wrong link, fix it to NCVT MIS or appropriate portal
-      if (it.category === 'iti' && (it.applyLink || '').includes('ssc.gov.in')) {
-        it.applyLink = 'https://www.ncvtmis.gov.in';
-        it.officialWebsite = 'https://www.ncvtmis.gov.in';
-      }
-      // If UPSSSC has ssc.gov.in link, fix to upsssc.gov.in
-      if (t.includes('upsssc') && (it.applyLink || '').includes('ssc.gov.in')) {
-        it.applyLink = 'https://upsssc.gov.in';
-        it.officialWebsite = 'https://upsssc.gov.in';
-        it.organization = 'Uttar Pradesh Subordinate Services (UPSSSC)';
-      }
-      return it;
-    });
+    if (!Array.isArray(parsed)) return [];
+    const sanitized = parsed
+      .filter(it => it && it.id)
+      .map(item => {
+        let it = { ...item };
+        it.badge = (it.badge || '').replace(/auto-live/gi, 'New Notice').replace(/⚡\s*auto-live/gi, 'New Alert');
+        
+        const t = (it.title || '').toLowerCase();
+        // If ITI has an SSC link or wrong link, fix it to NCVT MIS or appropriate portal
+        if (it.category === 'iti' && (it.applyLink || '').includes('ssc.gov.in')) {
+          it.applyLink = 'https://www.ncvtmis.gov.in';
+          it.officialWebsite = 'https://www.ncvtmis.gov.in';
+        }
+        // If UPSSSC has ssc.gov.in link, fix to upsssc.gov.in
+        if (t.includes('upsssc') && (it.applyLink || '').includes('ssc.gov.in')) {
+          it.applyLink = 'https://upsssc.gov.in';
+          it.officialWebsite = 'https://upsssc.gov.in';
+          it.organization = 'Uttar Pradesh Subordinate Services (UPSSSC)';
+        }
+        return it;
+      });
+    return typeof deduplicateSarkariItems === 'function' ? deduplicateSarkariItems(sanitized) : sanitized;
   } catch (e) {
     return [];
   }

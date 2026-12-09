@@ -1225,11 +1225,11 @@
   </footer>
 
   <!-- Scripts (Deferred for Fast Load) -->
-  <script src="js/data.js?v=20261208" defer></script>
-  <script src="js/data-latest-jobs.js?v=20261208" defer></script>
-  <script src="js/data-admit-cards.js?v=20261208" defer></script>
-  <script src="js/data-results.js?v=20261208" defer></script>
-  <script src="js/auto-fetch.js?v=20261208" defer></script>
+  <script src="js/data.js?v=20261209" defer></script>
+  <script src="js/data-latest-jobs.js?v=20261209" defer></script>
+  <script src="js/data-admit-cards.js?v=20261209" defer></script>
+  <script src="js/data-results.js?v=20261209" defer></script>
+  <script src="js/auto-fetch.js?v=20261209" defer></script>
   <script>
     // Lazy-load optional heavy modules (~290 KB) after page is interactive for <1s load
     window.addEventListener('load', () => {
@@ -1461,10 +1461,43 @@
       }
     }
 
-    function loadJobDetails(id) {
-      const item = getItemById(id);
+    async function loadJobDetails(id) {
+      let item = getItemById(id);
+
       if (!item) {
-        document.getElementById('postTitle').textContent = "Job Not Found or Link Expired";
+        const titleEl = document.getElementById('postTitle');
+        if (titleEl) titleEl.textContent = "जानकारी लोड हो रही है... (Loading Details...)";
+
+        let liveItems = [];
+        const endpoints = ['live_updates.json'];
+        if (window.location.protocol.startsWith('file:') || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+          endpoints.push('https://pradeepsarkarinews.com/live_updates.json');
+        }
+        for (const ep of endpoints) {
+          try {
+            const res = await fetch(ep, { cache: 'no-cache' });
+            if (res.ok) {
+              const data = await res.json();
+              if (Array.isArray(data) && data.length > 0) {
+                liveItems = data;
+                break;
+              }
+            }
+          } catch (e) {}
+        }
+
+        if (liveItems.length > 0) {
+          item = getItemById(id, liveItems);
+        }
+        if (!item && typeof findBestMatchingItemBySlug === 'function') {
+          item = findBestMatchingItemBySlug(id, liveItems);
+        }
+      }
+
+      if (!item) {
+        const titleEl = document.getElementById('postTitle');
+        if (titleEl) titleEl.textContent = "Job Not Found or Link Expired";
+        if (typeof renderQualJobs === 'function') renderQualJobs('10th');
         return;
       }
 
@@ -2402,7 +2435,8 @@
       const container = document.getElementById('qualJobsContainer');
       if (!container) return;
 
-      const allJobs = getAllItems();
+      const rawAllJobs = getAllItems();
+      const allJobs = typeof deduplicateSarkariItems === 'function' ? deduplicateSarkariItems(rawAllJobs) : rawAllJobs;
       
       let filtered = allJobs.filter(job => {
         const q = (job.qualification || '').toLowerCase();

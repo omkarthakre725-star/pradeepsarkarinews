@@ -70,19 +70,108 @@ def categorize_item(title):
     t = title.lower()
     if any(k in t for k in ['result', 'रिजल्ट', 'merit list', 'cut off', 'cutoff', 'score card', 'scorecard', 'marks']):
         return 'results'
-    if any(k in t for k in ['admit card', 'एडमिट कार्ड', 'एडमिट', 'डमी एडमिट', 'hall ticket', 'city intimation', 'city slip', 'exam date', 'exam city', 'call letter']):
+    if any(k in t for k in ['answer key', 'उत्तर कुंजी', 'response sheet', 'objection']):
+        return 'answer-key'
+    if any(k in t for k in ['admit card', 'एडमिट कार्ड', 'एडमिट', 'डमी एडमिट', 'hall ticket', 'city intimation', 'city slip', 'exam city', 'call letter']):
+        return 'admit-card'
+    if any(k in t for k in ['exam date', 'exam schedule']) and not any(k in t for k in ['recruitment', 'apply online', 'notification out']):
         return 'admit-card'
     if any(k in t for k in ['iti', 'ncvt', 'scvt', 'apprentice', 'अपरेंटिस']):
         return 'iti'
     if any(k in t for k in ['scholarship', 'छात्रवृत्ति', 'ladli', 'लाड़ली', 'nsp', 'ecs']):
         return 'scholarship'
-    if any(k in t for k in ['answer key', 'उत्तर कुंजी', 'response sheet', 'objection']):
-        return 'answer-key'
     if any(k in t for k in ['syllabus', 'पाठ्यक्रम', 'pattern']):
         return 'syllabus'
     if any(k in t for k in ['admission', 'प्रवेश', 'counselling', 'allotment', 'neet', 'cuet']):
         return 'admission'
     return 'latest-jobs'
+
+_TOPIC_STOPWORDS = {
+    'out', 'released', 'declared', 'issued', 'available', 'download', 'check', 'direct',
+    'link', 'active', 'today', 'latest', 'update', 'updates', 'official', 'portal',
+    'website', 'pdf', 'notice', 'notification', 'details', 'here', 'know', 'how',
+    'at', 'on', 'in', 'for', 'of', 'to', 'by', 'and', 'the', 'with', 'from', 'after',
+    'new', 'online', 'form', 'apply', 'begins', 'begin', 'starts', 'start', 'registration',
+    'open', 'opens', 'deadline', 'login', 'eligibility', 'announced', 'shifts', 'previous',
+    'year', 'questions', 'cbt', 'cbt1', 'cbt2', 'age', 'limit', 'process', 'steps',
+    'recruitment', 'bharti', 'vacancy', 'vacancies', 'post', 'posts', 'exam',
+    'exams', 'examination', 'all', 'india', 'govt', 'government', 'raise', 'objection',
+    'objections', 'response', 'sheet', 'merit', 'list', 'cutoff', 'cut', 'off', 'result',
+    'results', 'admit', 'card', 'answer', 'key', 'syllabus', 'pattern', 'scheduled',
+    'schedule', 'date', 'dates', 'hall', 'ticket', 'city', 'intimation', 'slip', 'status',
+    'final', 'revised', 'zone', 'wise', 'shortly', 'soon', 'expected', 'more', 'other',
+    'various', 'limited', 'board', 'commission', 'service', 'services', 'selection',
+    'national', 'central', 'state', 'combined', 'level', 'grade', 'group',
+    'competitive', 'just', '2026', '2027', '2025', 'hindi', 'english',
+    'जारी', 'घोषित', 'डाउनलोड', 'लिंक', 'देखें', 'करें', 'यहाँ', 'है', 'का', 'की', 'के',
+    'में', 'से', 'को', 'पर', 'और', 'एवं', 'व', 'आधिकारिक', 'वेबसाइट', 'पोर्टल',
+    'भर्ती', 'परीक्षा', 'ऑनलाइन', 'आवेदन', 'अंतिम', 'तिथि', 'रिजल्ट', 'एडमिट', 'कार्ड',
+    'उत्तर', 'कुंजी', 'आंसर', 'सिलेबस', 'पद', 'पदों', 'ऐसे', 'ये', 'रहा', 'कैसे', 'जानें'
+}
+
+_DISTINGUISHING_MODIFIERS = [
+    'driver', 'tradesman', 'paramedical', 'water', 'ministerial', 'stenographer', 'steno',
+    'ug', 'graduate', 'prelims', 'mains', 'si', 'constable', 'assistant', 'manager',
+    'apprentice', 'je', 'panipat', 'korwa', 'nstl', 'station', 'nursing', 'forester',
+    'veterinary', 'pharmacist', 'lecturer', 'excise', 'pet', 'cpo', 'cgl', 'chsl', 'mts',
+    'alp', 'rpf', 'paper', 'tier', '10th', '12th'
+]
+
+def _norm_title_key(item):
+    raw = (item.get('title') or item.get('id') or '').lower()
+    return re.sub(r'[^a-z0-9\u0900-\u097F]', '', raw)[:45]
+
+def _topic_tokens(item):
+    raw = (item.get('title') or item.get('shortTitle') or '').lower()
+    raw = re.sub(r'\b[a-z0-9-]+(?:\.[a-z0-9-]+)+\b', ' ', raw)
+    raw = re.sub(r'\bgssb\b', 'gsssb', raw)
+    raw = re.sub(r'\bub\b', 'assam', raw)
+    raw = re.sub(r'\bnda\s*/?\s*na\b', 'nda', raw)
+    raw = re.sub(r'\b10\s*\+\s*2\b', '12th', raw)
+    raw = re.sub(r'\bdecember\b', 'dec', raw)
+    raw = re.sub(r'\bjanuary\b', 'jan', raw)
+    raw = re.sub(r'\bfebruary\b', 'feb', raw)
+    raw = re.sub(r'\bnovember\b', 'nov', raw)
+    raw = re.sub(r'\bassistant sub[- ]inspector\b', 'asi', raw)
+    raw = re.sub(r'[^a-z0-9\u0900-\u097F]+', ' ', raw)
+    all_toks = [t for t in raw.split() if len(t) > 1 and not re.match(r'^\d{1,2}$', t) and t not in _TOPIC_STOPWORDS]
+    ascii_toks = [t for t in all_toks if re.match(r'^[a-z0-9]+$', t)]
+    return set(ascii_toks if len(ascii_toks) >= 2 else all_toks)
+
+def _is_duplicate_item(a, b):
+    if a.get('id') and b.get('id') and a['id'] == b['id']:
+        return True
+    ka, kb = _norm_title_key(a), _norm_title_key(b)
+    if ka and kb and ka == kb:
+        return True
+    if a.get('category') and b.get('category') and a['category'] != b['category']:
+        return False
+    ta, tb = _topic_tokens(a), _topic_tokens(b)
+    min_len = min(len(ta), len(tb))
+    if min_len < 2:
+        return False
+    for mod in _DISTINGUISHING_MODIFIERS:
+        if (mod in ta) != (mod in tb):
+            if not (mod == 'constable' and 'tradesman' in ta and 'tradesman' in tb):
+                return False
+    shared = len(ta & tb)
+    max_len = max(len(ta), len(tb))
+    return shared >= 2 and (shared == min_len or (shared / max_len) >= 0.68)
+
+def _load_manual_items(output_dir):
+    manual = []
+    for rel in ('js/data.js', 'js/data-latest-jobs.js', 'js/data-admit-cards.js', 'js/data-results.js'):
+        p = os.path.join(output_dir, rel)
+        if not os.path.isfile(p):
+            continue
+        try:
+            with open(p, 'r', encoding='utf-8') as f:
+                txt = f.read()
+            for m in re.finditer(r'id:\s*"([^"]+)"[\s\S]{0,400}?title:\s*"([^"]+)"[\s\S]{0,200}?category:\s*"([^"]+)"', txt):
+                manual.append({'id': m.group(1), 'title': m.group(2), 'category': m.group(3)})
+        except Exception:
+            pass
+    return manual
 
 def detect_organization(title):
     """Detect recruitment organization"""
@@ -304,7 +393,7 @@ def run_sync():
             clean_title = re.sub(r'\s+', ' ', clean_title).strip()
 
             seen_titles.add(clean_title)
-            safe_id = "psn-" + re.sub(r'[^a-zA-Z0-9]', '', clean_title)[:24].lower()
+            safe_id = "psn-" + re.sub(r'[^a-zA-Z0-9]', '', clean_title)[:28].lower()
             if safe_id in seen_ids:
                 continue
             seen_ids.add(safe_id)
@@ -439,8 +528,25 @@ def run_sync():
         if is_date_expired_str(ex.get("lastDate", "")):
             ex["isOpen"] = False
 
-    # Merge: Newest items at index 0 (TOP OF LIST!)
-    combined_items = new_discovered_items + existing_items
+    # Merge newest first, deduplicating against manual SARKARI_DATA and same-topic items
+    manual_items = _load_manual_items(output_dir)
+    combined_items = []
+    final_seen_ids = set()
+    final_seen_keys = set()
+    for item in (new_discovered_items + existing_items):
+        if not isinstance(item, dict) or not item.get("id"):
+            continue
+        nk = _norm_title_key(item)
+        if item["id"] in final_seen_ids or (nk and nk in final_seen_keys):
+            continue
+        if any(_is_duplicate_item(m, item) for m in manual_items):
+            continue
+        if any(_is_duplicate_item(c, item) for c in combined_items):
+            continue
+        final_seen_ids.add(item["id"])
+        if nk:
+            final_seen_keys.add(nk)
+        combined_items.append(item)
 
     # Keep database fresh (limit to top 150 items to keep JSON fast)
     combined_items = combined_items[:150]

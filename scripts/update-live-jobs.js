@@ -6,6 +6,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const LIVE_JSON_PATH = path.join(ROOT_DIR, 'live_updates.json');
@@ -100,13 +101,37 @@ function extractTotalVacancy(text) {
 function categorizeItem(title) {
   const t = title.toLowerCase();
   if (t.includes('result') || t.includes('रिजल्ट') || t.includes('merit list') || t.includes('cutoff') || t.includes('cut off') || t.includes('score card')) return 'results';
-  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('call letter') || t.includes('exam date') || t.includes('exam schedule') || t.includes('physical test date')) return 'admit-card';
   if (t.includes('answer key') || t.includes('उत्तर कुंजी') || t.includes('response sheet')) return 'answer-key';
+  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('city slip') || t.includes('call letter')) return 'admit-card';
+  if ((t.includes('exam date') || t.includes('exam schedule') || t.includes('physical test date')) &&
+      !t.includes('apply online') && !t.includes('recruitment') && !t.includes('notification out')) {
+    return 'admit-card';
+  }
   if (t.includes('syllabus') || t.includes('पाठ्यक्रम') || t.includes('exam pattern')) return 'syllabus';
   if (t.includes('scholarship') || t.includes('छात्रवृत्ति')) return 'scholarship';
   if (t.includes('ncvt') || t.includes('scvt') || t.includes('iti admission') || t.includes('iti result')) return 'iti';
   if (t.includes('admission') || t.includes('प्रवेश') || t.includes('neet') || t.includes('cuet')) return 'admission';
   return 'latest-jobs';
+}
+
+function loadManualDataContext() {
+  try {
+    const ctx = {};
+    const code = [
+      fs.readFileSync(path.join(ROOT_DIR, 'js', 'data.js'), 'utf8'),
+      fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-latest-jobs.js'), 'utf8'),
+      fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-admit-cards.js'), 'utf8'),
+      fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-results.js'), 'utf8'),
+      ';this._manualItems = getManualItems(); this._isDup = isDuplicateSarkariItem;'
+    ].join('\n');
+    vm.runInNewContext(code, ctx);
+    return {
+      manualItems: Array.isArray(ctx._manualItems) ? ctx._manualItems : [],
+      isDup: typeof ctx._isDup === 'function' ? ctx._isDup : null
+    };
+  } catch (e) {
+    return { manualItems: [], isDup: null };
+  }
 }
 
 function extractOfficialDetails(title) {
@@ -289,30 +314,49 @@ async function run() {
     }
   }
 
-  // Merge: newest fetched first, then existing, deduplicated by normalized title
-  const map = new Map();
+  // Merge: newest fetched first, then existing, deduplicated by ID, normalized title, and topic (and excluding manual SARKARI_DATA duplicates)
+  const { manualItems, isDup } = loadManualDataContext();
   const normKey = (it) => (it.title || it.id || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097F]/g, '').slice(0, 45);
+  const manualIds = new Set(manualItems.map(m => m.id).filter(Boolean));
+  const manualKeys = new Set(manualItems.map(normKey).filter(Boolean));
+
+  const deduped = [];
+  const seenIds = new Set();
+  const seenKeys = new Set();
+
+  const tryAdd = (item) => {
+    if (!item || !item.id || isJunkOrSpeculative(item.title)) return;
+    const k = normKey(item);
+    if (!k) return;
+    if (seenIds.has(item.id) || seenKeys.has(k)) return;
+    if (manualIds.has(item.id) || manualKeys.has(k)) return;
+    if (isDup && manualItems.some(m => isDup(m, item))) return;
+    if (isDup && deduped.some(d => isDup(d, item))) return;
+
+    seenIds.add(item.id);
+    seenKeys.add(k);
+    deduped.push(item);
+  };
 
   for (const item of fetchedItems) {
-    const k = normKey(item);
-    if (k && !map.has(k)) map.set(k, item);
+    tryAdd(item);
   }
   for (const item of existing) {
-    if (isJunkOrSpeculative(item.title)) continue;
-    const k = normKey(item);
-    if (k && !map.has(k)) {
-      const expired = isDateExpired(item.lastDate);
-      map.set(k, {
-        ...item,
-        isOpen: expired ? false : item.isOpen,
-        isExpired: expired ? true : item.isExpired,
-        isJustIn: expired ? false : item.isJustIn,
-        badge: expired ? 'Closed / समाप्त' : item.badge
-      });
-    }
+    const expired = isDateExpired(item.lastDate);
+    const hasVerifiedDate = !!parseDeadlineDate(item.lastDate);
+    const cat = item.category || 'latest-jobs';
+    const needsDeadline = cat === 'latest-jobs' || cat === 'admission' || cat === 'scholarship';
+    const isOpen = (needsDeadline && !hasVerifiedDate) ? false : (expired ? false : item.isOpen);
+    tryAdd({
+      ...item,
+      isOpen,
+      isExpired: expired ? true : item.isExpired,
+      isJustIn: expired ? false : item.isJustIn,
+      badge: expired ? 'Closed / समाप्त' : item.badge
+    });
   }
 
-  const finalList = Array.from(map.values()).slice(0, 80);
+  const finalList = deduped.slice(0, 80);
   fs.writeFileSync(LIVE_JSON_PATH, JSON.stringify(finalList, null, 2), 'utf8');
   if (fs.existsSync(path.dirname(ANDROID_LIVE_JSON_PATH))) {
     fs.writeFileSync(ANDROID_LIVE_JSON_PATH, JSON.stringify(finalList, null, 2), 'utf8');
