@@ -261,6 +261,101 @@ const CPCT_EXAM = {
     this.startCBTTimer();
   },
 
+  generateDailyFactBankQuestions: function(rng, countNeeded = 40) {
+    const pick = (arr) => arr[Math.floor(rng() * arr.length)];
+    const shuffle = (arr) => {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(rng() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const buildQ = (id, section, sectionHindi, qHi, qEn, correctVal, poolVals, exp) => {
+      const wrongs = shuffle([...new Set(poolVals.filter(v => v !== correctVal))]).slice(0, 3);
+      const items = shuffle([{ val: correctVal, isAns: true }, ...wrongs.map(w => ({ val: w, isAns: false }))]);
+      const keys = ['A', 'B', 'C', 'D'];
+      const options = {};
+      let correct = 'A';
+      items.forEach((it, idx) => {
+        options[keys[idx]] = it.val;
+        if (it.isAns) correct = keys[idx];
+      });
+      return { id, section, sectionHindi, question: qHi, questionEn: qEn, options, correct, explanation: exp };
+    };
+
+    const shortcuts = [
+      ['Ctrl + B', 'टेक्स्ट को Bold (गहरा) करना'], ['Ctrl + I', 'टेक्स्ट को Italic (तिरछा) करना'],
+      ['Ctrl + U', 'टेक्स्ट को Underline करना'], ['Ctrl + Z', 'अंतिम कार्य Undo करना'],
+      ['Ctrl + Y', 'Undo किए कार्य को Redo करना'], ['Ctrl + F', 'डॉक्यूमेंट में शब्द Find करना'],
+      ['Ctrl + H', 'Find and Replace खोलना'], ['Ctrl + K', 'Hyperlink जोड़ना'],
+      ['Ctrl + S', 'फाइल Save करना'], ['Ctrl + P', 'फाइल Print करना'],
+      ['Ctrl + E', 'टेक्स्ट को Center Align करना'], ['Ctrl + L', 'टेक्स्ट को Left Align करना'],
+      ['Ctrl + R', 'टेक्स्ट को Right Align करना'], ['Ctrl + J', 'टेक्स्ट को Justify Align करना'],
+      ['F7', 'Spelling & Grammar जांचना'], ['Shift + F7', 'Thesaurus (समानार्थी) खोलना'],
+      ['F12', 'Save As डायलॉग खोलना'], ['Alt + F4', 'सक्रिय विंडो/प्रोग्राम बंद करना']
+    ];
+    const fullForms = [
+      ['HTTP', 'Hypertext Transfer Protocol'], ['HTTPS', 'Hypertext Transfer Protocol Secure'],
+      ['URL', 'Uniform Resource Locator'], ['DNS', 'Domain Name System'],
+      ['HTML', 'Hypertext Markup Language'], ['PDF', 'Portable Document Format'],
+      ['BIOS', 'Basic Input Output System'], ['CPU', 'Central Processing Unit'],
+      ['RAM', 'Random Access Memory'], ['ROM', 'Read Only Memory'],
+      ['USB', 'Universal Serial Bus'], ['VPN', 'Virtual Private Network'],
+      ['LAN', 'Local Area Network'], ['WAN', 'Wide Area Network'],
+      ['SMTP', 'Simple Mail Transfer Protocol'], ['FTP', 'File Transfer Protocol']
+    ];
+    const gkFacts = [
+      ['भारत के संविधान का अनुच्छेद 324', 'भारत का निर्वाचन आयोग (Election Commission)'],
+      ['भारत के संविधान का अनुच्छेद 280', 'वित्त आयोग (Finance Commission)'],
+      ['भारत के संविधान का अनुच्छेद 352', 'राष्ट्रीय आपातकाल (National Emergency)'],
+      ['भारत के संविधान का अनुच्छेद 148', 'नियंत्रक एवं महालेखा परीक्षक (CAG)'],
+      ['विटामिन C (एस्कॉर्बिक अम्ल) की कमी', 'स्कर्वी (Scurvy) रोग'],
+      ['विटामिन D की कमी', 'रिकेट्स (Rickets) रोग'],
+      ['विटामिन A (रेटिनॉल) की कमी', 'रतौंधी (Night Blindness)'],
+      ['विद्युत धारा (Electric Current) का SI मात्रक', 'एम्पीयर (Ampere)'],
+      ['बल (Force) का SI मात्रक', 'न्यूटन (Newton)'],
+      ['कार्य और ऊर्जा का SI मात्रक', 'जूल (Joule)'],
+      ['कान्हा किसली राष्ट्रीय उद्यान', 'मंडला जिला (मध्य प्रदेश)'],
+      ['बांधवगढ़ राष्ट्रीय उद्यान', 'उमरिया जिला (मध्य प्रदेश)'],
+      ['सांची का महान स्तूप', 'रायसेन जिला (मध्य प्रदेश)'],
+      ['भीमबेटका की गुफाएं', 'रायसेन जिला (मध्य प्रदेश)']
+    ];
+
+    const out = [];
+    const scPool = shortcuts.map(s => s[1]);
+    shuffle(shortcuts).slice(0, 14).forEach((sc, idx) => {
+      out.push(buildQ(
+        `cpct_daily_sc_${idx}`, 'Computer Proficiency', 'कंप्यूटर दक्षता',
+        `MS Office / Windows में '${sc[0]}' शॉर्टकट कुंजी का मुख्य उपयोग किस कार्य के लिए होता है?`,
+        `In MS Office / Windows, what is the primary function of '${sc[0]}'?`,
+        sc[1], scPool, `शॉर्टकट '${sc[0]}' का उपयोग '${sc[1]}' के लिए किया जाता है।`
+      ));
+    });
+
+    const ffPool = fullForms.map(f => f[1]);
+    shuffle(fullForms).slice(0, 14).forEach((ff, idx) => {
+      out.push(buildQ(
+        `cpct_daily_ff_${idx}`, 'Computer Proficiency', 'कंप्यूटर दक्षता',
+        `कंप्यूटर एवं इंटरनेट शब्दावली में '${ff[0]}' का सही पूर्ण रूप (Full Form) क्या है?`,
+        `In computer terminology, what does '${ff[0]}' stand for?`,
+        ff[1], ffPool, `'${ff[0]}' का पूरा नाम '${ff[1]}' होता है।`
+      ));
+    });
+
+    const gkPool = gkFacts.map(g => g[1]);
+    shuffle(gkFacts).slice(0, 12).forEach((gk, idx) => {
+      out.push(buildQ(
+        `cpct_daily_gk_${idx}`, 'General Awareness', 'सामान्य ज्ञान एवं जागरूकता',
+        `सामान्य ज्ञान के संदर्भ में '${gk[0]}' किससे संबंधित है?`,
+        `In General Awareness, '${gk[0]}' is associated with which of the following?`,
+        gk[1], gkPool, `'${gk[0]}' का संबंध '${gk[1]}' से है।`
+      ));
+    });
+
+    return shuffle(out).slice(0, countNeeded);
+  },
+
   generateFreshCPCTDynamicQuestions: function() {
     const randInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
     const makeOpts = (correctVal, wrongVals) => {
@@ -526,8 +621,22 @@ const CPCT_EXAM = {
     shuffleArr(unseen);
     shuffleArr(seen);
 
+    const today = new Date();
+    const dayKey = `${today.getFullYear()}-${today.getMonth() + 1}-${today.getDate()}`;
+    let dHash = 0;
+    for (let i = 0; i < dayKey.length; i++) {
+      dHash = ((dHash << 5) - dHash) + dayKey.charCodeAt(i);
+      dHash |= 0;
+    }
+    let sVal = Math.abs(dHash) || 98765;
+    const dailyRng = () => {
+      sVal = (sVal * 1664525 + 1013904223) % 4294967296;
+      return sVal / 4294967296;
+    };
+
+    const dailyFactQs = this.generateDailyFactBankQuestions(dailyRng, 33);
     const dynamic12 = this.generateFreshCPCTDynamicQuestions();
-    const staticNeeded = Math.max(0, 75 - dynamic12.length);
+    const staticNeeded = Math.max(0, 75 - dynamic12.length - dailyFactQs.length);
     const pickedStatic = [...unseen, ...seen].slice(0, staticNeeded);
 
     // Update seen IDs (reset once full pool is exhausted so cycle starts fresh)
@@ -554,7 +663,7 @@ const CPCT_EXAM = {
       return { ...q, options: newOpts, correct: newCorrect };
     });
 
-    const combined = shuffleArr([...dynamic12, ...preparedStatic]).slice(0, 75);
+    const combined = shuffleArr([...dynamic12, ...dailyFactQs, ...preparedStatic]).slice(0, 75);
     CPCT_EXAM_QUESTIONS.length = 0;
     CPCT_EXAM_QUESTIONS.push(...combined);
   },

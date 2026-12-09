@@ -3429,6 +3429,98 @@ function generateDailyDynamicQuestions(subjectId, seedObj, maxCount = 5) {
       ans: "D",
       exp: `प्रत्येक अक्षर में +${shift} आगे बढ़ाया गया है -> ${targetAns}`
     });
+  } else if (id.includes('hindi')) {
+    const pairs = [
+      ['उत्थान', 'पतन'], ['आलोक', 'अंधकार'], ['सुलभ', 'दुर्लभ'], ['अनिवार्य', 'वैकल्पिक'],
+      ['स्थावर', 'जंगम'], ['उर्वर', 'ऊसर'], ['कृत्रिम', 'प्राकृतिक'], ['नूतन', 'पुरातन'],
+      ['अल्पायु', 'दीर्घायु'], ['सगुण', 'निर्गुण'], ['आकर्षण', 'विकर्षण'], ['अनुराग', 'विराग']
+    ];
+    const pool = pairs.map(p => p[1]);
+    for (let i = 0; i < Math.min(maxCount, 8); i++) {
+      const idx = Math.floor(psnDailyRng(seedObj) * pairs.length);
+      const [word, ansVal] = pairs[idx];
+      const wrongs = pool.filter(x => x !== ansVal);
+      const w1 = wrongs[i % wrongs.length], w2 = wrongs[(i + 2) % wrongs.length], w3 = wrongs[(i + 4) % wrongs.length];
+      out.push({
+        id: `dyn_hi_${i}_${idx}`,
+        q: `दिए गए शब्द '${word}' का सही विलोम शब्द (Antonym) चुनिए:`,
+        a: ansVal, b: w1, c: w2, d: w3,
+        ans: "A",
+        exp: `'${word}' का सही विलोम शब्द '${ansVal}' होता है।`
+      });
+    }
+  } else if (id.includes('gk') || id.includes('ga') || id.includes('awareness')) {
+    const gkPairs = [
+      ['संविधान का अनुच्छेद 17', 'अस्पृश्यता का अंत (Abolition of Untouchability)'],
+      ['संविधान का अनुच्छेद 21A', 'शिक्षा का अधिकार (Right to Education)'],
+      ['संविधान का अनुच्छेद 40', 'ग्राम पंचायतों का संगठन'],
+      ['संविधान का अनुच्छेद 61', 'राष्ट्रपति पर महाभियोग की प्रक्रिया'],
+      ['संविधान का अनुच्छेद 76', 'भारत के महान्यायवादी (Attorney General)'],
+      ['काजीरंगा राष्ट्रीय उद्यान', 'असम (एक सींग वाला गैंडा)'],
+      ['गिर राष्ट्रीय उद्यान', 'गुजरात (एशियाई शेर)'],
+      ['सुंदरबन राष्ट्रीय उद्यान', 'पश्चिम बंगाल (रॉयल बंगाल टाइगर)'],
+      ['चिल्का झील (भारत की सबसे बड़ी खारे पानी की झील)', 'ओडिशा'],
+      ['वुलर झील (भारत की सबसे बड़ी मीठे पानी की झील)', 'जम्मू एवं कश्मीर'],
+      ['रॉबर्ट हुक (1665)', 'कोशिका (Cell) की खोज'],
+      ['रक्त का pH मान', 'लगभग 7.4 (हल्का क्षारीय)']
+    ];
+    const pool = gkPairs.map(p => p[1]);
+    for (let i = 0; i < Math.min(maxCount, 8); i++) {
+      const idx = Math.floor(psnDailyRng(seedObj) * gkPairs.length);
+      const [topic, ansVal] = gkPairs[idx];
+      const wrongs = pool.filter(x => x !== ansVal);
+      const w1 = wrongs[i % wrongs.length], w2 = wrongs[(i + 3) % wrongs.length], w3 = wrongs[(i + 5) % wrongs.length];
+      out.push({
+        id: `dyn_gk_${i}_${idx}`,
+        q: `सामान्य ज्ञान के संदर्भ में '${topic}' किससे संबंधित है?`,
+        a: w1, b: ansVal, c: w2, d: w3,
+        ans: "B",
+        exp: `'${topic}' का संबंध '${ansVal}' से है।`
+      });
+    }
+  } else if (id.includes('english')) {
+    const synPairs = [
+      ['ABUNDANT', 'Plentiful'], ['CANDID', 'Frank'], ['DILIGENT', 'Hardworking'],
+      ['EPHEMERAL', 'Short-lived'], ['FRUGAL', 'Economical'], ['LUCID', 'Clear'],
+      ['OBSOLETE', 'Outdated'], ['PRUDENT', 'Wise'], ['RELUCTANT', 'Unwilling'],
+      ['VIGILANT', 'Watchful']
+    ];
+    const pool = synPairs.map(p => p[1]);
+    for (let i = 0; i < Math.min(maxCount, 8); i++) {
+      const idx = Math.floor(psnDailyRng(seedObj) * synPairs.length);
+      const [word, ansVal] = synPairs[idx];
+      const wrongs = pool.filter(x => x !== ansVal);
+      const w1 = wrongs[i % wrongs.length], w2 = wrongs[(i + 2) % wrongs.length], w3 = wrongs[(i + 4) % wrongs.length];
+      out.push({
+        id: `dyn_en_${i}_${idx}`,
+        q: `Select the most appropriate SYNONYM of the word '${word}':`,
+        a: w1, b: w2, c: ansVal, d: w3,
+        ans: "C",
+        exp: `'${word}' means '${ansVal}'.`
+      });
+    }
+  } else if (id.includes('comp')) {
+    const compPairs = [
+      ['1 Kilobyte (KB)', '1024 Bytes'], ['1 Megabyte (MB)', '1024 Kilobytes'],
+      ['1 Gigabyte (GB)', '1024 Megabytes'], ['Port 80', 'HTTP Web Traffic'],
+      ['Port 443', 'HTTPS Secure Web Traffic'], ['Port 21', 'FTP File Transfer'],
+      ['Ctrl + Shift + Esc', 'Open Windows Task Manager'], ['Windows + L', 'Lock Computer Screen'],
+      ['F2 Key in Excel/Windows', 'Edit Cell / Rename Selected File'], ['Ctrl + Space in Excel', 'Select Entire Column']
+    ];
+    const pool = compPairs.map(p => p[1]);
+    for (let i = 0; i < Math.min(maxCount, 8); i++) {
+      const idx = Math.floor(psnDailyRng(seedObj) * compPairs.length);
+      const [topic, ansVal] = compPairs[idx];
+      const wrongs = pool.filter(x => x !== ansVal);
+      const w1 = wrongs[i % wrongs.length], w2 = wrongs[(i + 2) % wrongs.length], w3 = wrongs[(i + 4) % wrongs.length];
+      out.push({
+        id: `dyn_cp_${i}_${idx}`,
+        q: `कंप्यूटर ज्ञान के अनुसार '${topic}' किसके समतुल्य/संबंधित है?`,
+        a: w1, b: w2, c: w3, d: ansVal,
+        ans: "D",
+        exp: `'${topic}' का सही उत्तर '${ansVal}' है।`
+      });
+    }
   }
 
   return out.slice(0, maxCount);
