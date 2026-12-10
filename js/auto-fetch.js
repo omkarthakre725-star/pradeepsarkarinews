@@ -116,15 +116,11 @@ function categorizeItem(title) {
   if (t.includes('result') || t.includes('रिजल्ट') || t.includes('merit list') || t.includes('cut off') || t.includes('cutoff') || t.includes('score card')) {
     return 'results';
   }
+  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('exam date') || t.includes('exam schedule') || t.includes('physical test date') || t.includes('call letter')) {
+    return 'admit-card';
+  }
   if (t.includes('answer key') || t.includes('उत्तर कुंजी') || t.includes('response sheet') || t.includes('objection')) {
     return 'answer-key';
-  }
-  if (t.includes('admit card') || t.includes('एडमिट कार्ड') || t.includes('hall ticket') || t.includes('city intimation') || t.includes('city slip') || t.includes('call letter')) {
-    return 'admit-card';
-  }
-  if ((t.includes('exam date') || t.includes('exam schedule') || t.includes('physical test date')) &&
-      !t.includes('apply online') && !t.includes('recruitment') && !t.includes('notification out')) {
-    return 'admit-card';
   }
   if (t.includes('syllabus') || t.includes('पाठ्यक्रम') || t.includes('exam pattern')) {
     return 'syllabus';
@@ -362,59 +358,38 @@ async function fetchLiveSarkariUpdates(force = false) {
   }
 
   if (autoItems.length > 0) {
-    // Cross-check against manual SARKARI_DATA + custom admin posts so verified entries are never duplicated
-    const manualItems = [
-      ...(typeof getManualItems === 'function' ? getManualItems() : []),
-      ...(typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [])
-    ];
+    // Cross-check against manual SARKARI_DATA so verified manual entries are never duplicated or overwritten
+    const manualItems = typeof getAllItems === 'function' ? getAllItems() : [];
     const getKey = (it) => (it.title || it.id || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097F]/g, '').slice(0, 45);
     const manualKeys = new Set(manualItems.map(getKey).filter(Boolean));
     const manualIds = new Set(manualItems.map(it => it.id).filter(Boolean));
-    const isManualDuplicate = (it) => {
-      const k = getKey(it);
-      if ((k && manualKeys.has(k)) || (it.id && manualIds.has(it.id))) return true;
-      if (typeof isDuplicateSarkariItem === 'function') {
-        return manualItems.some(m => isDuplicateSarkariItem(m, it));
-      }
-      return false;
-    };
 
-    // Deduplicate fresh items first, then older cached items, both by ID, normalized title, and topic
+    // Deduplicate against existing items by normalized title key (fresh items FIRST so newest appear on top)
     const existingAuto = getCachedAutoUpdates();
     const existingKeys = new Set(existingAuto.map(getKey).filter(Boolean));
-    const existingIds = new Set(existingAuto.map(it => it.id).filter(Boolean));
-    const uniqueList = [];
-    const seenIds = new Set();
-    const seenKeys = new Set();
+    const map = new Map();
 
-    const tryCollect = (it, countAsNew) => {
-      if (!it || !it.id) return;
+    autoItems.forEach(it => {
       const k = getKey(it);
-      if (!k) return;
-      if (seenIds.has(it.id) || seenKeys.has(k)) return;
-      if (isManualDuplicate(it)) return;
-      if (typeof isDuplicateSarkariItem === 'function' && uniqueList.some(u => isDuplicateSarkariItem(u, it))) return;
+      if (k && !map.has(k) && !manualKeys.has(k) && !manualIds.has(it.id)) {
+        if (!existingKeys.has(k)) totalNew++;
+        const expired = isDateExpired(it.lastDate);
+        map.set(k, { ...it, isOpen: expired ? false : it.isOpen });
+      }
+    });
+    existingAuto.forEach(it => {
+      const k = getKey(it);
+      if (k && !map.has(k) && !manualKeys.has(k) && !manualIds.has(it.id)) {
+        const expired = isDateExpired(it.lastDate);
+        map.set(k, { ...it, isOpen: expired ? false : it.isOpen });
+      }
+    });
 
-      if (countAsNew && !existingKeys.has(k) && !existingIds.has(it.id)) totalNew++;
-      const expired = isDateExpired(it.lastDate);
-      const hasValidDate = typeof parseDeadlineDate === 'function' ? !!parseDeadlineDate(it.lastDate) : false;
-      seenIds.add(it.id);
-      seenKeys.add(k);
-      uniqueList.push({
-        ...it,
-        isOpen: (!expired && hasValidDate) ? it.isOpen : false,
-        isExpired: expired ? true : it.isExpired
-      });
-    };
-
-    autoItems.forEach(it => tryCollect(it, true));
-    existingAuto.forEach(it => tryCollect(it, false));
-
-    const combined = uniqueList.slice(0, 150);
+    const combined = Array.from(map.values()).slice(0, 60);
     localStorage.setItem('psn_auto_fetched_posts', JSON.stringify(combined));
     localStorage.setItem('psn_last_sync_time', now.toString());
 
-    if (totalNew > 0 && typeof showToast === 'function') {
+    if (totalNew > 0) {
       showToast(`⚡ ${totalNew} new verified updates synced!`);
     }
   }
@@ -446,38 +421,31 @@ function finishSyncUI() {
   }
 }
 
-// Retrieve cached auto-fetched items (sanitized & deduplicated)
+// Retrieve cached auto-fetched items
 function getCachedAutoUpdates() {
   try {
     const raw = localStorage.getItem('psn_auto_fetched_posts');
     if (!raw) return [];
     const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
     // Sanitize any legacy Auto-Live badges and fix mismatched links from cache
-    const sanitized = parsed
-      .filter(it => it && it.id && !isJunkOrSpeculativeTitle(it.title || ''))
-      .map(item => {
-        let it = { ...item };
-        it.badge = (it.badge || '').replace(/auto-live/gi, 'New Notice').replace(/⚡\s*auto-live/gi, 'New Alert');
-        
-        const t = (it.title || '').toLowerCase();
-        // If ITI has an SSC link or wrong link, fix it to NCVT MIS or appropriate portal
-        if (it.category === 'iti' && (it.applyLink || '').includes('ssc.gov.in')) {
-          it.applyLink = 'https://www.ncvtmis.gov.in';
-          it.officialWebsite = 'https://www.ncvtmis.gov.in';
-        }
-        // If UPSSSC has ssc.gov.in link, fix to upsssc.gov.in
-        if (t.includes('upsssc') && (it.applyLink || '').includes('ssc.gov.in')) {
-          it.applyLink = 'https://upsssc.gov.in';
-          it.officialWebsite = 'https://upsssc.gov.in';
-          it.organization = 'Uttar Pradesh Subordinate Services (UPSSSC)';
-        }
-        return it;
-      });
-    if (typeof deduplicateSarkariItems === 'function') {
-      return deduplicateSarkariItems(sanitized);
-    }
-    return sanitized;
+    return parsed.map(item => {
+      let it = { ...item };
+      it.badge = (it.badge || '').replace(/auto-live/gi, 'New Notice').replace(/⚡\s*auto-live/gi, 'New Alert');
+      
+      const t = (it.title || '').toLowerCase();
+      // If ITI has an SSC link or wrong link, fix it to NCVT MIS or appropriate portal
+      if (it.category === 'iti' && (it.applyLink || '').includes('ssc.gov.in')) {
+        it.applyLink = 'https://www.ncvtmis.gov.in';
+        it.officialWebsite = 'https://www.ncvtmis.gov.in';
+      }
+      // If UPSSSC has ssc.gov.in link, fix to upsssc.gov.in
+      if (t.includes('upsssc') && (it.applyLink || '').includes('ssc.gov.in')) {
+        it.applyLink = 'https://upsssc.gov.in';
+        it.officialWebsite = 'https://upsssc.gov.in';
+        it.organization = 'Uttar Pradesh Subordinate Services (UPSSSC)';
+      }
+      return it;
+    });
   } catch (e) {
     return [];
   }
@@ -496,7 +464,7 @@ function initAutoSyncScheduler() {
   // Defer initial network sync so first paint & user interaction are completely unblocked
   setTimeout(() => {
     fetchLiveSarkariUpdates(false);
-  }, 2500);
+  }, 5000);
 
   // Periodic interval
   setInterval(() => {
