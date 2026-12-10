@@ -358,15 +358,26 @@ async function run() {
     }
   }
 
-  // Auto-update sitemap.xml <lastmod> to today's IST date so Google sees daily active updates
+  // Auto-update sitemap.xml <lastmod> to today's IST date and add any new live_updates URLs
   const sitemapPath = path.join(ROOT_DIR, 'sitemap.xml');
   if (fs.existsSync(sitemapPath)) {
     const todayIso = getTodayIST().toISOString().slice(0, 10);
     const smOrig = fs.readFileSync(sitemapPath, 'utf8');
-    const smNew = smOrig.replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, `<lastmod>${todayIso}</lastmod>`);
+    let smNew = smOrig.replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, `<lastmod>${todayIso}</lastmod>`);
+    const existingSmIds = new Set([...smNew.matchAll(/\?id=([^<]+)/g)].map(m => m[1]));
+    const newEntries = [];
+    for (const item of finalList) {
+      if (item.id && !existingSmIds.has(item.id)) {
+        existingSmIds.add(item.id);
+        newEntries.push(`  <url>\n    <loc>https://pradeepsarkarinews.com/job-details?id=${item.id}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`);
+      }
+    }
+    if (newEntries.length > 0) {
+      smNew = smNew.replace('</urlset>', newEntries.join('\n') + '\n</urlset>');
+    }
     if (smNew !== smOrig) {
       fs.writeFileSync(sitemapPath, smNew, 'utf8');
-      console.log(`🗺️ Updated sitemap.xml lastmod dates to ${todayIso}.`);
+      console.log(`🗺️ Updated sitemap.xml (${newEntries.length} new URLs, lastmod ${todayIso}).`);
     }
   }
 
