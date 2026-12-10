@@ -6,6 +6,9 @@
 
 const SARKARI_DATA = {
   breakingNews: [
+    { text: "Indian Coast Guard Assistant Commandant 01/2028 (170 Posts) - Apply Online Till 27 Dec 2026", link: "/job-details?id=indian-coast-guard-ac-2028", isNew: true },
+    { text: "Bank of Baroda (BOB) Specialist Officer Recruitment 2026 (138 Posts) - Apply Till 28 Dec 2026", link: "/job-details?id=bob-so-manager-138-2026", isNew: true },
+    { text: "TNPSC Technical Services 2026 (1,166 Posts) & SSC Steno Grade 'C' LDCE (320 Posts) Online Form Live", link: "/job-details?id=tnpsc-technical-1166-2026", isNew: true },
     { text: "BHEL Maharatna PSU Recruitment 2026 (415 Engineer & Supervisor Trainee Posts) - Apply Online Till 28 Dec 2026", link: "/job-details?id=bhel-trainee-415-2026", isNew: true },
     { text: "NTA UGC NET Dec 2026 Exam Schedule (14-18 & 21 Dec 2026) & City Slip Live at ugcnet.nta.nic.in", link: "/job-details?id=ugc-net-dec-2026-admit", isNew: true },
     { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "/job-details?id=upsc-nda-1-2027", isNew: true },

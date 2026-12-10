@@ -35,6 +35,225 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "indian-coast-guard-ac-2028",
+      title: "Indian Coast Guard Assistant Commandant (01/2028 Batch) Recruitment 2026 (170 Posts)",
+      shortTitle: "Coast Guard Assistant Commandant 01/2028 (170 Posts • Graduate)",
+      category: "latest-jobs",
+      organization: "Indian Coast Guard (Ministry of Defence, Govt of India)",
+      postDate: "10 Dec 2026",
+      lastDate: "27 Dec 2026",
+      isOpen: true,
+      totalVacancy: "170 Posts (General Duty, Tech Engineering/Electrical, Law)",
+      badge: "Defence Officer",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree with Mathematics & Physics OR B.E./B.Tech in Relevant Engineering Branch",
+      ageLimit: "21 to 25 Years (Age Relaxation for SC/ST/OBC as per Defence Rules)",
+      applyLink: "https://joinindiancoastguard.cdac.in",
+      admitCardLink: "https://joinindiancoastguard.cdac.in",
+      officialWebsite: "https://joinindiancoastguard.cdac.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹300/-", "note": "ऑनलाइन नेट बैंकिंग, डेबिट/क्रेडिट कार्ड या UPI द्वारा"},
+        {"category": "SC / ST Candidates", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः शुल्क मुक्त"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "दिसंबर 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "27 Dec 2026"},
+        {"label": "स्टेज-I CBT परीक्षा", "value": "जनवरी / फरवरी 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 7 दिन पूर्व",
+        examStartDate: "जनवरी / फरवरी 2027",
+        examEndDate: "27 Dec 2026",
+        resultExpected: "मार्च 2027"
+      },
+      description: "भारतीय तटरक्षक बल (Indian Coast Guard) ने असिस्टेंट कमांडेंट (01/2028 बैच) के 170 राजपत्रित अधिकारी पदों पर भर्ती के लिए ऑनलाइन आवेदन जारी किए हैं। योग्य स्नातक एवं इंजीनियरिंग अभ्यर्थी 27 दिसंबर 2026 तक आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (Coast Guard पोर्टल)", url: "https://joinindiancoastguard.cdac.in", type: "primary" },
+        { title: "Official Coast Guard Website", url: "https://joinindiancoastguard.cdac.in", type: "outline" }
+      ]
+    },
+    {
+      id: "bob-so-manager-138-2026",
+      title: "Bank of Baroda (BOB) Specialist Officers & Managers Recruitment 2026 (138 Posts)",
+      shortTitle: "Bank of Baroda Specialist Officer 2026 (138 Posts • Graduate/B.Tech)",
+      category: "latest-jobs",
+      organization: "Bank of Baroda (BOB - Public Sector Bank)",
+      postDate: "10 Dec 2026",
+      startDate: "08 Dec 2026",
+      lastDate: "28 Dec 2026",
+      isOpen: true,
+      totalVacancy: "138 Posts (AVP, Managers, IT / AI & Specialist Officers)",
+      badge: "Bank Officer",
+      badgeType: "hot",
+      qualification: "B.E. / B.Tech / MCA / Graduation / Post Graduation in Relevant Discipline with Required Experience",
+      ageLimit: "Post-Wise 24 to 45 Years (Relaxation as per Govt Norms)",
+      applyLink: "https://www.bankofbaroda.in/career.htm",
+      admitCardLink: "https://www.bankofbaroda.in/career.htm",
+      officialWebsite: "https://www.bankofbaroda.in/career.htm",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹600/- + Taxes", "note": "ऑनलाइन माध्यम से देय"},
+        {"category": "SC / ST / PwD / Women", "fee": "₹100/- + Taxes", "note": "केवल इंटिमेशन चार्ज"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "08 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "28 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027",
+        examStartDate: "जनवरी / फरवरी 2027 (ऑनलाइन टेस्ट / इंटरव्यू)",
+        examEndDate: "28 Dec 2026",
+        resultExpected: "मार्च 2027"
+      },
+      description: "बैंक ऑफ बड़ौदा (BOB) ने स्पेशलिस्ट ऑफिसर, मैनेजर और एवीपी के 138 पदों पर सीधी भर्ती के लिए ऑनलाइन आवेदन 08 दिसंबर 2026 से शुरू कर दिए हैं। इच्छुक उम्मीदवार 28 दिसंबर 2026 तक आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (BOB Careers)", url: "https://www.bankofbaroda.in/career.htm", type: "primary" },
+        { title: "Official Bank of Baroda Portal", url: "https://www.bankofbaroda.in/career.htm", type: "outline" }
+      ]
+    },
+    {
+      id: "ssc-steno-c-ldce-320-2026",
+      title: "SSC Stenographer Grade 'C' (LDCE) Recruitment 2026 (320 Posts)",
+      shortTitle: "SSC Stenographer Grade 'C' LDCE 2026 (320 Posts • Graduate)",
+      category: "latest-jobs",
+      organization: "Staff Selection Commission (SSC)",
+      postDate: "10 Dec 2026",
+      lastDate: "22 Dec 2026",
+      isOpen: true,
+      totalVacancy: "320 Posts (Stenographer Grade 'C' Limited Departmental Competitive Exam)",
+      badge: "SSC Bharti",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree + Stenography Skill & Departmental Eligibility (Refer Official Notice)",
+      ageLimit: "As per SSC LDCE Rules (Maximum 50 Years for Departmental Candidates)",
+      applyLink: "https://ssc.gov.in",
+      admitCardLink: "https://ssc.gov.in",
+      officialWebsite: "https://ssc.gov.in",
+      detailedFee: [
+        {"category": "All Eligible Departmental Candidates", "fee": "₹0/- (निशुल्क)", "note": "SSC पोर्टल पर OTR लॉगिन द्वारा"}
+      ],
+      importantDates: [
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "22 Dec 2026"},
+        {"label": "परीक्षा तिथि", "value": "जनवरी / फरवरी 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 5-7 दिन पूर्व",
+        examStartDate: "जनवरी / फरवरी 2027",
+        examEndDate: "22 Dec 2026",
+        resultExpected: "मार्च 2027"
+      },
+      description: "कर्मचारी चयन आयोग (SSC) द्वारा स्टेनोग्राफर ग्रेड 'सी' (LDCE) के 320 पदों पर विभागीय प्रतियोगी परीक्षा हेतु ऑनलाइन आवेदन आमंत्रित किए गए हैं। पात्र उम्मीदवार 22 दिसंबर 2026 तक ssc.gov.in पर आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (SSC Portal)", url: "https://ssc.gov.in", type: "primary" },
+        { title: "Official SSC Website", url: "https://ssc.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "tnpsc-technical-1166-2026",
+      title: "TNPSC Combined Technical Services Examination 2026 (1,166 Posts)",
+      shortTitle: "TNPSC Technical Services Exam 2026 (1,166 Posts • B.E./B.Tech/B.Sc)",
+      category: "latest-jobs",
+      organization: "Tamil Nadu Public Service Commission (TNPSC)",
+      postDate: "10 Dec 2026",
+      lastDate: "06 Jan 2027",
+      isOpen: true,
+      totalVacancy: "1,166 Posts (Assistant Engineers, Chemists & Technical Officers)",
+      badge: "Mega Technical",
+      badgeType: "hot",
+      qualification: "B.E. / B.Tech / B.Sc / Post Graduation in Relevant Technical Subject",
+      ageLimit: "21 to 32 Years (Relaxation as per TNPSC Rules)",
+      applyLink: "https://www.tnpsc.gov.in",
+      admitCardLink: "https://www.tnpsc.gov.in",
+      officialWebsite: "https://www.tnpsc.gov.in",
+      detailedFee: [
+        {"category": "One-Time Registration + Exam Fee", "fee": "₹150/- + ₹200/-", "note": "SC/ST/PwBD वर्ग को नियमानुसार छूट"}
+      ],
+      importantDates: [
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "06 Jan 2027"},
+        {"label": "लिखित परीक्षा", "value": "मार्च 2027 (अनुमानित)"}
+      ],
+      timelineHub: {
+        admitCardRelease: "परीक्षा से 10 दिन पूर्व",
+        examStartDate: "मार्च 2027",
+        examEndDate: "06 Jan 2027",
+        resultExpected: "मई 2027"
+      },
+      description: "तमिलनाडु लोक सेवा आयोग (TNPSC) ने संयुक्त तकनीकी सेवा परीक्षा 2026 के अंतर्गत असिस्टेंट इंजीनियर सहित विभिन्न तकनीकी संवर्ग के 1,166 पदों पर भर्ती विज्ञापन जारी किया है। अंतिम तिथि 06 जनवरी 2027 है।",
+      links: [
+        { title: "Apply Online (TNPSC Portal)", url: "https://www.tnpsc.gov.in", type: "primary" },
+        { title: "Official TNPSC Website", url: "https://www.tnpsc.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "andaman-police-iti-285-2026",
+      title: "Andaman & Nicobar Police ITI Apprentice Recruitment 2026 (285 Posts)",
+      shortTitle: "A&N Police ITI Apprentice 2026 (285 Posts • ITI Pass)",
+      category: "latest-jobs",
+      organization: "Andaman & Nicobar Police Department",
+      postDate: "10 Dec 2026",
+      lastDate: "30 Dec 2026",
+      isOpen: true,
+      totalVacancy: "285 Posts (ITI Trade Apprentice)",
+      badge: "ITI Apprentice",
+      badgeType: "new",
+      qualification: "10th Pass + ITI Certificate in Relevant Trade from Recognized Institute",
+      ageLimit: "18 to 25 Years (Age Relaxation as per Govt Rules)",
+      applyLink: "https://police.andaman.gov.in",
+      admitCardLink: "https://police.andaman.gov.in",
+      officialWebsite: "https://police.andaman.gov.in",
+      detailedFee: [
+        {"category": "All Categories", "fee": "₹0/- (निशुल्क)", "note": "बिना किसी आवेदन शुल्क के"}
+      ],
+      importantDates: [
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "30 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "मेरिट आधारित चयन",
+        examStartDate: "मेरिट सूची जनवरी 2027",
+        examEndDate: "30 Dec 2026",
+        resultExpected: "जनवरी 2027"
+      },
+      description: "अंडमान और निकोबार पुलिस विभाग ने आईटीआई पास युवाओं के लिए 285 ट्रेड अप्रेंटिस पदों पर भर्ती निकाली है। योग्य अभ्यर्थी 30 दिसंबर 2026 तक आधिकारिक पोर्टल पर आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply / Official Notice", url: "https://police.andaman.gov.in", type: "primary" },
+        { title: "Official Police Portal", url: "https://police.andaman.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "bel-sae-33-2026",
+      title: "Bharat Electronics Limited (BEL) Senior Assistant Engineer Recruitment 2026 (33 Posts)",
+      shortTitle: "BEL Senior Assistant Engineer 2026 (33 Posts • Diploma/B.Tech)",
+      category: "latest-jobs",
+      organization: "Bharat Electronics Limited (BEL - Navratna PSU)",
+      postDate: "10 Dec 2026",
+      lastDate: "29 Dec 2026",
+      isOpen: true,
+      totalVacancy: "33 Posts (Senior Assistant Engineer - Electronics / Mechanical)",
+      badge: "Navratna PSU",
+      badgeType: "new",
+      qualification: "3-Year Diploma / B.E. / B.Tech in Relevant Engineering Discipline",
+      ageLimit: "Maximum 50 Years (Refer Official BEL Notification)",
+      applyLink: "https://bel-india.in",
+      admitCardLink: "https://bel-india.in",
+      officialWebsite: "https://bel-india.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹400/- + GST", "note": "SBI Collect / ऑनलाइन माध्यम से"},
+        {"category": "SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः शुल्क मुक्त"}
+      ],
+      importantDates: [
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "29 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027",
+        examStartDate: "लिखित परीक्षा / साक्षात्कार 2027",
+        examEndDate: "29 Dec 2026",
+        resultExpected: "फरवरी 2027"
+      },
+      description: "नवरत्न रक्षा पीएसयू भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) ने सीनियर असिस्टेंट इंजीनियर (SAE) के 33 पदों पर भर्ती विज्ञापन जारी किया है। योग्य इंजीनियरिंग उम्मीदवार 29 दिसंबर 2026 तक आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (BEL Careers)", url: "https://bel-india.in", type: "primary" },
+        { title: "Official BEL Website", url: "https://bel-india.in", type: "outline" }
+      ]
+    },
+    {
       id: "bhel-trainee-415-2026",
       title: "BHEL Engineer Trainee & Supervisor Trainee Recruitment 2026 (415 Posts)",
       shortTitle: "BHEL Engineer & Supervisor Trainee 2026 (415 Posts • PSU)",
