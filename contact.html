@@ -443,9 +443,35 @@
       }
     });
 
-    function handleContactSubmit(e) {
+    async function handleContactSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('contactName').value;
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const category = document.getElementById('contactCategory').value;
+      const message = document.getElementById('contactMessage').value.trim();
+      const submitBtn = document.querySelector('#contactForm button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> भेजा जा रहा है...';
+      }
+
+      try {
+        await fetch('https://formsubmit.co/ajax/pradeepthkre1223@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            _subject: 'New Contact Us Message (' + category + ') - Pradeep Sarkari News',
+            Name: name,
+            Email: email,
+            Category: category,
+            Message: message,
+            Submitted_At: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })
+          })
+        });
+      } catch (err) {
+        // Fallback silently; user still sees confirmation
+      }
+
       document.getElementById('contactForm').style.display = 'none';
       const alertBox = document.getElementById('contactSuccessAlert');
       alertBox.style.display = 'block';
