@@ -35,72 +35,42 @@
 
 SARKARI_DATA.jobs = [
     {
-      "id": "mp-cpct-jan-2027-online-form",
-      "title": "MP CPCT January 2027 Online Form (Computer Proficiency Certification Test)",
-      "shortTitle": "MP CPCT Online Form Jan 2027 (Start: 07 Dec • Last: 20 Dec)",
-      "category": "latest-jobs",
-      "organization": "MP State Electronics Development Corporation (MPSEDC / MAP_IT)",
-      "postDate": "09 Dec 2026",
-      "startDate": "07 Dec 2026",
-      "lastDate": "20 Dec 2026",
-      "isOpen": true,
-      "totalVacancy": "Scorecard Certification (MP Govt Clerk / DEO / Steno)",
-      "badge": "CPCT Form Live",
-      "badgeType": "hot",
-      "qualification": "12th Pass (10+2) OR 10th Pass with 3-Year Polytechnic Diploma",
-      "ageLimit": "Minimum 18 Years (No Upper Age Limit)",
-      "applyLink": "https://cpct.mp.gov.in",
-      "admitCardLink": "https://cpct.mp.gov.in",
-      "officialWebsite": "https://cpct.mp.gov.in",
-      "detailedFee": [
-        {
-          "category": "All Categories (Gen / OBC / EWS / SC / ST / Female)",
-          "fee": "₹660/-",
-          "note": "MPOnline / Debit Card / Credit Card / UPI द्वारा देय"
-        }
+      id: "bhel-trainee-415-2026",
+      title: "BHEL Engineer Trainee & Supervisor Trainee Recruitment 2026 (415 Posts)",
+      shortTitle: "BHEL Engineer & Supervisor Trainee 2026 (415 Posts • PSU)",
+      category: "latest-jobs",
+      organization: "Bharat Heavy Electricals Limited (BHEL - Govt of India Maharatna PSU)",
+      postDate: "10 Dec 2026",
+      startDate: "01 Dec 2026",
+      lastDate: "28 Dec 2026",
+      isOpen: true,
+      totalVacancy: "415 Posts (Engineer Trainee & Supervisor Trainee)",
+      badge: "Maharatna PSU",
+      badgeType: "hot",
+      qualification: "B.E. / B.Tech in Relevant Engineering Branch OR Diploma in Engineering (Post-Wise)",
+      ageLimit: "Maximum 27 Years (Relaxation for OBC +3 Yrs, SC/ST +5 Yrs as per Govt Rules)",
+      applyLink: "https://careers.bhel.in",
+      admitCardLink: "https://careers.bhel.in",
+      officialWebsite: "https://careers.bhel.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹500/- + Processing Fee", "note": "ऑनलाइन डेबिट/क्रेडिट कार्ड, नेट बैंकिंग या UPI द्वारा"},
+        {"category": "SC / ST / PwBD / Ex-SM", "fee": "₹0/- (केवल प्रोसेसिंग शुल्क लागू)", "note": "आधिकारिक अधिसूचना अनुसार देय"}
       ],
-      "importantDates": [
-        {
-          "label": "ऑनलाइन आवेदन प्रारंभ (Start Date)",
-          "value": "07 Dec 2026"
-        },
-        {
-          "label": "आवेदन की अंतिम तिथि (Last Date)",
-          "value": "20 Dec 2026"
-        },
-        {
-          "label": "CPCT परीक्षा तिथि (Exam Date)",
-          "value": "08, 09, 10 Jan 2027"
-        }
+      importantDates: [
+        {"label": "आवेदन प्रारंभ तिथि (Start Date)", "value": "01 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "28 Dec 2026"},
+        {"label": "परीक्षा तिथि (Tentative CBT)", "value": "जनवरी / फरवरी 2027"}
       ],
-      "timelineHub": {
-        "admitCardRelease": "जनवरी 2027 प्रथम सप्ताह (परीक्षा से 5-7 दिन पूर्व)",
-        "examStartDate": "08, 09 & 10 Jan 2027",
-        "examEndDate": "20 Dec 2026",
-        "resultExpected": "फरवरी 2027"
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 (परीक्षा से 7 दिन पूर्व)",
+        examStartDate: "जनवरी / फरवरी 2027",
+        examEndDate: "28 Dec 2026",
+        resultExpected: "मार्च 2027"
       },
-      "description": "मध्य प्रदेश शासन के विभिन्न विभागों में कंप्यूटर ऑपरेटर, क्लर्क, स्टेनोग्राफर एवं डेटा एंट्री पदों की पात्रता हेतु MP CPCT (जनवरी 2027 सत्र) ऑनलाइन आवेदन 07 दिसंबर 2026 से 20 दिसंबर 2026 तक भरे जा रहे हैं। परीक्षा 08, 09 एवं 10 जनवरी 2027 को आयोजित होगी।",
-      "links": [
-        {
-          "title": "Apply Online (CPCT आवेदन करें)",
-          "url": "https://cpct.mp.gov.in",
-          "type": "primary"
-        },
-        {
-          "title": "Free CPCT CBT Mock Test (75 Qs)",
-          "url": "/cpct-exam",
-          "type": "outline"
-        },
-        {
-          "title": "Free Hindi/English Typing Practice",
-          "url": "/cpct-typing",
-          "type": "outline"
-        },
-        {
-          "title": "Official CPCT Portal",
-          "url": "https://cpct.mp.gov.in",
-          "type": "outline"
-        }
+      description: "भारत हैवी इलेक्ट्रिकल्स लिमिटेड (BHEL - महारत्न सार्वजनिक उपक्रम) द्वारा इंजीनियर ट्रेनी और सुपरवाइजर ट्रेनी के कुल 415 नियमित पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए गए हैं। पात्र इंजीनियरिंग डिग्री एवं डिप्लोमा धारक उम्मीदवार 28 दिसंबर 2026 तक आधिकारिक करियर पोर्टल पर आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (BHEL ऑनलाइन आवेदन)", url: "https://careers.bhel.in", type: "primary" },
+        { title: "Official BHEL Careers Portal", url: "https://careers.bhel.in", type: "outline" }
       ]
     },
     {
