@@ -142,6 +142,15 @@ function extractOfficialDetails(title) {
   if (t.includes('ncvt') || t.includes('iti')) return { org: 'Directorate General of Training (NCVT MIS)', url: 'https://www.ncvtmis.gov.in' };
   if (t.includes('police')) return { org: 'State Police Recruitment Board', url: 'https://uppbpb.gov.in' };
   if (t.includes('cbse') || t.includes('ctet')) return { org: 'Central Board of Secondary Education (CBSE)', url: 'https://ctet.nic.in' };
+  if (t.includes('bseb') || t.includes('bihar board')) return { org: 'Bihar School Examination Board (BSEB)', url: 'https://biharboardonline.bihar.gov.in' };
+  if (t.includes('hppsc')) return { org: 'Himachal Pradesh PSC (HPPSC)', url: 'https://hppsc.hp.gov.in' };
+  if (t.includes('kpsc')) return { org: 'Karnataka PSC (KPSC)', url: 'https://kpsc.kar.nic.in' };
+  if (t.includes('kea ')) return { org: 'Karnataka Examinations Authority (KEA)', url: 'https://cetonline.karnataka.gov.in/kea' };
+  if (t.includes('uco bank')) return { org: 'UCO Bank Official Careers', url: 'https://www.ucobank.com' };
+  if (t.includes('uiic')) return { org: 'United India Insurance Company (UIIC)', url: 'https://uiic.co.in/careers' };
+  if (t.includes('rvunl')) return { org: 'Rajasthan Rajya Vidyut Utpadan Nigam (RVUNL)', url: 'https://energy.rajasthan.gov.in/rvunl' };
+  if (t.includes('iim cat')) return { org: 'IIM CAT Official Portal', url: 'https://iimcat.ac.in' };
+  if (t.includes('aibe') || t.includes('एआईबीई')) return { org: 'Bar Council of India (AIBE)', url: 'https://www.allindiabarexamination.com' };
   return { org: 'Government Recruitment Board', url: 'https://india.gov.in' };
 }
 
