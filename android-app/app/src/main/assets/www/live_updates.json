@@ -17,12 +17,111 @@
     "officialWebsite": "https://www.rrbapply.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:21.548Z",
+    "discoveredAt": "2026-12-10T04:32:59.111Z",
     "description": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: 1,265 Posts, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
         "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upanmfinalresult2026outupsss",
+    "title": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्ट upsssc.gov.in पर घोषित, ये रहा Direct Link",
+    "shortTitle": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्...",
+    "category": "results",
+    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
+    "postDate": "09 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsssc.gov.in",
+    "officialWebsite": "https://upsssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:32:59.457Z",
+    "description": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्ट upsssc.gov.in पर घोषित, ये रहा Direct Link — Uttar Pradesh Subordinate Services (UPSSSC) द्वारा जारी आधिकारिक अपडेट (09 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
+        "url": "https://upsssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-uppgtadmitcard2026upesscupgo",
+    "title": "UP PGT Admit Card 2026: यूपी पीजीटी एडमिट कार्ड upessc.up.gov.in पर होंगे जारी, यहां मिलेगा Direct Link",
+    "shortTitle": "UP PGT Admit Card 2026: यूपी पीजीटी एडमिट कार्ड upes...",
+    "category": "admit-card",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "09 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:32:59.457Z",
+    "description": "UP PGT Admit Card 2026: यूपी पीजीटी एडमिट कार्ड upessc.up.gov.in पर होंगे जारी, यहां मिलेगा Direct Link — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (09 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-mppoliceconstableanswerkey20",
+    "title": "MP Police Constable Answer Key 2026: एमपी पुलिस कांस्टेबल उत्तर कुंजी esb.mp.gov.in पर होगी जारी, यहां मिलेगा Response Sheet PDF लिंक",
+    "shortTitle": "MP Police Constable Answer Key 2026: एमपी पुलिस कांस...",
+    "category": "answer-key",
+    "organization": "MP Employees Selection Board (MP ESB)",
+    "postDate": "10 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://esb.mp.gov.in",
+    "officialWebsite": "https://esb.mp.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:32:59.458Z",
+    "description": "MP Police Constable Answer Key 2026: एमपी पुलिस कांस्टेबल उत्तर कुंजी esb.mp.gov.in पर होगी जारी, यहां मिलेगा Response Sheet PDF लिंक — MP Employees Selection Board (MP ESB) द्वारा जारी आधिकारिक अपडेट (10 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
+        "url": "https://esb.mp.gov.in",
         "type": "primary"
       },
       {
@@ -50,12 +149,45 @@
     "officialWebsite": "https://rssb.rajasthan.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:21.977Z",
+    "discoveredAt": "2026-12-10T04:32:59.458Z",
     "description": "RSSB REET Upper Teacher Final Result 2026: रीट अपर टीचर भर्ती का फाइनल रिजल्ट जारी, जानें कैसे करें चेक — Rajasthan Staff Selection Board (RSSB) द्वारा जारी आधिकारिक अपडेट (09 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Rajasthan Staff Selection Board (RSSB))",
         "url": "https://rssb.rajasthan.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ctetadmitcarddecember2026cte",
+    "title": "CTET Admit Card December 2026: सीटेट एडमिट कार्ड ctet.nic.in पर जारी, यहां एक क्लिक में करें डाउनलोड",
+    "shortTitle": "CTET Admit Card December 2026: सीटेट एडमिट कार्ड cte...",
+    "category": "admit-card",
+    "organization": "Central Board of Secondary Education (CBSE)",
+    "postDate": "09 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ctet.nic.in",
+    "officialWebsite": "https://ctet.nic.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:32:59.458Z",
+    "description": "CTET Admit Card December 2026: सीटेट एडमिट कार्ड ctet.nic.in पर जारी, यहां एक क्लिक में करें डाउनलोड — Central Board of Secondary Education (CBSE) द्वारा जारी आधिकारिक अपडेट (09 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Central Board of Secondary Education (CBSE))",
+        "url": "https://ctet.nic.in",
         "type": "primary"
       },
       {
@@ -83,7 +215,7 @@
     "officialWebsite": "https://esb.mp.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:21.977Z",
+    "discoveredAt": "2026-12-10T04:32:59.458Z",
     "description": "CG Vyapam Lecturer Answer Key 2026 OUT: छत्तीसगढ़ व्याख्याता भर्ती परीक्षा के मॉडल उत्तर कुंजी जारी, ये रहा PDF लिंक — MP Employees Selection Board (MP ESB) द्वारा जारी आधिकारिक अपडेट (09 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
@@ -99,11 +231,11 @@
     ]
   },
   {
-    "id": "psn-upanmfinalresult2026outupsss",
-    "title": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्ट upsssc.gov.in पर घोषित, ये रहा Direct Link",
-    "shortTitle": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्...",
-    "category": "results",
-    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
+    "id": "psn-ugcnetdecember2026admitcardr",
+    "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
+    "shortTitle": "UGC NET December 2026 admit card released at ugcnet....",
+    "category": "admit-card",
+    "organization": "National Testing Agency (NTA)",
     "postDate": "08 Dec 2026",
     "lastDate": "अधिसूचना देखें (Check Notice)",
     "isOpen": false,
@@ -112,16 +244,313 @@
     "badgeType": "hot",
     "qualification": "10th / 12th / Graduate (Refer to official notice)",
     "ageLimit": "As per official notification",
-    "applyLink": "https://upsssc.gov.in",
-    "officialWebsite": "https://upsssc.gov.in",
+    "applyLink": "https://www.nta.ac.in",
+    "officialWebsite": "https://www.nta.ac.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:21.978Z",
-    "description": "UP ANM Final Result 2026 OUT: यूपी एएनएम फाइनल रिजल्ट upsssc.gov.in पर घोषित, ये रहा Direct Link — Uttar Pradesh Subordinate Services (UPSSSC) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "discoveredAt": "2026-12-10T04:32:59.784Z",
+    "description": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2 — National Testing Agency (NTA) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
-        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
-        "url": "https://upsssc.gov.in",
+        "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
+        "url": "https://www.nta.ac.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsfparamedicalstaffinspector",
+    "title": "BSF Paramedical Staff & Inspector Result 2026 Released at bsf.mha.gov.in, Download Merit List PDF Here",
+    "shortTitle": "BSF Paramedical Staff & Inspector Result 2026 Releas...",
+    "category": "results",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "08 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:32:59.784Z",
+    "description": "BSF Paramedical Staff & Inspector Result 2026 Released at bsf.mha.gov.in, Download Merit List PDF Here — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbnursingsuperintendentansw",
+    "title": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF",
+    "shortTitle": "RRB Nursing Superintendent Answer Key 2026 Out at rr...",
+    "category": "answer-key",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "10 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.123Z",
+    "description": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (10 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsfconstabletradesmananswerk",
+    "title": "BSF Constable Tradesman Answer Key 2026 Out at rectt.bsf.gov.in: Know how to download response sheet and raise objections",
+    "shortTitle": "BSF Constable Tradesman Answer Key 2026 Out at rectt...",
+    "category": "answer-key",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "07 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.123Z",
+    "description": "BSF Constable Tradesman Answer Key 2026 Out at rectt.bsf.gov.in: Know how to download response sheet and raise objections — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsftradesmananswerkey2026rel",
+    "title": "BSF Tradesman Answer Key 2026 Released, Download Official Response Sheet at rectt.bsf.gov.in",
+    "shortTitle": "BSF Tradesman Answer Key 2026 Released, Download Off...",
+    "category": "answer-key",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "07 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.123Z",
+    "description": "BSF Tradesman Answer Key 2026 Released, Download Official Response Sheet at rectt.bsf.gov.in — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsfconstabletradesmananswerk",
+    "title": "BSF Constable Tradesman Answer Key 2026 Out, Objection Portal Opens - Check Link and Deadline",
+    "shortTitle": "BSF Constable Tradesman Answer Key 2026 Out, Objecti...",
+    "category": "answer-key",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "08 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.123Z",
+    "description": "BSF Constable Tradesman Answer Key 2026 Out, Objection Portal Opens - Check Link and Deadline — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsftradesmananswerkey2026out",
+    "title": "BSF Tradesman Answer Key 2026 out today: Response Sheet Link Active @rectt.bsf.gov.in; Check details here",
+    "shortTitle": "BSF Tradesman Answer Key 2026 out today: Response Sh...",
+    "category": "answer-key",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "07 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.124Z",
+    "description": "BSF Tradesman Answer Key 2026 out today: Response Sheet Link Active @rectt.bsf.gov.in; Check details here — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-bsftradesmananswerkey2026out",
+    "title": "BSF Tradesman Answer Key 2026 Out, Response Sheet & Login",
+    "shortTitle": "BSF Tradesman Answer Key 2026 Out, Response Sheet & ...",
+    "category": "answer-key",
+    "organization": "Border Security Force (BSF)",
+    "postDate": "07 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rectt.bsf.gov.in",
+    "officialWebsite": "https://rectt.bsf.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.124Z",
+    "description": "BSF Tradesman Answer Key 2026 Out, Response Sheet & Login — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
+        "url": "https://rectt.bsf.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbnursingsuperintendentansw",
+    "title": "RRB Nursing Superintendent Answer Key 2026 OUT: Download response sheet released for CEN 05/2026, check objection link and last date",
+    "shortTitle": "RRB Nursing Superintendent Answer Key 2026 OUT: Down...",
+    "category": "answer-key",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "08 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.124Z",
+    "description": "RRB Nursing Superintendent Answer Key 2026 OUT: Download response sheet released for CEN 05/2026, check objection link and last date — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbparamedicalanswerkey2026r",
+    "title": "RRB Paramedical Answer Key 2026 Released at rrb.digialm.com: Download CBT Response Sheet PDF Link Here",
+    "shortTitle": "RRB Paramedical Answer Key 2026 Released at rrb.digi...",
+    "category": "answer-key",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "08 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-10T04:33:00.124Z",
+    "description": "RRB Paramedical Answer Key 2026 Released at rrb.digialm.com: Download CBT Response Sheet PDF Link Here — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
         "type": "primary"
       },
       {
@@ -155,39 +584,6 @@
       {
         "title": "आधिकारिक पोर्टल (MP Employees Selection Board (MP ESB))",
         "url": "https://esb.mp.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ugcnetdecember2026admitcardr",
-    "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
-    "shortTitle": "UGC NET December 2026 admit card released at ugcnet....",
-    "category": "admit-card",
-    "organization": "National Testing Agency (NTA)",
-    "postDate": "08 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.nta.ac.in",
-    "officialWebsite": "https://www.nta.ac.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.386Z",
-    "description": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2 — National Testing Agency (NTA) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
-        "url": "https://www.nta.ac.in",
         "type": "primary"
       },
       {
@@ -254,204 +650,6 @@
       {
         "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
         "url": "https://www.nta.ac.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-bsfconstabletradesmananswerk",
-    "title": "BSF Constable Tradesman Answer Key 2026 Out at rectt.bsf.gov.in: Know how to download response sheet and raise objections",
-    "shortTitle": "BSF Constable Tradesman Answer Key 2026 Out at rectt...",
-    "category": "answer-key",
-    "organization": "Border Security Force (BSF)",
-    "postDate": "07 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rectt.bsf.gov.in",
-    "officialWebsite": "https://rectt.bsf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.753Z",
-    "description": "BSF Constable Tradesman Answer Key 2026 Out at rectt.bsf.gov.in: Know how to download response sheet and raise objections — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
-        "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbnursingsuperintendentansw",
-    "title": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF",
-    "shortTitle": "RRB Nursing Superintendent Answer Key 2026 Out at rr...",
-    "category": "answer-key",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "09 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.753Z",
-    "description": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (09 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-bsfconstabletradesmananswerk",
-    "title": "BSF Constable Tradesman Answer Key 2026 Out, Objection Portal Opens - Check Link and Deadline",
-    "shortTitle": "BSF Constable Tradesman Answer Key 2026 Out, Objecti...",
-    "category": "answer-key",
-    "organization": "Border Security Force (BSF)",
-    "postDate": "08 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rectt.bsf.gov.in",
-    "officialWebsite": "https://rectt.bsf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.753Z",
-    "description": "BSF Constable Tradesman Answer Key 2026 Out, Objection Portal Opens - Check Link and Deadline — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
-        "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-bsftradesmananswerkey2026out",
-    "title": "BSF Tradesman Answer Key 2026 out today: Response Sheet Link Active @rectt.bsf.gov.in; Check details here",
-    "shortTitle": "BSF Tradesman Answer Key 2026 out today: Response Sh...",
-    "category": "answer-key",
-    "organization": "Border Security Force (BSF)",
-    "postDate": "07 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rectt.bsf.gov.in",
-    "officialWebsite": "https://rectt.bsf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.753Z",
-    "description": "BSF Tradesman Answer Key 2026 out today: Response Sheet Link Active @rectt.bsf.gov.in; Check details here — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
-        "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-bsftradesmananswerkey2026out",
-    "title": "BSF Tradesman Answer Key 2026 Out, Response Sheet & Login",
-    "shortTitle": "BSF Tradesman Answer Key 2026 Out, Response Sheet & ...",
-    "category": "answer-key",
-    "organization": "Border Security Force (BSF)",
-    "postDate": "07 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rectt.bsf.gov.in",
-    "officialWebsite": "https://rectt.bsf.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.754Z",
-    "description": "BSF Tradesman Answer Key 2026 Out, Response Sheet & Login — Border Security Force (BSF) द्वारा जारी आधिकारिक अपडेट (07 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Border Security Force (BSF))",
-        "url": "https://rectt.bsf.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbnursingsuperintendentansw",
-    "title": "RRB Nursing Superintendent Answer Key 2026 OUT: Download response sheet released for CEN 05/2026, check objection link and last date",
-    "shortTitle": "RRB Nursing Superintendent Answer Key 2026 OUT: Down...",
-    "category": "answer-key",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "08 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-09T15:34:22.754Z",
-    "description": "RRB Nursing Superintendent Answer Key 2026 OUT: Download response sheet released for CEN 05/2026, check objection link and last date — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (08 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
         "type": "primary"
       },
       {
@@ -3768,378 +3966,6 @@
       {
         "title": "आधिकारिक पोर्टल (MP ESB)",
         "url": "https://esb.mp.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbntpcgraduateexam2026d",
-    "title": "RRB NTPC Graduate Exam 2026 dates for CBT 1 released, check exam city and admit card release date | Competitive Exams",
-    "shortTitle": "RRB NTPC Graduate Exam 2026 dates for CBT 1 released...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "ITI Certificate in Relevant Trade",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "Railway RRB",
-    "verificationBadge": "✅ Railway RRB आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T11:05:55.606479",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "RRB NTPC Graduate Exam 2026 dates for CBT 1 released, check exam city and admit card release date | Competitive Exams — Railway Recruitment Board (RRB) की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway RRB)",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-2027jeecupresult2027",
-    "title": "जीकप रिजल्ट 2027 (Jeecup Result 2027)",
-    "shortTitle": "जीकप रिजल्ट 2027 (Jeecup Result 2027)",
-    "category": "results",
-    "organization": "Central / State Govt",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.ncvtmis.gov.in",
-    "officialWebsite": "https://www.ncvtmis.gov.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "NCVT MIS",
-    "verificationBadge": "✅ NCVT MIS आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T11:00:36.614138",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "जीकप रिजल्ट 2027 (Jeecup Result 2027) — Central / State Govt की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (NCVT MIS)",
-        "url": "https://www.ncvtmis.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-dsssbresult2026",
-    "title": "DSSSB Result 2026: दिल्ली जिला कोर्ट असिस्टेंट समेत विभिन्न परीक्षाओं के रिजल्ट जारी",
-    "shortTitle": "DSSSB Result 2026: दिल्ली जिला कोर्ट असिस्टेंट समेत ...",
-    "category": "results",
-    "organization": "Central / State Govt",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssbrectt.gov.in",
-    "officialWebsite": "https://ssbrectt.gov.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "SSB Official",
-    "verificationBadge": "✅ SSB Official आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T11:00:36.614664",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "DSSSB Result 2026: दिल्ली जिला कोर्ट असिस्टेंट समेत विभिन्न परीक्षाओं के रिजल्ट जारी — Central / State Govt की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (SSB Official)",
-        "url": "https://ssbrectt.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-sscchsl1",
-    "title": "SSC CHSL टियर 1 एडमिट कार्ड जारी, ऐसे करें डाउनलोड, जानें एग्जाम पैटर्न",
-    "shortTitle": "SSC CHSL टियर 1 एडमिट कार्ड जारी, ऐसे करें डाउनलोड, ...",
-    "category": "admit-card",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "SSC Official",
-    "verificationBadge": "✅ SSC Official आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T11:00:36.615235",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "SSC CHSL टियर 1 एडमिट कार्ड जारी, ऐसे करें डाउनलोड, जानें एग्जाम पैटर्न — Staff Selection Commission (SSC) की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (SSC Official)",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-2026rrbalpadmitcardlink2",
-    "title": "आरआरबी एएलपी एडमिट कार्ड लिंक 2026 (RRB ALP Admit Card Link 2026)- डाउनलोड प्रक्रिया, दिशानिर्देश",
-    "shortTitle": "आरआरबी एएलपी एडमिट कार्ड लिंक 2026 (RRB ALP Admit Ca...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "Railway RRB",
-    "verificationBadge": "✅ Railway RRB आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T11:00:36.615235",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "आरआरबी एएलपी एडमिट कार्ड लिंक 2026 (RRB ALP Admit Card Link 2026)- डाउनलोड प्रक्रिया, दिशानिर्देश — Railway Recruitment Board (RRB) की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway RRB)",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ctetcctvcbse",
-    "title": "CTET रिजल्ट जारी होने के बाद भी सेफ क्यों रखी जाएंगी CCTV फुटेज? एग्जाम से पहले CBSE का नया नोटिस जारी",
-    "shortTitle": "CTET रिजल्ट जारी होने के बाद भी सेफ क्यों रखी जाएंगी...",
-    "category": "results",
-    "organization": "CBSE Board",
-    "postDate": "02 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "Graduation + B.Ed / D.El.Ed & CTET Qualified",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ctet.nic.in",
-    "officialWebsite": "https://ctet.nic.in",
-    "isOfficialVerified": true,
-    "verifiedBoard": "CBSE CTET",
-    "verificationBadge": "✅ CBSE CTET आधिकारिक पोर्टल से 100% सत्यापित",
-    "isJustIn": true,
-    "discoveredAt": "2026-12-02T11:00:36.615814",
-    "categoryVacancy": {
-      "ur": "अधिसूचना अनुसार",
-      "obc": "अधिसूचना अनुसार",
-      "ews": "अधिसूचना अनुसार",
-      "sc": "अधिसूचना अनुसार",
-      "st": "अधिसूचना अनुसार",
-      "total": "विज्ञापन अनुसार"
-    },
-    "timelineHub": {
-      "admitCardRelease": "परीक्षा से 4 से 7 दिन पूर्व",
-      "examStartDate": "आधिकारिक परीक्षा कैलेंडर अनुसार",
-      "examEndDate": "अधिसूचना में देखें",
-      "answerKeyDate": "परीक्षा समाप्ति के 4 दिन बाद",
-      "resultExpected": "जल्द घोषित होगा"
-    },
-    "detailedFee": [
-      {
-        "category": "General / OBC / EWS",
-        "fee": "₹100/- (मानक)",
-        "note": "ऑनलाइन माध्यम से देय"
-      },
-      {
-        "category": "SC / ST / PwD / Female",
-        "fee": "₹0/- (निशुल्क)",
-        "note": "आवेदन शुल्क में 100% छूट"
-      }
-    ],
-    "description": "CTET रिजल्ट जारी होने के बाद भी सेफ क्यों रखी जाएंगी CCTV फुटेज? एग्जाम से पहले CBSE का नया नोटिस जारी — CBSE Board की आधिकारिक भर्ती/परीक्षा सूचना। आवेदन तिथि, पात्रता एवं आधिकारिक पोर्टल लिंक नीचे देखें।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (CBSE CTET)",
-        "url": "https://ctet.nic.in",
         "type": "primary"
       },
       {
