@@ -3,7 +3,7 @@
  * Full Offline & Instant Load for Mobile App & Desktop PWA
  */
 
-const CACHE_NAME = 'psn-cache-v4.5';
+const CACHE_NAME = 'psn-cache-v4.6';
 const CORE_ASSETS = [
   './',
   'index.html',
@@ -61,7 +61,7 @@ self.addEventListener('fetch', (event) => {
           }
           return networkResponse;
         }),
-        new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 800))
+        new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 450))
       ]).catch(() => caches.match(event.request).then(cached => cached || fetch(event.request)))
     );
     return;
