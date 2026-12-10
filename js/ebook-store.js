@@ -310,8 +310,22 @@ function processAutomaticVerification() {
       // Ignore
     }
 
-    // Send UTR & Buyer record to Owner Email (pradeepthkre1223@gmail.com)
+    // Send UTR & Buyer record to Google Sheet (Paid_Orders_UTR) + Owner Email
     try {
+      fetch('https://script.google.com/macros/s/AKfycbzOx7J8Yk49Lo5AfRM_6tiRq4N3bgdG7PGLcOBUOkhJ3bq1qah_XLaxTBKVGrJ6FAj1qg/exec', {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          sheet: 'Paid_Orders_UTR',
+          name: 'E-Book Buyer',
+          mobile: mobile,
+          item: 'Sarkari Rambaan E-Book PDF',
+          amount: '49',
+          utr: validUtr
+        })
+      }).catch(() => {});
+
       fetch('https://formsubmit.co/ajax/pradeepthkre1223@gmail.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },

@@ -202,6 +202,23 @@ const CPCT_EXAM = {
     const todayStr = new Date().toISOString().slice(0, 10);
     localStorage.setItem('psn_cpct_retest_paid_date', todayStr);
 
+    // Log CPCT Re-Test ₹25 UTR to Google Sheet (Paid_Orders_UTR)
+    try {
+      fetch('https://script.google.com/macros/s/AKfycbzOx7J8Yk49Lo5AfRM_6tiRq4N3bgdG7PGLcOBUOkhJ3bq1qah_XLaxTBKVGrJ6FAj1qg/exec', {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          sheet: 'Paid_Orders_UTR',
+          name: 'CPCT Student',
+          mobile: '',
+          item: 'CPCT Re-Test Unlock',
+          amount: '25',
+          utr: utrVal
+        })
+      }).catch(() => {});
+    } catch (e) {}
+
     alert(`🎉 पेमेंट सत्यापित! UTR: ${utrVal} दर्ज हुआ। आपका CPCT री-टेस्ट सफलतापूर्वक अनलॉक हो गया है!`);
     this.closeRetestModal();
 
