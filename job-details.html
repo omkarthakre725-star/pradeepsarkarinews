@@ -18,6 +18,22 @@
   <meta property="og:title" id="ogTitle" content="Job Complete Details - Pradeep Sarkari News">
   <meta property="og:description" id="ogDesc" content="Verified Sarkari Job, Admit Card & Result Official Notification Details.">
   <meta property="og:url" id="ogUrl" content="https://pradeepsarkarinews.com/job-details">
+  <script>
+    (function() {
+      try {
+        var id = new URLSearchParams(window.location.search).get('id');
+        if (id) {
+          var exactUrl = 'https://pradeepsarkarinews.com/job-details?id=' + encodeURIComponent(id);
+          var cl = document.getElementById('canonicalLink');
+          var ou = document.getElementById('ogUrl');
+          if (cl) cl.setAttribute('href', exactUrl);
+          if (ou) ou.setAttribute('content', exactUrl);
+          var readable = id.replace(/[-_]+/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+          document.title = readable + ' — Direct Link & Full Details | Pradeep Sarkari News';
+        }
+      } catch (e) {}
+    })();
+  </script>
   <meta property="og:image" content="https://pradeepsarkarinews.com/assets/icons/icon-512.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" id="twTitle" content="Job Complete Details - Pradeep Sarkari News">
