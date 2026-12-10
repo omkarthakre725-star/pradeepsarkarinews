@@ -1564,13 +1564,18 @@
       if (tlRes) tlRes.textContent = tl.resultExpected || 'परीक्षा के बाद घोषित होगा';
 
       // ========================================================
-      // RESOLVE QUICK DIRECT ACTION URLS
+      // RESOLVE QUICK DIRECT ACTION URLS (Never allow '#' or self-loop!)
       // ========================================================
-      const applyUrl = item.applyLink || item.links?.find(l => l.title.includes('आवेदन') || l.title.toLowerCase().includes('apply'))?.url || 'https://ssc.gov.in';
-      const admitUrl = item.admitCardLink || item.links?.find(l => l.title.includes('एडमिट') || l.title.toLowerCase().includes('admit') || l.title.includes('City') || l.title.includes('स्लिप') || l.title.includes('रिजल्ट'))?.url || applyUrl;
-      const officialUrl = item.officialWebsite || item.links?.find(l => l.title.includes('वेबसाइट') || l.title.includes('पोर्टल') || l.title.toLowerCase().includes('portal') || l.title.toLowerCase().includes('official'))?.url || 'https://ssc.gov.in';
-      const notifUrl = item.links?.find(l => l.title.includes('अधिसूचना') || l.title.toLowerCase().includes('notification') || l.title.includes('PDF'))?.url || officialUrl;
-      const syllabusUrl = item.links?.find(l => l.title.includes('सिलेबस') || l.title.toLowerCase().includes('syllabus'))?.url || officialUrl;
+      const safeExternal = (u, fallback) => {
+        if (!u || u === '#' || !/^https?:\/\//i.test(u) || u.includes('pradeepsarkarinews.com')) return fallback;
+        return u;
+      };
+      const defaultBoardUrl = safeExternal(item.officialWebsite, safeExternal(item.applyLink, 'https://india.gov.in'));
+      const applyUrl = safeExternal(item.applyLink || item.links?.find(l => l.title.includes('आवेदन') || l.title.toLowerCase().includes('apply'))?.url, defaultBoardUrl);
+      const admitUrl = safeExternal(item.admitCardLink || item.links?.find(l => l.title.includes('एडमिट') || l.title.toLowerCase().includes('admit') || l.title.includes('City') || l.title.includes('स्लिप') || l.title.includes('रिजल्ट'))?.url, applyUrl);
+      const officialUrl = safeExternal(item.officialWebsite || item.links?.find(l => l.title.includes('वेबसाइट') || l.title.includes('पोर्टल') || l.title.toLowerCase().includes('portal') || l.title.toLowerCase().includes('official'))?.url, defaultBoardUrl);
+      const notifUrl = safeExternal(item.links?.find(l => l.title.includes('अधिसूचना') || l.title.toLowerCase().includes('notification') || l.title.includes('PDF'))?.url, officialUrl);
+      const syllabusUrl = safeExternal(item.links?.find(l => l.title.includes('सिलेबस') || l.title.toLowerCase().includes('syllabus'))?.url, officialUrl);
 
       // Update Top Quick Action Buttons
       const btnApply = document.getElementById('btnQuickApply');
