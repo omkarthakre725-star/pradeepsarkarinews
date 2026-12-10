@@ -1477,8 +1477,30 @@
       }
     }
 
-    function loadJobDetails(id) {
-      const item = getItemById(id);
+    async function loadJobDetails(id) {
+      let item = getItemById(id);
+      if (!item) {
+        const pt = document.getElementById('postTitle');
+        if (pt) pt.textContent = "आधिकारिक विवरण लोड हो रहा है...";
+        try {
+          const res = await fetch(`live_updates.json?_t=${Date.now()}`, { cache: 'no-cache' });
+          if (res.ok) {
+            const list = await res.json();
+            if (Array.isArray(list)) {
+              const reqId = String(id || '').toLowerCase();
+              item = list.find(x => (x.id || '').toLowerCase() === reqId)
+                  || list.find(x => reqId.length > 8 && ((x.id || '').toLowerCase().startsWith(reqId) || reqId.startsWith((x.id || '').toLowerCase())));
+              if (item) {
+                try {
+                  const prev = JSON.parse(localStorage.getItem('psn_auto_updates') || '[]');
+                  const merged = [item, ...(Array.isArray(prev) ? prev.filter(p => p.id !== item.id) : [])].slice(0, 80);
+                  localStorage.setItem('psn_auto_updates', JSON.stringify(merged));
+                } catch (e) {}
+              }
+            }
+          }
+        } catch (e) {}
+      }
       if (!item) {
         document.getElementById('postTitle').textContent = "Job Not Found or Link Expired";
         return;
@@ -2026,11 +2048,13 @@
         `;
       }
 
-      // Initialize Home Form Service & Qualification-Wise Jobs & Amazon Affiliate Books & Human Summary
+      // Initialize Home Form Service & Human Summary immediately; defer heavy bottom grids by 1 frame for instant paint
       initHomeFormService(item);
-      renderQualJobs('10th');
-      renderAffiliateBooks('auto', item);
       renderHumanVacancyParagraph(item, isOpen, isPast);
+      setTimeout(() => {
+        renderQualJobs('10th');
+        renderAffiliateBooks('auto', item);
+      }, 0);
     }
 
     function renderHumanVacancyParagraph(item, isOpen, isPast) {
