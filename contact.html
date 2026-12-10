@@ -456,18 +456,32 @@
       }
 
       try {
-        await fetch('https://formsubmit.co/ajax/pradeepthkre1223@gmail.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            _subject: 'New Contact Us Message (' + category + ') - Pradeep Sarkari News',
-            Name: name,
-            Email: email,
-            Category: category,
-            Message: message,
-            Submitted_At: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })
+        await Promise.allSettled([
+          fetch('https://script.google.com/macros/s/AKfycbzOx7J8Yk49Lo5AfRM_6tiRq4N3bgdG7PGLcOBUOkhJ3bq1qah_XLaxTBKVGrJ6FAj1qg/exec', {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              sheet: 'Contact_Us_Messages',
+              name: name,
+              email: email,
+              category: category,
+              message: message
+            })
+          }),
+          fetch('https://formsubmit.co/ajax/pradeepthkre1223@gmail.com', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              _subject: 'New Contact Us Message (' + category + ') - Pradeep Sarkari News',
+              Name: name,
+              Email: email,
+              Category: category,
+              Message: message,
+              Submitted_At: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })
+            })
           })
-        });
+        ]);
       } catch (err) {
         // Fallback silently; user still sees confirmation
       }
