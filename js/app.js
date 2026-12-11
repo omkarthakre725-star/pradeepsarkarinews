@@ -483,9 +483,9 @@ function getGovtPriorityTier(item) {
 function renderSingleItemHtml(item, isPast = false) {
   const isBookmarked = isItemBookmarked(item.id);
 
-  const badgeHtml = isPast
-    ? `<span class="item-badge closed"><i class="fas fa-history"></i> ${item.badge || 'पूर्व भर्ती / Closed'}</span>`
-    : (item.badge ? `<span class="item-badge ${item.badgeType || 'trending'}">${item.badge}</span>` : '');
+  const badgeHtml = item.badge
+    ? `<span class="item-badge ${item.badgeType || 'trending'}">${item.badge}</span>`
+    : (isPast ? `<span class="item-badge trending"><i class="fas fa-history"></i> पूर्व भर्ती / Closed</span>` : '');
 
   // User requirement: Show form's LAST DATE; if extended, show "Extended" badge
   const isOpen = isFormOpen(item);
@@ -495,7 +495,7 @@ function renderSingleItemHtml(item, isPast = false) {
   let dateBadgeHtml = '';
   if (isPast) {
     const pastDateLabel = cleanDate || item.postDate || '';
-    dateBadgeHtml = `<span class="form-status-badge expired"><i class="fas fa-history"></i> Closed${pastDateLabel ? ` (${pastDateLabel})` : ' / समाप्त'}</span>`;
+    dateBadgeHtml = `<span class="last-date-badge"><i class="far fa-calendar-alt"></i> <strong>${pastDateLabel ? `Closed: ${pastDateLabel}` : 'Closed / समाप्त'}</strong></span>`;
   } else if (!isOpen) {
     const fallbackPostDate = item.postDate ? `${item.postDate} • ` : '';
     const scheduleText = cleanDate ? `Last: ${cleanDate}` : `${fallbackPostDate}${item.lastDate || 'Check Official Notice'}`;
@@ -515,10 +515,10 @@ function renderSingleItemHtml(item, isPast = false) {
   }
 
   return `
-    <li class="col-item ${isPast ? 'archived-item' : ''}" id="item-${item.id}">
-      <span class="item-bullet" style="${isPast ? 'color:var(--text-muted);' : ''}">${isPast ? '●' : '➤'}</span>
+    <li class="col-item" id="item-${item.id}">
+      <span class="item-bullet">➤</span>
       <div class="item-content">
-        <a class="item-link" href="/job-details?id=${item.id}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
+        <a class="item-link" href="/job-details?id=${item.id}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
