@@ -35,6 +35,102 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "up-police-constable-2954-2026",
+      title: "UP Police Constable (Civil Police & Special Security Force) Recruitment 2026 (2,954 Posts)",
+      shortTitle: "UP Police Constable Bharti 2026 (2,954 Posts • 12th Pass)",
+      category: "latest-jobs",
+      organization: "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+      postDate: "11 Dec 2026",
+      startDate: "11 Dec 2026",
+      lastDate: "10 Jan 2027",
+      isOpen: true,
+      totalVacancy: "2,954 Posts (Civil Police: 2,060 | Special Security Force: 894)",
+      badge: "UP Police Bharti",
+      badgeType: "hot",
+      qualification: "10+2 (Intermediate) Examination Passed from any Recognized Board in India",
+      ageLimit: "Male: 18 to 22 Years | Female: 18 to 25 Years as on 01 July 2026 (SC/ST/OBC Relaxation as per UP Govt Rules)",
+      applyLink: "https://uppbpb.gov.in",
+      admitCardLink: "https://uppbpb.gov.in",
+      officialWebsite: "https://uppbpb.gov.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS", "fee": "₹500/-", "note": "ऑनलाइन डेबिट कार्ड, क्रेडिट कार्ड, नेट बैंकिंग या UPI से देय"},
+        {"category": "SC / ST / Female (All Categories)", "fee": "₹400/-", "note": "आवेदन सुधार / शुल्क समायोजन अंतिम तिथि: 13 जनवरी 2027"}
+      ],
+      importantDates: [
+        {"label": "आधिकारिक विज्ञापन जारी (Notification)", "value": "10 Dec 2026"},
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "11 Dec 2026"},
+        {"label": "आवेदन व शुल्क भुगतान की अंतिम तिथि (Last Date)", "value": "10 Jan 2027"},
+        {"label": "आवेदन सुधार / शुल्क समायोजन अंतिम तिथि", "value": "13 Jan 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "लिखित परीक्षा से 7 दिन पूर्व",
+        examStartDate: "मार्च / अप्रैल 2027 (संभावित)",
+        examEndDate: "10 Jan 2027",
+        resultExpected: "जून 2027 (अनुमानित)"
+      },
+      selectionProcess: [
+        "1. लिखित परीक्षा (Written Exam): वस्तुनिष्ठ (Objective) प्रकार की OMR/CBT परीक्षा, जिसमें सामान्य ज्ञान, सामान्य हिंदी, संख्यात्मक एवं मानसिक योग्यता तथा तार्किक क्षमता के प्रश्न पूछे जाएंगे।",
+        "2. दस्तावेज सत्यापन व शारीरिक मानक परीक्षण (DV & PST): लिखित परीक्षा में उत्तीर्ण अभ्यर्थियों की ऊंचाई, सीना (पुरुष) व वजन (महिला) एवं मूल प्रमाणपत्रों की जांच होगी।",
+        "3. शारीरिक दक्षता परीक्षा (PET - दौड़): पुरुष अभ्यर्थियों को 25 मिनट में 4.8 किमी और महिला अभ्यर्थियों को 14 मिनट में 2.4 किमी दौड़ पूरी करनी होगी।",
+        "4. अंतिम चयन व मेडिकल: मेरिट सूची एवं चिकित्सा परीक्षण के पश्चात सिविल पुलिस (2,060 पद) या विशेष सुरक्षा बल (894 पद) में नियुक्ति दी जाएगी।"
+      ],
+      faqs: [
+        {"q": "UP Police Constable 2026 में कुल कितने पद हैं और आवेदन की अंतिम तिथि क्या है?", "a": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने कुल 2,954 पदों (सिविल पुलिस 2,060 व विशेष सुरक्षा बल 894) पर भर्ती निकाली है। ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक चलेंगे।"},
+        {"q": "UP Police Constable 2,954 भर्ती के लिए शैक्षणिक योग्यता और आयु सीमा क्या है?", "a": "उम्मीदवार का भारत में किसी भी मान्यता प्राप्त बोर्ड से 12वीं (Intermediate) उत्तीर्ण होना अनिवार्य है। 01 जुलाई 2026 को पुरुष आयु 18-22 वर्ष एवं महिला आयु 18-25 वर्ष होनी चाहिए (आरक्षित वर्ग को नियमानुसार छूट)।"}
+      ],
+      description: "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने आरक्षी नागरिक पुलिस (2,060 पद) एवं उत्तर प्रदेश विशेष सुरक्षा बल (894 पद) के कुल 2,954 पदों पर सीधी भर्ती 2026 के लिए ऑनलाइन आवेदन 11 दिसंबर 2026 से प्रारंभ कर दिए हैं। मान्यता प्राप्त बोर्ड से 12वीं (इंटरमीडिएट) पास पुरुष एवं महिला अभ्यर्थी 10 जनवरी 2027 तक आधिकारिक वेबसाइट uppbpb.gov.in पर OTR के माध्यम से ऑनलाइन फॉर्म भर सकते हैं। इस भर्ती में चयन लिखित परीक्षा, शारीरिक मानक परीक्षण (PST), शारीरिक दक्षता परीक्षा (PET दौड़) और मेडिकल टेस्ट के आधार पर किया जाएगा।",
+      links: [
+        { title: "Apply Online (UPPRPB आधिकारिक पोर्टल)", url: "https://uppbpb.gov.in", type: "primary" },
+        { title: "UP Police Official Website", url: "https://uppbpb.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "bsf-si-gd-ldce-1167-2026",
+      title: "BSF / CAPF Sub-Inspector (GD) LDCE Recruitment 2026 (1,167 Posts)",
+      shortTitle: "BSF / CAPF SI (GD) LDCE Bharti 2026 (1,167 Posts)",
+      category: "latest-jobs",
+      organization: "Border Security Force (BSF / Ministry of Home Affairs, Govt of India)",
+      postDate: "11 Dec 2026",
+      startDate: "12 Nov 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "1,167 Posts (BSF, CRPF, SSB & ITBP Departmental LDCE)",
+      badge: "BSF / CAPF SI",
+      badgeType: "hot",
+      qualification: "Graduation / Serving Departmental Candidates (Constable / Head Constable / ASI in BSF, CRPF, SSB, ITBP with Required Service)",
+      ageLimit: "Maximum 32 Years (As per MHA CAPF LDCE Rules)",
+      applyLink: "https://rectt.bsf.gov.in",
+      admitCardLink: "https://rectt.bsf.gov.in/auth/login",
+      officialWebsite: "https://rectt.bsf.gov.in",
+      detailedFee: [
+        {"category": "All Eligible CAPF Departmental Candidates", "fee": "₹0/- (निशुल्क)", "note": "विभागीय LDCE आवेदन पूर्णतः शुल्क मुक्त है"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "12 Nov 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "31 Dec 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 (अनुमानित)",
+        examStartDate: "फरवरी 2027 (लिखित परीक्षा व PET/PST)",
+        examEndDate: "31 Dec 2026",
+        resultExpected: "अप्रैल 2027"
+      },
+      selectionProcess: [
+        "1. सेवा अभिलेख सत्यापन: संबंधित बल (BSF, CRPF, SSB, ITBP) द्वारा सेवारत अभ्यर्थियों की पात्रता व सर्विस रिकॉर्ड की जांच।",
+        "2. लिखित परीक्षा (Written Examination): सामान्य ज्ञान, रीजनिंग, न्यूमेरिकल एबिलिटी, अंग्रेजी/हिंदी एवं प्रोफेशनल नॉलेज से जुड़े प्रश्न।",
+        "3. शारीरिक दक्षता एवं मानक परीक्षण (PST / PET): दौड़, लंबी कूद, ऊंची कूद एवं शारीरिक मापदंड।",
+        "4. चिकित्सा परीक्षण (DME) व अंतिम मेरिट सूची।"
+      ],
+      faqs: [
+        {"q": "BSF / CAPF Sub-Inspector (GD) LDCE 2026 में कुल कितने पद हैं?", "a": "गृह मंत्रालय के अंतर्गत BSF, CRPF, SSB और ITBP में उप-निरीक्षक (SI GD) के कुल 1,167 पदों पर विभागीय LDCE भर्ती निकाली गई है, जिसकी अंतिम तिथि 31 दिसंबर 2026 है।"}
+      ],
+      description: "सीमा सुरक्षा बल (BSF) एवं केंद्रीय सशस्त्र पुलिस बलों (CRPF, SSB, ITBP) में Sub-Inspector (GD) के कुल 1,167 पदों पर Limited Departmental Competitive Examination (LDCE) 2026 के लिए ऑनलाइन आवेदन 31 दिसंबर 2026 तक आमंत्रित किए गए हैं। पात्र विभागीय उम्मीदवार rectt.bsf.gov.in पर लॉगिन करके अपना आवेदन पूर्ण कर सकते हैं।",
+      links: [
+        { title: "Apply Online (BSF Recruitment Portal)", url: "https://rectt.bsf.gov.in", type: "primary" },
+        { title: "Candidate Login / Admit Card Portal", url: "https://rectt.bsf.gov.in/auth/login", type: "outline" }
+      ]
+    },
+    {
       id: "esic-imo-grade2-871-2026",
       title: "ESIC Insurance Medical Officer (IMO) Grade-II Recruitment 2026-27 (871 Posts)",
       shortTitle: "ESIC IMO Grade-II Bharti 2026-27 (871 Posts • MBBS)",
@@ -1444,7 +1540,7 @@ SARKARI_DATA.jobs = [
       organization: "State Bank of India (CRPD)",
       postDate: "21 Nov 2026",
       lastDate: "10 Dec 2026",
-      isOpen: false,
+      isOpen: true,
       totalVacancy: "20 Posts (Credit Specialist, Risk Manager, Investment Officers)",
       badge: "Bank Officer",
       badgeType: "hot",

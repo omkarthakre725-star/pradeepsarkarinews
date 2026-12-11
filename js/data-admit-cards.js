@@ -21,7 +21,7 @@
  *      badgeType: "hot",
  *      qualification: "Applied Candidates",
  *      ageLimit: "As per Notification",
- *      applyLink: "https://ssc.gov.in",          // एडमिट कार्ड डाउनलोड लिंक
+ *      applyLink: "https://ssc.gov.in/login",          // एडमिट कार्ड डाउनलोड लिंक
  *      officialWebsite: "https://ssc.gov.in",    // आधिकारिक वेबसाइट
  *      description: "यहाँ एडमिट कार्ड व परीक्षा से जुड़ी जानकारी लिखें।",
  *      links: [
@@ -33,6 +33,33 @@
  */
 
 SARKARI_DATA.admitCards = [
+    {
+      id: "mp-police-subedar-si-2026-admit",
+      title: "MP Police Subedar & Sub-Inspector (SI) Recruitment Test 2026 Admit Card",
+      shortTitle: "MP Police Subedar / SI Admit Card 2026 (Direct TAC Link)",
+      category: "admit-card",
+      organization: "Madhya Pradesh Employees Selection Board (MPESB)",
+      postDate: "11 Dec 2026",
+      lastDate: "Exam Date: Dec 2026",
+      isOpen: true,
+      totalVacancy: "MP Police Subedar & Sub-Inspector Test Admit Card (TAC)",
+      badge: "Direct TAC Link",
+      badgeType: "hot",
+      qualification: "Applied Candidates of MP Police Subedar / SI 2026",
+      ageLimit: "As per MPESB Rulebook",
+      applyLink: "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
+      admitCardLink: "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
+      officialWebsite: "https://esb.mp.gov.in/e_default.html",
+      importantDates: [
+        { label: "एडमिट कार्ड स्थिति", value: "MPESB TAC पोर्टल पर डायरेक्ट लिंक सक्रिय" },
+        { label: "डाउनलोड आवश्यक विवरण", value: "13 अंकों का Application No. व जन्मतिथि" }
+      ],
+      description: "मध्य प्रदेश कर्मचारी चयन मंडल (MPESB) द्वारा एमपी पुलिस सूबेदार एवं उप-निरीक्षक (SI) भर्ती परीक्षा 2026 का डायरेक्ट टेस्ट एडमिट कार्ड (TAC) लिंक सक्रिय कर दिया गया है। अभ्यर्थी नीचे दिए गए डायरेक्ट एडमिट कार्ड लिंक पर क्लिक करके अपना एप्लिकेशन नंबर और जन्मतिथि डालकर सीधे प्रवेश पत्र डाउनलोड कर सकते हैं।",
+      links: [
+        { title: "Download MP Police Subedar/SI Admit Card (Direct TAC)", url: "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm", type: "primary" },
+        { title: "MPESB Admit Card Portal", url: "https://esb.mp.gov.in/e_default.html", type: "outline" }
+      ]
+    },
     {
       id: "ugc-net-dec-2026-admit",
       title: "NTA UGC NET December 2026 Exam Schedule, City Intimation Slip & Admit Card",
@@ -132,8 +159,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "Class 10th (Matriculation) Pass from Recognized Board",
       ageLimit: "18 to 23 Years as on 01/01/2026",
-      applyLink: "https://ssc.gov.in",
-      admitCardLink: "https://ssc.gov.in",
+      applyLink: "https://ssc.gov.in/login",
+      admitCardLink: "https://ssc.gov.in/login",
       officialWebsite: "https://ssc.gov.in",
       categoryVacancy: {
         ur: "All Candidates",
@@ -234,8 +261,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "10th Class (High School) Pass / 8th Pass for ST Candidates",
       ageLimit: "18 to 36 Years (MP Domicile Relaxation)",
-      applyLink: "https://esb.mp.gov.in",
-      admitCardLink: "https://esb.mp.gov.in",
+      applyLink: "https://esb.mp.gov.in/e_default.html",
+      admitCardLink: "https://esb.mp.gov.in/e_default.html",
       officialWebsite: "https://esb.mp.gov.in",
       timelineHub: {
         admitCardRelease: "दिसंबर 2026 प्रथम सप्ताह में MPESB पोर्टल पर",
@@ -267,8 +294,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "Graduation Degree",
       ageLimit: "21 to 40 Years",
-      applyLink: "https://uppsc.up.nic.in",
-      admitCardLink: "https://uppsc.up.nic.in",
+      applyLink: "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard.aspx",
+      admitCardLink: "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard.aspx",
       officialWebsite: "https://uppsc.up.nic.in",
       timelineHub: {
         admitCardRelease: "आधिकारिक पोर्टल पर लाइव",
@@ -300,8 +327,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "10th High School + Trade Skill Certificate",
       ageLimit: "18 to 25 Years",
-      applyLink: "https://rectt.bsf.gov.in",
-      admitCardLink: "https://rectt.bsf.gov.in",
+      applyLink: "https://rectt.bsf.gov.in/auth/login",
+      admitCardLink: "https://rectt.bsf.gov.in/auth/login",
       officialWebsite: "https://rectt.bsf.gov.in",
       timelineHub: {
         admitCardRelease: "17 नवंबर से डाउनलोड शुरू",
@@ -333,8 +360,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "10+2 Intermediate",
       ageLimit: "18 to 40 Years",
-      applyLink: "https://rsmssb.rajasthan.gov.in",
-      admitCardLink: "https://rsmssb.rajasthan.gov.in",
+      applyLink: "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
+      admitCardLink: "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
       officialWebsite: "https://rsmssb.rajasthan.gov.in",
       timelineHub: {
         admitCardRelease: "26 नवंबर 2026 से डाउनलोड शुरू",

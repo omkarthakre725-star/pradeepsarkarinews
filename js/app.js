@@ -265,46 +265,50 @@ function hasClearSpecificDate(item) {
   return dayMonthRegex.test(raw) || numDateRegex.test(raw);
 }
 
+// Helper: Distinguish regular permanent Govt vacancies from Apprentice / Contractual / Deputation posts
+function isRegularGovtVacancy(item) {
+  if (!item) return true;
+  const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.badge || '')).toLowerCase();
+  if (/(apprentice|अप्रेंटिस|trainee|consultant|deputation|contractual|internship|visiting)/i.test(text)) {
+    return false;
+  }
+  return true;
+}
+
 // Helper: Application volume / Popularity score
-// Ensures highest form volume vacancies (SSC, BSF, NTPC, Agniveer) appear at the VERY TOP of the list!
+// Ensures highest form volume permanent govt vacancies (BSF, SSC, Police, UPSC, Railway) appear at the VERY TOP!
 function getVacancyPopularityScore(item) {
   if (!item) return 0;
   let score = 10;
   const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.organization || '')).toLowerCase();
 
   // Mega application volume & active student demand in India:
-  if (text.includes('nda') || text.includes('cds')) {
+  if (text.includes('up police') || text.includes('mp police') || text.includes('police constable') || text.includes('subedar')) {
+    score += 170; // Police Constable / SI
+  } else if (text.includes('bsf') || text.includes('itbp') || text.includes('crpf') || text.includes('cisf') || text.includes('ssb') || text.includes('coast guard')) {
+    score += 168; // Paramilitary & Defence
+  } else if (text.includes('ssc gd') || text.includes('gd constable') || text.includes('ssc cgl') || text.includes('ssc chsl') || text.includes('ssc')) {
+    score += 165; // SSC
+  } else if (text.includes('nda') || text.includes('cds')) {
     score += 162; // UPSC NDA & CDS
-  } else if (text.includes('rrc') || text.includes('trade apprentice') || text.includes('railway apprentice')) {
-    score += 155; // Railway Apprentice 10th+ITI
+  } else if (text.includes('esic') || text.includes('barc')) {
+    score += 155; // Central Govt Medical & Scientific Officer
   } else if (text.includes('ugc net') || text.includes('csir net')) {
     score += 152; // NTA UGC NET
-  } else if (text.includes('sbi sco') || text.includes('sbi clerk') || text.includes('sbi')) {
-    score += 148; // State Bank of India
-  } else if (text.includes('mazagon') || text.includes('mdl')) {
-    score += 144; // Mazagon Dock PSU
-  } else if (text.includes('iit mandi') || text.includes('iit')) {
-    score += 142; // IIT Non-Teaching
-  } else if (text.includes('itbp') || text.includes('motor mechanic') || text.includes('bsf') || text.includes('crpf') || text.includes('cisf') || text.includes('ssb')) {
-    score += 140; // Paramilitary & Defence
-  } else if (text.includes('ssc gd') || text.includes('gd constable')) {
-    score += 135; // SSC GD
-  } else if (text.includes('ntpc') || text.includes('rrb ntpc')) {
-    score += 130; // Railway RRB NTPC
-  } else if (text.includes('agniveer') || text.includes('air force') || text.includes('airforce') || text.includes('army')) {
-    score += 128; // Defence Agniveer
-  } else if (text.includes('up police') || text.includes('police constable')) {
-    score += 125; // UP Police
-  } else if (text.includes('ssc cgl') || text.includes('cgl')) {
-    score += 120; // SSC CGL
-  } else if (text.includes('ssc chsl') || text.includes('chsl') || text.includes('ssc mts') || text.includes('mts')) {
-    score += 115; // SSC CHSL
-  } else if (text.includes('rrb alp') || text.includes('group d') || text.includes('rpf')) {
-    score += 110; // Railway ALP / RPF
+  } else if (text.includes('sbi') || text.includes('rbi') || text.includes('bank of baroda') || text.includes('ibps')) {
+    score += 148; // Public Sector Banks
+  } else if (text.includes('ntpc') || text.includes('rrb') || text.includes('rpf')) {
+    score += 145; // Railway RRB
+  } else if (text.includes('agniveer') || text.includes('air force') || text.includes('afcat') || text.includes('army')) {
+    score += 140; // Defence Agniveer / AFCAT
+  } else if (text.includes('upsc') || text.includes('bpsc') || text.includes('tnpsc') || text.includes('uppsc') || text.includes('uksssc') || text.includes('jkssb')) {
+    score += 135; // Public Service Commissions
   } else if (text.includes('upsssc') || text.includes('junior assistant')) {
-    score += 105; // UPSSSC
+    score += 120; // UPSSSC
+  } else if (text.includes('apprentice') || text.includes('trainee')) {
+    score += 50; // Apprentice / Trainee (placed below permanent govt vacancies)
   } else if (text.includes('ncvt') || text.includes('iti')) {
-    score += 90; // ITI
+    score += 65; // ITI
   } else if (text.includes('scholarship') || text.includes('nsp') || text.includes('hdfc')) {
     score += 85; // Scholarships
   }
@@ -408,6 +412,15 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
 
     if (tierA !== tierB) {
       return tierB - tierA; // Open forms with clear dates ALWAYS appear on top!
+    }
+
+    // For Latest Jobs: Permanent / Regular Govt vacancies ALWAYS appear above Apprentice/Trainee/Contractual
+    if (categoryType === 'latest-jobs') {
+      const regA = isRegularGovtVacancy(a) ? 1 : 0;
+      const regB = isRegularGovtVacancy(b) ? 1 : 0;
+      if (regA !== regB) {
+        return regB - regA;
+      }
     }
 
     // Freshness boost: newly added / auto-fetched items (last 3 days or isJustIn) appear FIRST!
