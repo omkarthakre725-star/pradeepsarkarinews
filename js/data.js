@@ -801,10 +801,10 @@ const SARKARI_DATA = {
       badgeType: "hot",
       qualification: "12th Board 70%+ Admitted in College/Degree",
       ageLimit: "Regular Students",
-      applyLink: "https://scholarshipportal.mp.nic.in",
-      officialWebsite: "https://scholarshipportal.mp.nic.in",
+      applyLink: "https://scholarshipportal.mp.gov.in",
+      officialWebsite: "https://scholarshipportal.mp.gov.in",
       description: "मुख्यमंत्री मेधावी विद्यार्थी योजना के तहत कॉलेज की 100% ट्यूशन फीस राज्य सरकार द्वारा वहन की जाती है।",
-      links: [{ title: "मेधावी विद्यार्थी योजना फॉर्म भरें", url: "https://scholarshipportal.mp.nic.in", type: "primary" }]
+      links: [{ title: "मेधावी विद्यार्थी योजना फॉर्म भरें", url: "https://scholarshipportal.mp.gov.in", type: "primary" }]
     }
   ],
 
@@ -827,7 +827,7 @@ const SARKARI_DATA = {
 
   certificatesAndServices: [
     { title: "Aadhaar Card Download, Status & PVC Order (UIDAI)", link: "https://myaadhaar.uidai.gov.in", tag: "UIDAI Official" },
-    { title: "PAN Card New Apply, Correction & Reprint (Protean/NSDL)", link: "https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html", tag: "Income Tax / PAN" },
+    { title: "PAN Card New Apply, Correction & Reprint (Protean/NSDL)", link: "https://onlineservices.nsdl.com/paam/endUserRegisterContact.html", tag: "Income Tax / PAN" },
     { title: "DigiLocker Verified Marksheet & Certificate Download", link: "https://www.digilocker.gov.in", tag: "Govt Locker" },
     { title: "Voter ID Card New Registration & Download (ECI)", link: "https://voters.eci.gov.in", tag: "Election Commission" },
     { title: "Ayushman Bharat Health Card (PM-JAY) Check & Download", link: "https://beneficiary.nha.gov.in", tag: "Health Card" },

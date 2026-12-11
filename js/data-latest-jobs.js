@@ -604,9 +604,9 @@ SARKARI_DATA.jobs = [
       badgeType: "hot",
       qualification: "Graduation / B.E. / B.Tech / CA / MBA / Law Degree in Relevant Stream with Experience",
       ageLimit: "25 to 42 Years (Post-wise as per Official Notification)",
-      applyLink: "https://punjabandsindbank.co.in",
-      admitCardLink: "https://punjabandsindbank.co.in",
-      officialWebsite: "https://punjabandsindbank.co.in",
+      applyLink: "https://punjabandsind.bank.in",
+      admitCardLink: "https://punjabandsind.bank.in",
+      officialWebsite: "https://punjabandsind.bank.in",
       detailedFee: [
         {"category": "General / OBC / EWS", "fee": "₹1003/-", "note": "₹850 + GST ऑनलाइन माध्यम से"},
         {"category": "SC / ST / PwBD", "fee": "₹177/-", "note": "₹150 + GST ऑनलाइन माध्यम से"}
@@ -622,8 +622,8 @@ SARKARI_DATA.jobs = [
       },
       description: "पंजाब एंड सिंध बैंक (PSB) ने स्पेशलिस्ट ऑफिसर (MMGS II, III, IV) के 171 पदों पर भर्ती के लिए आवेदन आमंत्रित किए हैं। आवेदन की अंतिम तिथि 15 दिसंबर 2026 है।",
       links: [
-        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://punjabandsindbank.co.in", type: "primary" },
-        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://punjabandsindbank.co.in", type: "outline" }
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://punjabandsind.bank.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://punjabandsind.bank.in", type: "outline" }
       ]
     },
     {
@@ -867,8 +867,8 @@ SARKARI_DATA.jobs = [
       qualification: "Bachelor's Degree (Graduation) in Any Discipline from a Recognized University",
       ageLimit: "21 to 42 Years (Relaxation as per Bihar Govt Rules)",
       applyLink: "https://bpsconline.bihar.gov.in",
-      admitCardLink: "https://www.bpsc.bihar.gov.in",
-      officialWebsite: "https://www.bpsc.bihar.gov.in",
+      admitCardLink: "https://bpsc.bihar.gov.in",
+      officialWebsite: "https://bpsc.bihar.gov.in",
       applicationFee: {
         genObc: "₹100/-",
         scStPh: "₹100/- (निदेशानुसार)",
@@ -882,7 +882,7 @@ SARKARI_DATA.jobs = [
       description: "बिहार लोक सेवा आयोग (BPSC) द्वारा शिक्षा विभाग के अंतर्गत सहायक शिक्षा विकास अधिकारी (AEDO) के 935 पदों पर ऑनलाइन आवेदन आमंत्रित किए गए हैं।",
       links: [
         {"title": "BPSC AEDO ऑनलाइन आवेदन करें", "url": "https://bpsconline.bihar.gov.in", "type": "primary"},
-        {"title": "BPSC आधिकारिक वेबसाइट", "url": "https://www.bpsc.bihar.gov.in", "type": "outline"}
+        {"title": "BPSC आधिकारिक वेबसाइट", "url": "https://bpsc.bihar.gov.in", "type": "outline"}
       ]
     },
     {
@@ -1161,8 +1161,8 @@ SARKARI_DATA.jobs = [
       badgeType: "hot",
       qualification: "Bachelor's Degree in Relevant Subject + B.Ed / Equivalent Training Qualification from Recognized University",
       ageLimit: "Minimum 21 Years (No Upper Age Limit for Qualified Teachers)",
-      applyLink: "https://upsessb.pariksha.nic.in",
-      admitCardLink: "https://upsessb.pariksha.nic.in",
+      applyLink: "https://upsessb.org",
+      admitCardLink: "https://upsessb.org",
       officialWebsite: "https://upsessb.org",
       categoryVacancy: {
         ur: "8,940 Posts",
@@ -1200,7 +1200,7 @@ SARKARI_DATA.jobs = [
       ],
       description: "उत्तर प्रदेश माध्यमिक शिक्षा सेवा चयन बोर्ड (UPSESSB) द्वारा अशासकीय सहायता प्राप्त अशासकीय माध्यमिक विद्यालयों में प्रशिक्षित स्नातक शिक्षक (TGT) के 17,735 पदों पर ऑनलाइन आवेदन की अंतिम तिथि 28 नवंबर 2026 तक बढ़ा दी गई है।",
       links: [
-        { title: "UP TGT ऑनलाइन आवेदन करें (Pariksha Portal)", url: "https://upsessb.pariksha.nic.in", type: "primary" },
+        { title: "UP TGT ऑनलाइन आवेदन करें (Pariksha Portal)", url: "https://upsessb.org", type: "primary" },
         { title: "UPSESSB आधिकारिक वेबसाइट", url: "https://upsessb.org", type: "outline" }
       ]
     },
