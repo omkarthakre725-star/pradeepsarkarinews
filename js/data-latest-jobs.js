@@ -35,6 +35,154 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "esic-imo-grade2-871-2026",
+      title: "ESIC Insurance Medical Officer (IMO) Grade-II Recruitment 2026-27 (871 Posts)",
+      shortTitle: "ESIC IMO Grade-II Bharti 2026-27 (871 Posts • MBBS)",
+      category: "latest-jobs",
+      organization: "Employees' State Insurance Corporation (ESIC, Ministry of Labour & Employment)",
+      postDate: "11 Dec 2026",
+      startDate: "03 Dec 2026",
+      lastDate: "01 Feb 2027",
+      isOpen: true,
+      totalVacancy: "871 Posts (Insurance Medical Officer Grade-II All India)",
+      badge: "Medical Govt Job",
+      badgeType: "hot",
+      qualification: "MBBS Degree from a Recognized Medical Institution + Completion of Compulsory Rotating Internship + UPSC CMSE 2025 Score (Pratibha Setu Portal)",
+      ageLimit: "Maximum 35 Years as on 01 August 2025 (SC/ST/OBC/PwBD/Ex-Servicemen Relaxation as per Central Govt Rules)",
+      applyLink: "https://www.esic.gov.in",
+      admitCardLink: "https://www.esic.gov.in",
+      officialWebsite: "https://www.esic.gov.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS / SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "ESIC IMO Grade-II भर्ती के लिए कोई आवेदन शुल्क नहीं है"}
+      ],
+      importantDates: [
+        {"label": "आधिकारिक विज्ञापन जारी (Notification)", "value": "03 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date - Speed Post)", "value": "01 Feb 2027"},
+        {"label": "पूर्वोत्तर व दूरस्थ क्षेत्रों हेतु अंतिम तिथि", "value": "08 Feb 2027"},
+        {"label": "मेरिट सूची आधार", "value": "UPSC CMSE 2025 अंक (कोई नई लिखित परीक्षा नहीं)"}
+      ],
+      timelineHub: {
+        admitCardRelease: "सीधी मेरिट सूची (कोई परीक्षा नहीं)",
+        examStartDate: "UPSC CMSE 2025 मेरिट आधारित चयन",
+        examEndDate: "01 Feb 2027",
+        resultExpected: "मार्च 2027 (अनुमानित)"
+      },
+      selectionProcess: [
+        "1. पात्रता जांच: UPSC Combined Medical Services Examination (CMSE) 2025 में सम्मिलित व UPSC Pratibha Setu पोर्टल पर सूचीबद्ध MBBS अभ्यर्थी पात्र हैं।",
+        "2. ऑफलाइन आवेदन जमा: निर्धारित प्रारूप में आवेदन पत्र एवं आवश्यक दस्तावेज (स्व-सत्यापित) Speed Post अथवा व्यक्तिगत रूप से ESIC मुख्यालय, नई दिल्ली भेजना होगा।",
+        "3. मेरिट सूची निर्माण: बिना किसी अतिरिक्त लिखित परीक्षा के सीधे UPSC CMSE 2025 के अंकों के आधार पर अंतिम मेरिट तैयार की जाएगी।",
+        "4. दस्तावेज सत्यापन व मेडिकल: चयनित डॉक्टरों के मूल प्रमाणपत्र व मेडिकल फिटनेस जांच के बाद नियुक्ति पत्र जारी किया जाएगा।"
+      ],
+      faqs: [
+        {"q": "ESIC IMO Grade-II 2026-27 में कुल कितने पद हैं और आवेदन की अंतिम तिथि क्या है?", "a": "कर्मचारी राज्य बीमा निगम (ESIC) ने Insurance Medical Officer (IMO) Grade-II के कुल 871 पदों पर भर्ती निकाली है। सामान्य क्षेत्रों के लिए अंतिम तिथि 01 फरवरी 2027 तथा उत्तर-पूर्व/दूरस्थ क्षेत्रों के लिए 08 फरवरी 2027 है।"},
+        {"q": "क्या ESIC IMO 871 पदों के लिए कोई नई लिखित परीक्षा या आवेदन शुल्क है?", "a": "नहीं, इस भर्ती के लिए कोई आवेदन शुल्क (₹0/-) नहीं है और न ही कोई अलग लिखित परीक्षा होगी। चयन सीधे UPSC CMSE 2025 के अंकों के आधार पर किया जाएगा।"}
+      ],
+      description: "कर्मचारी राज्य बीमा निगम (ESIC) ने देशभर के अस्पतालों एवं डिस्पेंसरियों में Insurance Medical Officer (IMO) Grade-II के 871 राजपत्रित पदों पर सीधी भर्ती का आधिकारिक विज्ञापन जारी किया है। यह भर्ती विशेष रूप से उन MBBS डॉक्टरों के लिए सुनहरा अवसर है जिन्होंने UPSC CMSE 2025 परीक्षा दी है और जिनका नाम UPSC प्रतिभा सेतु पोर्टल पर दर्ज है। इस प्रक्रिया में अभ्यर्थियों को किसी भी नई लिखित परीक्षा में शामिल नहीं होना होगा, बल्कि सीधे मेरिट के आधार पर चयन किया जाएगा। इच्छुक एवं पात्र उम्मीदवार 01 फरवरी 2027 (दूरस्थ क्षेत्रों हेतु 08 फरवरी 2027) तक बिना किसी आवेदन शुल्क के ऑफलाइन माध्यम से अपना आवेदन ESIC मुख्यालय भेज सकते हैं।",
+      links: [
+        { title: "Official ESIC Recruitment Portal (आधिकारिक वेबसाइट)", url: "https://www.esic.gov.in", type: "primary" },
+        { title: "UPSC Pratibha Setu / Official Portal", url: "https://upsc.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "barc-oces-dgfs-2027",
+      title: "BARC Scientific Officers (OCES / DGFS-2027) Recruitment 2026-27",
+      shortTitle: "BARC Scientific Officer OCES/DGFS 2027 (B.E./B.Tech/M.Sc)",
+      category: "latest-jobs",
+      organization: "Bhabha Atomic Research Centre (BARC - Dept. of Atomic Energy, Govt of India)",
+      postDate: "11 Dec 2026",
+      startDate: "15 Dec 2026",
+      lastDate: "12 Jan 2027",
+      isOpen: true,
+      totalVacancy: "Scientific Officer (Group-A Gazetted Post via Training Schools)",
+      badge: "DAE Group-A Officer",
+      badgeType: "hot",
+      qualification: "B.E. / B.Tech / B.Sc (Engineering) OR M.Sc in Physics, Chemistry, Biosciences, Geology/Applied Geology with Minimum 60% Marks",
+      ageLimit: "18 to 26 Years (Gen) | 29 Years (OBC) | 31 Years (SC/ST) as on 01 August 2027",
+      applyLink: "https://barcocesexam.in",
+      admitCardLink: "https://barcocesexam.in",
+      officialWebsite: "https://barcocesexam.in",
+      detailedFee: [
+        {"category": "General / OBC (Male)", "fee": "₹500/-", "note": "ऑनलाइन डेबिट कार्ड, क्रेडिट कार्ड, नेट बैंकिंग या UPI से भुगतान"},
+        {"category": "SC / ST / Women / Transgender / PwBD", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः शुल्क मुक्त (Exempted)"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "15 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "12 Jan 2027"},
+        {"label": "आयु गणना तिथि (Age As On)", "value": "01 Aug 2027"},
+        {"label": "चयन माध्यम", "value": "ऑनलाइन CBT परीक्षा / GATE स्कोर एवं इंटरव्यू"}
+      ],
+      timelineHub: {
+        admitCardRelease: "फरवरी 2027 (अनुमानित)",
+        examStartDate: "मार्च 2027 (CBT व इंटरव्यू शेड्यूल अनुसार)",
+        examEndDate: "12 Jan 2027",
+        resultExpected: "मई 2027"
+      },
+      selectionProcess: [
+        "1. स्क्रीनिंग चरण: अभ्यर्थी या तो BARC द्वारा आयोजित ऑनलाइन कंप्यूटर आधारित परीक्षा (CBT) के माध्यम से अथवा वैध GATE स्कोर के जरिए शॉर्टलिस्ट किए जाते हैं।",
+        "2. चयन साक्षात्कार (Selection Interview): शॉर्टलिस्ट उम्मीदवारों का मुंबई (BARC) या हैदराबाद में विशेषज्ञ पैनल द्वारा गहन तकनीकी साक्षात्कार होता है।",
+        "3. प्रशिक्षण (OCES / DGFS): चयनित अभ्यर्थियों को 1 वर्षीय ओरिएंटेशन कोर्स (OCES) अथवा M.Tech/M.Chem.Engg (DGFS) के दौरान आकर्षक मासिक स्टाइपेंड मिलता है।",
+        "4. अंतिम नियुक्ति: प्रशिक्षण सफलतापूर्वक पूर्ण करने पर भारत सरकार के परमाणु ऊर्जा विभाग में Scientific Officer (Group-A) के पद पर स्थायी नियुक्ति दी जाती है।"
+      ],
+      faqs: [
+        {"q": "BARC OCES / DGFS-2027 के लिए आवेदन कब से शुरू होंगे और अंतिम तिथि क्या है?", "a": "भाभा परमाणु अनुसंधान केंद्र (BARC) के लिए ऑनलाइन आवेदन 15 दिसंबर 2026 से प्रारंभ होकर 12 जनवरी 2027 तक चलेंगे।"},
+        {"q": "BARC Scientific Officer भर्ती में आवेदन शुल्क कितना है?", "a": "सामान्य और ओबीसी पुरुष अभ्यर्थियों के लिए आवेदन शुल्क ₹500/- है, जबकि महिला, SC, ST, ट्रांसजेंडर एवं दिव्यांग अभ्यर्थियों के लिए कोई शुल्क (₹0/-) नहीं है।"}
+      ],
+      description: "भाभा परमाणु अनुसंधान केंद्र (BARC) ने परमाणु ऊर्जा विभाग (Department of Atomic Energy) के अंतर्गत Scientific Officer (Group-A राजपत्रित अधिकारी) के प्रतिष्ठित पदों पर भर्ती हेतु OCES एवं DGFS-2027 कार्यक्रम का नोटिफिकेशन जारी किया है। इंजीनियरिंग (B.E./B.Tech) और विज्ञान (M.Sc) में न्यूनतम 60% अंकों के साथ उत्तीर्ण अथवा अंतिम वर्ष के छात्र इस परीक्षा के लिए पात्र हैं। ऑनलाइन आवेदन 15 दिसंबर 2026 से शुरू होकर 12 जनवरी 2027 तक आधिकारिक पोर्टल barcocesexam.in पर किए जा सकेंगे। चयन ऑनलाइन CBT परीक्षा या GATE स्कोर तथा साक्षात्कार के आधार पर किया जाएगा, जिसके बाद प्रशिक्षण के साथ देश के शीर्ष परमाणु अनुसंधान संस्थानों में स्थायी नियुक्ति प्राप्त होती है।",
+      links: [
+        { title: "Apply Online (BARC OCES Portal)", url: "https://barcocesexam.in", type: "primary" },
+        { title: "BARC Official Website", url: "https://www.barc.gov.in", type: "outline" }
+      ]
+    },
+    {
+      id: "drdo-arde-pune-apprentice-2026",
+      title: "DRDO ARDE Pune Apprentice Recruitment 2026-27 (105 Posts)",
+      shortTitle: "DRDO ARDE Pune Apprentice 2026-27 (105 Posts • ITI/Diploma/B.Tech)",
+      category: "latest-jobs",
+      organization: "Defence Research and Development Organisation (DRDO - ARDE Pune)",
+      postDate: "11 Dec 2026",
+      startDate: "10 Dec 2026",
+      lastDate: "01 Jan 2027",
+      isOpen: true,
+      totalVacancy: "105 Posts (Graduate: 30, Diploma: 08, ITI Apprentice: 67)",
+      badge: "DRDO Apprentice",
+      badgeType: "new",
+      qualification: "B.E./B.Tech (Graduate Apprentice) | Engineering Diploma (Technician) | 10th + ITI NCVT/SCVT (ITI Apprentice)",
+      ageLimit: "Minimum 18 Years as on 01 January 2027 (Relaxation as per Apprentices Act Rules)",
+      applyLink: "https://www.apprenticeshipindia.gov.in",
+      admitCardLink: "https://www.drdo.gov.in",
+      officialWebsite: "https://www.drdo.gov.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS / SC / ST / Female", "fee": "₹0/- (निशुल्क)", "note": "NAPS / NATS पोर्टल पर पंजीकरण एवं आवेदन पूर्णतः निशुल्क है"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "10 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "01 Jan 2027"},
+        {"label": "चयन प्रक्रिया", "value": "शैक्षणिक अंकों की मेरिट (कोई परीक्षा नहीं)"}
+      ],
+      timelineHub: {
+        admitCardRelease: "डायरेक्ट मेरिट सूची (कोई लिखित परीक्षा नहीं)",
+        examStartDate: "शैक्षणिक योग्यता मेरिट आधारित शॉर्टलिस्टिंग",
+        examEndDate: "01 Jan 2027",
+        resultExpected: "जनवरी / फरवरी 2027"
+      },
+      selectionProcess: [
+        "1. पोर्टल पंजीकरण: ITI उम्मीदवारों को NAPS पोर्टल (apprenticeshipindia.gov.in) पर तथा डिप्लोमा/डिग्री उम्मीदवारों को NATS पोर्टल (nats.education.gov.in) पर रजिस्ट्रेशन करना होगा।",
+        "2. ऑनलाइन आवेदन: रजिस्ट्रेशन के बाद DRDO ARDE Pune के विज्ञापन के अंतर्गत अपनी ट्रेड/ब्रांच चुनकर 01 जनवरी 2027 से पहले आवेदन सबमिट करें।",
+        "3. मेरिट सूची: किसी भी प्रकार की लिखित परीक्षा के बिना, डिग्री/डिप्लोमा/ITI के प्राप्तांकों के प्रतिशत के आधार पर मेरिट सूची तैयार होगी।",
+        "4. प्रशिक्षण व स्टाइपेंड: चयनित अप्रेंटिस को 1 वर्ष के प्रशिक्षण के दौरान Graduate को ₹15,000, Diploma को ₹14,000 एवं ITI को ₹13,000 प्रतिमाह स्टाइपेंड मिलेगा।"
+      ],
+      faqs: [
+        {"q": "DRDO ARDE Pune अप्रेंटिस 2026-27 में किस पद पर कितना स्टाइपेंड मिलेगा?", "a": "चयनित Graduate Apprentice को ₹15,000 प्रतिमाह, Diploma Apprentice को ₹14,000 प्रतिमाह और ITI Apprentice को ₹13,000 प्रतिमाह स्टाइपेंड दिया जाएगा।"},
+        {"q": "DRDO ARDE Pune 105 पदों के लिए आवेदन कैसे और कब तक करना है?", "a": "आवेदन 10 दिसंबर 2026 से शुरू हो चुके हैं और अंतिम तिथि 01 जनवरी 2027 है। ITI अभ्यर्थी NAPS पोर्टल तथा डिप्लोमा/बीटेक अभ्यर्थी NATS पोर्टल से निशुल्क आवेदन कर सकते हैं।"}
+      ],
+      description: "रक्षा अनुसंधान एवं विकास संगठन (DRDO) की पुणे स्थित प्रमुख प्रयोगशाला Armament Research and Development Establishment (ARDE) ने Graduate, Diploma और ITI पास युवाओं के लिए 105 अप्रेंटिस पदों पर भर्ती शुरू की है। इसमें Graduate के 30, Diploma के 08 और ITI के 67 पद शामिल हैं। आवेदन प्रक्रिया 10 दिसंबर 2026 से प्रारंभ होकर 01 जनवरी 2027 तक पूर्णतः निशुल्क चलेगी। इस भर्ती में कोई लिखित परीक्षा नहीं होगी, बल्कि शैक्षणिक अंकों की मेरिट से चयन किया जाएगा और चयनित प्रशिक्षुओं को ₹13,000 से ₹15,000 प्रतिमाह तक आकर्षक स्टाइपेंड प्राप्त होगा।",
+      links: [
+        { title: "ITI Apply Online (NAPS Portal)", url: "https://www.apprenticeshipindia.gov.in", type: "primary" },
+        { title: "Graduate / Diploma Apply (NATS Portal)", url: "https://nats.education.gov.in", type: "primary" },
+        { title: "DRDO Official Website", url: "https://www.drdo.gov.in", type: "outline" }
+      ]
+    },
+    {
       id: "indian-coast-guard-ac-2028",
       title: "Indian Coast Guard Assistant Commandant (01/2028 Batch) Recruitment 2026 (170 Posts)",
       shortTitle: "Coast Guard Assistant Commandant 01/2028 (170 Posts • Graduate)",
