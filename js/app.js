@@ -401,6 +401,17 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
     return 0;
   };
 
+// Helper: Permanent Priority Tier for Latest Jobs (3 = Flagship Govt like SSC/BSF/Police/UPSC/Railway, 2 = Bank/PSU/Medical/Other Govt, 1 = Apprentice/Trainee/Other)
+function getGovtPriorityTier(item) {
+  if (!item) return 1;
+  if (!isRegularGovtVacancy(item)) return 1;
+  const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.organization || '')).toLowerCase();
+  if (/(ssc|bsf|mp police|up police|police|crpf|cisf|itbp|ssb|upsc|nda|cds|railway|rrb|coast guard|army|navy|air force|afcat|agniveer|mppsc|uppsc|bpsc|tnpsc|uksssc|jkssb|upsssc)/i.test(text)) {
+    return 3;
+  }
+  return 2;
+}
+
   activeItems.sort((a, b) => {
     const aOpen = isFormOpen(a) ? 1 : 0;
     const bOpen = isFormOpen(b) ? 1 : 0;
@@ -414,12 +425,12 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
       return tierB - tierA; // Open forms with clear dates ALWAYS appear on top!
     }
 
-    // For Latest Jobs: Permanent / Regular Govt vacancies ALWAYS appear above Apprentice/Trainee/Contractual
+    // For Latest Jobs: Flagship Govt Vacancies (SSC, BSF, MP/UP Police, UPSC, Railway) ALWAYS at TOP, then Other Govt/Bank/PSU, then Apprentice/Trainee
     if (categoryType === 'latest-jobs') {
-      const regA = isRegularGovtVacancy(a) ? 1 : 0;
-      const regB = isRegularGovtVacancy(b) ? 1 : 0;
-      if (regA !== regB) {
-        return regB - regA;
+      const govtA = getGovtPriorityTier(a);
+      const govtB = getGovtPriorityTier(b);
+      if (govtA !== govtB) {
+        return govtB - govtA;
       }
     }
 
