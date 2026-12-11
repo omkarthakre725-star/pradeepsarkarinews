@@ -1540,7 +1540,7 @@ SARKARI_DATA.jobs = [
       organization: "State Bank of India (CRPD)",
       postDate: "21 Nov 2026",
       lastDate: "10 Dec 2026",
-      isOpen: true,
+      isOpen: false,
       totalVacancy: "20 Posts (Credit Specialist, Risk Manager, Investment Officers)",
       badge: "Bank Officer",
       badgeType: "hot",
