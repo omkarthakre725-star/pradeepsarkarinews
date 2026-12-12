@@ -6,16 +6,16 @@
 
 const SARKARI_DATA = {
   breakingNews: [
-    { text: "NTA UGC NET Dec 2026 Exam Schedule (14-18 & 21 Dec 2026) & City Slip Live at ugcnet.nta.nic.in", link: "/job-details?id=ugc-net-dec-2026-admit", isNew: true },
-    { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "/job-details?id=upsc-nda-1-2027", isNew: true },
-    { text: "UPSC CDS 1 2027 (451 Posts) Official Notification Out - Apply Online Till 22 Dec 2026", link: "/job-details?id=upsc-cds-1-2027", isNew: true },
-    { text: "BPSC AEDO Recruitment 2026 (935 Posts) Apply Online 01 to 31 Dec 2026 at bpsconline.bihar.gov.in", link: "/job-details?id=bpsc-aedo-935-2026", isNew: true },
-    { text: "Air Force AFCAT 01/2027 (317 Posts) Online Form Live - Apply 01 to 30 Dec 2026", link: "/job-details?id=iaf-afcat-01-2027", isNew: true },
-    { text: "Railway RRB NTPC UG Level 2 & 3 CBTST Typing Test Admit Card & City Slip Released - Check at rrbcdg.gov.in", link: "/job-details?id=rrb-ntpc-ug-cbtst-admit-card-2026", isNew: true },
-    { text: "Bihar BSSC Stenographer 2026 Exam City Slip Live - Exam on 08 Dec 2026 at bssc.bihar.gov.in", link: "/job-details?id=bssc-steno-city-slip-2026", isNew: true },
-    { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "/job-details?id=iocl-apprentice-1720-2026", isNew: true },
-    { text: "ONGC Apprentice Recruitment 2026-27: 2,236 Posts Apply Online - Last Date 14 Dec 2026", link: "/job-details?id=ongc-apprentice-2236-2026", isNew: true },
-    { text: "MP Police Constable (7,500 Posts): Revised Exam Date Starting 09 Dec 2026 - Check Official Notice at esb.mp.gov.in", link: "/job-details?id=mp-police-constable-7500-admit-card", isNew: true },
+    { text: "NTA UGC NET Dec 2026 Exam Schedule (14-18 & 21 Dec 2026) & City Slip Live at ugcnet.nta.nic.in", link: "/jobs/ugc-net-dec-2026-admit", isNew: true },
+    { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "/jobs/upsc-nda-1-2027", isNew: true },
+    { text: "UPSC CDS 1 2027 (451 Posts) Official Notification Out - Apply Online Till 22 Dec 2026", link: "/jobs/upsc-cds-1-2027", isNew: true },
+    { text: "BPSC AEDO Recruitment 2026 (935 Posts) Apply Online 01 to 31 Dec 2026 at bpsconline.bihar.gov.in", link: "/jobs/bpsc-aedo-935-2026", isNew: true },
+    { text: "Air Force AFCAT 01/2027 (317 Posts) Online Form Live - Apply 01 to 30 Dec 2026", link: "/jobs/iaf-afcat-01-2027", isNew: true },
+    { text: "Railway RRB NTPC UG Level 2 & 3 CBTST Typing Test Admit Card & City Slip Released - Check at rrbcdg.gov.in", link: "/jobs/rrb-ntpc-ug-cbtst-admit-card-2026", isNew: true },
+    { text: "Bihar BSSC Stenographer 2026 Exam City Slip Live - Exam on 08 Dec 2026 at bssc.bihar.gov.in", link: "/jobs/bssc-steno-city-slip-2026", isNew: true },
+    { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "/jobs/iocl-apprentice-1720-2026", isNew: true },
+    { text: "ONGC Apprentice Recruitment 2026-27: 2,236 Posts Apply Online - Last Date 14 Dec 2026", link: "/jobs/ongc-apprentice-2236-2026", isNew: true },
+    { text: "MP Police Constable (7,500 Posts): Revised Exam Date Starting 09 Dec 2026 - Check Official Notice at esb.mp.gov.in", link: "/jobs/mp-police-constable-7500-admit-card", isNew: true },
     { text: "CBSE CTET Dec 2026 Exam on 12 & 13 Dec 2026 - Exam City Slip Live at ctet.nic.in", link: "https://ctet.nic.in", isNew: true }
   ],
 

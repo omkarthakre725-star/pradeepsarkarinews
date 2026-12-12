@@ -162,7 +162,7 @@
         if (isStatic) {
           return isFile ? `jobs/${encodeURIComponent(id)}.html` : `/jobs/${encodeURIComponent(id)}`;
         }
-        return isFile ? `job-details.html?id=${encodeURIComponent(id)}` : `/job-details?id=${encodeURIComponent(id)}`;
+        return isFile ? `jobs/${encodeURIComponent(id)}` : `/jobs/${encodeURIComponent(id)}`;
       }
 
       function parseSortTimestamp(item) {

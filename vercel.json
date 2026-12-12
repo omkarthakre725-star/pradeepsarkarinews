@@ -1,4 +1,30 @@
 {
+  "redirects": [
+    {
+      "source": "/job-details",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(?<id>.*)"
+        }
+      ],
+      "destination": "/jobs/:id",
+      "permanent": true
+    },
+    {
+      "source": "/job-details.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(?<id>.*)"
+        }
+      ],
+      "destination": "/jobs/:id",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

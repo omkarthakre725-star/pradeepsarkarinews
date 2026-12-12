@@ -7,6 +7,15 @@
     # Force HTTPS (Redirect all HTTP traffic to HTTPS)
     RewriteCond %{HTTPS} off
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # ========================================================
+    # DUPLICATE URL FIX: /job-details?id=XYZ  →  /jobs/XYZ  (301)
+    # This removes duplicate content so Google indexes clean URLs only
+    # ========================================================
+    RewriteCond %{QUERY_STRING} (^|&)id=([^&]+)
+    RewriteRule ^job-details\.html?$ /jobs/%2? [R=301,L]
+    RewriteCond %{QUERY_STRING} (^|&)id=([^&]+)
+    RewriteRule ^job-details/?$ /jobs/%2? [R=301,L]
 </IfModule>
 
 # Strict Security Headers & HSTS (Max Age 1 Year)

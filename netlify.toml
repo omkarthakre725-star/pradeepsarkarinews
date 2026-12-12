@@ -1,3 +1,20 @@
+# ========================================================
+# DUPLICATE URL FIX: Redirect old job-details?id= to clean /jobs/ URLs
+# ========================================================
+[[redirects]]
+  from = "/job-details"
+  to = "/jobs/:id"
+  status = 301
+  force = true
+  query = {id = ":id"}
+
+[[redirects]]
+  from = "/job-details.html"
+  to = "/jobs/:id"
+  status = 301
+  force = true
+  query = {id = ":id"}
+
 [[headers]]
   for = "/*"
   [headers.values]

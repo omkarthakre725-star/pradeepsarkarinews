@@ -20,14 +20,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function getJobDetailUrl(item) {
-  if (!item || !item.id) return '/job-details';
+  if (!item || !item.id) return '/jobs/';
   const idStr = String(item.id);
-  const isHttp = typeof window !== 'undefined' && window.location && window.location.protocol.startsWith('http');
-  const isStaticCurated = isHttp && !idStr.startsWith('psn-') && !item.isAutoFetched && !item.isCustomAdmin;
-  if (isStaticCurated) {
-    return `/jobs/${encodeURIComponent(idStr)}`;
-  }
-  return `/job-details?id=${encodeURIComponent(idStr)}`;
+  // Always prefer clean SEO-friendly /jobs/ URLs (static pages + server redirects handle the rest)
+  // Old /job-details?id= links are 301-redirected to /jobs/{id}
+  return `/jobs/${encodeURIComponent(idStr)}`;
 }
 
 function initCookieConsentBanner() {
