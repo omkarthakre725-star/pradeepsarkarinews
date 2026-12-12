@@ -362,16 +362,8 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
     finalHtml += renderSingleItemHtml(item, false);
   });
 
-  // 2. Render Past / Expired Records at the BOTTOM with a clean separator
+  // 2. Render Past / Expired Records at the BOTTOM
   if (pastItems.length > 0) {
-    if (activeItems.length > 0) {
-      finalHtml += `
-        <li class="past-records-header">
-          <i class="fas fa-history"></i>
-          <span>पूर्व भर्ती एवं पुराने विज्ञापन (Past / Archived Records - नीचे देखें)</span>
-        </li>
-      `;
-    }
     pastItems.forEach(item => {
       finalHtml += renderSingleItemHtml(item, true);
     });
@@ -567,22 +559,34 @@ function filterViewByQualification(qualKey) {
 
 function filterViewByCategory(cat) {
   const allCols = document.querySelectorAll('.sarkari-col');
+  const triGrids = document.querySelectorAll('.sarkari-tri-grid');
 
   if (cat === 'all') {
+    triGrids.forEach(g => { g.style.gridTemplateColumns = ''; });
     allCols.forEach(col => col.style.display = 'flex');
     renderAllColumns('all', '');
     return;
   }
 
+  let matchedCol = null;
   allCols.forEach(col => {
     const colCat = col.getAttribute('data-cat');
     if (colCat === cat) {
       col.style.display = 'flex';
-      col.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      matchedCol = col;
     } else {
       col.style.display = 'none';
     }
   });
+
+  triGrids.forEach(grid => {
+    const hasVisible = Array.from(grid.querySelectorAll('.sarkari-col')).some(c => c.style.display !== 'none');
+    grid.style.gridTemplateColumns = hasVisible ? '1fr' : '';
+  });
+
+  if (matchedCol) {
+    matchedCol.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 /* ========================================================

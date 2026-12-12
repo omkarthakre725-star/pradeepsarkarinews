@@ -35,601 +35,161 @@
 
 SARKARI_DATA.jobs = [
     {
-      id: "iffco-mt-fa-2026",
-      title: "IFFCO Management Trainee (Finance & Accounts) Recruitment 2026",
-      shortTitle: "IFFCO Management Trainee (F&A) Bharti 2026 (CA Final • No Fee)",
+      id: "up-police-constable-2954-2027",
+      title: "UP Police Constable Recruitment 2026-27 (2,954 Posts) - 12th Pass Online Form",
+      shortTitle: "UP Police Constable Online Form 2026-27 (2,954 Posts • 12th Pass)",
       category: "latest-jobs",
-      organization: "Indian Farmers Fertiliser Cooperative Limited (IFFCO)",
-      postDate: "12 Dec 2026",
-      startDate: "05 Dec 2026",
-      lastDate: "25 Dec 2026",
-      isOpen: true,
-      totalVacancy: "Management Trainee (Finance & Accounts - All India)",
-      badge: "IFFCO MT",
-      badgeType: "new",
-      qualification: "Chartered Accountant (CA Final) from ICAI + Bachelor's Degree with Minimum 60% Marks",
-      ageLimit: "Maximum 30 Years as on 01 November 2026 (Relaxation as per Rules)",
-      applyLink: "https://www.iffco.in",
-      admitCardLink: "https://www.iffco.in",
-      officialWebsite: "https://www.iffco.in",
-      detailedFee: [
-        {"category": "General / OBC / EWS / SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "IFFCO Management Trainee भर्ती के लिए कोई आवेदन शुल्क नहीं है"}
-      ],
-      importantDates: [
-        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "दिसंबर 2026 (प्रारंभ)"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "25 Dec 2026 (11:59 PM)"},
-        {"label": "आयु गणना तिथि (Age As On)", "value": "01 Nov 2026"}
-      ],
-      timelineHub: {
-        admitCardRelease: "जनवरी 2027 (ईमेल / पोर्टल द्वारा सूचना)",
-        examStartDate: "ऑनलाइन टेस्ट व साक्षात्कार (जनवरी 2027)",
-        examEndDate: "25 Dec 2026",
-        resultExpected: "फरवरी 2027"
-      },
-      selectionProcess: [
-        "1. ऑनलाइन आवेदन एवं शॉर्टलिस्टिंग: पात्र CA Final एवं स्नातक अभ्यर्थियों के शैक्षणिक व प्रोफेशनल अंकों के आधार पर प्रारंभिक शॉर्टलिस्टिंग की जाएगी।",
-        "2. प्रारंभिक ऑनलाइन कंप्यूटर टेस्ट: वित्तीय लेखांकन, कराधान, ऑडिटिंग और विश्लेषणात्मक योग्यता से संबंधित ऑनलाइन परीक्षा।",
-        "3. अंतिम व्यक्तिगत साक्षात्कार (Interview): चयनित अभ्यर्थियों का IFFCO के वरिष्ठ पैनल द्वारा साक्षात्कार लिया जाएगा।",
-        "4. मेडिकल परीक्षण व प्रशिक्षण: चयनित उम्मीदवारों को आकर्षक पैकेज एवं प्रशिक्षण के साथ देशभर की इकाइयों में नियुक्त किया जाएगा।"
-      ],
-      faqs: [
-        {"q": "IFFCO Management Trainee (F&A) 2026 के लिए आवेदन की अंतिम तिथि क्या है?", "a": "इफको (IFFCO) मैनेजमेंट ट्रेनी भर्ती 2026 के लिए ऑनलाइन आवेदन 25 दिसंबर 2026 (रात 11:59 बजे) तक किए जा सकते हैं।"},
-        {"q": "क्या IFFCO MT भर्ती 2026 के लिए कोई आवेदन शुल्क है?", "a": "नहीं, सभी वर्गों (General/OBC/SC/ST) के अभ्यर्थियों के लिए आवेदन पूर्णतः निशुल्क (₹0/-) है।"}
-      ],
-      description: "इंडियन फार्मर्स फर्टिलाइजर कोऑपरेटिव लिमिटेड (IFFCO) ने Finance & Accounts (F&A) विभाग में Management Trainee (MT) के पदों पर भर्ती हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। ICAI से CA Final उत्तीर्ण एवं न्यूनतम 60% अंकों के साथ स्नातक अभ्यर्थी, जिनकी अधिकतम आयु 30 वर्ष (01 नवंबर 2026 तक) है, 25 दिसंबर 2026 तक आधिकारिक वेबसाइट iffco.in पर बिना किसी आवेदन शुल्क के ऑनलाइन फॉर्म भर सकते हैं।",
-      links: [
-        { title: "Apply Online (IFFCO Official Careers)", url: "https://www.iffco.in", type: "primary" },
-        { title: "IFFCO आधिकारिक वेबसाइट", url: "https://www.iffco.in", type: "outline" }
-      ]
-    },
-    {
-      id: "biada-various-92-2026",
-      title: "Bihar BIADA Area Officer, Manager & Technical Posts Recruitment 2026 (92 Posts)",
-      shortTitle: "Bihar BIADA Various Posts 2026 (92 Posts • Graduate/B.Tech/MBA)",
-      category: "latest-jobs",
-      organization: "Bihar Industrial Area Development Authority (BIADA, Govt of Bihar)",
+      organization: "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)",
       postDate: "12 Dec 2026",
       startDate: "10 Dec 2026",
-      lastDate: "31 Dec 2026",
-      isOpen: true,
-      totalVacancy: "92 Posts (Area Officer: 60, Manager Tech/Accounts/HR/Legal & Others)",
-      badge: "Bihar BIADA",
-      badgeType: "new",
-      qualification: "Graduation / B.E. / B.Tech / MBA / PGDM / LLB / Diploma with 3 to 6 Years Relevant Experience (Post-Wise)",
-      ageLimit: "Maximum 45 Years as on 30 November 2026 (Relaxation as per Bihar Govt Rules)",
-      applyLink: "https://biada1.bihar.gov.in/Recruitment.aspx",
-      admitCardLink: "https://biada1.bihar.gov.in/Recruitment.aspx",
-      officialWebsite: "https://biada1.bihar.gov.in",
-      detailedFee: [
-        {"category": "All Categories (General / OBC / EWS / SC / ST)", "fee": "₹1,000/-", "note": "ऑनलाइन डेबिट कार्ड, क्रेडिट कार्ड या नेट बैंकिंग द्वारा भुगतान"}
-      ],
-      importantDates: [
-        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "10 Dec 2026"},
-        {"label": "आवेदन व शुल्क भुगतान की अंतिम तिथि (Last Date)", "value": "31 Dec 2026 (05:00 PM)"},
-        {"label": "आयु गणना तिथि (Age As On)", "value": "30 Nov 2026"}
-      ],
-      timelineHub: {
-        admitCardRelease: "जनवरी 2027 (शॉर्टलिस्ट अभ्यर्थियों हेतु)",
-        examStartDate: "साक्षात्कार / कौशल मूल्यांकन (जनवरी / फरवरी 2027)",
-        examEndDate: "31 Dec 2026",
-        resultExpected: "मार्च 2027"
-      },
-      selectionProcess: [
-        "1. ऑनलाइन आवेदन व स्क्रूटनी: BIADA के भर्ती पोर्टल पर ऑनलाइन आवेदन व शैक्षणिक/अनुभव प्रमाणपत्रों की प्रारंभिक जांच।",
-        "2. शॉर्टलिस्टिंग: पद के अनुसार निर्धारित 3 से 6 वर्ष के कार्य अनुभव एवं योग्यता के आधार पर अभ्यर्थियों की शॉर्टलिस्टिंग।",
-        "3. साक्षात्कार (Interview): शॉर्टलिस्ट अभ्यर्थियों का पटना स्थित BIADA मुख्यालय द्वारा व्यक्तिगत साक्षात्कार।",
-        "4. दस्तावेज सत्यापन व संविदा नियुक्ति: अंतिम चयन के पश्चात बिहार के औद्योगिक क्षेत्रों में नियुक्ति।"
-      ],
-      faqs: [
-        {"q": "Bihar BIADA भर्ती 2026 में कुल कितने पद हैं और अंतिम तिथि क्या है?", "a": "बिहार औद्योगिक क्षेत्र विकास प्राधिकार (BIADA) ने एरिया ऑफिसर (60 पद), मैनेजर टेक्निकल, अकाउंट्स, एचआर और लीगल सहित कुल 92 संविदा पदों पर भर्ती निकाली है, जिसकी अंतिम तिथि 31 दिसंबर 2026 (शाम 5 बजे) है।"},
-        {"q": "BIADA 92 पदों के लिए आवेदन शुल्क कितना है?", "a": "सभी वर्गों के उम्मीदवारों के लिए ऑनलाइन आवेदन शुल्क ₹1,000/- निर्धारित है।"}
-      ],
-      description: "बिहार औद्योगिक क्षेत्र विकास प्राधिकार (BIADA) ने एरिया ऑफिसर (60 पद), मैनेजर टेक्निकल (इलेक्ट्रिकल/सिविल), इंडस्ट्रियल डेवलपमेंट, अकाउंट्स, लीगल, एचआर और ड्राफ्ट्समैन सहित कुल 92 संविदा पदों पर भर्ती के लिए ऑनलाइन आवेदन 10 दिसंबर 2026 से शुरू किए हैं। संबंधित क्षेत्र में स्नातक, बीटेक, एमबीए या डिप्लोमा के साथ अनुभव रखने वाले अभ्यर्थी 31 दिसंबर 2026 (शाम 5:00 बजे) तक biada1.bihar.gov.in पर ऑनलाइन आवेदन कर सकते हैं।",
-      links: [
-        { title: "Apply Online (BIADA Recruitment Portal)", url: "https://biada1.bihar.gov.in/Recruitment.aspx", type: "primary" },
-        { title: "BIADA Official Website", url: "https://biada1.bihar.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "up-police-constable-2954-2026",
-      title: "UP Police Constable (Civil Police & Special Security Force) Recruitment 2026 (2,954 Posts)",
-      shortTitle: "UP Police Constable Bharti 2026 (2,954 Posts • 12th Pass)",
-      category: "latest-jobs",
-      organization: "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
-      postDate: "11 Dec 2026",
-      startDate: "11 Dec 2026",
       lastDate: "10 Jan 2027",
       isOpen: true,
-      totalVacancy: "2,954 Posts (Civil Police: 2,060 | Special Security Force: 894)",
-      badge: "UP Police Bharti",
+      totalVacancy: "2,954 Posts (Constable Civil Police & PAC)",
+      badge: "New Bharti",
       badgeType: "hot",
-      qualification: "10+2 (Intermediate) Examination Passed from any Recognized Board in India",
-      ageLimit: "Male: 18 to 22 Years | Female: 18 to 25 Years as on 01 July 2026 (SC/ST/OBC Relaxation as per UP Govt Rules)",
+      qualification: "10+2 (12th Intermediate) Passed from a Recognized Board in India",
+      ageLimit: "18 to 25 Years (Relaxation as per UP Govt Rules)",
       applyLink: "https://uppbpb.gov.in",
       admitCardLink: "https://uppbpb.gov.in",
       officialWebsite: "https://uppbpb.gov.in",
       detailedFee: [
-        {"category": "General / OBC / EWS", "fee": "₹500/-", "note": "ऑनलाइन डेबिट कार्ड, क्रेडिट कार्ड, नेट बैंकिंग या UPI से देय"},
-        {"category": "SC / ST / Female (All Categories)", "fee": "₹400/-", "note": "आवेदन सुधार / शुल्क समायोजन अंतिम तिथि: 13 जनवरी 2027"}
-      ],
-      importantDates: [
-        {"label": "आधिकारिक विज्ञापन जारी (Notification)", "value": "10 Dec 2026"},
-        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "11 Dec 2026"},
-        {"label": "आवेदन व शुल्क भुगतान की अंतिम तिथि (Last Date)", "value": "10 Jan 2027"},
-        {"label": "आवेदन सुधार / शुल्क समायोजन अंतिम तिथि", "value": "13 Jan 2027"}
-      ],
-      timelineHub: {
-        admitCardRelease: "लिखित परीक्षा से 7 दिन पूर्व",
-        examStartDate: "मार्च / अप्रैल 2027 (संभावित)",
-        examEndDate: "10 Jan 2027",
-        resultExpected: "जून 2027 (अनुमानित)"
-      },
-      selectionProcess: [
-        "1. लिखित परीक्षा (Written Exam): वस्तुनिष्ठ (Objective) प्रकार की OMR/CBT परीक्षा, जिसमें सामान्य ज्ञान, सामान्य हिंदी, संख्यात्मक एवं मानसिक योग्यता तथा तार्किक क्षमता के प्रश्न पूछे जाएंगे।",
-        "2. दस्तावेज सत्यापन व शारीरिक मानक परीक्षण (DV & PST): लिखित परीक्षा में उत्तीर्ण अभ्यर्थियों की ऊंचाई, सीना (पुरुष) व वजन (महिला) एवं मूल प्रमाणपत्रों की जांच होगी।",
-        "3. शारीरिक दक्षता परीक्षा (PET - दौड़): पुरुष अभ्यर्थियों को 25 मिनट में 4.8 किमी और महिला अभ्यर्थियों को 14 मिनट में 2.4 किमी दौड़ पूरी करनी होगी।",
-        "4. अंतिम चयन व मेडिकल: मेरिट सूची एवं चिकित्सा परीक्षण के पश्चात सिविल पुलिस (2,060 पद) या विशेष सुरक्षा बल (894 पद) में नियुक्ति दी जाएगी।"
-      ],
-      faqs: [
-        {"q": "UP Police Constable 2026 में कुल कितने पद हैं और आवेदन की अंतिम तिथि क्या है?", "a": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने कुल 2,954 पदों (सिविल पुलिस 2,060 व विशेष सुरक्षा बल 894) पर भर्ती निकाली है। ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक चलेंगे।"},
-        {"q": "UP Police Constable 2,954 भर्ती के लिए शैक्षणिक योग्यता और आयु सीमा क्या है?", "a": "उम्मीदवार का भारत में किसी भी मान्यता प्राप्त बोर्ड से 12वीं (Intermediate) उत्तीर्ण होना अनिवार्य है। 01 जुलाई 2026 को पुरुष आयु 18-22 वर्ष एवं महिला आयु 18-25 वर्ष होनी चाहिए (आरक्षित वर्ग को नियमानुसार छूट)।"}
-      ],
-      description: "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने आरक्षी नागरिक पुलिस (2,060 पद) एवं उत्तर प्रदेश विशेष सुरक्षा बल (894 पद) के कुल 2,954 पदों पर सीधी भर्ती 2026 के लिए ऑनलाइन आवेदन 11 दिसंबर 2026 से प्रारंभ कर दिए हैं। मान्यता प्राप्त बोर्ड से 12वीं (इंटरमीडिएट) पास पुरुष एवं महिला अभ्यर्थी 10 जनवरी 2027 तक आधिकारिक वेबसाइट uppbpb.gov.in पर OTR के माध्यम से ऑनलाइन फॉर्म भर सकते हैं। इस भर्ती में चयन लिखित परीक्षा, शारीरिक मानक परीक्षण (PST), शारीरिक दक्षता परीक्षा (PET दौड़) और मेडिकल टेस्ट के आधार पर किया जाएगा।",
-      links: [
-        { title: "Apply Online (UPPRPB आधिकारिक पोर्टल)", url: "https://uppbpb.gov.in", type: "primary" },
-        { title: "UP Police Official Website", url: "https://uppbpb.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "bsf-si-gd-ldce-1167-2026",
-      title: "BSF / CAPF Sub-Inspector (GD) LDCE Recruitment 2026 (1,167 Posts)",
-      shortTitle: "BSF / CAPF SI (GD) LDCE Bharti 2026 (1,167 Posts)",
-      category: "latest-jobs",
-      organization: "Border Security Force (BSF / Ministry of Home Affairs, Govt of India)",
-      postDate: "11 Dec 2026",
-      startDate: "12 Nov 2026",
-      lastDate: "31 Dec 2026",
-      isOpen: true,
-      totalVacancy: "1,167 Posts (BSF, CRPF, SSB & ITBP Departmental LDCE)",
-      badge: "BSF / CAPF SI",
-      badgeType: "hot",
-      qualification: "Graduation / Serving Departmental Candidates (Constable / Head Constable / ASI in BSF, CRPF, SSB, ITBP with Required Service)",
-      ageLimit: "Maximum 32 Years (As per MHA CAPF LDCE Rules)",
-      applyLink: "https://rectt.bsf.gov.in",
-      admitCardLink: "https://rectt.bsf.gov.in",
-      officialWebsite: "https://rectt.bsf.gov.in",
-      detailedFee: [
-        {"category": "All Eligible CAPF Departmental Candidates", "fee": "₹0/- (निशुल्क)", "note": "विभागीय LDCE आवेदन पूर्णतः शुल्क मुक्त है"}
-      ],
-      importantDates: [
-        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "12 Nov 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "31 Dec 2026"}
-      ],
-      timelineHub: {
-        admitCardRelease: "जनवरी 2027 (अनुमानित)",
-        examStartDate: "फरवरी 2027 (लिखित परीक्षा व PET/PST)",
-        examEndDate: "31 Dec 2026",
-        resultExpected: "अप्रैल 2027"
-      },
-      selectionProcess: [
-        "1. सेवा अभिलेख सत्यापन: संबंधित बल (BSF, CRPF, SSB, ITBP) द्वारा सेवारत अभ्यर्थियों की पात्रता व सर्विस रिकॉर्ड की जांच।",
-        "2. लिखित परीक्षा (Written Examination): सामान्य ज्ञान, रीजनिंग, न्यूमेरिकल एबिलिटी, अंग्रेजी/हिंदी एवं प्रोफेशनल नॉलेज से जुड़े प्रश्न।",
-        "3. शारीरिक दक्षता एवं मानक परीक्षण (PST / PET): दौड़, लंबी कूद, ऊंची कूद एवं शारीरिक मापदंड।",
-        "4. चिकित्सा परीक्षण (DME) व अंतिम मेरिट सूची।"
-      ],
-      faqs: [
-        {"q": "BSF / CAPF Sub-Inspector (GD) LDCE 2026 में कुल कितने पद हैं?", "a": "गृह मंत्रालय के अंतर्गत BSF, CRPF, SSB और ITBP में उप-निरीक्षक (SI GD) के कुल 1,167 पदों पर विभागीय LDCE भर्ती निकाली गई है, जिसकी अंतिम तिथि 31 दिसंबर 2026 है।"}
-      ],
-      description: "सीमा सुरक्षा बल (BSF) एवं केंद्रीय सशस्त्र पुलिस बलों (CRPF, SSB, ITBP) में Sub-Inspector (GD) के कुल 1,167 पदों पर Limited Departmental Competitive Examination (LDCE) 2026 के लिए ऑनलाइन आवेदन 31 दिसंबर 2026 तक आमंत्रित किए गए हैं। पात्र विभागीय उम्मीदवार rectt.bsf.gov.in पर लॉगिन करके अपना आवेदन पूर्ण कर सकते हैं।",
-      links: [
-        { title: "Apply Online (BSF Recruitment Portal)", url: "https://rectt.bsf.gov.in", type: "primary" },
-        { title: "Candidate Login / Admit Card Portal", url: "https://rectt.bsf.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "esic-imo-grade2-871-2026",
-      title: "ESIC Insurance Medical Officer (IMO) Grade-II Recruitment 2026-27 (871 Posts)",
-      shortTitle: "ESIC IMO Grade-II Bharti 2026-27 (871 Posts • MBBS)",
-      category: "latest-jobs",
-      organization: "Employees' State Insurance Corporation (ESIC, Ministry of Labour & Employment)",
-      postDate: "11 Dec 2026",
-      startDate: "03 Dec 2026",
-      lastDate: "01 Feb 2027",
-      isOpen: true,
-      totalVacancy: "871 Posts (Insurance Medical Officer Grade-II All India)",
-      badge: "Medical Govt Job",
-      badgeType: "hot",
-      qualification: "MBBS Degree from a Recognized Medical Institution + Completion of Compulsory Rotating Internship + UPSC CMSE 2025 Score (Pratibha Setu Portal)",
-      ageLimit: "Maximum 35 Years as on 01 August 2025 (SC/ST/OBC/PwBD/Ex-Servicemen Relaxation as per Central Govt Rules)",
-      applyLink: "https://www.esic.gov.in",
-      admitCardLink: "https://www.esic.gov.in",
-      officialWebsite: "https://www.esic.gov.in",
-      detailedFee: [
-        {"category": "General / OBC / EWS / SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "ESIC IMO Grade-II भर्ती के लिए कोई आवेदन शुल्क नहीं है"}
-      ],
-      importantDates: [
-        {"label": "आधिकारिक विज्ञापन जारी (Notification)", "value": "03 Dec 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date - Speed Post)", "value": "01 Feb 2027"},
-        {"label": "पूर्वोत्तर व दूरस्थ क्षेत्रों हेतु अंतिम तिथि", "value": "08 Feb 2027"},
-        {"label": "मेरिट सूची आधार", "value": "UPSC CMSE 2025 अंक (कोई नई लिखित परीक्षा नहीं)"}
-      ],
-      timelineHub: {
-        admitCardRelease: "सीधी मेरिट सूची (कोई परीक्षा नहीं)",
-        examStartDate: "UPSC CMSE 2025 मेरिट आधारित चयन",
-        examEndDate: "01 Feb 2027",
-        resultExpected: "मार्च 2027 (अनुमानित)"
-      },
-      selectionProcess: [
-        "1. पात्रता जांच: UPSC Combined Medical Services Examination (CMSE) 2025 में सम्मिलित व UPSC Pratibha Setu पोर्टल पर सूचीबद्ध MBBS अभ्यर्थी पात्र हैं।",
-        "2. ऑफलाइन आवेदन जमा: निर्धारित प्रारूप में आवेदन पत्र एवं आवश्यक दस्तावेज (स्व-सत्यापित) Speed Post अथवा व्यक्तिगत रूप से ESIC मुख्यालय, नई दिल्ली भेजना होगा।",
-        "3. मेरिट सूची निर्माण: बिना किसी अतिरिक्त लिखित परीक्षा के सीधे UPSC CMSE 2025 के अंकों के आधार पर अंतिम मेरिट तैयार की जाएगी।",
-        "4. दस्तावेज सत्यापन व मेडिकल: चयनित डॉक्टरों के मूल प्रमाणपत्र व मेडिकल फिटनेस जांच के बाद नियुक्ति पत्र जारी किया जाएगा।"
-      ],
-      faqs: [
-        {"q": "ESIC IMO Grade-II 2026-27 में कुल कितने पद हैं और आवेदन की अंतिम तिथि क्या है?", "a": "कर्मचारी राज्य बीमा निगम (ESIC) ने Insurance Medical Officer (IMO) Grade-II के कुल 871 पदों पर भर्ती निकाली है। सामान्य क्षेत्रों के लिए अंतिम तिथि 01 फरवरी 2027 तथा उत्तर-पूर्व/दूरस्थ क्षेत्रों के लिए 08 फरवरी 2027 है।"},
-        {"q": "क्या ESIC IMO 871 पदों के लिए कोई नई लिखित परीक्षा या आवेदन शुल्क है?", "a": "नहीं, इस भर्ती के लिए कोई आवेदन शुल्क (₹0/-) नहीं है और न ही कोई अलग लिखित परीक्षा होगी। चयन सीधे UPSC CMSE 2025 के अंकों के आधार पर किया जाएगा।"}
-      ],
-      description: "कर्मचारी राज्य बीमा निगम (ESIC) ने देशभर के अस्पतालों एवं डिस्पेंसरियों में Insurance Medical Officer (IMO) Grade-II के 871 राजपत्रित पदों पर सीधी भर्ती का आधिकारिक विज्ञापन जारी किया है। यह भर्ती विशेष रूप से उन MBBS डॉक्टरों के लिए सुनहरा अवसर है जिन्होंने UPSC CMSE 2025 परीक्षा दी है और जिनका नाम UPSC प्रतिभा सेतु पोर्टल पर दर्ज है। इस प्रक्रिया में अभ्यर्थियों को किसी भी नई लिखित परीक्षा में शामिल नहीं होना होगा, बल्कि सीधे मेरिट के आधार पर चयन किया जाएगा। इच्छुक एवं पात्र उम्मीदवार 01 फरवरी 2027 (दूरस्थ क्षेत्रों हेतु 08 फरवरी 2027) तक बिना किसी आवेदन शुल्क के ऑफलाइन माध्यम से अपना आवेदन ESIC मुख्यालय भेज सकते हैं।",
-      links: [
-        { title: "Official ESIC Recruitment Portal (आधिकारिक वेबसाइट)", url: "https://www.esic.gov.in", type: "primary" },
-        { title: "UPSC Pratibha Setu / Official Portal", url: "https://upsc.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "barc-oces-dgfs-2027",
-      title: "BARC Scientific Officers (OCES / DGFS-2027) Recruitment 2026-27",
-      shortTitle: "BARC Scientific Officer OCES/DGFS 2027 (B.E./B.Tech/M.Sc)",
-      category: "latest-jobs",
-      organization: "Bhabha Atomic Research Centre (BARC - Dept. of Atomic Energy, Govt of India)",
-      postDate: "11 Dec 2026",
-      startDate: "15 Dec 2026",
-      lastDate: "12 Jan 2027",
-      isOpen: true,
-      totalVacancy: "Scientific Officer (Group-A Gazetted Post via Training Schools)",
-      badge: "DAE Group-A Officer",
-      badgeType: "hot",
-      qualification: "B.E. / B.Tech / B.Sc (Engineering) OR M.Sc in Physics, Chemistry, Biosciences, Geology/Applied Geology with Minimum 60% Marks",
-      ageLimit: "18 to 26 Years (Gen) | 29 Years (OBC) | 31 Years (SC/ST) as on 01 August 2027",
-      applyLink: "https://barcocesexam.in",
-      admitCardLink: "https://barcocesexam.in",
-      officialWebsite: "https://barcocesexam.in",
-      detailedFee: [
-        {"category": "General / OBC (Male)", "fee": "₹500/-", "note": "ऑनलाइन डेबिट कार्ड, क्रेडिट कार्ड, नेट बैंकिंग या UPI से भुगतान"},
-        {"category": "SC / ST / Women / Transgender / PwBD", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः शुल्क मुक्त (Exempted)"}
-      ],
-      importantDates: [
-        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "15 Dec 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "12 Jan 2027"},
-        {"label": "आयु गणना तिथि (Age As On)", "value": "01 Aug 2027"},
-        {"label": "चयन माध्यम", "value": "ऑनलाइन CBT परीक्षा / GATE स्कोर एवं इंटरव्यू"}
-      ],
-      timelineHub: {
-        admitCardRelease: "फरवरी 2027 (अनुमानित)",
-        examStartDate: "मार्च 2027 (CBT व इंटरव्यू शेड्यूल अनुसार)",
-        examEndDate: "12 Jan 2027",
-        resultExpected: "मई 2027"
-      },
-      selectionProcess: [
-        "1. स्क्रीनिंग चरण: अभ्यर्थी या तो BARC द्वारा आयोजित ऑनलाइन कंप्यूटर आधारित परीक्षा (CBT) के माध्यम से अथवा वैध GATE स्कोर के जरिए शॉर्टलिस्ट किए जाते हैं।",
-        "2. चयन साक्षात्कार (Selection Interview): शॉर्टलिस्ट उम्मीदवारों का मुंबई (BARC) या हैदराबाद में विशेषज्ञ पैनल द्वारा गहन तकनीकी साक्षात्कार होता है।",
-        "3. प्रशिक्षण (OCES / DGFS): चयनित अभ्यर्थियों को 1 वर्षीय ओरिएंटेशन कोर्स (OCES) अथवा M.Tech/M.Chem.Engg (DGFS) के दौरान आकर्षक मासिक स्टाइपेंड मिलता है।",
-        "4. अंतिम नियुक्ति: प्रशिक्षण सफलतापूर्वक पूर्ण करने पर भारत सरकार के परमाणु ऊर्जा विभाग में Scientific Officer (Group-A) के पद पर स्थायी नियुक्ति दी जाती है।"
-      ],
-      faqs: [
-        {"q": "BARC OCES / DGFS-2027 के लिए आवेदन कब से शुरू होंगे और अंतिम तिथि क्या है?", "a": "भाभा परमाणु अनुसंधान केंद्र (BARC) के लिए ऑनलाइन आवेदन 15 दिसंबर 2026 से प्रारंभ होकर 12 जनवरी 2027 तक चलेंगे।"},
-        {"q": "BARC Scientific Officer भर्ती में आवेदन शुल्क कितना है?", "a": "सामान्य और ओबीसी पुरुष अभ्यर्थियों के लिए आवेदन शुल्क ₹500/- है, जबकि महिला, SC, ST, ट्रांसजेंडर एवं दिव्यांग अभ्यर्थियों के लिए कोई शुल्क (₹0/-) नहीं है।"}
-      ],
-      description: "भाभा परमाणु अनुसंधान केंद्र (BARC) ने परमाणु ऊर्जा विभाग (Department of Atomic Energy) के अंतर्गत Scientific Officer (Group-A राजपत्रित अधिकारी) के प्रतिष्ठित पदों पर भर्ती हेतु OCES एवं DGFS-2027 कार्यक्रम का नोटिफिकेशन जारी किया है। इंजीनियरिंग (B.E./B.Tech) और विज्ञान (M.Sc) में न्यूनतम 60% अंकों के साथ उत्तीर्ण अथवा अंतिम वर्ष के छात्र इस परीक्षा के लिए पात्र हैं। ऑनलाइन आवेदन 15 दिसंबर 2026 से शुरू होकर 12 जनवरी 2027 तक आधिकारिक पोर्टल barcocesexam.in पर किए जा सकेंगे। चयन ऑनलाइन CBT परीक्षा या GATE स्कोर तथा साक्षात्कार के आधार पर किया जाएगा, जिसके बाद प्रशिक्षण के साथ देश के शीर्ष परमाणु अनुसंधान संस्थानों में स्थायी नियुक्ति प्राप्त होती है।",
-      links: [
-        { title: "Apply Online (BARC OCES Portal)", url: "https://barcocesexam.in", type: "primary" },
-        { title: "BARC Official Website", url: "https://www.barc.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "drdo-arde-pune-apprentice-2026",
-      title: "DRDO ARDE Pune Apprentice Recruitment 2026-27 (105 Posts)",
-      shortTitle: "DRDO ARDE Pune Apprentice 2026-27 (105 Posts • ITI/Diploma/B.Tech)",
-      category: "latest-jobs",
-      organization: "Defence Research and Development Organisation (DRDO - ARDE Pune)",
-      postDate: "11 Dec 2026",
-      startDate: "10 Dec 2026",
-      lastDate: "01 Jan 2027",
-      isOpen: true,
-      totalVacancy: "105 Posts (Graduate: 30, Diploma: 08, ITI Apprentice: 67)",
-      badge: "DRDO Apprentice",
-      badgeType: "new",
-      qualification: "B.E./B.Tech (Graduate Apprentice) | Engineering Diploma (Technician) | 10th + ITI NCVT/SCVT (ITI Apprentice)",
-      ageLimit: "Minimum 18 Years as on 01 January 2027 (Relaxation as per Apprentices Act Rules)",
-      applyLink: "https://www.apprenticeshipindia.gov.in",
-      admitCardLink: "https://www.drdo.gov.in",
-      officialWebsite: "https://www.drdo.gov.in",
-      detailedFee: [
-        {"category": "General / OBC / EWS / SC / ST / Female", "fee": "₹0/- (निशुल्क)", "note": "NAPS / NATS पोर्टल पर पंजीकरण एवं आवेदन पूर्णतः निशुल्क है"}
+        {"category": "General / OBC / EWS", "fee": "₹400/-", "note": "ऑनलाइन डेबिट/क्रेडिट कार्ड, नेट बैंकिंग या UPI द्वारा"},
+        {"category": "SC / ST / Female", "fee": "₹400/-", "note": "विभागीय नियमानुसार ऑनलाइन देय"}
       ],
       importantDates: [
         {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "10 Dec 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "01 Jan 2027"},
-        {"label": "चयन प्रक्रिया", "value": "शैक्षणिक अंकों की मेरिट (कोई परीक्षा नहीं)"}
-      ],
-      timelineHub: {
-        admitCardRelease: "डायरेक्ट मेरिट सूची (कोई लिखित परीक्षा नहीं)",
-        examStartDate: "शैक्षणिक योग्यता मेरिट आधारित शॉर्टलिस्टिंग",
-        examEndDate: "01 Jan 2027",
-        resultExpected: "जनवरी / फरवरी 2027"
-      },
-      selectionProcess: [
-        "1. पोर्टल पंजीकरण: ITI उम्मीदवारों को NAPS पोर्टल (apprenticeshipindia.gov.in) पर तथा डिप्लोमा/डिग्री उम्मीदवारों को NATS पोर्टल (nats.education.gov.in) पर रजिस्ट्रेशन करना होगा।",
-        "2. ऑनलाइन आवेदन: रजिस्ट्रेशन के बाद DRDO ARDE Pune के विज्ञापन के अंतर्गत अपनी ट्रेड/ब्रांच चुनकर 01 जनवरी 2027 से पहले आवेदन सबमिट करें।",
-        "3. मेरिट सूची: किसी भी प्रकार की लिखित परीक्षा के बिना, डिग्री/डिप्लोमा/ITI के प्राप्तांकों के प्रतिशत के आधार पर मेरिट सूची तैयार होगी।",
-        "4. प्रशिक्षण व स्टाइपेंड: चयनित अप्रेंटिस को 1 वर्ष के प्रशिक्षण के दौरान Graduate को ₹15,000, Diploma को ₹14,000 एवं ITI को ₹13,000 प्रतिमाह स्टाइपेंड मिलेगा।"
-      ],
-      faqs: [
-        {"q": "DRDO ARDE Pune अप्रेंटिस 2026-27 में किस पद पर कितना स्टाइपेंड मिलेगा?", "a": "चयनित Graduate Apprentice को ₹15,000 प्रतिमाह, Diploma Apprentice को ₹14,000 प्रतिमाह और ITI Apprentice को ₹13,000 प्रतिमाह स्टाइपेंड दिया जाएगा।"},
-        {"q": "DRDO ARDE Pune 105 पदों के लिए आवेदन कैसे और कब तक करना है?", "a": "आवेदन 10 दिसंबर 2026 से शुरू हो चुके हैं और अंतिम तिथि 01 जनवरी 2027 है। ITI अभ्यर्थी NAPS पोर्टल तथा डिप्लोमा/बीटेक अभ्यर्थी NATS पोर्टल से निशुल्क आवेदन कर सकते हैं।"}
-      ],
-      description: "रक्षा अनुसंधान एवं विकास संगठन (DRDO) की पुणे स्थित प्रमुख प्रयोगशाला Armament Research and Development Establishment (ARDE) ने Graduate, Diploma और ITI पास युवाओं के लिए 105 अप्रेंटिस पदों पर भर्ती शुरू की है। इसमें Graduate के 30, Diploma के 08 और ITI के 67 पद शामिल हैं। आवेदन प्रक्रिया 10 दिसंबर 2026 से प्रारंभ होकर 01 जनवरी 2027 तक पूर्णतः निशुल्क चलेगी। इस भर्ती में कोई लिखित परीक्षा नहीं होगी, बल्कि शैक्षणिक अंकों की मेरिट से चयन किया जाएगा और चयनित प्रशिक्षुओं को ₹13,000 से ₹15,000 प्रतिमाह तक आकर्षक स्टाइपेंड प्राप्त होगा।",
-      links: [
-        { title: "ITI Apply Online (NAPS Portal)", url: "https://www.apprenticeshipindia.gov.in", type: "primary" },
-        { title: "Graduate / Diploma Apply (NATS Portal)", url: "https://nats.education.gov.in", type: "primary" },
-        { title: "DRDO Official Website", url: "https://www.drdo.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "indian-coast-guard-ac-2028",
-      title: "Indian Coast Guard Assistant Commandant (01/2028 Batch) Recruitment 2026 (170 Posts)",
-      shortTitle: "Coast Guard Assistant Commandant 01/2028 (170 Posts • Graduate)",
-      category: "latest-jobs",
-      organization: "Indian Coast Guard (Ministry of Defence, Govt of India)",
-      postDate: "10 Dec 2026",
-      lastDate: "27 Dec 2026",
-      isOpen: true,
-      totalVacancy: "170 Posts (General Duty, Tech Engineering/Electrical, Law)",
-      badge: "Defence Officer",
-      badgeType: "hot",
-      qualification: "Bachelor's Degree with Mathematics & Physics OR B.E./B.Tech in Relevant Engineering Branch",
-      ageLimit: "21 to 25 Years (Age Relaxation for SC/ST/OBC as per Defence Rules)",
-      applyLink: "https://joinindiancoastguard.cdac.in",
-      admitCardLink: "https://joinindiancoastguard.cdac.in",
-      officialWebsite: "https://joinindiancoastguard.cdac.in",
-      detailedFee: [
-        {"category": "General / OBC / EWS", "fee": "₹300/-", "note": "ऑनलाइन नेट बैंकिंग, डेबिट/क्रेडिट कार्ड या UPI द्वारा"},
-        {"category": "SC / ST Candidates", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः शुल्क मुक्त"}
-      ],
-      importantDates: [
-        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "दिसंबर 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "27 Dec 2026"},
-        {"label": "स्टेज-I CBT परीक्षा", "value": "जनवरी / फरवरी 2027"}
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "10 Jan 2027"},
+        {"label": "शुल्क भुगतान अंतिम तिथि", "value": "10 Jan 2027"}
       ],
       timelineHub: {
         admitCardRelease: "परीक्षा से 7 दिन पूर्व",
-        examStartDate: "जनवरी / फरवरी 2027",
-        examEndDate: "27 Dec 2026",
-        resultExpected: "मार्च 2027"
+        examStartDate: "मार्च / अप्रैल 2027 (संभावित)",
+        resultExpected: "जून 2027"
       },
-      description: "भारतीय तटरक्षक बल (Indian Coast Guard) ने असिस्टेंट कमांडेंट (01/2028 बैच) के 170 राजपत्रित अधिकारी पदों पर भर्ती के लिए ऑनलाइन आवेदन जारी किए हैं। योग्य स्नातक एवं इंजीनियरिंग अभ्यर्थी 27 दिसंबर 2026 तक आवेदन कर सकते हैं।",
+      selectionProcess: [
+        "चरण 1: लिखित परीक्षा (Objective Written Examination)",
+        "चरण 2: दस्तावेज सत्यापन एवं शारीरिक मानक परीक्षण (DV / PST)",
+        "चरण 3: शारीरिक दक्षता परीक्षा (PET - दौड़)",
+        "चरण 4: चिकित्सा परीक्षण एवं अंतिम मेरिट सूची"
+      ],
+      description: "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने 12वीं पास अभ्यर्थियों के लिए कांस्टेबल के 2,954 पदों पर सीधी भर्ती हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 10 जनवरी 2027 तक आधिकारिक पोर्टल uppbpb.gov.in पर आवेदन कर सकते हैं।",
       links: [
-        { title: "Apply Online (Coast Guard पोर्टल)", url: "https://joinindiancoastguard.cdac.in", type: "primary" },
-        { title: "Official Coast Guard Website", url: "https://joinindiancoastguard.cdac.in", type: "outline" }
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://uppbpb.gov.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://uppbpb.gov.in", type: "outline" }
       ]
     },
     {
-      id: "bob-so-manager-138-2026",
-      title: "Bank of Baroda (BOB) Specialist Officers & Managers Recruitment 2026 (138 Posts)",
-      shortTitle: "Bank of Baroda Specialist Officer 2026 (138 Posts • Graduate/B.Tech)",
+      id: "esic-imo-871-2027",
+      title: "ESIC Insurance Medical Officer (IMO Grade-II) Recruitment 2026-27 (871 Posts)",
+      shortTitle: "ESIC Medical Officer IMO Recruitment 2026-27 (871 Posts)",
       category: "latest-jobs",
-      organization: "Bank of Baroda (BOB - Public Sector Bank)",
-      postDate: "10 Dec 2026",
-      startDate: "08 Dec 2026",
-      lastDate: "28 Dec 2026",
+      organization: "Employees' State Insurance Corporation (ESIC)",
+      postDate: "12 Dec 2026",
+      startDate: "11 Dec 2026",
+      lastDate: "01 Feb 2027",
       isOpen: true,
-      totalVacancy: "138 Posts (AVP, Managers, IT / AI & Specialist Officers)",
-      badge: "Bank Officer",
+      totalVacancy: "871 Posts (Insurance Medical Officer Grade-II)",
+      badge: "Central Govt",
       badgeType: "hot",
-      qualification: "B.E. / B.Tech / MCA / Graduation / Post Graduation in Relevant Discipline with Required Experience",
-      ageLimit: "Post-Wise 24 to 45 Years (Relaxation as per Govt Norms)",
-      applyLink: "https://www.bankofbaroda.in/career.htm",
-      admitCardLink: "https://www.bankofbaroda.in/career.htm",
-      officialWebsite: "https://www.bankofbaroda.in/career.htm",
+      qualification: "Recognized MBBS Degree + Completion of Compulsory Rotating Internship",
+      ageLimit: "Maximum 35 Years (Relaxation as per Central Govt Rules)",
+      applyLink: "https://www.esic.gov.in/recruitments",
+      admitCardLink: "https://www.esic.gov.in/recruitments",
+      officialWebsite: "https://www.esic.gov.in/recruitments",
       detailedFee: [
-        {"category": "General / OBC / EWS", "fee": "₹600/- + Taxes", "note": "ऑनलाइन माध्यम से देय"},
-        {"category": "SC / ST / PwD / Women", "fee": "₹100/- + Taxes", "note": "केवल इंटिमेशन चार्ज"}
+        {"category": "General / OBC / EWS", "fee": "₹500/-", "note": "ऑनलाइन माध्यम से देय"},
+        {"category": "SC / ST / PwBD / Female / Ex-Servicemen", "fee": "₹250/-", "note": "रिफंडेबल परीक्षा शुल्क नियम अनुसार"}
       ],
       importantDates: [
-        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "08 Dec 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "28 Dec 2026"}
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "11 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "01 Feb 2027"}
       ],
       timelineHub: {
-        admitCardRelease: "जनवरी 2027",
-        examStartDate: "जनवरी / फरवरी 2027 (ऑनलाइन टेस्ट / इंटरव्यू)",
-        examEndDate: "28 Dec 2026",
-        resultExpected: "मार्च 2027"
-      },
-      description: "बैंक ऑफ बड़ौदा (BOB) ने स्पेशलिस्ट ऑफिसर, मैनेजर और एवीपी के 138 पदों पर सीधी भर्ती के लिए ऑनलाइन आवेदन 08 दिसंबर 2026 से शुरू कर दिए हैं। इच्छुक उम्मीदवार 28 दिसंबर 2026 तक आवेदन कर सकते हैं।",
-      links: [
-        { title: "Apply Online (BOB Careers)", url: "https://www.bankofbaroda.in/career.htm", type: "primary" },
-        { title: "Official Bank of Baroda Portal", url: "https://www.bankofbaroda.in/career.htm", type: "outline" }
-      ]
-    },
-    {
-      id: "ssc-steno-c-ldce-320-2026",
-      title: "SSC Stenographer Grade 'C' (LDCE) Recruitment 2026 (320 Posts)",
-      shortTitle: "SSC Stenographer Grade 'C' LDCE 2026 (320 Posts • Graduate)",
-      category: "latest-jobs",
-      organization: "Staff Selection Commission (SSC)",
-      postDate: "10 Dec 2026",
-      lastDate: "22 Dec 2026",
-      isOpen: true,
-      totalVacancy: "320 Posts (Stenographer Grade 'C' Limited Departmental Competitive Exam)",
-      badge: "SSC Bharti",
-      badgeType: "hot",
-      qualification: "Bachelor's Degree + Stenography Skill & Departmental Eligibility (Refer Official Notice)",
-      ageLimit: "As per SSC LDCE Rules (Maximum 50 Years for Departmental Candidates)",
-      applyLink: "https://ssc.gov.in",
-      admitCardLink: "https://ssc.gov.in",
-      officialWebsite: "https://ssc.gov.in",
-      detailedFee: [
-        {"category": "All Eligible Departmental Candidates", "fee": "₹0/- (निशुल्क)", "note": "SSC पोर्टल पर OTR लॉगिन द्वारा"}
-      ],
-      importantDates: [
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "22 Dec 2026"},
-        {"label": "परीक्षा तिथि", "value": "जनवरी / फरवरी 2027"}
-      ],
-      timelineHub: {
-        admitCardRelease: "परीक्षा से 5-7 दिन पूर्व",
-        examStartDate: "जनवरी / फरवरी 2027",
-        examEndDate: "22 Dec 2026",
-        resultExpected: "मार्च 2027"
-      },
-      description: "कर्मचारी चयन आयोग (SSC) द्वारा स्टेनोग्राफर ग्रेड 'सी' (LDCE) के 320 पदों पर विभागीय प्रतियोगी परीक्षा हेतु ऑनलाइन आवेदन आमंत्रित किए गए हैं। पात्र उम्मीदवार 22 दिसंबर 2026 तक ssc.gov.in पर आवेदन कर सकते हैं।",
-      links: [
-        { title: "Apply Online (SSC Portal)", url: "https://ssc.gov.in", type: "primary" },
-        { title: "Official SSC Website", url: "https://ssc.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "tnpsc-technical-1166-2026",
-      title: "TNPSC Combined Technical Services Examination 2026 (1,166 Posts)",
-      shortTitle: "TNPSC Technical Services Exam 2026 (1,166 Posts • B.E./B.Tech/B.Sc)",
-      category: "latest-jobs",
-      organization: "Tamil Nadu Public Service Commission (TNPSC)",
-      postDate: "10 Dec 2026",
-      lastDate: "06 Jan 2027",
-      isOpen: true,
-      totalVacancy: "1,166 Posts (Assistant Engineers, Chemists & Technical Officers)",
-      badge: "Mega Technical",
-      badgeType: "hot",
-      qualification: "B.E. / B.Tech / B.Sc / Post Graduation in Relevant Technical Subject",
-      ageLimit: "21 to 32 Years (Relaxation as per TNPSC Rules)",
-      applyLink: "https://www.tnpsc.gov.in",
-      admitCardLink: "https://www.tnpsc.gov.in",
-      officialWebsite: "https://www.tnpsc.gov.in",
-      detailedFee: [
-        {"category": "One-Time Registration + Exam Fee", "fee": "₹150/- + ₹200/-", "note": "SC/ST/PwBD वर्ग को नियमानुसार छूट"}
-      ],
-      importantDates: [
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "06 Jan 2027"},
-        {"label": "लिखित परीक्षा", "value": "मार्च 2027 (अनुमानित)"}
-      ],
-      timelineHub: {
-        admitCardRelease: "परीक्षा से 10 दिन पूर्व",
-        examStartDate: "मार्च 2027",
-        examEndDate: "06 Jan 2027",
+        admitCardRelease: "परीक्षा से 7-10 दिन पूर्व",
+        examStartDate: "मार्च 2027 (अनुमानित)",
         resultExpected: "मई 2027"
       },
-      description: "तमिलनाडु लोक सेवा आयोग (TNPSC) ने संयुक्त तकनीकी सेवा परीक्षा 2026 के अंतर्गत असिस्टेंट इंजीनियर सहित विभिन्न तकनीकी संवर्ग के 1,166 पदों पर भर्ती विज्ञापन जारी किया है। अंतिम तिथि 06 जनवरी 2027 है।",
+      selectionProcess: [
+        "चरण 1: कंप्यूटर आधारित लिखित परीक्षा (200 अंक)",
+        "चरण 2: व्यक्तिगत साक्षात्कार (50 अंक)",
+        "चरण 3: दस्तावेज सत्यापन एवं अंतिम चयन"
+      ],
+      description: "कर्मचारी राज्य बीमा निगम (ESIC) ने बीमा चिकित्सा अधिकारी (IMO Grade-II) के 871 पदों पर अखिल भारतीय भर्ती हेतु ऑनलाइन आवेदन शुरू किए हैं। अंतिम तिथि 01 फरवरी 2027 है।",
       links: [
-        { title: "Apply Online (TNPSC Portal)", url: "https://www.tnpsc.gov.in", type: "primary" },
-        { title: "Official TNPSC Website", url: "https://www.tnpsc.gov.in", type: "outline" }
+        { title: "Apply Online / Notification (ESIC)", url: "https://www.esic.gov.in/recruitments", type: "primary" },
+        { title: "ESIC Official Portal", url: "https://www.esic.gov.in/recruitments", type: "outline" }
       ]
     },
     {
-      id: "andaman-police-iti-285-2026",
-      title: "Andaman & Nicobar Police ITI Apprentice Recruitment 2026 (285 Posts)",
-      shortTitle: "A&N Police ITI Apprentice 2026 (285 Posts • ITI Pass)",
+      id: "tifr-hyderabad-recruitment-2027",
+      title: "TIFR Hyderabad Technical, Clerk & Engineering Recruitment 2026-27",
+      shortTitle: "TIFR Hyderabad Clerk, Engineer & ITI Bharti 2026-27",
       category: "latest-jobs",
-      organization: "Andaman & Nicobar Police Department",
-      postDate: "10 Dec 2026",
-      lastDate: "30 Dec 2026",
+      organization: "Tata Institute of Fundamental Research (TIFR Hyderabad)",
+      postDate: "12 Dec 2026",
+      startDate: "09 Dec 2026",
+      lastDate: "01 Jan 2027",
       isOpen: true,
-      totalVacancy: "285 Posts (ITI Trade Apprentice)",
-      badge: "ITI Apprentice",
+      totalVacancy: "Project Clerk, Engineer, Scientific Officer & Technical Posts",
+      badge: "Research Inst.",
       badgeType: "new",
-      qualification: "10th Pass + ITI Certificate in Relevant Trade from Recognized Institute",
-      ageLimit: "18 to 25 Years (Age Relaxation as per Govt Rules)",
-      applyLink: "https://police.andaman.gov.in",
-      admitCardLink: "https://police.andaman.gov.in",
-      officialWebsite: "https://police.andaman.gov.in",
+      qualification: "ITI / Diploma / Graduate / Post-Graduate (Post-Wise)",
+      ageLimit: "Maximum 28 to 35 Years (Post-Wise)",
+      applyLink: "https://www.tifrh.res.in",
+      admitCardLink: "https://www.tifrh.res.in",
+      officialWebsite: "https://www.tifrh.res.in",
       detailedFee: [
-        {"category": "All Categories", "fee": "₹0/- (निशुल्क)", "note": "बिना किसी आवेदन शुल्क के"}
+        {"category": "All Categories", "fee": "विज्ञापन अनुसार", "note": "आधिकारिक पोर्टल पर जांचें"}
       ],
       importantDates: [
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "30 Dec 2026"}
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "09 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "01 Jan 2027"}
       ],
       timelineHub: {
-        admitCardRelease: "मेरिट आधारित चयन",
-        examStartDate: "मेरिट सूची जनवरी 2027",
-        examEndDate: "30 Dec 2026",
-        resultExpected: "जनवरी 2027"
-      },
-      description: "अंडमान और निकोबार पुलिस विभाग ने आईटीआई पास युवाओं के लिए 285 ट्रेड अप्रेंटिस पदों पर भर्ती निकाली है। योग्य अभ्यर्थी 30 दिसंबर 2026 तक आधिकारिक पोर्टल पर आवेदन कर सकते हैं।",
-      links: [
-        { title: "Apply / Official Notice", url: "https://police.andaman.gov.in", type: "primary" },
-        { title: "Official Police Portal", url: "https://police.andaman.gov.in", type: "outline" }
-      ]
-    },
-    {
-      id: "bel-sae-33-2026",
-      title: "Bharat Electronics Limited (BEL) Senior Assistant Engineer Recruitment 2026 (33 Posts)",
-      shortTitle: "BEL Senior Assistant Engineer 2026 (33 Posts • Diploma/B.Tech)",
-      category: "latest-jobs",
-      organization: "Bharat Electronics Limited (BEL - Navratna PSU)",
-      postDate: "10 Dec 2026",
-      lastDate: "29 Dec 2026",
-      isOpen: true,
-      totalVacancy: "33 Posts (Senior Assistant Engineer - Electronics / Mechanical)",
-      badge: "Navratna PSU",
-      badgeType: "new",
-      qualification: "3-Year Diploma / B.E. / B.Tech in Relevant Engineering Discipline",
-      ageLimit: "Maximum 50 Years (Refer Official BEL Notification)",
-      applyLink: "https://bel-india.in",
-      admitCardLink: "https://bel-india.in",
-      officialWebsite: "https://bel-india.in",
-      detailedFee: [
-        {"category": "General / OBC / EWS", "fee": "₹400/- + GST", "note": "SBI Collect / ऑनलाइन माध्यम से"},
-        {"category": "SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः शुल्क मुक्त"}
-      ],
-      importantDates: [
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "29 Dec 2026"}
-      ],
-      timelineHub: {
-        admitCardRelease: "जनवरी 2027",
-        examStartDate: "लिखित परीक्षा / साक्षात्कार 2027",
-        examEndDate: "29 Dec 2026",
-        resultExpected: "फरवरी 2027"
-      },
-      description: "नवरत्न रक्षा पीएसयू भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) ने सीनियर असिस्टेंट इंजीनियर (SAE) के 33 पदों पर भर्ती विज्ञापन जारी किया है। योग्य इंजीनियरिंग उम्मीदवार 29 दिसंबर 2026 तक आवेदन कर सकते हैं।",
-      links: [
-        { title: "Apply Online (BEL Careers)", url: "https://bel-india.in", type: "primary" },
-        { title: "Official BEL Website", url: "https://bel-india.in", type: "outline" }
-      ]
-    },
-    {
-      id: "bhel-trainee-415-2026",
-      title: "BHEL Engineer Trainee & Supervisor Trainee Recruitment 2026 (415 Posts)",
-      shortTitle: "BHEL Engineer & Supervisor Trainee 2026 (415 Posts • PSU)",
-      category: "latest-jobs",
-      organization: "Bharat Heavy Electricals Limited (BHEL - Govt of India Maharatna PSU)",
-      postDate: "10 Dec 2026",
-      startDate: "01 Dec 2026",
-      lastDate: "28 Dec 2026",
-      isOpen: true,
-      totalVacancy: "415 Posts (Engineer Trainee & Supervisor Trainee)",
-      badge: "Maharatna PSU",
-      badgeType: "hot",
-      qualification: "B.E. / B.Tech in Relevant Engineering Branch OR Diploma in Engineering (Post-Wise)",
-      ageLimit: "Maximum 27 Years (Relaxation for OBC +3 Yrs, SC/ST +5 Yrs as per Govt Rules)",
-      applyLink: "https://careers.bhel.in",
-      admitCardLink: "https://careers.bhel.in",
-      officialWebsite: "https://careers.bhel.in",
-      detailedFee: [
-        {"category": "General / OBC / EWS", "fee": "₹500/- + Processing Fee", "note": "ऑनलाइन डेबिट/क्रेडिट कार्ड, नेट बैंकिंग या UPI द्वारा"},
-        {"category": "SC / ST / PwBD / Ex-SM", "fee": "₹0/- (केवल प्रोसेसिंग शुल्क लागू)", "note": "आधिकारिक अधिसूचना अनुसार देय"}
-      ],
-      importantDates: [
-        {"label": "आवेदन प्रारंभ तिथि (Start Date)", "value": "01 Dec 2026"},
-        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "28 Dec 2026"},
-        {"label": "परीक्षा तिथि (Tentative CBT)", "value": "जनवरी / फरवरी 2027"}
-      ],
-      timelineHub: {
-        admitCardRelease: "जनवरी 2027 (परीक्षा से 7 दिन पूर्व)",
+        admitCardRelease: "शॉर्टलिस्टिंग के बाद",
         examStartDate: "जनवरी / फरवरी 2027",
-        examEndDate: "28 Dec 2026",
         resultExpected: "मार्च 2027"
       },
-      description: "भारत हैवी इलेक्ट्रिकल्स लिमिटेड (BHEL - महारत्न सार्वजनिक उपक्रम) द्वारा इंजीनियर ट्रेनी और सुपरवाइजर ट्रेनी के कुल 415 नियमित पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए गए हैं। पात्र इंजीनियरिंग डिग्री एवं डिप्लोमा धारक उम्मीदवार 28 दिसंबर 2026 तक आधिकारिक करियर पोर्टल पर आवेदन कर सकते हैं।",
+      description: "टाटा इंस्टीट्यूट ऑफ फंडामेंटल रिसर्च (TIFR) हैदराबाद ने प्रोजेक्ट क्लर्क, इंजीनियर एवं साइंटिफिक ऑफिसर आदि पदों पर भर्ती हेतु आवेदन आमंत्रित किए हैं। अंतिम तिथि 01 जनवरी 2027 है।",
       links: [
-        { title: "Apply Online (BHEL ऑनलाइन आवेदन)", url: "https://careers.bhel.in", type: "primary" },
-        { title: "Official BHEL Careers Portal", url: "https://careers.bhel.in", type: "outline" }
+        { title: "Apply Online (TIFR Hyderabad)", url: "https://www.tifrh.res.in", type: "primary" },
+        { title: "TIFR Official Website", url: "https://www.tifrh.res.in", type: "outline" }
+      ]
+    },
+    {
+      id: "govt-india-press-apprentice-2027",
+      title: "Govt. of India Press Trade Apprentice Recruitment 2026-27 (18 Posts)",
+      shortTitle: "Govt. of India Press Apprentice 2026-27 (10th / ITI)",
+      category: "latest-jobs",
+      organization: "Directorate of Printing, Govt. of India Press",
+      postDate: "12 Dec 2026",
+      startDate: "10 Dec 2026",
+      lastDate: "22 Jan 2027",
+      isOpen: true,
+      totalVacancy: "18 Posts (DTP Operator, Book Binder & Printing Trades)",
+      badge: "10th + ITI",
+      badgeType: "new",
+      qualification: "10th Pass / ITI Certificate in Relevant Printing / DTP Trade",
+      ageLimit: "14 to 25 Years (As per Apprenticeship Rules)",
+      applyLink: "https://www.apprenticeshipindia.gov.in",
+      admitCardLink: "https://www.apprenticeshipindia.gov.in",
+      officialWebsite: "https://www.apprenticeshipindia.gov.in",
+      detailedFee: [
+        {"category": "All Categories (Gen / OBC / SC / ST)", "fee": "₹0/- (निशुल्क)", "note": "पूर्णतः निशुल्क आवेदन"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "10 Dec 2026"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "22 Jan 2027"}
+      ],
+      timelineHub: {
+        admitCardRelease: "दस्तावेज सत्यापन सूचना",
+        examStartDate: "मेरिट सूची आधारित चयन",
+        resultExpected: "फरवरी 2027"
+      },
+      description: "भारत सरकार मुद्रणालय (Govt. of India Press) में DTP ऑपरेटर एवं बुक बाइंडर सहित विभिन्न ट्रेड अप्रेंटिस के 18 पदों पर निःशुल्क ऑनलाइन आवेदन 22 जनवरी 2027 तक आमंत्रित हैं।",
+      links: [
+        { title: "Apply Online (Apprenticeship India)", url: "https://www.apprenticeshipindia.gov.in", type: "primary" },
+        { title: "Official Apprenticeship Portal", url: "https://www.apprenticeshipindia.gov.in", type: "outline" }
       ]
     },
     {
@@ -796,9 +356,9 @@ SARKARI_DATA.jobs = [
       badgeType: "hot",
       qualification: "Graduation / B.E. / B.Tech / CA / MBA / Law Degree in Relevant Stream with Experience",
       ageLimit: "25 to 42 Years (Post-wise as per Official Notification)",
-      applyLink: "https://punjabandsind.bank.in",
-      admitCardLink: "https://punjabandsind.bank.in",
-      officialWebsite: "https://punjabandsind.bank.in",
+      applyLink: "https://punjabandsindbank.co.in",
+      admitCardLink: "https://punjabandsindbank.co.in",
+      officialWebsite: "https://punjabandsindbank.co.in",
       detailedFee: [
         {"category": "General / OBC / EWS", "fee": "₹1003/-", "note": "₹850 + GST ऑनलाइन माध्यम से"},
         {"category": "SC / ST / PwBD", "fee": "₹177/-", "note": "₹150 + GST ऑनलाइन माध्यम से"}
@@ -814,8 +374,8 @@ SARKARI_DATA.jobs = [
       },
       description: "पंजाब एंड सिंध बैंक (PSB) ने स्पेशलिस्ट ऑफिसर (MMGS II, III, IV) के 171 पदों पर भर्ती के लिए आवेदन आमंत्रित किए हैं। आवेदन की अंतिम तिथि 15 दिसंबर 2026 है।",
       links: [
-        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://punjabandsind.bank.in", type: "primary" },
-        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://punjabandsind.bank.in", type: "outline" }
+        { title: "Apply Online (ऑनलाइन आवेदन करें)", url: "https://punjabandsindbank.co.in", type: "primary" },
+        { title: "Official Website (आधिकारिक वेबसाइट)", url: "https://punjabandsindbank.co.in", type: "outline" }
       ]
     },
     {
@@ -1353,9 +913,9 @@ SARKARI_DATA.jobs = [
       badgeType: "hot",
       qualification: "Bachelor's Degree in Relevant Subject + B.Ed / Equivalent Training Qualification from Recognized University",
       ageLimit: "Minimum 21 Years (No Upper Age Limit for Qualified Teachers)",
-      applyLink: "https://upsessb.org",
-      admitCardLink: "https://upsessb.org",
-      officialWebsite: "https://upsessb.org",
+      applyLink: "https://upessc.up.gov.in",
+      admitCardLink: "https://upessc.up.gov.in",
+      officialWebsite: "https://upessc.up.gov.in",
       categoryVacancy: {
         ur: "8,940 Posts",
         obc: "4,625 Posts",
@@ -1392,8 +952,8 @@ SARKARI_DATA.jobs = [
       ],
       description: "उत्तर प्रदेश माध्यमिक शिक्षा सेवा चयन बोर्ड (UPSESSB) द्वारा अशासकीय सहायता प्राप्त अशासकीय माध्यमिक विद्यालयों में प्रशिक्षित स्नातक शिक्षक (TGT) के 17,735 पदों पर ऑनलाइन आवेदन की अंतिम तिथि 28 नवंबर 2026 तक बढ़ा दी गई है।",
       links: [
-        { title: "UP TGT ऑनलाइन आवेदन करें (Pariksha Portal)", url: "https://upsessb.org", type: "primary" },
-        { title: "UPSESSB आधिकारिक वेबसाइट", url: "https://upsessb.org", type: "outline" }
+        { title: "UP TGT ऑनलाइन आवेदन करें (UPESSC Portal)", url: "https://upessc.up.gov.in", type: "primary" },
+        { title: "UPESSC आधिकारिक वेबसाइट", url: "https://upessc.up.gov.in", type: "outline" }
       ]
     },
     {
@@ -1532,7 +1092,7 @@ SARKARI_DATA.jobs = [
       ageLimit: "21 to 43 Years (Female/SC/ST/OBC +5 Years Relaxation)",
       applyLink: "https://mponline.gov.in",
       admitCardLink: "https://mponline.gov.in",
-      officialWebsite: "https://nhmmp.gov.in",
+      officialWebsite: "https://mponline.gov.in",
       categoryVacancy: {
         ur: "81 Posts",
         obc: "81 Posts",
@@ -1568,7 +1128,7 @@ SARKARI_DATA.jobs = [
       description: "राष्ट्रीय स्वास्थ्य मिशन, मध्य प्रदेश द्वारा संविदा स्टाफ नर्स के 301 पदों पर चयन हेतु एमपीऑनलाइन पोर्टल के माध्यम से ऑनलाइन आवेदन आमंत्रित किए गए हैं।",
       links: [
         { title: "MP NHM स्टाफ नर्स ऑनलाइन फॉर्म भरें", url: "https://mponline.gov.in", type: "primary" },
-        { title: "NHM MP आधिकारिक वेबसाइट", url: "https://nhmmp.gov.in", type: "outline" }
+        { title: "MPOnline आधिकारिक वेबसाइट", url: "https://mponline.gov.in", type: "outline" }
       ]
     },
     {
@@ -1642,9 +1202,9 @@ SARKARI_DATA.jobs = [
       badgeType: "hot",
       qualification: "Chartered Accountant (CA) / MBA (Finance) / PGDM with relevant banking experience",
       ageLimit: "25 to 38 Years (Relaxation as per Govt Norms)",
-      applyLink: "https://sbi.co.in/careers",
-      admitCardLink: "https://sbi.co.in/careers",
-      officialWebsite: "https://sbi.co.in",
+      applyLink: "https://sbi.bank.in/web/careers",
+      admitCardLink: "https://sbi.bank.in/web/careers",
+      officialWebsite: "https://sbi.bank.in/web/careers",
       categoryVacancy: {
         ur: "10 Posts",
         obc: "05 Posts",
@@ -1681,8 +1241,8 @@ SARKARI_DATA.jobs = [
       ],
       description: "भारतीय स्टेट बैंक (SBI) द्वारा विशेषज्ञ संवर्ग अधिकारी (SCO) के तहत मैनेजर (क्रेडिट व रिस्क) के विभिन्न पदों पर भर्ती का आधिकारिक विज्ञापन।",
       links: [
-        { title: "SBI SCO ऑनलाइन आवेदन करें", url: "https://sbi.co.in/careers", type: "primary" },
-        { title: "SBI आधिकारिक करियर पोर्टल", url: "https://sbi.co.in", type: "outline" }
+        { title: "SBI SCO ऑनलाइन आवेदन करें", url: "https://sbi.bank.in/web/careers", type: "primary" },
+        { title: "SBI आधिकारिक करियर पोर्टल", url: "https://sbi.bank.in/web/careers", type: "outline" }
       ]
     },
     {

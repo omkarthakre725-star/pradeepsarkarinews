@@ -1,8 +1,9 @@
 // Pradeep Sarkari News Service Worker (PWA Offline & Fast Cache)
-const CACHE_NAME = 'psn-cache-v1.0.8';
+const CACHE_NAME = 'psn-cache-v1.0.9';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './all-jobs.html',
   './job-details.html',
   './tools.html',
   './about.html',

@@ -21,7 +21,7 @@
  *      badgeType: "hot",
  *      qualification: "Applied Candidates",
  *      ageLimit: "As per Notification",
- *      applyLink: "https://ssc.gov.in/login",          // एडमिट कार्ड डाउनलोड लिंक
+ *      applyLink: "https://ssc.gov.in",          // एडमिट कार्ड डाउनलोड लिंक
  *      officialWebsite: "https://ssc.gov.in",    // आधिकारिक वेबसाइट
  *      description: "यहाँ एडमिट कार्ड व परीक्षा से जुड़ी जानकारी लिखें।",
  *      links: [
@@ -33,33 +33,6 @@
  */
 
 SARKARI_DATA.admitCards = [
-    {
-      id: "mp-police-subedar-si-2026-admit",
-      title: "MP Police Subedar & Sub-Inspector (SI) Recruitment Test 2026 Admit Card",
-      shortTitle: "MP Police Subedar / SI Admit Card 2026 (Direct TAC Link)",
-      category: "admit-card",
-      organization: "Madhya Pradesh Employees Selection Board (MPESB)",
-      postDate: "11 Dec 2026",
-      lastDate: "Exam Date: Dec 2026",
-      isOpen: true,
-      totalVacancy: "MP Police Subedar & Sub-Inspector Test Admit Card (TAC)",
-      badge: "Direct TAC Link",
-      badgeType: "hot",
-      qualification: "Applied Candidates of MP Police Subedar / SI 2026",
-      ageLimit: "As per MPESB Rulebook",
-      applyLink: "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
-      admitCardLink: "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
-      officialWebsite: "https://esb.mp.gov.in/e_default.html",
-      importantDates: [
-        { label: "एडमिट कार्ड स्थिति", value: "MPESB TAC पोर्टल पर डायरेक्ट लिंक सक्रिय" },
-        { label: "डाउनलोड आवश्यक विवरण", value: "13 अंकों का Application No. व जन्मतिथि" }
-      ],
-      description: "मध्य प्रदेश कर्मचारी चयन मंडल (MPESB) द्वारा एमपी पुलिस सूबेदार एवं उप-निरीक्षक (SI) भर्ती परीक्षा 2026 का डायरेक्ट टेस्ट एडमिट कार्ड (TAC) लिंक सक्रिय कर दिया गया है। अभ्यर्थी नीचे दिए गए डायरेक्ट एडमिट कार्ड लिंक पर क्लिक करके अपना एप्लिकेशन नंबर और जन्मतिथि डालकर सीधे प्रवेश पत्र डाउनलोड कर सकते हैं।",
-      links: [
-        { title: "Download MP Police Subedar/SI Admit Card (Direct TAC)", url: "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm", type: "primary" },
-        { title: "MPESB Admit Card Portal", url: "https://esb.mp.gov.in/e_default.html", type: "outline" }
-      ]
-    },
     {
       id: "ugc-net-dec-2026-admit",
       title: "NTA UGC NET December 2026 Exam Schedule, City Intimation Slip & Admit Card",
@@ -74,8 +47,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "Master's Degree with 55% Marks (50% Reserved)",
       ageLimit: "JRF Max 30 Yrs, Assistant Professor No Age Limit",
-      applyLink: "https://ugcnet.nta.nic.in",
-      admitCardLink: "https://ugcnet.nta.nic.in",
+      applyLink: "https://examinationservices.nic.in",
+      admitCardLink: "https://examinationservices.nic.in",
       officialWebsite: "https://ugcnet.nta.nic.in",
       timelineHub: {
         admitCardRelease: "परीक्षा से 3-4 दिन पूर्व (10 दिसंबर 2026 से)",
@@ -109,9 +82,9 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "Qualified Candidates of RRB NTPC CBT-2 Exam",
       ageLimit: "As per RRB CEN 06/2026 Notification",
-      applyLink: "https://www.rrbcdg.gov.in",
-      admitCardLink: "https://www.rrbcdg.gov.in",
-      officialWebsite: "https://www.rrbapply.gov.in",
+      applyLink: "https://www.rrbapply.gov.in",
+      admitCardLink: "https://www.rrbapply.gov.in",
+      officialWebsite: "https://indianrailways.gov.in",
       categoryVacancy: {
         ur: "All Qualified",
         obc: "All Qualified",
@@ -261,8 +234,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "10th Class (High School) Pass / 8th Pass for ST Candidates",
       ageLimit: "18 to 36 Years (MP Domicile Relaxation)",
-      applyLink: "https://esb.mp.gov.in/e_default.html",
-      admitCardLink: "https://esb.mp.gov.in/e_default.html",
+      applyLink: "https://esb.mp.gov.in",
+      admitCardLink: "https://esb.mp.gov.in",
       officialWebsite: "https://esb.mp.gov.in",
       timelineHub: {
         admitCardRelease: "दिसंबर 2026 प्रथम सप्ताह में MPESB पोर्टल पर",
@@ -294,8 +267,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "Graduation Degree",
       ageLimit: "21 to 40 Years",
-      applyLink: "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard.aspx",
-      admitCardLink: "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard.aspx",
+      applyLink: "https://uppsc.up.nic.in",
+      admitCardLink: "https://uppsc.up.nic.in",
       officialWebsite: "https://uppsc.up.nic.in",
       timelineHub: {
         admitCardRelease: "आधिकारिक पोर्टल पर लाइव",
@@ -329,7 +302,7 @@ SARKARI_DATA.admitCards = [
       ageLimit: "18 to 25 Years",
       applyLink: "https://rectt.bsf.gov.in",
       admitCardLink: "https://rectt.bsf.gov.in",
-      officialWebsite: "https://rectt.bsf.gov.in",
+      officialWebsite: "https://bsf.gov.in",
       timelineHub: {
         admitCardRelease: "17 नवंबर से डाउनलोड शुरू",
         examStartDate: "02 दिसंबर 2026 (3 शिफ्ट)",
@@ -360,9 +333,9 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "10+2 Intermediate",
       ageLimit: "18 to 40 Years",
-      applyLink: "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
-      admitCardLink: "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
-      officialWebsite: "https://rsmssb.rajasthan.gov.in",
+      applyLink: "https://sso.rajasthan.gov.in",
+      admitCardLink: "https://sso.rajasthan.gov.in",
+      officialWebsite: "https://rssb.rajasthan.gov.in",
       timelineHub: {
         admitCardRelease: "26 नवंबर 2026 से डाउनलोड शुरू",
         examStartDate: "01, 02 और 03 दिसंबर 2026",
@@ -428,8 +401,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "M.Sc / Integrated BS-MS with 55% Marks",
       ageLimit: "JRF Max 30 Yrs, LS No Upper Age Limit",
-      applyLink: "https://csirnet.nta.nic.in",
-      admitCardLink: "https://csirnet.nta.nic.in",
+      applyLink: "https://examinationservices.nic.in",
+      admitCardLink: "https://examinationservices.nic.in",
       officialWebsite: "https://csirnet.nta.nic.in",
       timelineHub: {
         admitCardRelease: "परीक्षा से 4 दिन पूर्व (15 दिसंबर 2026 से)",
@@ -461,8 +434,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "D.El.Ed / B.Ed / Master Degree",
       ageLimit: "18 to 42 Years",
-      applyLink: "https://bseh.org.in",
-      admitCardLink: "https://bseh.org.in",
+      applyLink: "https://htet.eapplynow.com",
+      admitCardLink: "https://htet.eapplynow.com",
       officialWebsite: "https://bseh.org.in",
       timelineHub: {
         admitCardRelease: "18 दिसंबर 2026 से उपलब्ध होगा",

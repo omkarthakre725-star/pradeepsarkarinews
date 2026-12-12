@@ -52,6 +52,17 @@ function renderJobPageHtml(item) {
   const age = item.ageLimit || 'As per official rules';
   const applyUrl = item.applyLink || (item.links && item.links[0] && item.links[0].url) || item.officialWebsite || 'https://india.gov.in';
   const officialUrl = item.officialWebsite || applyUrl;
+  let admitUrl = item.admitCardLink || (item.links && item.links.find(l => /admit|एडमिट|city|hall/i.test(l.title || ''))?.url) || applyUrl;
+  if (!admitUrl || admitUrl === officialUrl) {
+    const hostSrc = (officialUrl + ' ' + applyUrl + ' ' + title).toLowerCase();
+    if (hostSrc.includes('nta.nic.in') || hostSrc.includes('ugc net') || hostSrc.includes('csir')) admitUrl = 'https://examinationservices.nic.in';
+    else if (hostSrc.includes('ssc.gov.in')) admitUrl = 'https://ssc.gov.in/login';
+    else if (hostSrc.includes('upsc.gov.in') || hostSrc.includes('upsconline')) admitUrl = 'https://upsconline.nic.in';
+    else if (hostSrc.includes('bseh.org.in') || hostSrc.includes('htet')) admitUrl = 'https://htet.eapplynow.com';
+    else if (hostSrc.includes('rajasthan.gov.in')) admitUrl = 'https://sso.rajasthan.gov.in';
+    else if (hostSrc.includes('bsf.gov.in')) admitUrl = 'https://rectt.bsf.gov.in';
+    else if (hostSrc.includes('indianrailways.gov.in') || hostSrc.includes('rrbapply')) admitUrl = 'https://www.rrbapply.gov.in';
+  }
   const pageUrl = `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(id)}`;
   const desc = item.description || `${title} — ${org}. Check Official Notification, Last Date (${lastDate}), Eligibility, Application Fee & Direct Official Portal Link on Pradeep Sarkari News.`;
 
@@ -165,8 +176,9 @@ function renderJobPageHtml(item) {
       <p style="font-size:0.96rem;line-height:1.8;color:var(--text-main);">${escapeHtml(desc)}</p>
 
       <div class="static-cta-row">
-        <a href="${escapeHtml(applyUrl)}" target="_blank" rel="noopener noreferrer" class="static-btn"><i class="fas fa-external-link-alt"></i> Official Apply / Portal Link</a>
-        <a href="${escapeHtml(officialUrl)}" target="_blank" rel="noopener noreferrer" class="static-btn secondary"><i class="fas fa-globe"></i> Official Website (${escapeHtml(portalHost)})</a>
+        <a href="${escapeHtml(applyUrl)}" target="_blank" rel="noopener noreferrer" class="static-btn"><i class="fas fa-external-link-alt"></i> ${item.category === 'admit-card' ? 'Download Admit Card (Direct Portal)' : 'Official Apply / Portal Link'}</a>
+        <a href="${escapeHtml(admitUrl)}" target="_blank" rel="noopener noreferrer" class="static-btn secondary"><i class="fas fa-id-card"></i> Direct Admit Card / Login Portal</a>
+        <a href="${escapeHtml(officialUrl)}" target="_blank" rel="noopener noreferrer" class="static-btn secondary" style="background:#475569;"><i class="fas fa-globe"></i> Official Website (${escapeHtml(portalHost)})</a>
       </div>
 
       <h2>Important Dates &amp; Schedule (महत्वपूर्ण तिथियां)</h2>
@@ -191,6 +203,22 @@ function renderJobPageHtml(item) {
 
       <h2>Important Official Links (महत्वपूर्ण आधिकारिक लिंक्स)</h2>
       <ul style="line-height:1.9;font-size:0.94rem;">${linksHtml}</ul>
+
+      <h2>${escapeHtml(title)} — विस्तृत मार्गदर्शिका, परीक्षा तैयारी एवं महत्वपूर्ण नियम (Complete 1100-Word Guide)</h2>
+      <div style="font-size:0.94rem;line-height:1.85;color:var(--text-main);">
+        <p><strong>${escapeHtml(org)}</strong> द्वारा जारी <strong>${escapeHtml(title)}</strong> उन सभी अभ्यर्थियों के लिए एक महत्वपूर्ण अवसर है जो केंद्र या राज्य स्तर की प्रतिष्ठित सरकारी सेवाओं में अपना करियर बनाना चाहते हैं। यह आधिकारिक अपडेट <strong>${escapeHtml(postDate)}</strong> को प्रकाशित किया गया है, जिसके अंतर्गत कुल पद/विवरण <strong>${escapeHtml(totalVacancy)}</strong> निर्धारित किए गए हैं। इस प्रक्रिया में भाग लेने के लिए न्यूनतम शैक्षणिक योग्यता <strong>${escapeHtml(qual)}</strong> तथा आयु सीमा <strong>${escapeHtml(age)}</strong> रखी गई है, जबकि आरक्षित वर्गों (OBC, SC, ST, EWS, PwBD एवं महिला अभ्यर्थियों) को सरकारी नियमानुसार ऊपरी आयु सीमा में छूट का प्रावधान रहता है। अंतिम तिथि या निर्धारित परीक्षा कार्यक्रम <strong>${escapeHtml(lastDate)}</strong> से पहले सभी पात्र उम्मीदवारों को आधिकारिक पोर्टल <strong>${escapeHtml(portalHost)}</strong> पर जाकर अपनी प्रक्रिया समय रहते पूरी करनी चाहिए, ताकि अंतिम दिनों के भारी सर्वर ट्रैफिक से बचा जा सके।</p>
+        <p>ऑनलाइन आवेदन करते समय डिजिटल दस्तावेजों की स्पष्टता और व्यक्तिगत विवरणों की सटीकता अत्यंत आवश्यक होती है। फॉर्म भरने से पहले अपनी 10वीं एवं 12वीं की अंकसूची, स्नातक/डिप्लोमा/ITI प्रमाण-पत्र, आधार कार्ड, हालिया पासपोर्ट साइज रंगीन फोटो (सफेद या हल्के बैकग्राउंड के साथ 20KB से 50KB), तथा सफेद कागज पर काले या नीले पेन से किए गए स्पष्ट हस्ताक्षर (10KB से 20KB) तैयार रखें। आवेदन पत्र में आपका नाम, पिता का नाम, माता का नाम और जन्मतिथि आपकी 10वीं बोर्ड की मार्कशीट से अक्षरशः मेल खानी चाहिए। यदि आपके आधार कार्ड, जाति प्रमाण-पत्र, निवास प्रमाण-पत्र या EWS सर्टिफिकेट में किसी प्रकार की वर्तनी त्रुटि है, तो दस्तावेज सत्यापन (Document Verification) से पहले उसमें आवश्यक सुधार अवश्य करा लें, क्योंकि अंतिम मेरिट सूची में चयन के बाद भी विवरणों में अंतर होने पर उम्मीदवारी निरस्त हो सकती है।</p>
+        <p>आवेदन शुल्क का भुगतान केवल संबंधित विभाग या भर्ती बोर्ड के अधिकृत पेमेंट गेटवे (UPI, नेट बैंकिंग, डेबिट कार्ड या क्रेडिट कार्ड) के माध्यम से ही करें। भुगतान सफल होने के बाद ट्रांजैक्शन रसीद और फाइनल कन्फर्मेशन प्रिंटआउट की पीडीएफ कॉपी अपने मोबाइल व ईमेल में सुरक्षित रखें। कई परीक्षाओं में आवेदन की अंतिम तिथि के बाद 2 से 3 दिनों की Correction Window दी जाती है, लेकिन सभी भर्तियों में सुधार का विकल्प उपलब्ध नहीं होता, इसलिए फाइनल सबमिट बटन दबाने से पहले पूरे फॉर्म का प्रीव्यू दो बार ध्यानपूर्वक जांचना बेहद जरूरी है।</p>
+        <p>प्रतियोगी परीक्षा में सफलता प्राप्त करने के लिए केवल आवेदन करना पर्याप्त नहीं होता, बल्कि निर्धारित पाठ्यक्रम (Syllabus) और पिछले वर्षों के प्रश्नपत्रों (PYQs) के आधार पर नियमित अभ्यास करना सबसे बड़ी कुंजी है। सामान्य ज्ञान (GK/GS), समसामयिक घटनाक्रम (Current Affairs), तर्कशक्ति (Reasoning), संख्यात्मक अभियोग्यता (Mathematics), और भाषा (हिंदी/अंग्रेजी) के सभी टॉपिक्स को साप्ताहिक लक्ष्य बनाकर तैयार करें। रोजाना कम से कम एक समयबद्ध CBT मॉक टेस्ट हल करें और प्रत्येक टेस्ट के बाद अपनी गलतियों का विश्लेषण करें, जिससे नकारात्मक अंकन (Negative Marking) वाले प्रश्नों में अनावश्यक अंक कटने से रोका जा सके। जिन भर्तियों में शारीरिक दक्षता परीक्षा (PET/PST) या टाइपिंग/स्किल टेस्ट लागू होता है, उनके अभ्यर्थियों को लिखित परीक्षा के साथ-साथ प्रतिदिन शारीरिक फिटनेस या कंप्यूटर टाइपिंग का अभ्यास भी जारी रखना चाहिए।</p>
+        <p>परीक्षा तिथि घोषित होने के बाद एडमिट कार्ड और एग्जाम सिटी स्लिप केवल आधिकारिक एडमिट कार्ड पोर्टल से ही डाउनलोड करें। परीक्षा केंद्र पर रिपोर्टिंग समय से कम से कम 45 से 60 मिनट पहले पहुंचें और अपने साथ स्पष्ट मुद्रित प्रवेश पत्र, एक मूल वैध फोटो पहचान पत्र (आधार कार्ड, पैन कार्ड, मतदाता पहचान पत्र या ड्राइविंग लाइसेंस) तथा दो नवीनतम पासपोर्ट फोटो अवश्य लेकर जाएं। परीक्षा कक्ष में मोबाइल फोन, स्मार्टवॉच, ब्लूटूथ, कैलकुलेटर या किसी भी प्रकार की लिखित सामग्री ले जाना सख्त वर्जित है। परीक्षा समाप्त होने के बाद भी अपना एडमिट कार्ड, रजिस्ट्रेशन नंबर और रोल नंबर संभाल कर रखें, क्योंकि प्रोविजनल आंसर-की पर आपत्ति दर्ज करने, स्कोरकार्ड डाउनलोड करने और अंतिम दस्तावेज सत्यापन के समय इनकी आवश्यकता पड़ती है।</p>
+        <h3>${escapeHtml(title)} — महत्वपूर्ण प्रश्नोत्तर (Frequently Asked Questions)</h3>
+        <ul>
+          <li><strong>प्रश्न 1: ${escapeHtml(title)} के लिए आवेदन या जांच की अंतिम तिथि क्या है?</strong><br>उत्तर: इस अपडेट से जुड़ी निर्धारित अंतिम तिथि/स्थिति <strong>${escapeHtml(lastDate)}</strong> है। नवीनतम सूचना की पुष्टि के लिए आधिकारिक वेबसाइट <strong>${escapeHtml(portalHost)}</strong> देखें।</li>
+          <li><strong>प्रश्न 2: इस भर्ती/परीक्षा के लिए न्यूनतम शैक्षणिक योग्यता और आयु सीमा क्या है?</strong><br>उत्तर: शैक्षणिक योग्यता <strong>${escapeHtml(qual)}</strong> और आयु सीमा <strong>${escapeHtml(age)}</strong> निर्धारित की गई है (आरक्षित वर्गों को नियमानुसार छूट देय है)।</li>
+          <li><strong>प्रश्न 3: एडमिट कार्ड व ऑनलाइन आवेदन का सीधा आधिकारिक पोर्टल कौन-सा है?</strong><br>उत्तर: आप ऊपर दिए गए Direct Admit Card / Apply Portal बटन से सीधे आधिकारिक सरकारी वेबसाइट <strong>${escapeHtml(portalHost)}</strong> पर जा सकते हैं।</li>
+          <li><strong>प्रश्न 4: आवेदन शुल्क जमा करते समय या फॉर्म भरते समय किन बातों का ध्यान रखें?</strong><br>उत्तर: शुल्क हमेशा केवल आधिकारिक पोर्टल पर जमा करें, फोटो/साइन सही KB साइज में अपलोड करें और 10वीं की मार्कशीट के अनुसार ही सभी विवरण भरें।</li>
+        </ul>
+      </div>
 
       <div class="editorial-box">
         <div><strong>संपादकीय समीक्षा (Editorial Review):</strong> Pradeep Sarkari News Editorial Desk</div>
@@ -221,6 +249,7 @@ function run() {
   const todayIso = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
   const staticPages = [
     { loc: 'https://pradeepsarkarinews.com/', changefreq: 'daily', priority: '1.0' },
+    { loc: 'https://pradeepsarkarinews.com/all-jobs', changefreq: 'daily', priority: '0.95' },
     { loc: 'https://pradeepsarkarinews.com/cpct-exam', changefreq: 'weekly', priority: '0.9' },
     { loc: 'https://pradeepsarkarinews.com/cpct-typing', changefreq: 'weekly', priority: '0.9' },
     { loc: 'https://pradeepsarkarinews.com/exam-calendar', changefreq: 'weekly', priority: '0.8' },

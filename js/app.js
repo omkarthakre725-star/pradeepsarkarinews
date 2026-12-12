@@ -16,7 +16,41 @@ document.addEventListener('DOMContentLoaded', () => {
   setupScrollTop();
   updateLiveTime();
   removeNetlifyPoweredByBadge();
+  initCookieConsentBanner();
 });
+
+function getJobDetailUrl(item) {
+  if (!item || !item.id) return '/job-details';
+  const idStr = String(item.id);
+  const isHttp = typeof window !== 'undefined' && window.location && window.location.protocol.startsWith('http');
+  const isStaticCurated = isHttp && !idStr.startsWith('psn-') && !item.isAutoFetched && !item.isCustomAdmin;
+  if (isStaticCurated) {
+    return `/jobs/${encodeURIComponent(idStr)}`;
+  }
+  return `/job-details?id=${encodeURIComponent(idStr)}`;
+}
+
+function initCookieConsentBanner() {
+  try {
+    if (localStorage.getItem('psn_cookie_consent')) return;
+    const banner = document.createElement('div');
+    banner.id = 'psnCookieConsent';
+    banner.style.cssText = 'position:fixed;bottom:14px;left:14px;right:14px;max-width:680px;margin:0 auto;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:99990;box-shadow:0 10px 30px rgba(0,0,0,0.35);font-size:0.82rem;line-height:1.45;';
+    banner.innerHTML = `
+      <div style="flex:1;min-width:220px;">
+        हम बेहतर अनुभव और Google AdSense विज्ञापनों के लिए कुकीज़ का उपयोग करते हैं। <a href="/privacy-policy" style="color:#60a5fa;text-decoration:underline;font-weight:700;">Privacy Policy</a>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button type="button" id="psnAcceptCookiesBtn" style="background:#16a34a;color:#fff;border:none;padding:7px 14px;border-radius:7px;font-weight:700;cursor:pointer;">Accept</button>
+      </div>
+    `;
+    document.body.appendChild(banner);
+    document.getElementById('psnAcceptCookiesBtn')?.addEventListener('click', () => {
+      localStorage.setItem('psn_cookie_consent', 'accepted');
+      banner.remove();
+    });
+  } catch (e) {}
+}
 
 /* ========================================================
    1. THEME TOGGLE (DARK / LIGHT MODE)
@@ -136,7 +170,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="${getJobDetailUrl(item)}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -153,39 +187,30 @@ function renderHotHighlights() {
 /* ========================================================
    5. RENDER COLUMNS (RESULTS, ADMIT CARD, JOBS, ETC.)
    ======================================================== */
-function dedupeCategoryItems(items) {
-  const seenIds = new Set();
-  const seenTopics = new Set();
-  const out = [];
-  for (const it of items) {
-    if (!it || !it.id) continue;
-    if (seenIds.has(it.id)) continue;
-    const topic = (it.title || it.shortTitle || '').toLowerCase()
-      .replace(/\b(2025|2026|2027|out|today|released|declared|issued|check|download|pdf|link|active|notice|notification|apply|online|offline|recruitment|bharti|exam|date|schedule|answer|key|admit|card|result|merit|list|response|sheet|know|how|to|raise|objection|direct|here|for|at|in|on|the|and|with|from|vacancies|posts|form|live)\b/g, ' ')
-      .replace(/[^a-z0-9\u0900-\u097F]/g, '')
-      .slice(0, 26);
-    if (topic.length >= 8 && seenTopics.has(topic)) continue;
-    seenIds.add(it.id);
-    if (topic.length >= 8) seenTopics.add(topic);
-    out.push(it);
+function mergeCategoryItems(category, manualList, customPosts, autoPosts) {
+  const manual = Array.isArray(manualList) ? manualList : [];
+  const custom = (customPosts || []).filter(p => p && p.category === category);
+  const auto = (autoPosts || []).filter(p => p && p.category === category);
+  if (typeof deduplicateSarkariItems === 'function') {
+    return deduplicateSarkariItems(auto, [...custom, ...manual]);
   }
-  return out;
+  return [...custom, ...manual, ...auto];
 }
 
 function renderAllColumns(filterCategory = 'all', searchQuery = '') {
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
   
-  // Curated SARKARI_DATA takes priority over duplicate RSS autoPosts so verified dates/vacancies win!
-  const allJobs = dedupeCategoryItems([...SARKARI_DATA.jobs, ...customPosts.filter(p => p.category === 'latest-jobs'), ...autoPosts.filter(p => p.category === 'latest-jobs')]);
-  const allAdmit = dedupeCategoryItems([...SARKARI_DATA.admitCards, ...customPosts.filter(p => p.category === 'admit-card'), ...autoPosts.filter(p => p.category === 'admit-card')]);
-  const allResults = dedupeCategoryItems([...SARKARI_DATA.results, ...customPosts.filter(p => p.category === 'results'), ...autoPosts.filter(p => p.category === 'results')]);
-  const allKeys = dedupeCategoryItems([...SARKARI_DATA.answerKeys, ...customPosts.filter(p => p.category === 'answer-key'), ...autoPosts.filter(p => p.category === 'answer-key')]);
-  const allSyllabus = dedupeCategoryItems([...SARKARI_DATA.syllabus, ...customPosts.filter(p => p.category === 'syllabus'), ...autoPosts.filter(p => p.category === 'syllabus')]);
-  const allAdmission = dedupeCategoryItems([...SARKARI_DATA.admissions, ...customPosts.filter(p => p.category === 'admission'), ...autoPosts.filter(p => p.category === 'admission')]);
-  const allIti = dedupeCategoryItems([...(SARKARI_DATA.itiUpdates || []), ...autoPosts.filter(p => p.category === 'iti')]);
-  const allScholarships = dedupeCategoryItems([...(SARKARI_DATA.scholarships || []), ...autoPosts.filter(p => p.category === 'scholarship')]);
-  const allNotices = dedupeCategoryItems([...(SARKARI_DATA.officialNotifications || []), ...autoPosts.filter(p => p.category === 'notifications')]);
+  // Combine all sources per category with strict ID, title, and topic deduplication
+  const allJobs = mergeCategoryItems('latest-jobs', SARKARI_DATA.jobs, customPosts, autoPosts);
+  const allAdmit = mergeCategoryItems('admit-card', SARKARI_DATA.admitCards, customPosts, autoPosts);
+  const allResults = mergeCategoryItems('results', SARKARI_DATA.results, customPosts, autoPosts);
+  const allKeys = mergeCategoryItems('answer-key', SARKARI_DATA.answerKeys, customPosts, autoPosts);
+  const allSyllabus = mergeCategoryItems('syllabus', SARKARI_DATA.syllabus, customPosts, autoPosts);
+  const allAdmission = mergeCategoryItems('admission', SARKARI_DATA.admissions, customPosts, autoPosts);
+  const allIti = mergeCategoryItems('iti', SARKARI_DATA.itiUpdates, customPosts, autoPosts);
+  const allScholarships = mergeCategoryItems('scholarship', SARKARI_DATA.scholarships, customPosts, autoPosts);
+  const allNotices = mergeCategoryItems('notifications', SARKARI_DATA.officialNotifications, customPosts, autoPosts);
 
   renderColumnList('colResultsList', allResults, 'results', searchQuery);
   renderColumnList('colAdmitCardList', allAdmit, 'admit-card', searchQuery);
@@ -265,50 +290,46 @@ function hasClearSpecificDate(item) {
   return dayMonthRegex.test(raw) || numDateRegex.test(raw);
 }
 
-// Helper: Distinguish regular permanent Govt vacancies from Apprentice / Contractual / Deputation posts
-function isRegularGovtVacancy(item) {
-  if (!item) return true;
-  const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.badge || '')).toLowerCase();
-  if (/(apprentice|अप्रेंटिस|trainee|consultant|deputation|contractual|internship|visiting)/i.test(text)) {
-    return false;
-  }
-  return true;
-}
-
 // Helper: Application volume / Popularity score
-// Ensures highest form volume permanent govt vacancies (BSF, SSC, Police, UPSC, Railway) appear at the VERY TOP!
+// Ensures highest form volume vacancies (SSC, BSF, NTPC, Agniveer) appear at the VERY TOP of the list!
 function getVacancyPopularityScore(item) {
   if (!item) return 0;
   let score = 10;
   const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.organization || '')).toLowerCase();
 
   // Mega application volume & active student demand in India:
-  if (text.includes('up police') || text.includes('mp police') || text.includes('police constable') || text.includes('subedar')) {
-    score += 170; // Police Constable / SI
-  } else if (text.includes('bsf') || text.includes('itbp') || text.includes('crpf') || text.includes('cisf') || text.includes('ssb') || text.includes('coast guard')) {
-    score += 168; // Paramilitary & Defence
-  } else if (text.includes('ssc gd') || text.includes('gd constable') || text.includes('ssc cgl') || text.includes('ssc chsl') || text.includes('ssc')) {
-    score += 165; // SSC
-  } else if (text.includes('nda') || text.includes('cds')) {
+  if (text.includes('nda') || text.includes('cds')) {
     score += 162; // UPSC NDA & CDS
-  } else if (text.includes('esic') || text.includes('barc')) {
-    score += 155; // Central Govt Medical & Scientific Officer
+  } else if (text.includes('rrc') || text.includes('trade apprentice') || text.includes('railway apprentice')) {
+    score += 155; // Railway Apprentice 10th+ITI
   } else if (text.includes('ugc net') || text.includes('csir net')) {
     score += 152; // NTA UGC NET
-  } else if (text.includes('sbi') || text.includes('rbi') || text.includes('bank of baroda') || text.includes('ibps')) {
-    score += 148; // Public Sector Banks
-  } else if (text.includes('ntpc') || text.includes('rrb') || text.includes('rpf')) {
-    score += 145; // Railway RRB
-  } else if (text.includes('agniveer') || text.includes('air force') || text.includes('afcat') || text.includes('army')) {
-    score += 140; // Defence Agniveer / AFCAT
-  } else if (text.includes('upsc') || text.includes('bpsc') || text.includes('tnpsc') || text.includes('uppsc') || text.includes('uksssc') || text.includes('jkssb')) {
-    score += 135; // Public Service Commissions
+  } else if (text.includes('sbi sco') || text.includes('sbi clerk') || text.includes('sbi')) {
+    score += 148; // State Bank of India
+  } else if (text.includes('mazagon') || text.includes('mdl')) {
+    score += 144; // Mazagon Dock PSU
+  } else if (text.includes('iit mandi') || text.includes('iit')) {
+    score += 142; // IIT Non-Teaching
+  } else if (text.includes('itbp') || text.includes('motor mechanic') || text.includes('bsf') || text.includes('crpf') || text.includes('cisf') || text.includes('ssb')) {
+    score += 140; // Paramilitary & Defence
+  } else if (text.includes('ssc gd') || text.includes('gd constable')) {
+    score += 135; // SSC GD
+  } else if (text.includes('ntpc') || text.includes('rrb ntpc')) {
+    score += 130; // Railway RRB NTPC
+  } else if (text.includes('agniveer') || text.includes('air force') || text.includes('airforce') || text.includes('army')) {
+    score += 128; // Defence Agniveer
+  } else if (text.includes('up police') || text.includes('police constable')) {
+    score += 125; // UP Police
+  } else if (text.includes('ssc cgl') || text.includes('cgl')) {
+    score += 120; // SSC CGL
+  } else if (text.includes('ssc chsl') || text.includes('chsl') || text.includes('ssc mts') || text.includes('mts')) {
+    score += 115; // SSC CHSL
+  } else if (text.includes('rrb alp') || text.includes('group d') || text.includes('rpf')) {
+    score += 110; // Railway ALP / RPF
   } else if (text.includes('upsssc') || text.includes('junior assistant')) {
-    score += 120; // UPSSSC
-  } else if (text.includes('apprentice') || text.includes('trainee')) {
-    score += 50; // Apprentice / Trainee (placed below permanent govt vacancies)
+    score += 105; // UPSSSC
   } else if (text.includes('ncvt') || text.includes('iti')) {
-    score += 65; // ITI
+    score += 90; // ITI
   } else if (text.includes('scholarship') || text.includes('nsp') || text.includes('hdfc')) {
     score += 85; // Scholarships
   }
@@ -401,17 +422,6 @@ function renderColumnList(containerId, items, categoryType, searchQuery = '') {
     return 0;
   };
 
-// Helper: Permanent Priority Tier for Latest Jobs (3 = Flagship Govt like SSC/BSF/Police/UPSC/Railway, 2 = Bank/PSU/Medical/Other Govt, 1 = Apprentice/Trainee/Other)
-function getGovtPriorityTier(item) {
-  if (!item) return 1;
-  if (!isRegularGovtVacancy(item)) return 1;
-  const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.organization || '')).toLowerCase();
-  if (/(ssc|bsf|mp police|up police|police|crpf|cisf|itbp|ssb|upsc|nda|cds|railway|rrb|coast guard|army|navy|air force|afcat|agniveer|mppsc|uppsc|bpsc|tnpsc|uksssc|jkssb|upsssc)/i.test(text)) {
-    return 3;
-  }
-  return 2;
-}
-
   activeItems.sort((a, b) => {
     const aOpen = isFormOpen(a) ? 1 : 0;
     const bOpen = isFormOpen(b) ? 1 : 0;
@@ -423,15 +433,6 @@ function getGovtPriorityTier(item) {
 
     if (tierA !== tierB) {
       return tierB - tierA; // Open forms with clear dates ALWAYS appear on top!
-    }
-
-    // For Latest Jobs: Flagship Govt Vacancies (SSC, BSF, MP/UP Police, UPSC, Railway) ALWAYS at TOP, then Other Govt/Bank/PSU, then Apprentice/Trainee
-    if (categoryType === 'latest-jobs') {
-      const govtA = getGovtPriorityTier(a);
-      const govtB = getGovtPriorityTier(b);
-      if (govtA !== govtB) {
-        return govtB - govtA;
-      }
     }
 
     // Freshness boost: newly added / auto-fetched items (last 3 days or isJustIn) appear FIRST!
@@ -455,27 +456,16 @@ function getGovtPriorityTier(item) {
     return 0;
   });
 
+  const maxHomepageItems = searchQuery.trim() === '' ? 15 : 100;
+  const combinedItems = [
+    ...activeItems.map(item => ({ item, isPast: false })),
+    ...pastItems.map(item => ({ item, isPast: true }))
+  ].slice(0, maxHomepageItems);
+
   let finalHtml = '';
-
-  // 1. Render Active Updates at the TOP
-  activeItems.forEach(item => {
-    finalHtml += renderSingleItemHtml(item, false);
+  combinedItems.forEach(({ item, isPast }) => {
+    finalHtml += renderSingleItemHtml(item, isPast);
   });
-
-  // 2. Render Past / Expired Records at the BOTTOM with a clean separator
-  if (pastItems.length > 0) {
-    if (activeItems.length > 0) {
-      finalHtml += `
-        <li class="past-records-header">
-          <i class="fas fa-history"></i>
-          <span>पूर्व भर्ती एवं पुराने विज्ञापन (Past / Archived Records - नीचे देखें)</span>
-        </li>
-      `;
-    }
-    pastItems.forEach(item => {
-      finalHtml += renderSingleItemHtml(item, true);
-    });
-  }
 
   container.innerHTML = finalHtml;
 }
@@ -483,9 +473,9 @@ function getGovtPriorityTier(item) {
 function renderSingleItemHtml(item, isPast = false) {
   const isBookmarked = isItemBookmarked(item.id);
 
-  const badgeHtml = item.badge
-    ? `<span class="item-badge ${item.badgeType || 'trending'}">${item.badge}</span>`
-    : (isPast ? `<span class="item-badge trending"><i class="fas fa-history"></i> पूर्व भर्ती / Closed</span>` : '');
+  const badgeHtml = isPast
+    ? `<span class="item-badge closed"><i class="fas fa-history"></i> ${item.badge || 'पूर्व भर्ती / Closed'}</span>`
+    : (item.badge ? `<span class="item-badge ${item.badgeType || 'trending'}">${item.badge}</span>` : '');
 
   // User requirement: Show form's LAST DATE; if extended, show "Extended" badge
   const isOpen = isFormOpen(item);
@@ -494,19 +484,17 @@ function renderSingleItemHtml(item, isPast = false) {
 
   let dateBadgeHtml = '';
   if (isPast) {
-    const pastDateLabel = cleanDate || item.postDate || '';
-    dateBadgeHtml = `<span class="last-date-badge"><i class="far fa-calendar-alt"></i> <strong>${pastDateLabel ? `Closed: ${pastDateLabel}` : 'Closed / समाप्त'}</strong></span>`;
+    dateBadgeHtml = `<span class="form-status-badge expired"><i class="fas fa-history"></i> Closed / समाप्त</span>`;
   } else if (!isOpen) {
-    const fallbackPostDate = item.postDate ? `${item.postDate} • ` : '';
-    const scheduleText = cleanDate ? `Last: ${cleanDate}` : `${fallbackPostDate}${item.lastDate || 'Check Official Notice'}`;
-    dateBadgeHtml = `<span class="form-status-badge not-open" style="font-weight:600;"><i class="far fa-calendar-alt"></i> ${scheduleText}</span>`;
+    const scheduleText = item.lastDate || 'Not Open';
+    dateBadgeHtml = `<span class="form-status-badge not-open" style="font-weight:600;"><i class="fas fa-calendar-alt"></i> ${scheduleText}</span>`;
   } else {
     // Open Form: Display Last Date & Extended tag if extended (Never "form chalu hai")
     const extPill = isExtended ? `<span class="extended-tag"><i class="fas fa-hourglass-half"></i> Extended</span>` : '';
-    const displayDate = cleanDate || item.lastDate || item.postDate || 'आधिकारिक पोर्टल देखें';
+    const displayDate = cleanDate || item.lastDate || 'आधिकारिक पोर्टल देखें';
     const hasPrefix = /^(last|exam|result|admit|date|अंतिम|परीक्षा|आवेदन|अधिसूचना)/i.test(displayDate) || displayDate.includes(':');
     const datePrefix = hasPrefix ? '' : 'Last: ';
-    const startPrefix = item.startDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Start: ${item.startDate} •</span>` : (item.postDate && !cleanDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Date: ${item.postDate} •</span>` : '');
+    const startPrefix = item.startDate ? `<span style="color:#475569; font-weight:600; margin-right:6px;">Start: ${item.startDate} •</span>` : '';
     dateBadgeHtml = `
       <span class="last-date-badge ${isExtended ? 'extended' : ''}" title="आवेदन / परीक्षा तिथि" style="word-break: normal;">
         <i class="far fa-calendar-alt"></i> ${startPrefix}${datePrefix}<strong>${displayDate}</strong> ${extPill}
@@ -515,10 +503,10 @@ function renderSingleItemHtml(item, isPast = false) {
   }
 
   return `
-    <li class="col-item" id="item-${item.id}">
-      <span class="item-bullet">➤</span>
+    <li class="col-item ${isPast ? 'archived-item' : ''}" id="item-${item.id}">
+      <span class="item-bullet" style="${isPast ? 'color:var(--text-muted);' : ''}">${isPast ? '●' : '➤'}</span>
       <div class="item-content">
-        <a class="item-link" href="/job-details?id=${item.id}">
+        <a class="item-link" href="${getJobDetailUrl(item)}" style="${isPast ? 'color:var(--text-main); opacity:0.92;' : ''}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -655,7 +643,7 @@ function filterViewByQualification(qualKey) {
   // Filter items in each column by qualification
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
-  const allJobs = [...autoPosts.filter(p => p.category === 'latest-jobs'), ...customPosts.filter(p => p.category === 'latest-jobs'), ...SARKARI_DATA.jobs];
+  const allJobs = mergeCategoryItems('latest-jobs', SARKARI_DATA.jobs, customPosts, autoPosts);
 
   const matched = allJobs.filter(j => {
     const qual = (j.qualification || '').toLowerCase();
@@ -678,22 +666,39 @@ function filterViewByQualification(qualKey) {
 
 function filterViewByCategory(cat) {
   const allCols = document.querySelectorAll('.sarkari-col');
+  const triGrids = document.querySelectorAll('.sarkari-tri-grid');
+  const filterPills = document.querySelectorAll('.filter-pill');
+
+  filterPills.forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-filter') === cat);
+  });
 
   if (cat === 'all') {
-    allCols.forEach(col => col.style.display = 'flex');
+    triGrids.forEach(g => { g.style.gridTemplateColumns = ''; });
+    allCols.forEach(col => { col.style.display = 'flex'; });
     renderAllColumns('all', '');
     return;
   }
 
+  let matchedCol = null;
   allCols.forEach(col => {
     const colCat = col.getAttribute('data-cat');
     if (colCat === cat) {
       col.style.display = 'flex';
-      col.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      matchedCol = col;
     } else {
       col.style.display = 'none';
     }
   });
+
+  triGrids.forEach(grid => {
+    const hasVisible = Array.from(grid.querySelectorAll('.sarkari-col')).some(c => c.style.display !== 'none');
+    grid.style.gridTemplateColumns = hasVisible ? '1fr' : '';
+  });
+
+  if (matchedCol) {
+    matchedCol.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 /* ========================================================
@@ -705,7 +710,7 @@ function setupModal() {
 
 function openJobDetailModal(id) {
   // Direct navigation without popup
-  window.location.href = `/job-details?id=${encodeURIComponent(id)}`;
+  window.location.href = getJobDetailUrl({ id });
 }
 
 function closeJobDetailModal() {
@@ -806,7 +811,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="${getJobDetailUrl(item)}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -1014,7 +1019,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${getJobDetailUrl(j)}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>
