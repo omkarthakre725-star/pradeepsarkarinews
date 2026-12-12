@@ -35,6 +35,102 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "iffco-mt-fa-2026",
+      title: "IFFCO Management Trainee (Finance & Accounts) Recruitment 2026",
+      shortTitle: "IFFCO Management Trainee (F&A) Bharti 2026 (CA Final • No Fee)",
+      category: "latest-jobs",
+      organization: "Indian Farmers Fertiliser Cooperative Limited (IFFCO)",
+      postDate: "12 Dec 2026",
+      startDate: "05 Dec 2026",
+      lastDate: "25 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Management Trainee (Finance & Accounts - All India)",
+      badge: "IFFCO MT",
+      badgeType: "new",
+      qualification: "Chartered Accountant (CA Final) from ICAI + Bachelor's Degree with Minimum 60% Marks",
+      ageLimit: "Maximum 30 Years as on 01 November 2026 (Relaxation as per Rules)",
+      applyLink: "https://www.iffco.in",
+      admitCardLink: "https://www.iffco.in",
+      officialWebsite: "https://www.iffco.in",
+      detailedFee: [
+        {"category": "General / OBC / EWS / SC / ST / PwBD", "fee": "₹0/- (निशुल्क)", "note": "IFFCO Management Trainee भर्ती के लिए कोई आवेदन शुल्क नहीं है"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ", "value": "दिसंबर 2026 (प्रारंभ)"},
+        {"label": "आवेदन की अंतिम तिथि (Last Date)", "value": "25 Dec 2026 (11:59 PM)"},
+        {"label": "आयु गणना तिथि (Age As On)", "value": "01 Nov 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 (ईमेल / पोर्टल द्वारा सूचना)",
+        examStartDate: "ऑनलाइन टेस्ट व साक्षात्कार (जनवरी 2027)",
+        examEndDate: "25 Dec 2026",
+        resultExpected: "फरवरी 2027"
+      },
+      selectionProcess: [
+        "1. ऑनलाइन आवेदन एवं शॉर्टलिस्टिंग: पात्र CA Final एवं स्नातक अभ्यर्थियों के शैक्षणिक व प्रोफेशनल अंकों के आधार पर प्रारंभिक शॉर्टलिस्टिंग की जाएगी।",
+        "2. प्रारंभिक ऑनलाइन कंप्यूटर टेस्ट: वित्तीय लेखांकन, कराधान, ऑडिटिंग और विश्लेषणात्मक योग्यता से संबंधित ऑनलाइन परीक्षा।",
+        "3. अंतिम व्यक्तिगत साक्षात्कार (Interview): चयनित अभ्यर्थियों का IFFCO के वरिष्ठ पैनल द्वारा साक्षात्कार लिया जाएगा।",
+        "4. मेडिकल परीक्षण व प्रशिक्षण: चयनित उम्मीदवारों को आकर्षक पैकेज एवं प्रशिक्षण के साथ देशभर की इकाइयों में नियुक्त किया जाएगा।"
+      ],
+      faqs: [
+        {"q": "IFFCO Management Trainee (F&A) 2026 के लिए आवेदन की अंतिम तिथि क्या है?", "a": "इफको (IFFCO) मैनेजमेंट ट्रेनी भर्ती 2026 के लिए ऑनलाइन आवेदन 25 दिसंबर 2026 (रात 11:59 बजे) तक किए जा सकते हैं।"},
+        {"q": "क्या IFFCO MT भर्ती 2026 के लिए कोई आवेदन शुल्क है?", "a": "नहीं, सभी वर्गों (General/OBC/SC/ST) के अभ्यर्थियों के लिए आवेदन पूर्णतः निशुल्क (₹0/-) है।"}
+      ],
+      description: "इंडियन फार्मर्स फर्टिलाइजर कोऑपरेटिव लिमिटेड (IFFCO) ने Finance & Accounts (F&A) विभाग में Management Trainee (MT) के पदों पर भर्ती हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। ICAI से CA Final उत्तीर्ण एवं न्यूनतम 60% अंकों के साथ स्नातक अभ्यर्थी, जिनकी अधिकतम आयु 30 वर्ष (01 नवंबर 2026 तक) है, 25 दिसंबर 2026 तक आधिकारिक वेबसाइट iffco.in पर बिना किसी आवेदन शुल्क के ऑनलाइन फॉर्म भर सकते हैं।",
+      links: [
+        { title: "Apply Online (IFFCO Official Careers)", url: "https://www.iffco.in", type: "primary" },
+        { title: "IFFCO आधिकारिक वेबसाइट", url: "https://www.iffco.in", type: "outline" }
+      ]
+    },
+    {
+      id: "biada-various-92-2026",
+      title: "Bihar BIADA Area Officer, Manager & Technical Posts Recruitment 2026 (92 Posts)",
+      shortTitle: "Bihar BIADA Various Posts 2026 (92 Posts • Graduate/B.Tech/MBA)",
+      category: "latest-jobs",
+      organization: "Bihar Industrial Area Development Authority (BIADA, Govt of Bihar)",
+      postDate: "12 Dec 2026",
+      startDate: "10 Dec 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "92 Posts (Area Officer: 60, Manager Tech/Accounts/HR/Legal & Others)",
+      badge: "Bihar BIADA",
+      badgeType: "new",
+      qualification: "Graduation / B.E. / B.Tech / MBA / PGDM / LLB / Diploma with 3 to 6 Years Relevant Experience (Post-Wise)",
+      ageLimit: "Maximum 45 Years as on 30 November 2026 (Relaxation as per Bihar Govt Rules)",
+      applyLink: "https://biada1.bihar.gov.in/Recruitment.aspx",
+      admitCardLink: "https://biada1.bihar.gov.in/Recruitment.aspx",
+      officialWebsite: "https://biada1.bihar.gov.in",
+      detailedFee: [
+        {"category": "All Categories (General / OBC / EWS / SC / ST)", "fee": "₹1,000/-", "note": "ऑनलाइन डेबिट कार्ड, क्रेडिट कार्ड या नेट बैंकिंग द्वारा भुगतान"}
+      ],
+      importantDates: [
+        {"label": "ऑनलाइन आवेदन प्रारंभ (Start Date)", "value": "10 Dec 2026"},
+        {"label": "आवेदन व शुल्क भुगतान की अंतिम तिथि (Last Date)", "value": "31 Dec 2026 (05:00 PM)"},
+        {"label": "आयु गणना तिथि (Age As On)", "value": "30 Nov 2026"}
+      ],
+      timelineHub: {
+        admitCardRelease: "जनवरी 2027 (शॉर्टलिस्ट अभ्यर्थियों हेतु)",
+        examStartDate: "साक्षात्कार / कौशल मूल्यांकन (जनवरी / फरवरी 2027)",
+        examEndDate: "31 Dec 2026",
+        resultExpected: "मार्च 2027"
+      },
+      selectionProcess: [
+        "1. ऑनलाइन आवेदन व स्क्रूटनी: BIADA के भर्ती पोर्टल पर ऑनलाइन आवेदन व शैक्षणिक/अनुभव प्रमाणपत्रों की प्रारंभिक जांच।",
+        "2. शॉर्टलिस्टिंग: पद के अनुसार निर्धारित 3 से 6 वर्ष के कार्य अनुभव एवं योग्यता के आधार पर अभ्यर्थियों की शॉर्टलिस्टिंग।",
+        "3. साक्षात्कार (Interview): शॉर्टलिस्ट अभ्यर्थियों का पटना स्थित BIADA मुख्यालय द्वारा व्यक्तिगत साक्षात्कार।",
+        "4. दस्तावेज सत्यापन व संविदा नियुक्ति: अंतिम चयन के पश्चात बिहार के औद्योगिक क्षेत्रों में नियुक्ति।"
+      ],
+      faqs: [
+        {"q": "Bihar BIADA भर्ती 2026 में कुल कितने पद हैं और अंतिम तिथि क्या है?", "a": "बिहार औद्योगिक क्षेत्र विकास प्राधिकार (BIADA) ने एरिया ऑफिसर (60 पद), मैनेजर टेक्निकल, अकाउंट्स, एचआर और लीगल सहित कुल 92 संविदा पदों पर भर्ती निकाली है, जिसकी अंतिम तिथि 31 दिसंबर 2026 (शाम 5 बजे) है।"},
+        {"q": "BIADA 92 पदों के लिए आवेदन शुल्क कितना है?", "a": "सभी वर्गों के उम्मीदवारों के लिए ऑनलाइन आवेदन शुल्क ₹1,000/- निर्धारित है।"}
+      ],
+      description: "बिहार औद्योगिक क्षेत्र विकास प्राधिकार (BIADA) ने एरिया ऑफिसर (60 पद), मैनेजर टेक्निकल (इलेक्ट्रिकल/सिविल), इंडस्ट्रियल डेवलपमेंट, अकाउंट्स, लीगल, एचआर और ड्राफ्ट्समैन सहित कुल 92 संविदा पदों पर भर्ती के लिए ऑनलाइन आवेदन 10 दिसंबर 2026 से शुरू किए हैं। संबंधित क्षेत्र में स्नातक, बीटेक, एमबीए या डिप्लोमा के साथ अनुभव रखने वाले अभ्यर्थी 31 दिसंबर 2026 (शाम 5:00 बजे) तक biada1.bihar.gov.in पर ऑनलाइन आवेदन कर सकते हैं।",
+      links: [
+        { title: "Apply Online (BIADA Recruitment Portal)", url: "https://biada1.bihar.gov.in/Recruitment.aspx", type: "primary" },
+        { title: "BIADA Official Website", url: "https://biada1.bihar.gov.in", type: "outline" }
+      ]
+    },
+    {
       id: "up-police-constable-2954-2026",
       title: "UP Police Constable (Civil Police & Special Security Force) Recruitment 2026 (2,954 Posts)",
       shortTitle: "UP Police Constable Bharti 2026 (2,954 Posts • 12th Pass)",
@@ -100,7 +196,7 @@ SARKARI_DATA.jobs = [
       qualification: "Graduation / Serving Departmental Candidates (Constable / Head Constable / ASI in BSF, CRPF, SSB, ITBP with Required Service)",
       ageLimit: "Maximum 32 Years (As per MHA CAPF LDCE Rules)",
       applyLink: "https://rectt.bsf.gov.in",
-      admitCardLink: "https://rectt.bsf.gov.in/auth/login",
+      admitCardLink: "https://rectt.bsf.gov.in",
       officialWebsite: "https://rectt.bsf.gov.in",
       detailedFee: [
         {"category": "All Eligible CAPF Departmental Candidates", "fee": "₹0/- (निशुल्क)", "note": "विभागीय LDCE आवेदन पूर्णतः शुल्क मुक्त है"}
@@ -127,7 +223,7 @@ SARKARI_DATA.jobs = [
       description: "सीमा सुरक्षा बल (BSF) एवं केंद्रीय सशस्त्र पुलिस बलों (CRPF, SSB, ITBP) में Sub-Inspector (GD) के कुल 1,167 पदों पर Limited Departmental Competitive Examination (LDCE) 2026 के लिए ऑनलाइन आवेदन 31 दिसंबर 2026 तक आमंत्रित किए गए हैं। पात्र विभागीय उम्मीदवार rectt.bsf.gov.in पर लॉगिन करके अपना आवेदन पूर्ण कर सकते हैं।",
       links: [
         { title: "Apply Online (BSF Recruitment Portal)", url: "https://rectt.bsf.gov.in", type: "primary" },
-        { title: "Candidate Login / Admit Card Portal", url: "https://rectt.bsf.gov.in/auth/login", type: "outline" }
+        { title: "Candidate Login / Admit Card Portal", url: "https://rectt.bsf.gov.in", type: "outline" }
       ]
     },
     {
@@ -1190,7 +1286,7 @@ SARKARI_DATA.jobs = [
       organization: "Railway Recruitment Cell, Northern Railway (RRC NR New Delhi)",
       postDate: "11 Nov 2026",
       lastDate: "11 Dec 2026",
-      isOpen: true,
+      isOpen: false,
       totalVacancy: "4,651 Posts (Lucknow, Delhi, Ambala, Firozpur, Moradabad, Jammu)",
       badge: "10th + ITI",
       badgeType: "hot",
@@ -1597,7 +1693,7 @@ SARKARI_DATA.jobs = [
       organization: "SIDBI (Principal Financial Institution for MSME)",
       postDate: "21 Nov 2026",
       lastDate: "11 Dec 2026",
-      isOpen: true,
+      isOpen: false,
       totalVacancy: "Grade-A General & Specialist Stream Posts",
       badge: "Bank Manager",
       badgeType: "hot",

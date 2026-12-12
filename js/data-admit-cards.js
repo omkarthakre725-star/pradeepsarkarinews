@@ -327,8 +327,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "10th High School + Trade Skill Certificate",
       ageLimit: "18 to 25 Years",
-      applyLink: "https://rectt.bsf.gov.in/auth/login",
-      admitCardLink: "https://rectt.bsf.gov.in/auth/login",
+      applyLink: "https://rectt.bsf.gov.in",
+      admitCardLink: "https://rectt.bsf.gov.in",
       officialWebsite: "https://rectt.bsf.gov.in",
       timelineHub: {
         admitCardRelease: "17 नवंबर से डाउनलोड शुरू",
