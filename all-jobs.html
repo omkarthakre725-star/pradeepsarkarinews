@@ -228,7 +228,7 @@
         const href = getDetailUrl(item);
         const statusBadge = item._open
           ? `<span class="arch-badge open"><i class="fas fa-check-circle"></i> Open / Active</span>`
-          : `<span class="arch-badge closed"><i class="fas fa-history"></i> Closed (${sanitize(item._year)})</span>`;
+          : '';
         const dateLabel = item._open
           ? `Last Date: ${sanitize(item.lastDate || item.postDate || 'Check Notice')}`
           : `Cycle / Last Date: ${sanitize(item.lastDate || item.postDate || item._year)}`;
