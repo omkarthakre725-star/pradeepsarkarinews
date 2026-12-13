@@ -682,7 +682,10 @@ function filterViewByCategory(cat) {
   const allCols = document.querySelectorAll('.sarkari-col');
 
   if (cat === 'all') {
-    allCols.forEach(col => col.style.display = 'flex');
+    allCols.forEach(col => {
+      col.style.display = 'flex';
+      col.style.gridColumn = '';
+    });
     renderAllColumns('all', '');
     return;
   }
@@ -691,9 +694,11 @@ function filterViewByCategory(cat) {
     const colCat = col.getAttribute('data-cat');
     if (colCat === cat) {
       col.style.display = 'flex';
+      col.style.gridColumn = '1 / -1';
       col.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } else {
       col.style.display = 'none';
+      col.style.gridColumn = '';
     }
   });
 }
