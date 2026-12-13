@@ -243,7 +243,11 @@ function renderJobPageHtml(item) {
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom">
+      <div class="footer-bottom" style="display:flex;flex-direction:column;align-items:center;gap:10px;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <img src="/assets/pradeep-author.jpg" alt="PRADEEP THAKRE" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #60a5fa;">
+          <span style="font-weight:800;letter-spacing:0.5px;">PRADEEP THAKRE</span>
+        </div>
         <div>© 2026-27 <strong>Pradeep Sarkari News</strong> • <a href="/about">About</a> • <a href="/privacy-policy">Privacy Policy</a> • <a href="/terms">Terms</a> • <a href="/disclaimer">Disclaimer</a> • <a href="/contact">Contact</a></div>
       </div>
     </div>
