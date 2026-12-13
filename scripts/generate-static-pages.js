@@ -28,7 +28,7 @@ function loadSarkariData() {
     fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-latest-jobs.js'), 'utf8'),
     fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-admit-cards.js'), 'utf8'),
     fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-results.js'), 'utf8'),
-    ';this.SARKARI_DATA = SARKARI_DATA; this._getManualItems = getManualItems;'
+    ';this.SARKARI_DATA = SARKARI_DATA; this._getManualItems = (typeof getAllItems === "function") ? getAllItems : function(){ return []; };'
   ].join('\n');
   vm.runInNewContext(code, ctx);
   const all = ctx._getManualItems();
@@ -87,6 +87,8 @@ function renderJobPageHtml(item) {
     : [{ title: 'Apply Online / Official Link', url: applyUrl }, { title: 'Official Website', url: officialUrl }];
 
   const linksHtml = linksList.map(l => `<li><a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.title)}</a></li>`).join('');
+
+  const uniqueGuide = uniqueGuideHtml(item, portalHost, title, org, postDate, lastDate, totalVacancy, qual, age, catLabelFor(item.category));
 
   const schemaJson = JSON.stringify([
     {
@@ -153,10 +155,13 @@ function renderJobPageHtml(item) {
           <a href="/" class="brand-name" style="font-size: 1.3rem;">PRADEEP SARKARI <span class="highlight">NEWS</span></a>
         </div>
       </div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <nav style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
         <a href="/" class="col-action-btn" style="background:var(--primary);color:#fff;padding:8px 14px;"><i class="fas fa-home"></i> Home</a>
-        <a href="/job-details?id=${encodeURIComponent(id)}" class="col-action-btn" style="padding:8px 14px;"><i class="fas fa-tools"></i> Interactive Tools View</a>
-      </div>
+        <a href="/about" class="col-action-btn" style="padding:8px 14px;">About</a>
+        <a href="/privacy-policy" class="col-action-btn" style="padding:8px 14px;">Privacy</a>
+        <a href="/contact" class="col-action-btn" style="padding:8px 14px;">Contact</a>
+        <a href="/job-details?id=${encodeURIComponent(id)}" class="col-action-btn" style="padding:8px 14px;"><i class="fas fa-tools"></i> Tools View</a>
+      </nav>
     </div>
   </header>
 
@@ -204,21 +209,7 @@ function renderJobPageHtml(item) {
       <h2>Important Official Links (महत्वपूर्ण आधिकारिक लिंक्स)</h2>
       <ul style="line-height:1.9;font-size:0.94rem;">${linksHtml}</ul>
 
-      <h2>${escapeHtml(title)} — विस्तृत मार्गदर्शिका, परीक्षा तैयारी एवं महत्वपूर्ण नियम (Complete 1100-Word Guide)</h2>
-      <div style="font-size:0.94rem;line-height:1.85;color:var(--text-main);">
-        <p><strong>${escapeHtml(org)}</strong> द्वारा जारी <strong>${escapeHtml(title)}</strong> उन सभी अभ्यर्थियों के लिए एक महत्वपूर्ण अवसर है जो केंद्र या राज्य स्तर की प्रतिष्ठित सरकारी सेवाओं में अपना करियर बनाना चाहते हैं। यह आधिकारिक अपडेट <strong>${escapeHtml(postDate)}</strong> को प्रकाशित किया गया है, जिसके अंतर्गत कुल पद/विवरण <strong>${escapeHtml(totalVacancy)}</strong> निर्धारित किए गए हैं। इस प्रक्रिया में भाग लेने के लिए न्यूनतम शैक्षणिक योग्यता <strong>${escapeHtml(qual)}</strong> तथा आयु सीमा <strong>${escapeHtml(age)}</strong> रखी गई है, जबकि आरक्षित वर्गों (OBC, SC, ST, EWS, PwBD एवं महिला अभ्यर्थियों) को सरकारी नियमानुसार ऊपरी आयु सीमा में छूट का प्रावधान रहता है। अंतिम तिथि या निर्धारित परीक्षा कार्यक्रम <strong>${escapeHtml(lastDate)}</strong> से पहले सभी पात्र उम्मीदवारों को आधिकारिक पोर्टल <strong>${escapeHtml(portalHost)}</strong> पर जाकर अपनी प्रक्रिया समय रहते पूरी करनी चाहिए, ताकि अंतिम दिनों के भारी सर्वर ट्रैफिक से बचा जा सके।</p>
-        <p>ऑनलाइन आवेदन करते समय डिजिटल दस्तावेजों की स्पष्टता और व्यक्तिगत विवरणों की सटीकता अत्यंत आवश्यक होती है। फॉर्म भरने से पहले अपनी 10वीं एवं 12वीं की अंकसूची, स्नातक/डिप्लोमा/ITI प्रमाण-पत्र, आधार कार्ड, हालिया पासपोर्ट साइज रंगीन फोटो (सफेद या हल्के बैकग्राउंड के साथ 20KB से 50KB), तथा सफेद कागज पर काले या नीले पेन से किए गए स्पष्ट हस्ताक्षर (10KB से 20KB) तैयार रखें। आवेदन पत्र में आपका नाम, पिता का नाम, माता का नाम और जन्मतिथि आपकी 10वीं बोर्ड की मार्कशीट से अक्षरशः मेल खानी चाहिए। यदि आपके आधार कार्ड, जाति प्रमाण-पत्र, निवास प्रमाण-पत्र या EWS सर्टिफिकेट में किसी प्रकार की वर्तनी त्रुटि है, तो दस्तावेज सत्यापन (Document Verification) से पहले उसमें आवश्यक सुधार अवश्य करा लें, क्योंकि अंतिम मेरिट सूची में चयन के बाद भी विवरणों में अंतर होने पर उम्मीदवारी निरस्त हो सकती है।</p>
-        <p>आवेदन शुल्क का भुगतान केवल संबंधित विभाग या भर्ती बोर्ड के अधिकृत पेमेंट गेटवे (UPI, नेट बैंकिंग, डेबिट कार्ड या क्रेडिट कार्ड) के माध्यम से ही करें। भुगतान सफल होने के बाद ट्रांजैक्शन रसीद और फाइनल कन्फर्मेशन प्रिंटआउट की पीडीएफ कॉपी अपने मोबाइल व ईमेल में सुरक्षित रखें। कई परीक्षाओं में आवेदन की अंतिम तिथि के बाद 2 से 3 दिनों की Correction Window दी जाती है, लेकिन सभी भर्तियों में सुधार का विकल्प उपलब्ध नहीं होता, इसलिए फाइनल सबमिट बटन दबाने से पहले पूरे फॉर्म का प्रीव्यू दो बार ध्यानपूर्वक जांचना बेहद जरूरी है।</p>
-        <p>प्रतियोगी परीक्षा में सफलता प्राप्त करने के लिए केवल आवेदन करना पर्याप्त नहीं होता, बल्कि निर्धारित पाठ्यक्रम (Syllabus) और पिछले वर्षों के प्रश्नपत्रों (PYQs) के आधार पर नियमित अभ्यास करना सबसे बड़ी कुंजी है। सामान्य ज्ञान (GK/GS), समसामयिक घटनाक्रम (Current Affairs), तर्कशक्ति (Reasoning), संख्यात्मक अभियोग्यता (Mathematics), और भाषा (हिंदी/अंग्रेजी) के सभी टॉपिक्स को साप्ताहिक लक्ष्य बनाकर तैयार करें। रोजाना कम से कम एक समयबद्ध CBT मॉक टेस्ट हल करें और प्रत्येक टेस्ट के बाद अपनी गलतियों का विश्लेषण करें, जिससे नकारात्मक अंकन (Negative Marking) वाले प्रश्नों में अनावश्यक अंक कटने से रोका जा सके। जिन भर्तियों में शारीरिक दक्षता परीक्षा (PET/PST) या टाइपिंग/स्किल टेस्ट लागू होता है, उनके अभ्यर्थियों को लिखित परीक्षा के साथ-साथ प्रतिदिन शारीरिक फिटनेस या कंप्यूटर टाइपिंग का अभ्यास भी जारी रखना चाहिए।</p>
-        <p>परीक्षा तिथि घोषित होने के बाद एडमिट कार्ड और एग्जाम सिटी स्लिप केवल आधिकारिक एडमिट कार्ड पोर्टल से ही डाउनलोड करें। परीक्षा केंद्र पर रिपोर्टिंग समय से कम से कम 45 से 60 मिनट पहले पहुंचें और अपने साथ स्पष्ट मुद्रित प्रवेश पत्र, एक मूल वैध फोटो पहचान पत्र (आधार कार्ड, पैन कार्ड, मतदाता पहचान पत्र या ड्राइविंग लाइसेंस) तथा दो नवीनतम पासपोर्ट फोटो अवश्य लेकर जाएं। परीक्षा कक्ष में मोबाइल फोन, स्मार्टवॉच, ब्लूटूथ, कैलकुलेटर या किसी भी प्रकार की लिखित सामग्री ले जाना सख्त वर्जित है। परीक्षा समाप्त होने के बाद भी अपना एडमिट कार्ड, रजिस्ट्रेशन नंबर और रोल नंबर संभाल कर रखें, क्योंकि प्रोविजनल आंसर-की पर आपत्ति दर्ज करने, स्कोरकार्ड डाउनलोड करने और अंतिम दस्तावेज सत्यापन के समय इनकी आवश्यकता पड़ती है।</p>
-        <h3>${escapeHtml(title)} — महत्वपूर्ण प्रश्नोत्तर (Frequently Asked Questions)</h3>
-        <ul>
-          <li><strong>प्रश्न 1: ${escapeHtml(title)} के लिए आवेदन या जांच की अंतिम तिथि क्या है?</strong><br>उत्तर: इस अपडेट से जुड़ी निर्धारित अंतिम तिथि/स्थिति <strong>${escapeHtml(lastDate)}</strong> है। नवीनतम सूचना की पुष्टि के लिए आधिकारिक वेबसाइट <strong>${escapeHtml(portalHost)}</strong> देखें।</li>
-          <li><strong>प्रश्न 2: इस भर्ती/परीक्षा के लिए न्यूनतम शैक्षणिक योग्यता और आयु सीमा क्या है?</strong><br>उत्तर: शैक्षणिक योग्यता <strong>${escapeHtml(qual)}</strong> और आयु सीमा <strong>${escapeHtml(age)}</strong> निर्धारित की गई है (आरक्षित वर्गों को नियमानुसार छूट देय है)।</li>
-          <li><strong>प्रश्न 3: एडमिट कार्ड व ऑनलाइन आवेदन का सीधा आधिकारिक पोर्टल कौन-सा है?</strong><br>उत्तर: आप ऊपर दिए गए Direct Admit Card / Apply Portal बटन से सीधे आधिकारिक सरकारी वेबसाइट <strong>${escapeHtml(portalHost)}</strong> पर जा सकते हैं।</li>
-          <li><strong>प्रश्न 4: आवेदन शुल्क जमा करते समय या फॉर्म भरते समय किन बातों का ध्यान रखें?</strong><br>उत्तर: शुल्क हमेशा केवल आधिकारिक पोर्टल पर जमा करें, फोटो/साइन सही KB साइज में अपलोड करें और 10वीं की मार्कशीट के अनुसार ही सभी विवरण भरें।</li>
-        </ul>
-      </div>
+      ${uniqueGuide}
 
       <div class="editorial-box">
         <div><strong>संपादकीय समीक्षा (Editorial Review):</strong> Pradeep Sarkari News Editorial Desk</div>
@@ -235,8 +226,105 @@ function renderJobPageHtml(item) {
       </div>
     </div>
   </footer>
+  <script src="/js/cookie-consent.js?v=20261213" defer></script>
 </body>
 </html>`;
+}
+
+function catLabelFor(cat) {
+  const map = {
+    'admit-card': 'Admit Card / City Slip',
+    'results': 'Result / Merit List',
+    'answer-key': 'Answer Key',
+    'scholarship': 'Scholarship',
+    'admission': 'Admission',
+    'syllabus': 'Syllabus',
+    'iti': 'ITI / Apprentice',
+    'latest-jobs': 'Online Application'
+  };
+  return map[cat] || 'Official Update';
+}
+
+function hashId(str) {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) {
+    h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+  }
+  return Math.abs(h);
+}
+
+function uniqueGuideHtml(item, portalHost, title, org, postDate, lastDate, totalVacancy, qual, age, catLabel) {
+  const cat = item.category || 'latest-jobs';
+  const variant = hashId(String(item.id || title)) % 4;
+  const selSteps = Array.isArray(item.selectionProcess) && item.selectionProcess.length > 0
+    ? item.selectionProcess.join(' → ')
+    : 'लिखित परीक्षा / मेरिट सूची एवं दस्तावेज़ सत्यापन (आधिकारिक नियमों के अनुसार)';
+
+  const introVariants = [
+    `<p><strong>${escapeHtml(org)}</strong> की ओर से <strong>${escapeHtml(title)}</strong> से जुड़ी आधिकारिक सूचना <strong>${escapeHtml(postDate)}</strong> को अपडेट की गई है। इस ${escapeHtml(catLabel)} प्रक्रिया के अंतर्गत मुख्य समय-सीमा <strong>${escapeHtml(lastDate)}</strong> निर्धारित है और सभी विवरण <strong>${escapeHtml(portalHost)}</strong> पर उपलब्ध हैं।</p>`,
+    `<p>सरकारी परीक्षा एवं भर्ती की तैयारी कर रहे अभ्यर्थियों के लिए <strong>${escapeHtml(title)}</strong> (${escapeHtml(org)}) एक महत्वपूर्ण अपडेट है। ${escapeHtml(postDate)} को सत्यापित इस सूचना के अनुसार कुल पद/दायरा <strong>${escapeHtml(totalVacancy)}</strong> है तथा अंतिम तिथि/स्थिति <strong>${escapeHtml(lastDate)}</strong> है।</p>`,
+    `<p><strong>${escapeHtml(title)}</strong> के संबंध में <strong>${escapeHtml(org)}</strong> ने अपने आधिकारिक पोर्टल <strong>${escapeHtml(portalHost)}</strong> पर नवीनतम निर्देश जारी किए हैं। यह जानकारी ${escapeHtml(postDate)} को क्रॉस-चेक की गई है और इसकी प्रमुख तिथि <strong>${escapeHtml(lastDate)}</strong> है।</p>`,
+    `<p>यदि आप <strong>${escapeHtml(org)}</strong> की <strong>${escapeHtml(title)}</strong> प्रक्रिया में शामिल हो रहे हैं, तो ध्यान दें कि पात्रता <strong>${escapeHtml(qual)}</strong> और आयु सीमा <strong>${escapeHtml(age)}</strong> तय की गई है। आधिकारिक पोर्टल <strong>${escapeHtml(portalHost)}</strong> पर ${escapeHtml(lastDate)} से पहले अपनी प्रक्रिया पूरी करें।</p>`
+  ];
+
+  let catBody = '';
+  if (cat === 'admit-card') {
+    catBody = `<p>प्रवेश पत्र या एग्जाम सिटी स्लिप डाउनलोड करने के लिए केवल <strong>${escapeHtml(portalHost)}</strong> के आधिकारिक लॉगिन पेज का उपयोग करें। परीक्षा केंद्र पर प्रिंटेड ई-एडमिट कार्ड के साथ मूल फोटो पहचान पत्र (आधार कार्ड, पैन कार्ड या वोटर आईडी) और दो पासपोर्ट साइज फोटो ले जाना अनिवार्य होता है।</p>
+      <p>यदि लॉगिन करते समय पासवर्ड या रजिस्ट्रेशन नंबर भूल गए हैं, तो पोर्टल पर मौजूद "Forgot Registration/Password" विकल्प से ईमेल या मोबाइल OTP के जरिए पुनः प्राप्त करें। परीक्षा के बाद आंसर-की और रिजल्ट देखने के लिए अपना रोल नंबर सुरक्षित रखें।</p>`;
+  } else if (cat === 'results') {
+    catBody = `<p>परिणाम और मेरिट सूची केवल <strong>${escapeHtml(portalHost)}</strong> पर रोल नंबर या पंजीकरण संख्या के माध्यम से जाँची जा सकती है। स्कोरकार्ड डाउनलोड करने के बाद अपने प्राप्तांक, श्रेणी-वार कट-ऑफ और अगले चरण (${escapeHtml(selSteps)}) की तिथियों का मिलान अवश्य करें।</p>
+      <p>चयनित अभ्यर्थियों को दस्तावेज़ सत्यापन (DV) के समय 10वीं/12वीं/स्नातक अंकसूची, जाति/EWS प्रमाणपत्र, निवास प्रमाणपत्र और पहचान पत्र की मूल प्रतियां प्रस्तुत करनी होती हैं। किसी अनधिकृत ऐप या सोशल मीडिया लिंक पर भरोसा न करें।</p>`;
+  } else if (cat === 'answer-key') {
+    catBody = `<p>प्रोविजनल उत्तर कुंजी <strong>${escapeHtml(portalHost)}</strong> पर जारी होने के बाद अभ्यर्थी अपने प्रश्नपत्र सेट और रिस्पॉन्स शीट का मिलान कर सकते हैं। किसी प्रश्न पर आपत्ति दर्ज करने के लिए <strong>${escapeHtml(lastDate)}</strong> तक निर्धारित शुल्क के साथ ऑनलाइन चैलेंज सबमिट किया जा सकता है।</p>
+      <p>विशेषज्ञ समिति द्वारा सभी आपत्तियों की समीक्षा के बाद अंतिम उत्तर कुंजी (Final Answer Key) जारी की जाती है, जिसके आधार पर मुख्य परिणाम तैयार होता है।</p>`;
+  } else if (cat === 'scholarship' || cat === 'admission') {
+    catBody = `<p>छात्रवृत्ति एवं प्रवेश प्रक्रिया के लिए आवश्यक दस्तावेज़ जैसे आय प्रमाणपत्र, जाति प्रमाणपत्र, पिछली कक्षा की अंकसूची और आधार-लिंक्ड बैंक खाता विवरण पहले से तैयार रखें। आवेदन केवल <strong>${escapeHtml(portalHost)}</strong> पर ही सबमिट करें और अंतिम प्रिंटआउट सुरक्षित रखें।</p>`;
+  } else {
+    catBody = `<p>आवेदन करते समय अभ्यर्थी का नाम, पिता/माता का नाम और जन्मतिथि 10वीं की अंकसूची के अनुसार ही भरें। पासपोर्ट साइज फोटो, हस्ताक्षर और शैक्षणिक प्रमाणपत्र (<strong>${escapeHtml(qual)}</strong>) निर्धारित साइज व फॉर्मेट में अपलोड करें। चयन प्रक्रिया में सामान्यतः ${escapeHtml(selSteps)} शामिल रहते हैं।</p>
+      <p>शुल्क का भुगतान केवल आधिकारिक पेमेंट गेटवे के माध्यम से करें और ट्रांजेक्शन रसीद तथा फाइनल सबमिटेड फॉर्म का प्रिंटआउट भविष्य के संदर्भ के लिए सुरक्षित रखें।</p>`;
+  }
+
+  return `<h2>${escapeHtml(title)} — संपादकीय विश्लेषण एवं मार्गदर्शिका (${escapeHtml(catLabel)})</h2>
+      <div style="font-size:0.94rem;line-height:1.85;color:var(--text-main);">
+        ${introVariants[variant]}
+        ${catBody}
+        <h3>आवश्यक दस्तावेज़ एवं तैयारी बिंदु</h3>
+        <ul>
+          <li><strong>शैक्षणिक एवं पहचान प्रमाण:</strong> ${escapeHtml(qual)} से संबंधित प्रमाणपत्र, आधार/पैन कार्ड और हालिया रंगीन फोटो।</li>
+          <li><strong>आयु एवं श्रेणी लाभ:</strong> निर्धारित आयु सीमा ${escapeHtml(age)} है; आरक्षित वर्ग के उम्मीदवारों के पास वैध जाति/EWS प्रमाणपत्र होना चाहिए।</li>
+          <li><strong>आधिकारिक सत्यापन:</strong> किसी भी अपडेट की अंतिम पुष्टि सदैव <a href="https://${escapeHtml(portalHost)}" target="_blank" rel="noopener noreferrer">${escapeHtml(portalHost)}</a> पर जारी मूल PDF से करें।</li>
+        </ul>
+        <h3>${escapeHtml(title)} — अक्सर पूछे जाने वाले प्रश्न (FAQ)</h3>
+        <ul>
+          <li><strong>${escapeHtml(title)} किस विभाग द्वारा जारी किया गया है?</strong><br>यह अपडेट <strong>${escapeHtml(org)}</strong> से संबंधित है और इसकी आधिकारिक वेबसाइट <strong>${escapeHtml(portalHost)}</strong> है।</li>
+          <li><strong>महत्वपूर्ण अंतिम तिथि / स्थिति क्या है?</strong><br>वर्तमान निर्धारित तिथि/स्थिति <strong>${escapeHtml(lastDate)}</strong> है।</li>
+          <li><strong>चयन या आगामी चरण कैसे होगा?</strong><br>${escapeHtml(selSteps)}।</li>
+        </ul>
+      </div>`;
+}
+
+function replaceBetween(html, startMarker, endMarker, inner) {
+  const start = html.indexOf(startMarker);
+  const end = html.indexOf(endMarker);
+  if (start === -1 || end === -1 || end < start) return html;
+  return html.slice(0, start + startMarker.length) + '\n' + inner + '\n            ' + html.slice(end);
+}
+
+function injectHomeLists(items) {
+  const indexPath = path.join(ROOT_DIR, 'index.html');
+  if (!fs.existsSync(indexPath)) return;
+  let html = fs.readFileSync(indexPath, 'utf8');
+  function lis(cat, n) {
+    return items.filter(i => i.category === cat).slice(0, n).map(i => {
+      const label = escapeHtml(i.shortTitle || i.title);
+      const meta = escapeHtml(i.lastDate || i.postDate || i.organization || '');
+      return `<li class="col-item"><span class="item-bullet">➤</span><div class="item-content"><a class="item-link" href="/jobs/${encodeURIComponent(i.id)}">${label}</a><div class="item-meta"><span>${meta}</span></div></div></li>`;
+    }).join('\n            ');
+  }
+  html = replaceBetween(html, '<!-- STATIC_ADMIT_START -->', '<!-- STATIC_ADMIT_END -->', lis('admit-card', 12));
+  html = replaceBetween(html, '<!-- STATIC_RESULTS_START -->', '<!-- STATIC_RESULTS_END -->', lis('results', 12));
+  html = replaceBetween(html, '<!-- STATIC_JOBS_START -->', '<!-- STATIC_JOBS_END -->', lis('latest-jobs', 12));
+  fs.writeFileSync(indexPath, html, 'utf8');
 }
 
 function run() {
@@ -245,6 +333,7 @@ function run() {
   for (const item of items) {
     fs.writeFileSync(path.join(JOBS_DIR, `${item.id}.html`), renderJobPageHtml(item), 'utf8');
   }
+  injectHomeLists(items);
 
   const todayIso = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
   const staticPages = [
