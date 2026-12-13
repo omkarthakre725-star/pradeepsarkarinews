@@ -52,16 +52,21 @@ function renderJobPageHtml(item) {
   const age = item.ageLimit || 'As per official rules';
   const applyUrl = item.applyLink || (item.links && item.links[0] && item.links[0].url) || item.officialWebsite || 'https://india.gov.in';
   const officialUrl = item.officialWebsite || applyUrl;
-  let admitUrl = item.admitCardLink || (item.links && item.links.find(l => /admit|एडमिट|city|hall/i.test(l.title || ''))?.url) || applyUrl;
-  if (!admitUrl || admitUrl === officialUrl) {
+  let admitUrl = item.admitCardLink || (item.links && item.links.find(l => /admit|एडमिट|city|hall/i.test(l.title || ''))?.url) || '';
+  if (!admitUrl || admitUrl === officialUrl || admitUrl === applyUrl) {
     const hostSrc = (officialUrl + ' ' + applyUrl + ' ' + title).toLowerCase();
     if (hostSrc.includes('nta.nic.in') || hostSrc.includes('ugc net') || hostSrc.includes('csir')) admitUrl = 'https://examinationservices.nic.in';
-    else if (hostSrc.includes('ssc.gov.in')) admitUrl = 'https://ssc.gov.in/login';
-    else if (hostSrc.includes('upsc.gov.in') || hostSrc.includes('upsconline')) admitUrl = 'https://upsconline.nic.in';
+    else if (hostSrc.includes('ssc.gov.in') || hostSrc.includes('ssc ')) admitUrl = 'https://ssc.gov.in/login';
+    else if (hostSrc.includes('upsc.gov.in') || hostSrc.includes('upsconline') || hostSrc.includes('upsc ')) admitUrl = 'https://upsconline.nic.in';
+    else if (hostSrc.includes('uppsc')) admitUrl = 'https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard.aspx';
+    else if (hostSrc.includes('upsssc')) admitUrl = 'https://upsssc.gov.in/Online_App/AdmitCard.aspx';
+    else if (hostSrc.includes('ibps')) admitUrl = 'https://ibpsonline.ibps.in';
+    else if (hostSrc.includes('esb.mp.gov.in') || hostSrc.includes('mpesb')) admitUrl = 'https://esb.mp.gov.in/e_default.html';
     else if (hostSrc.includes('bseh.org.in') || hostSrc.includes('htet')) admitUrl = 'https://htet.eapplynow.com';
     else if (hostSrc.includes('rajasthan.gov.in')) admitUrl = 'https://sso.rajasthan.gov.in';
     else if (hostSrc.includes('bsf.gov.in')) admitUrl = 'https://rectt.bsf.gov.in';
-    else if (hostSrc.includes('indianrailways.gov.in') || hostSrc.includes('rrbapply')) admitUrl = 'https://www.rrbapply.gov.in';
+    else if (hostSrc.includes('indianrailways.gov.in') || hostSrc.includes('rrbapply') || hostSrc.includes('rrb')) admitUrl = 'https://www.rrbapply.gov.in';
+    else admitUrl = applyUrl;
   }
   const pageUrl = `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(id)}`;
   const desc = item.description || `${title} — ${org}. Check Official Notification, Last Date (${lastDate}), Eligibility, Application Fee & Direct Official Portal Link on Pradeep Sarkari News.`;
