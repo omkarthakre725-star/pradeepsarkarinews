@@ -463,6 +463,14 @@ function getGovtPriorityTier(item) {
     } else {
       pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
     }
+  } else if (!searchQuery && (categoryType === 'answer-key' || categoryType === 'syllabus' || categoryType === 'admission')) {
+    const maxItems = 4;
+    if (activeItems.length >= maxItems) {
+      activeItems.length = maxItems;
+      pastItems.length = 0;
+    } else {
+      pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
+    }
   }
 
   let finalHtml = '';

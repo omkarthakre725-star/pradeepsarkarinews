@@ -872,6 +872,10 @@ button {
   flex-grow: 1;
 }
 
+#services .col-list li:nth-child(n+5) {
+  display: none;
+}
+
 .col-item {
   border-bottom: 1px solid var(--border-color);
   padding: 10px 14px;
