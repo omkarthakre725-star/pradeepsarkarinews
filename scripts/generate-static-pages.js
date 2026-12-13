@@ -50,8 +50,21 @@ function renderJobPageHtml(item) {
   const totalVacancy = item.totalVacancy || 'Check Official Notification';
   const qual = item.qualification || 'Refer to official notification';
   const age = item.ageLimit || 'As per official rules';
-  const applyUrl = item.applyLink || (item.links && item.links[0] && item.links[0].url) || item.officialWebsite || 'https://india.gov.in';
-  const officialUrl = item.officialWebsite || applyUrl;
+  const officialUrl = item.officialWebsite || item.applyLink || 'https://india.gov.in';
+  let applyUrl = item.applyLink || (item.links && item.links.find(l => /apply|आवेदन|registration|online/i.test(l.title || ''))?.url) || (item.links && item.links[0] && item.links[0].url) || officialUrl;
+  if (!applyUrl || applyUrl === officialUrl) {
+    const aSrc = (officialUrl + ' ' + applyUrl + ' ' + title).toLowerCase();
+    if (aSrc.includes('ssc.gov.in') || aSrc.includes('ssc ')) applyUrl = 'https://ssc.gov.in/login';
+    else if (aSrc.includes('upsc.gov.in') || aSrc.includes('upsconline') || aSrc.includes('upsc ')) applyUrl = 'https://upsconline.nic.in';
+    else if (aSrc.includes('indianrailways.gov.in') || aSrc.includes('rrbapply') || aSrc.includes('rrb')) applyUrl = 'https://www.rrbapply.gov.in';
+    else if (aSrc.includes('ibps')) applyUrl = 'https://ibpsonline.ibps.in';
+    else if (aSrc.includes('nta.nic.in') || aSrc.includes('ugc net') || aSrc.includes('csir')) applyUrl = 'https://examinationservices.nic.in';
+    else if (aSrc.includes('esb.mp.gov.in') || aSrc.includes('mpesb')) applyUrl = 'https://esb.mp.gov.in/e_default.html';
+    else if (aSrc.includes('rajasthan.gov.in')) applyUrl = 'https://sso.rajasthan.gov.in';
+    else if (aSrc.includes('bsf.gov.in')) applyUrl = 'https://rectt.bsf.gov.in';
+    else if (aSrc.includes('upsssc')) applyUrl = 'https://upsssc.gov.in/AllNotifications.aspx';
+    else if (aSrc.includes('uppsc')) applyUrl = 'https://uppsc.up.nic.in/CandidatePages/Notifications.aspx';
+  }
   let admitUrl = item.admitCardLink || (item.links && item.links.find(l => /admit|एडमिट|city|hall/i.test(l.title || ''))?.url) || '';
   if (!admitUrl || admitUrl === officialUrl || admitUrl === applyUrl) {
     const hostSrc = (officialUrl + ' ' + applyUrl + ' ' + title).toLowerCase();
