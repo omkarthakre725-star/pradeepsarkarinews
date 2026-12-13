@@ -249,6 +249,7 @@ function renderJobPageHtml(item) {
           <div style="text-align:left;line-height:1.3;">
             <div style="font-weight:800;letter-spacing:0.5px;">PRADEEP THAKRE</div>
             <div style="font-size:0.76rem;font-weight:700;color:#4ade80;">Founder &amp; Owner</div>
+            <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem;color:#93c5fd;text-decoration:none;font-weight:600;"><i class="fab fa-instagram"></i> @pradeep__thakre_</a>
           </div>
         </div>
         <div>© 2026-27 <strong>Pradeep Sarkari News</strong> • <a href="/about">About</a> • <a href="/privacy-policy">Privacy Policy</a> • <a href="/terms">Terms</a> • <a href="/disclaimer">Disclaimer</a> • <a href="/contact">Contact</a></div>
