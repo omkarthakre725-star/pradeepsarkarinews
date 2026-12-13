@@ -104,7 +104,7 @@ function renderJobPageHtml(item) {
       "@type": "Article",
       "headline": title,
       "description": desc,
-      "author": { "@type": "Organization", "name": "Pradeep Sarkari News Editorial Desk" },
+      "author": { "@type": "Person", "name": "Pradeep Thakre", "url": "https://pradeepsarkarinews.com/about" },
       "publisher": { "@type": "Organization", "name": "Pradeep Sarkari News", "url": "https://pradeepsarkarinews.com/" }
     }
   ]);
@@ -285,6 +285,13 @@ function uniqueGuideHtml(item, portalHost, title, org, postDate, lastDate, total
   }
 
   return `<h2>${escapeHtml(title)} — संपादकीय विश्लेषण एवं मार्गदर्शिका (${escapeHtml(catLabel)})</h2>
+      <div style="display:flex;align-items:center;gap:14px;background:var(--bg-subtle);border:1px solid var(--border-color);border-radius:10px;padding:12px 16px;margin:12px 0 16px;">
+        <img src="/assets/pradeep-author.jpg" alt="Pradeep Thakre - Founder &amp; Chief Editor" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--primary-light);flex-shrink:0;">
+        <div style="font-size:0.86rem;line-height:1.5;color:var(--text-main);">
+          <div><strong>लेखक एवं संपादक: Pradeep Thakre</strong> (Founder, Pradeep Sarkari News)</div>
+          <div style="color:var(--text-muted);">यह संपादकीय विश्लेषण आधिकारिक पोर्टल <strong>${escapeHtml(portalHost)}</strong> से स्वयं सत्यापित करके मौलिक रूप से लिखा गया है (किसी अन्य वेबसाइट से कॉपी नहीं)।</div>
+        </div>
+      </div>
       <div style="font-size:0.94rem;line-height:1.85;color:var(--text-main);">
         ${introVariants[variant]}
         ${catBody}
