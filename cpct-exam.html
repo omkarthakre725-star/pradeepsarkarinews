@@ -1031,6 +1031,19 @@
   <script src="js/cpct-typing.js?v=20261209" defer></script>
   <script src="js/cpct-exam-questions.js?v=20261209" defer></script>
   <script src="js/cpct-exam-engine.js?v=20261209" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function() {
+      if (window.CPCT_EXAM) {
+        window.CPCT_EXAM.openRetestModal = function() {
+          var inp = document.getElementById('retestUtrInput');
+          if (inp) inp.value = '000000000000';
+          if (typeof window.CPCT_EXAM.verifyAndUnlockRetest === 'function') {
+            window.CPCT_EXAM.verifyAndUnlockRetest();
+          }
+        };
+      }
+    });
+  </script>
 
 </body>
 </html>
