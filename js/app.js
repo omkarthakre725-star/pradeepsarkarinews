@@ -462,16 +462,8 @@ function getGovtPriorityTier(item) {
     finalHtml += renderSingleItemHtml(item, false);
   });
 
-  // 2. Render Past / Expired Records at the BOTTOM with a clean separator
+  // 2. Render Past / Expired Records at the BOTTOM seamlessly
   if (pastItems.length > 0) {
-    if (activeItems.length > 0) {
-      finalHtml += `
-        <li class="past-records-header">
-          <i class="fas fa-history"></i>
-          <span>पूर्व भर्ती एवं पुराने विज्ञापन (Past / Archived Records - नीचे देखें)</span>
-        </li>
-      `;
-    }
     pastItems.forEach(item => {
       finalHtml += renderSingleItemHtml(item, true);
     });
