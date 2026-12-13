@@ -455,6 +455,16 @@ function getGovtPriorityTier(item) {
     return 0;
   });
 
+  if (!searchQuery && (categoryType === 'latest-jobs' || categoryType === 'admit-card' || categoryType === 'results')) {
+    const maxItems = 30;
+    if (activeItems.length >= maxItems) {
+      activeItems.length = maxItems;
+      pastItems.length = 0;
+    } else {
+      pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
+    }
+  }
+
   let finalHtml = '';
 
   // 1. Render Active Updates at the TOP
