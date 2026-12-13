@@ -58,7 +58,9 @@ function renderJobPageHtml(item) {
     else if (aSrc.includes('upsc.gov.in') || aSrc.includes('upsconline') || aSrc.includes('upsc ')) applyUrl = 'https://upsconline.nic.in';
     else if (aSrc.includes('indianrailways.gov.in') || aSrc.includes('rrbapply') || aSrc.includes('rrb')) applyUrl = 'https://www.rrbapply.gov.in';
     else if (aSrc.includes('ibps')) applyUrl = 'https://ibpsonline.ibps.in';
-    else if (aSrc.includes('nta.nic.in') || aSrc.includes('ugc net') || aSrc.includes('csir')) applyUrl = 'https://examinationservices.nic.in';
+    else if (aSrc.includes('ugc net') || aSrc.includes('ugcnet')) applyUrl = 'https://ugcnet.nta.ac.in/';
+    else if (aSrc.includes('csir')) applyUrl = 'https://csirnet.nta.ac.in/';
+    else if (aSrc.includes('nta.nic.in')) applyUrl = 'https://www.nta.ac.in/';
     else if (aSrc.includes('esb.mp.gov.in') || aSrc.includes('mpesb')) applyUrl = 'https://esb.mp.gov.in/e_default.html';
     else if (aSrc.includes('rajasthan.gov.in')) applyUrl = 'https://sso.rajasthan.gov.in';
     else if (aSrc.includes('bsf.gov.in')) applyUrl = 'https://rectt.bsf.gov.in';
@@ -68,7 +70,9 @@ function renderJobPageHtml(item) {
   let admitUrl = item.admitCardLink || (item.links && item.links.find(l => /admit|एडमिट|city|hall/i.test(l.title || ''))?.url) || '';
   if (!admitUrl || admitUrl === officialUrl || admitUrl === applyUrl) {
     const hostSrc = (officialUrl + ' ' + applyUrl + ' ' + title).toLowerCase();
-    if (hostSrc.includes('nta.nic.in') || hostSrc.includes('ugc net') || hostSrc.includes('csir')) admitUrl = 'https://examinationservices.nic.in';
+    if (hostSrc.includes('ugc net') || hostSrc.includes('ugcnet')) admitUrl = 'https://ugcnet.nta.ac.in/';
+    else if (hostSrc.includes('csir')) admitUrl = 'https://csirnet.nta.ac.in/';
+    else if (hostSrc.includes('nta.nic.in')) admitUrl = 'https://www.nta.ac.in/';
     else if (hostSrc.includes('ssc.gov.in') || hostSrc.includes('ssc ')) admitUrl = 'https://ssc.gov.in/login';
     else if (hostSrc.includes('upsc.gov.in') || hostSrc.includes('upsconline') || hostSrc.includes('upsc ')) admitUrl = 'https://upsconline.nic.in';
     else if (hostSrc.includes('uppsc')) admitUrl = 'https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard.aspx';
