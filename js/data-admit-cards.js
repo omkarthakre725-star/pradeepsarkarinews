@@ -47,8 +47,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "Master's Degree with 55% Marks (50% Reserved)",
       ageLimit: "JRF Max 30 Yrs, Assistant Professor No Age Limit",
-      applyLink: "https://examinationservices.nic.in",
-      admitCardLink: "https://examinationservices.nic.in",
+      applyLink: "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
+      admitCardLink: "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
       officialWebsite: "https://ugcnet.nta.nic.in",
       timelineHub: {
         admitCardRelease: "परीक्षा से 3-4 दिन पूर्व (10 दिसंबर 2026 से)",
@@ -401,8 +401,8 @@ SARKARI_DATA.admitCards = [
       badgeType: "hot",
       qualification: "M.Sc / Integrated BS-MS with 55% Marks",
       ageLimit: "JRF Max 30 Yrs, LS No Upper Age Limit",
-      applyLink: "https://examinationservices.nic.in",
-      admitCardLink: "https://examinationservices.nic.in",
+      applyLink: "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
+      admitCardLink: "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
       officialWebsite: "https://csirnet.nta.nic.in",
       timelineHub: {
         admitCardRelease: "परीक्षा से 4 दिन पूर्व (15 दिसंबर 2026 से)",
