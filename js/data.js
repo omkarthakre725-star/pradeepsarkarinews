@@ -833,7 +833,11 @@ const SARKARI_DATA = {
     { title: "Ayushman Bharat Health Card (PM-JAY) Check & Download", link: "https://beneficiary.nha.gov.in", tag: "Health Card" },
     { title: "Passport Seva Online Application & Appointment Status", link: "https://www.passportindia.gov.in", tag: "MEA India" },
     { title: "e-Shram Card Registration & UAN Update Portal", link: "https://eshram.gov.in", tag: "Labour Ministry" },
-    { title: "UMANG Unified Govt Services & PF Passbook Portal", link: "https://web.umang.gov.in", tag: "Digital India" }
+    { title: "UMANG Unified Govt Services & PF Passbook Portal", link: "https://web.umang.gov.in", tag: "Digital India" },
+    { title: "Ration Card Status, List & NFSA Portal", link: "https://nfsa.gov.in", tag: "Food & Civil Supplies" },
+    { title: "Driving Licence, RC Status & Parivahan Sewa", link: "https://parivahan.gov.in", tag: "Transport Ministry" },
+    { title: "EPFO Member Passbook & PF Claim Status", link: "https://passbook.epfindia.gov.in", tag: "EPFO India" },
+    { title: "PM Kisan Samman Nidhi Beneficiary Status & eKYC", link: "https://pmkisan.gov.in", tag: "Agriculture Ministry" }
   ]
 };
 
