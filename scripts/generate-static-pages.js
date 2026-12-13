@@ -70,7 +70,7 @@ function renderJobPageHtml(item) {
   let admitUrl = item.admitCardLink || (item.links && item.links.find(l => /admit|एडमिट|city|hall/i.test(l.title || ''))?.url) || '';
   if (!admitUrl || admitUrl === officialUrl || admitUrl === applyUrl) {
     const hostSrc = (officialUrl + ' ' + applyUrl + ' ' + title).toLowerCase();
-    if (hostSrc.includes('ugc net') || hostSrc.includes('ugcnet')) admitUrl = 'https://ugcnet.nta.ac.in/';
+    if (hostSrc.includes('ugc net') || hostSrc.includes('ugcnet')) admitUrl = 'https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=';
     else if (hostSrc.includes('csir')) admitUrl = 'https://csirnet.nta.ac.in/';
     else if (hostSrc.includes('nta.nic.in')) admitUrl = 'https://www.nta.ac.in/';
     else if (hostSrc.includes('ssc.gov.in') || hostSrc.includes('ssc ')) admitUrl = 'https://ssc.gov.in/login';
