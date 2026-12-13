@@ -870,6 +870,8 @@ button {
   display: flex;
   flex-direction: column;
   flex-grow: 1;
+  max-height: 680px;
+  overflow-y: auto;
 }
 
 .col-item {
