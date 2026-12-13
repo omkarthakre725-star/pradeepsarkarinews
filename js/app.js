@@ -455,6 +455,11 @@ function getGovtPriorityTier(item) {
     return 0;
   });
 
+  if (categoryType === 'latest-jobs') {
+    const isDept = (it) => /\b(ldce|departmental)\b/i.test((it.title || '') + ' ' + (it.shortTitle || '') + ' ' + (it.id || ''));
+    activeItems.sort((a, b) => (isDept(a) ? 1 : 0) - (isDept(b) ? 1 : 0));
+  }
+
   if (!searchQuery && (categoryType === 'latest-jobs' || categoryType === 'admit-card' || categoryType === 'results')) {
     const maxItems = 30;
     if (activeItems.length >= maxItems) {
