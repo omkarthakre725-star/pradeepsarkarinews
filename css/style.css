@@ -876,6 +876,10 @@ button {
   display: none;
 }
 
+#hotHighlightsGrid > *:nth-child(n+9) {
+  display: none !important;
+}
+
 .col-item {
   border-bottom: 1px solid var(--border-color);
   padding: 10px 14px;
