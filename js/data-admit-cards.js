@@ -34,6 +34,26 @@
 
 SARKARI_DATA.admitCards = [
     {
+      id: "ctet-dec-2026-admit-card",
+      title: "CBSE CTET December 2026 Exam City Slip & Admit Card",
+      shortTitle: "CBSE CTET Dec 2026 Admit Card & City Slip (Out)",
+      category: "admit-card",
+      organization: "Central Board of Secondary Education (CBSE)",
+      postDate: "14 Dec 2026",
+      lastDate: "Exam: Dec 2026",
+      isOpen: true,
+      totalVacancy: "Paper-1 (PRT) & Paper-2 (TGT)",
+      badge: "Admit Card",
+      badgeType: "hot",
+      qualification: "D.El.Ed / B.Ed Qualified",
+      ageLimit: "No Upper Age Limit",
+      applyLink: "https://ctet.nic.in",
+      admitCardLink: "https://ctet.nic.in",
+      officialWebsite: "https://ctet.nic.in",
+      description: "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE) द्वारा सीटेट दिसंबर 2026 परीक्षा की एग्जाम सिटी स्लिप और एडमिट कार्ड आधिकारिक पोर्टल ctet.nic.in पर जारी किए गए हैं।",
+      links: [{ title: "CTET Admit Card डाउनलोड करें", url: "https://ctet.nic.in", type: "primary" }]
+    },
+    {
       id: "ugc-net-dec-2026-admit",
       title: "NTA UGC NET December 2026 Exam Schedule, City Intimation Slip & Admit Card",
       shortTitle: "NTA UGC NET Dec 2026 Exam (14-18 & 21 Dec 2026)",

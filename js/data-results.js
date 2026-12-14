@@ -34,6 +34,25 @@
 
 SARKARI_DATA.results = [
     {
+      id: "ibps-rrb-po-prelims-result-2026",
+      title: "IBPS RRB Officer Scale-I (PO) Prelims Result & Scorecard 2026",
+      shortTitle: "IBPS RRB PO Prelims Result 2026 (Declared)",
+      category: "results",
+      organization: "Institute of Banking Personnel Selection (IBPS)",
+      postDate: "14 Dec 2026",
+      lastDate: "Result Declared: 14 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Officer Scale-I (PO) Posts",
+      badge: "Result Out",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree",
+      ageLimit: "18 to 30 Years",
+      applyLink: "https://ibpsonline.ibps.in",
+      officialWebsite: "https://www.ibps.in",
+      description: "बैंकिंग कार्मिक चयन संस्थान (IBPS) द्वारा आरआरबी ऑफिसर स्केल-I (PO) प्रारंभिक परीक्षा 2026 का परिणाम एवं स्कोरकार्ड जारी कर दिया गया है।",
+      links: [{ title: "IBPS RRB PO Result देखें", url: "https://ibpsonline.ibps.in", type: "primary" }]
+    },
+    {
       id: "upsssc-excise-constable-result-2026",
       title: "UPSSSC Excise Constable (आबकारी सिपाही) 2026 Official Result & Physical Eligibility List",
       shortTitle: "UPSSSC Excise Constable 2026 Result Declared",
