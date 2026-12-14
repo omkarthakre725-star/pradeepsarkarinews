@@ -403,7 +403,20 @@ function run() {
     changefreq: 'daily',
     priority: '0.9'
   }));
-  const allUrls = [...staticPages, ...jobUrls];
+  let liveUrls = [];
+  const liveJsonPath = path.join(ROOT_DIR, 'live_updates.json');
+  if (fs.existsSync(liveJsonPath)) {
+    try {
+      const liveData = JSON.parse(fs.readFileSync(liveJsonPath, 'utf8'));
+      const liveArr = Array.isArray(liveData) ? liveData : (liveData.items || []);
+      liveUrls = liveArr.filter(x => x && x.id).slice(0, 90).map(x => ({
+        loc: `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(x.id)}`,
+        changefreq: 'daily',
+        priority: '0.8'
+      }));
+    } catch (e) {}
+  }
+  const allUrls = [...staticPages, ...jobUrls, ...liveUrls];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
     allUrls.map(u => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`).join('\n')
   }\n</urlset>\n`;
