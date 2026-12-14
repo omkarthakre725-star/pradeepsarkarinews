@@ -138,7 +138,7 @@ function renderJobPageHtml(item) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-adsense-account" content="ca-pub-1343125613058746">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746" crossorigin="anonymous"></script>
-  <title>${escapeHtml(title)} – Apply Online, Last Date, Eligibility &amp; Notification PDF | Pradeep Sarkari News</title>
+  <title>${escapeHtml(title)} – Direct Link, Last Date (${escapeHtml(lastDate)}), Eligibility &amp; PDF | Pradeep Sarkari News</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="description" content="${escapeHtml(desc)}">
   <link rel="canonical" href="${pageUrl}">
