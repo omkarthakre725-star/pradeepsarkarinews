@@ -457,7 +457,8 @@ function getGovtPriorityTier(item) {
 
   if (categoryType === 'latest-jobs') {
     const isDept = (it) => /\b(ldce|departmental)\b/i.test((it.title || '') + ' ' + (it.shortTitle || '') + ' ' + (it.id || ''));
-    activeItems.sort((a, b) => (isDept(a) ? 1 : 0) - (isDept(b) ? 1 : 0));
+    const rank = (it) => (it.isPrivate ? 2 : (isDept(it) ? 1 : 0));
+    activeItems.sort((a, b) => rank(a) - rank(b));
   }
 
   if (!searchQuery && (categoryType === 'latest-jobs' || categoryType === 'admit-card' || categoryType === 'results')) {
