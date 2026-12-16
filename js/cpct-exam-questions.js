@@ -10,76 +10,76 @@ const CPCT_EXAM_QUESTIONS = [
     "id": "cpct_01",
     "section": "Computer Proficiency",
     "sectionHindi": "कंप्यूटर दक्षता",
-    "question": "MS Word में किसी चयनित टेक्स्ट को सुपरस्क्रिप्ट (Superscript जैसे x²) करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
-    "questionEn": "Which shortcut key is used in MS Word to make selected text Superscript (e.g., x²)?",
+    "question": "OSI मॉडल की किस लेयर पर 'ARP (Address Resolution Protocol)' और 'ICMP' जैसे प्रोटोकॉल कार्य करते हैं तथा राउटिंग टेबल के आधार पर पैकेट अग्रेषित होते हैं?",
+    "questionEn": "At which layer of the OSI model do protocols like ARP and ICMP operate and forward packets based on routing tables?",
     "options": {
-      "A": "Ctrl + Alt + =",
-      "B": "Ctrl + =",
-      "C": "Shift + Alt + =",
-      "D": "Ctrl + Shift + ="
+      "A": "डेटा लिंक लेयर (Layer 2)",
+      "B": "नेटवर्क लेयर (Layer 3)",
+      "C": "ट्रांसपोर्ट लेयर (Layer 4)",
+      "D": "सेशन लेयर (Layer 5)"
     },
-    "correct": "D",
-    "explanation": "MS Word में 'Ctrl + Shift + =' सुपरस्क्रिप्ट (Superscript) के लिए तथा 'Ctrl + =' सबस्क्रिप्ट (Subscript) के लिए उपयोग होता है।"
+    "correct": "B",
+    "explanation": "नेटवर्क लेयर (Layer 3) तार्किक एड्रेसिंग (IP) और राउटिंग के लिए जिम्मेदार है; ICMP इसी लेयर पर कार्य करता है जबकि ARP Layer 2 और Layer 3 के मध्य IP-से-MAC मैपिंग करता है।"
   },
   {
     "id": "cpct_02",
     "section": "Computer Proficiency",
     "sectionHindi": "कंप्यूटर दक्षता",
-    "question": "MS Excel 2019/365 में किसी वर्कशीट में कुल कितनी पंक्तियाँ (Rows) और कॉलम (Columns) होते हैं?",
-    "questionEn": "In MS Excel 2019/365, how many total Rows and Columns are there in a single worksheet?",
+    "question": "MS Excel में यदि किसी रेंज A1:A5 में मान {10, 20, 30, 40, 50} हैं, तो सूत्र =INDEX(A1:A5, MATCH(35, A1:A5, 1)) का आउटपुट क्या होगा?",
+    "questionEn": "In MS Excel, if range A1:A5 contains {10, 20, 30, 40, 50}, what will be the output of =INDEX(A1:A5, MATCH(35, A1:A5, 1))?",
     "options": {
-      "A": "5,24,288 पंक्तियाँ और 8,192 कॉलम",
-      "B": "10,00,000 पंक्तियाँ और 10,000 कॉलम",
-      "C": "10,48,576 पंक्तियाँ और 16,384 कॉलम",
-      "D": "65,536 पंक्तियाँ और 256 कॉलम"
+      "A": "#N/A त्रुटि",
+      "B": "40",
+      "C": "30",
+      "D": "3"
     },
     "correct": "C",
-    "explanation": "Excel 2007 और बाद के सभी संस्करणों में अधिकतम 10,48,576 पंक्तियाँ (Rows) और 16,384 कॉलम (XFD तक) होते हैं।"
+    "explanation": "MATCH में match_type = 1 आरोही क्रम में 35 से कम या बराबर सबसे बड़ा मान (30, स्थिति 3) खोजता है, और INDEX उसे 30 लौटाता है।"
   },
   {
     "id": "cpct_03",
     "section": "Computer Proficiency",
     "sectionHindi": "कंप्यूटर दक्षता",
-    "question": "कंप्यूटर की मुख्य मेमोरी (Primary Memory) के संदर्भ में RAM किस प्रकार की मेमोरी है?",
-    "questionEn": "In the context of computer primary memory, what type of memory is RAM?",
+    "question": "ऑपरेटिंग सिस्टम में 'Thrashing (थ्रैशिंग)' की स्थिति कब उत्पन्न होती है?",
+    "questionEn": "When does the condition of 'Thrashing' occur in an Operating System?",
     "options": {
-      "A": "गैर-परिवर्तनशील (Non-Volatile Memory)",
-      "B": "स्थायी ऑप्टिकल मेमोरी (Permanent Optical Memory)",
-      "C": "द्वितीयक मेमोरी (Secondary Storage)",
-      "D": "परिवर्तनशील (Volatile Memory - बिजली बंद होते ही डेटा नष्ट)"
+      "A": "जब CPU क्लॉक स्पीड ओवरक्लॉक हो जाती है",
+      "B": "जब सिस्टम निष्पादन के बजाय अत्यधिक पेजिंग (Page Swapping) में समय व्यतीत करता है",
+      "C": "जब हार्ड डिस्क का MBR सेक्टर करप्ट हो जाता है",
+      "D": "जब L1 और L2 कैश मेमोरी समान डेटा रखती हैं"
     },
-    "correct": "D",
-    "explanation": "RAM (Random Access Memory) एक वोलेटाइल (अस्थायी) मेमोरी है, जिसमें कंप्यूटर बंद होते ही डेटा समाप्त हो जाता है।"
+    "correct": "B",
+    "explanation": "वर्चुअल मेमोरी में अत्यधिक पेज फॉल्ट के कारण जब OS लगातार RAM और डिस्क के बीच पेज स्वैप करता रहता है और वास्तविक CPU उपयोग गिर जाता है, तो उसे Thrashing कहते हैं।"
   },
   {
     "id": "cpct_04",
     "section": "Computer Proficiency",
     "sectionHindi": "कंप्यूटर दक्षता",
-    "question": "MS PowerPoint में पहली स्लाइड से स्लाइड शो आरंभ करने के लिए कौन-सी फंक्शन कुंजी (Function Key) दबाई जाती है?",
-    "questionEn": "Which function key is pressed to start a Slide Show from the beginning in MS PowerPoint?",
+    "question": "MS Word में एक ही डॉक्यूमेंट के भीतर कुछ पृष्ठों को Portrait और कुछ पृष्ठों को Landscape ओरिएंटेशन देने के लिए किसका उपयोग आवश्यक है?",
+    "questionEn": "In MS Word, what must be inserted to apply Portrait orientation to some pages and Landscape to others within the same document?",
     "options": {
-      "A": "Shift + F5",
-      "B": "F7",
-      "C": "F5",
-      "D": "F11"
+      "A": "Page Break (Ctrl + Enter)",
+      "B": "Column Break",
+      "C": "Next Page Section Break",
+      "D": "Text Wrapping Break"
     },
     "correct": "C",
-    "explanation": "MS PowerPoint में आरंभ से स्लाइड शो चलाने के लिए F5 तथा वर्तमान (Current) स्लाइड से शुरू करने के लिए 'Shift + F5' दबाया जाता है।"
+    "explanation": "MS Word में प्रत्येक सेक्शन के लिए अलग पेज लेआउट/ओरिएंटेशन सेट करने हेतु Layout → Breaks → Section Breaks (Next Page) का उपयोग करना अनिवार्य होता है।"
   },
   {
     "id": "cpct_05",
     "section": "Computer Proficiency",
     "sectionHindi": "कंप्यूटर दक्षता",
-    "question": "विंडोज 10/11 में खुले हुए सभी प्रोग्रामों को तुरंत मिनिमाइज करके डेस्कटॉप देखने की शॉर्टकट कुंजी क्या है?",
-    "questionEn": "What is the shortcut key in Windows 10/11 to minimize all open windows and show the Desktop?",
+    "question": "TCP और UDP प्रोटोकॉल के संदर्भ में, क्रमशः तीन-तरफ़ा हैंडशेक (3-Way Handshake) और कनेक्शनलेस (Connectionless) ट्रांसमिशन के पोर्ट युग्म (HTTPS : DNS) क्या हैं?",
+    "questionEn": "In the context of TCP and UDP, what are the standard port numbers for HTTPS and DNS respectively?",
     "options": {
-      "A": "Ctrl + Alt + Del",
-      "B": "Alt + F4",
-      "C": "Shift + Windows Key + Tab",
-      "D": "Windows Key + D"
+      "A": "80 और 25",
+      "B": "443 और 53",
+      "C": "22 और 110",
+      "D": "443 और 21"
     },
-    "correct": "D",
-    "explanation": "Windows Key + D तुरंत सभी विंडो को छोटा करके डेस्कटॉप प्रदर्शित करता है।"
+    "correct": "B",
+    "explanation": "HTTPS सुरक्षित संचार के लिए TCP पोर्ट 443 का उपयोग करता है, जबकि DNS क्वेरी मुख्यतः UDP (व ज़ोन ट्रांसफर हेतु TCP) पोर्ट 53 पर कार्य करती है।"
   },
   {
     "id": "cpct_06",
