@@ -35,6 +35,26 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "bank-of-maharashtra-go-500-2026",
+      title: "Bank of Maharashtra Generalist Officers (Scale II & III) Recruitment 2026 (500 Posts)",
+      shortTitle: "Bank of Maharashtra Generalist Officer 2026 (500 Posts • Last: 31 Dec)",
+      category: "latest-jobs",
+      organization: "Bank of Maharashtra (Public Sector Bank)",
+      postDate: "16 Dec 2026",
+      startDate: "16 Dec 2026",
+      lastDate: "31 Dec 2026",
+      isOpen: true,
+      totalVacancy: "500 Generalist Officer Posts",
+      badge: "New",
+      badgeType: "new",
+      qualification: "Bachelor's Degree with 60% Marks (55% SC/ST/OBC/PwBD)",
+      ageLimit: "22 to 38 Years",
+      applyLink: "https://bankofmaharashtra.in/current-openings",
+      officialWebsite: "https://bankofmaharashtra.in",
+      description: "बैंक ऑफ महाराष्ट्र (Bank of Maharashtra) द्वारा जनरलिस्ट ऑफिसर के 500 पदों पर भर्ती हेतु ऑनलाइन आवेदन 16 दिसंबर से 31 दिसंबर 2026 तक आमंत्रित किए गए हैं।",
+      links: [{ title: "Bank of Maharashtra Apply Online", url: "https://bankofmaharashtra.in/current-openings", type: "primary" }]
+    },
+    {
       id: "infosys-bpm-fresher-drive-2026",
       title: "Infosys BPM Fresher Recruitment Drive 2026 (Process Executive / Data Roles)",
       shortTitle: "Infosys BPM Fresher Bharti 2026 (Graduate • Private Job)",

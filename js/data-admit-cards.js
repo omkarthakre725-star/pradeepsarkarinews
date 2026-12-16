@@ -34,6 +34,26 @@
 
 SARKARI_DATA.admitCards = [
     {
+      id: "upsssc-auditor-mains-2026-admit-card",
+      title: "UPSSSC Auditor & Assistant Accountant Main Exam Admit Card 2026",
+      shortTitle: "UPSSSC Auditor Mains Admit Card 2026 (Exam: 20 Dec)",
+      category: "admit-card",
+      organization: "UPSSSC Lucknow",
+      postDate: "16 Dec 2026",
+      lastDate: "Exam Date: 20 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Auditor & Assistant Accountant Mains",
+      badge: "Admit Card",
+      badgeType: "hot",
+      qualification: "PET Qualified Candidates",
+      ageLimit: "As per UPSSSC Rules",
+      applyLink: "https://upsssc.gov.in/Online_App/AdmitCard.aspx",
+      admitCardLink: "https://upsssc.gov.in/Online_App/AdmitCard.aspx",
+      officialWebsite: "https://upsssc.gov.in",
+      description: "UPSSSC द्वारा ऑडिटर एवं असिस्टेंट अकाउंटेंट मुख्य परीक्षा (20 दिसंबर 2026) के एडमिट कार्ड 16 दिसंबर 2026 को आधिकारिक पोर्टल upsssc.gov.in पर जारी कर दिए गए हैं।",
+      links: [{ title: "UPSSSC Admit Card डाउनलोड करें", url: "https://upsssc.gov.in/Online_App/AdmitCard.aspx", type: "primary" }]
+    },
+    {
       id: "ctet-dec-2026-admit-card",
       title: "CBSE CTET December 2026 Exam City Slip & Admit Card",
       shortTitle: "CBSE CTET Dec 2026 Admit Card & City Slip (Out)",

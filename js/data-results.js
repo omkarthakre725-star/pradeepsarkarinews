@@ -34,6 +34,25 @@
 
 SARKARI_DATA.results = [
     {
+      id: "rrb-alp-final-result-2026",
+      title: "Railway RRB ALP Final Result & CBAT Scorecard 2026 (CEN 01/2025)",
+      shortTitle: "RRB ALP Final Result 2026 Declared (16 Dec)",
+      category: "results",
+      organization: "Railway Recruitment Board (RRB)",
+      postDate: "16 Dec 2026",
+      lastDate: "Result Declared: 16 Dec 2026",
+      isOpen: true,
+      totalVacancy: "Assistant Loco Pilot (ALP) DV & Medical List",
+      badge: "Result Out",
+      badgeType: "hot",
+      qualification: "10th + ITI / Diploma",
+      ageLimit: "18 to 33 Years",
+      applyLink: "https://www.rrbapply.gov.in",
+      officialWebsite: "https://indianrailways.gov.in",
+      description: "रेलवे भर्ती बोर्ड (RRB) द्वारा असिस्टेंट लोको पायलट (ALP CEN 01/2025) का ज़ोन-वार फाइनल रिजल्ट और CBAT स्कोरकार्ड 16 दिसंबर 2026 को जारी कर दिया गया है।",
+      links: [{ title: "RRB ALP Final Result देखें", url: "https://www.rrbapply.gov.in", type: "primary" }]
+    },
+    {
       id: "ibps-rrb-po-prelims-result-2026",
       title: "IBPS RRB Officer Scale-I (PO) Prelims Result & Scorecard 2026",
       shortTitle: "IBPS RRB PO Prelims Result 2026 (Declared)",
