@@ -1037,7 +1037,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${(j.category !== 'notifications' && !String(j.id).startsWith('psn-')) ? '/jobs/' + encodeURIComponent(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>
