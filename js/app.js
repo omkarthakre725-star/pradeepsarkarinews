@@ -3,6 +3,14 @@
  * Modern, Clean, Fast & High Performance
  */
 
+function getDirectJobUrl(id, category) {
+  const sid = String(id || '');
+  if (sid && !sid.startsWith('psn-') && category !== 'notifications') {
+    return '/jobs/' + encodeURIComponent(sid);
+  }
+  return '/job-details?id=' + encodeURIComponent(sid);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   renderBreakingNews();
@@ -136,7 +144,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="${getDirectJobUrl(item.id, item.category)}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -536,7 +544,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item" id="item-${item.id}">
       <span class="item-bullet">➤</span>
       <div class="item-content">
-        <a class="item-link" href="/job-details?id=${item.id}">
+        <a class="item-link" href="${getDirectJobUrl(item.id, item.category)}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -728,7 +736,7 @@ function setupModal() {
 
 function openJobDetailModal(id) {
   // Direct navigation without popup
-  window.location.href = `/job-details?id=${encodeURIComponent(id)}`;
+  window.location.href = getDirectJobUrl(id);
 }
 
 function closeJobDetailModal() {
@@ -829,7 +837,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="${getDirectJobUrl(item.id, item.category)}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
