@@ -5,7 +5,7 @@
 
 function getDirectJobUrl(id, category) {
   const sid = String(id || '');
-  if (sid && !sid.startsWith('psn-') && category !== 'notifications') {
+  if (sid && category !== 'notifications') {
     return '/jobs/' + encodeURIComponent(sid);
   }
   return '/job-details?id=' + encodeURIComponent(sid);

@@ -182,7 +182,7 @@ function renderJobPageHtml(item) {
         <a href="/about" class="col-action-btn" style="padding:8px 14px;">About</a>
         <a href="/privacy-policy" class="col-action-btn" style="padding:8px 14px;">Privacy</a>
         <a href="/contact" class="col-action-btn" style="padding:8px 14px;">Contact</a>
-        <a href="/job-details?id=${encodeURIComponent(id)}" class="col-action-btn" style="padding:8px 14px;"><i class="fas fa-tools"></i> Tools View</a>
+        <a href="/all-jobs" class="col-action-btn" style="padding:8px 14px;"><i class="fas fa-list"></i> All Jobs</a>
       </nav>
     </div>
   </header>
@@ -398,6 +398,7 @@ function run() {
     { loc: 'https://pradeepsarkarinews.com/terms', changefreq: 'monthly', priority: '0.6' },
     { loc: 'https://pradeepsarkarinews.com/disclaimer', changefreq: 'monthly', priority: '0.6' }
   ];
+  const seenIds = new Set(items.map(it => it.id));
   const jobUrls = items.map(it => ({
     loc: `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(it.id)}`,
     changefreq: 'daily',
@@ -409,11 +410,16 @@ function run() {
     try {
       const liveData = JSON.parse(fs.readFileSync(liveJsonPath, 'utf8'));
       const liveArr = Array.isArray(liveData) ? liveData : (liveData.items || []);
-      liveUrls = liveArr.filter(x => x && x.id).slice(0, 90).map(x => ({
-        loc: `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(x.id)}`,
-        changefreq: 'daily',
-        priority: '0.8'
-      }));
+      for (const x of liveArr.slice(0, 90)) {
+        if (!x || !x.id || seenIds.has(x.id)) continue;
+        seenIds.add(x.id);
+        fs.writeFileSync(path.join(JOBS_DIR, `${x.id}.html`), renderJobPageHtml(x), 'utf8');
+        liveUrls.push({
+          loc: `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(x.id)}`,
+          changefreq: 'daily',
+          priority: '0.8'
+        });
+      }
     } catch (e) {}
   }
   const allUrls = [...staticPages, ...jobUrls, ...liveUrls];
