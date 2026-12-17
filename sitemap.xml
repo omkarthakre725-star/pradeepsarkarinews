@@ -1710,4 +1710,16 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://pradeepsarkarinews.com/job-details?id=psn-rrbstationmasterexamdate2026</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pradeepsarkarinews.com/job-details?id=psn-railwaystationmasterexamdate</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
