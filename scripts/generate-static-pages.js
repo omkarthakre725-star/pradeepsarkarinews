@@ -86,10 +86,11 @@ function renderJobPageHtml(item) {
     else admitUrl = applyUrl;
   }
   const pageUrl = `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(id)}`;
-  const desc = item.description || `${title} — ${org}. Check Official Notification, Last Date (${lastDate}), Eligibility, Application Fee & Direct Official Portal Link on Pradeep Sarkari News.`;
-
   let portalHost = officialUrl;
   try { portalHost = new URL(officialUrl).hostname.replace(/^www\./, ''); } catch (e) {}
+  const desc = item.description || `${title} — ${org}. Check Official Notification, Last Date (${lastDate}), Eligibility, Application Fee & Direct Official Portal Link on Pradeep Sarkari News.`;
+  const seoSnippet = `${item.shortTitle || title} (${totalVacancy}, ${lastDate}). Official Notification, Eligibility & Direct Link at ${portalHost}.`;
+  const metaDesc = seoSnippet.length > 160 ? seoSnippet.slice(0, 157) + '...' : seoSnippet;
 
   const datesHtml = Array.isArray(item.importantDates) && item.importantDates.length > 0
     ? item.importantDates.map(d => `<tr><td><strong>${escapeHtml(d.label)}</strong></td><td>${escapeHtml(d.value)}</td></tr>`).join('')
@@ -140,11 +141,13 @@ function renderJobPageHtml(item) {
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746" crossorigin="anonymous"></script>
   <title>${escapeHtml(item.shortTitle || title)} – Direct Link &amp; Notification | Pradeep Sarkari News</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <meta name="description" content="${escapeHtml(desc)}">
+  <meta name="description" content="${escapeHtml(metaDesc)}">
+  <meta name="keywords" content="${escapeHtml(item.shortTitle || title)}, ${escapeHtml(org)}, Sarkari Result, Pradeep Sarkari News, Official Direct Link">
+  <meta name="author" content="Pradeep Thakre">
   <link rel="canonical" href="${pageUrl}">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="${escapeHtml(title)}">
-  <meta property="og:description" content="${escapeHtml(desc)}">
+  <meta property="og:title" content="${escapeHtml(item.shortTitle || title)} – Direct Link">
+  <meta property="og:description" content="${escapeHtml(metaDesc)}">
   <meta property="og:url" content="${pageUrl}">
   <meta property="og:image" content="https://pradeepsarkarinews.com/assets/icons/icon-512.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
