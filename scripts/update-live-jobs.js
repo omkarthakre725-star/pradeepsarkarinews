@@ -364,12 +364,12 @@ async function run() {
     const todayIso = getTodayIST().toISOString().slice(0, 10);
     const smOrig = fs.readFileSync(sitemapPath, 'utf8');
     let smNew = smOrig.replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, `<lastmod>${todayIso}</lastmod>`);
-    const existingSmIds = new Set([...smNew.matchAll(/\?id=([^<]+)/g)].map(m => m[1]));
+    const existingSmIds = new Set([...smNew.matchAll(/\/jobs\/([^<]+)/g)].map(m => decodeURIComponent(m[1])));
     const newEntries = [];
     for (const item of finalList) {
       if (item.id && !existingSmIds.has(item.id)) {
         existingSmIds.add(item.id);
-        newEntries.push(`  <url>\n    <loc>https://pradeepsarkarinews.com/job-details?id=${item.id}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`);
+        newEntries.push(`  <url>\n    <loc>https://pradeepsarkarinews.com/jobs/${encodeURIComponent(item.id)}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`);
       }
     }
     if (newEntries.length > 0) {

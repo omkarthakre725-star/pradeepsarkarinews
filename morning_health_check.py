@@ -170,7 +170,7 @@ try {{
       }}
     }};
     vm.runInNewContext(tCode + ';this.getDailyCBTExam = getDailyCBTExam;', fakeCtx);
-    const cats = {{ defence: 75, ssc: 60, railway: 60, police: 60, banking: 60 }};
+    const cats = {{ defence: 75, ssc: 60, railway: 60, police: 60, bank: 60 }};
     const out = {{}};
     for (const [cat, expectedCount] of Object.entries(cats)) {{
       const ex = fakeCtx.getDailyCBTExam(cat, 0);

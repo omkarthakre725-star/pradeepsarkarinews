@@ -34,6 +34,9 @@ jobs:
       - name: Fetch Latest Govt Jobs, Results & Admit Cards
         run: node scripts/update-live-jobs.js
 
+      - name: Regenerate Static Job Pages & Sitemap
+        run: node scripts/generate-static-pages.js
+
       - name: Broadcast New Alerts to Telegram Channel
         run: python telegram_alert.py 5
 
@@ -41,5 +44,5 @@ jobs:
         run: |
           git config --local user.email "bot@pradeepsarkarinews.com"
           git config --local user.name "PSN Auto-Updater Bot"
-          git add live_updates.json android-app/app/src/main/assets/www/live_updates.json sent_telegram_posts.json js/data-latest-jobs.js sitemap.xml
+          git add live_updates.json android-app/app/src/main/assets/www/live_updates.json sent_telegram_posts.json js/data-latest-jobs.js index.html jobs/ sitemap.xml
           git diff --quiet && git diff --staged --quiet || (git commit -m "⚡ Auto-sync latest govt jobs, dates & sitemap" && git push)

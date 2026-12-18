@@ -65,23 +65,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "iocl-apprentice-1720-2026",
-      title: "IOCL Apprentice 2026",
-      tag: "1,720 Posts • 10th / ITI / Diploma",
+      id: "up-police-constable-2954-2026",
+      title: "UP Police Constable 2026",
+      tag: "2,954 Posts • 12th Pass",
       status: "Apply Online",
       color: "gradient-amber",
       category: "latest-jobs",
-      deadline: "Last Date: 15 Dec 2026",
+      deadline: "Last Date: 10 Jan 2027",
       isExtended: false
     },
     {
-      id: "railway-rrc-nr-apprentice-2026",
-      title: "RRC Northern Railway 2026",
-      tag: "4,651 Posts • 10th + ITI Pass",
+      id: "ccl-apprentice-1181-2026",
+      title: "CCL Coal India Apprentice 2026",
+      tag: "1,181 Posts • ITI / Diploma",
       status: "Apply Online",
       color: "gradient-blue",
       category: "latest-jobs",
-      deadline: "Last Date: 11 Dec 2026",
+      deadline: "Last Date: 22 Dec 2026",
       isExtended: false
     },
     {
@@ -105,23 +105,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "sbi-sco-manager-2026",
-      title: "SBI SCO Manager 2026",
-      tag: "20 Posts • Specialist Officers",
+      id: "bank-of-maharashtra-go-500-2026",
+      title: "Bank of Maharashtra GO 2026",
+      tag: "500 Posts • Graduate Officer",
       status: "Apply Online",
       color: "gradient-purple",
       category: "latest-jobs",
-      deadline: "Last Date: 10 Dec 2026",
+      deadline: "Last Date: 31 Dec 2026",
       isExtended: false
     },
     {
-      id: "nlc-graduate-executive-2026",
-      title: "NLC Graduate Executive 2026",
-      tag: "143 Posts • Engineering Degree",
+      id: "nhpc-trainee-engineer-2026",
+      title: "NHPC Trainee Engineer 2026",
+      tag: "205 Posts • Engineering / CA",
       status: "Apply Online",
       color: "gradient-amber",
       category: "latest-jobs",
-      deadline: "Last Date: 14 Dec 2026",
+      deadline: "Last Date: 26 Dec 2026",
       isExtended: false
     },
     {
