@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="hi">
 <head>
   <meta charset="UTF-8">
@@ -40,10 +40,10 @@
   <link rel="shortcut icon" href="assets/icons/app_icon.ico">
 
   <!-- Critical Resource Preloads (Exact version match to prevent duplicate downloads) -->
-  <link rel="preload" href="css/style.css?v=20261213e" as="style" fetchpriority="high">
-  <link rel="preload" href="js/data.js?v=20261218c" as="script">
-  <link rel="preload" href="js/data-latest-jobs.js?v=20261218b" as="script" fetchpriority="high">
-  <link rel="preload" href="js/app.js?v=20261217b" as="script">
+  <link rel="preload" href="css/style.css?v=20261208" as="style" fetchpriority="high">
+  <link rel="preload" href="js/data.js?v=20261212" as="script">
+  <link rel="preload" href="js/data-latest-jobs.js?v=20261212b" as="script" fetchpriority="high">
+  <link rel="preload" href="js/app.js?v=20261212" as="script">
   <link rel="canonical" href="https://pradeepsarkarinews.com/">
   <link rel="alternate" hreflang="hi-IN" href="https://pradeepsarkarinews.com/">
   <link rel="alternate" hreflang="en-IN" href="https://pradeepsarkarinews.com/">
@@ -157,7 +157,10 @@
   </noscript>
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="css/style.css?v=20261213e">
+  <link rel="stylesheet" href="css/style.css?v=20261208">
+  <style>
+    .sarkari-grid { align-items: start; }
+  </style>
 </head>
 <body>
 
@@ -283,7 +286,7 @@
   <!-- ========================================================
        SPECIAL PROMOTION: SARKARI RAMBAAN E-BOOK (₹49)
        ======================================================== -->
-  <section class="container" style="display: none !important;">
+  <section class="container" style="margin-top: 14px; margin-bottom: 8px;">
     <div style="background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 14px 18px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; box-shadow: 0 4px 15px rgba(30, 58, 138, 0.25); border: 1.5px solid #3b82f6;">
       <div style="display: flex; align-items: center; gap: 12px;">
         <div style="background: linear-gradient(135deg, #d97706, #b45309); width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.3);">
@@ -303,7 +306,7 @@
         </div>
       </div>
 
-      <div style="display: none;">
+      <div style="display: flex; align-items: center; gap: 10px;">
         <div style="text-align: right;">
           <span style="text-decoration: line-through; color: #94a3b8; font-size: 0.82rem;">₹499</span>
           <span style="font-size: 1.3rem; font-weight: 900; color: #4ade80; margin-left: 4px;">मात्र ₹49</span>
@@ -339,6 +342,7 @@
         <a href="/exam-calendar" class="pill-btn" style="background: linear-gradient(135deg, #0284c7, #0369a1); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-calendar-alt"></i> 📅 Exam Calendar 2026-27</a>
         <a href="/cpct-typing" class="pill-btn" style="background: linear-gradient(135deg, #059669, #047857); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.4); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-keyboard"></i> ⌨️ CPCT Test/Typing</a>
         <button class="pill-btn" onclick="openTestSeriesModal()" style="background: linear-gradient(135deg, #4f46e5, #3730a3); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(79, 70, 229, 0.4);"><i class="fas fa-laptop-code"></i> 📝 टेस्ट सीरीज़ (Live Test)</button>
+        <button class="pill-btn" onclick="openEbookModal()" style="background: linear-gradient(135deg, #d97706, #b45309); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);"><i class="fas fa-book"></i> 📚 रामबाण ई-बुक (₹49)</button>
         <button class="pill-btn" data-category="latest-jobs"><i class="fas fa-briefcase"></i> Latest Jobs</button>
         <button class="pill-btn" data-category="admit-card"><i class="fas fa-id-card"></i> Admit Card</button>
         <button class="pill-btn" data-category="results"><i class="fas fa-trophy"></i> Results</button>
@@ -389,7 +393,7 @@
             <!-- Items rendered via app.js -->
           </ul>
           <div class="col-footer">
-            <a href="/all-jobs?cat=admit-card" target="_blank" rel="noopener" class="view-more-link">
+            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('admit-card')">
               View All Admit Cards <i class="fas fa-angle-right"></i>
             </a>
           </div>
@@ -408,7 +412,7 @@
             <!-- Items rendered via app.js -->
           </ul>
           <div class="col-footer">
-            <a href="/all-jobs?cat=results" target="_blank" rel="noopener" class="view-more-link">
+            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('results')">
               View All Results <i class="fas fa-angle-right"></i>
             </a>
           </div>
@@ -427,7 +431,7 @@
             <!-- Items rendered via app.js -->
           </ul>
           <div class="col-footer">
-            <a href="/all-jobs?cat=latest-jobs" target="_blank" rel="noopener" class="view-more-link">
+            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('latest-jobs')">
               View All Latest Jobs <i class="fas fa-angle-right"></i>
             </a>
           </div>
@@ -685,10 +689,6 @@
           <ul class="col-list" id="colSyllabusList">
             <!-- Rendered via app.js -->
           </ul>
-          <div style="padding:14px 16px;font-size:0.84rem;line-height:1.65;color:var(--text-muted);border-top:1px dashed var(--border-color);background:var(--bg-subtle);">
-            <strong style="color:var(--primary-dark);display:block;margin-bottom:6px;">📘 सिलेबस व तैयारी मार्गदर्शिका</strong>
-            किसी भी सरकारी परीक्षा में सफलता के लिए आधिकारिक पाठ्यक्रम (Syllabus) और अंक-विभाजन को समझना पहला कदम है। तैयारी शुरू करने से पहले विषय-वार वेटेज देखें, पिछले 5 वर्षों के प्रश्नपत्र हल करें और नियमित मॉक टेस्ट से अपनी सटीकता (Accuracy) व समय प्रबंधन सुधारें।
-          </div>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('syllabus')">View All <i class="fas fa-angle-right"></i></a>
           </div>
@@ -706,10 +706,6 @@
           <ul class="col-list" id="colAdmissionList">
             <!-- Rendered via app.js -->
           </ul>
-          <div style="padding:14px 16px;font-size:0.84rem;line-height:1.65;color:var(--text-muted);border-top:1px dashed var(--border-color);background:var(--bg-subtle);">
-            <strong style="color:var(--primary-dark);display:block;margin-bottom:6px;">🎓 एडमिशन व काउंसलिंग गाइड</strong>
-            आईटीआई, पॉलिटेक्निक, डीएलएड या विश्वविद्यालय प्रवेश (CUET/UPTET) के लिए आवेदन करते समय अपनी 10वीं-12वीं अंकसूची, निवास, जाति व आय प्रमाणपत्र की वैध प्रतियां पहले से तैयार रखें। काउंसलिंग चॉइस-फिलिंग के बाद लॉक करना न भूलें और आवंटन पत्र समय पर डाउनलोड करें।
-          </div>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('admission')">View All <i class="fas fa-angle-right"></i></a>
           </div>
@@ -762,10 +758,6 @@
           <ul class="col-list" id="colItiList">
             <!-- Rendered via app.js -->
           </ul>
-          <div style="padding:14px 16px;font-size:0.84rem;line-height:1.65;color:var(--text-muted);border-top:1px dashed var(--border-color);background:var(--bg-subtle);">
-            <strong style="color:var(--primary-dark);display:block;margin-bottom:6px;">🔧 ITI व अप्रेंटिसशिप गाइड</strong>
-            NCVT/SCVT आईटीआई पास छात्रों के लिए रेलवे (RRC), DRDO, IOCL, BHEL और ONGC में हर वर्ष हजारों अप्रेंटिस पद निकलते हैं। अपने ट्रेनी प्रोफाइल में आधार eKYC अपडेट रखें और NCVT MIS पोर्टल से मार्कशीट व सर्टिफिकेट सत्यापित करें।
-          </div>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('iti')">All ITI Updates <i class="fas fa-angle-right"></i></a>
           </div>
@@ -783,10 +775,6 @@
           <ul class="col-list" id="colScholarshipList">
             <!-- Rendered via app.js -->
           </ul>
-          <div style="padding:14px 16px;font-size:0.84rem;line-height:1.65;color:var(--text-muted);border-top:1px dashed var(--border-color);background:var(--bg-subtle);">
-            <strong style="color:var(--primary-dark);display:block;margin-bottom:6px;">🎓 छात्रवृत्ति आवेदन गाइड</strong>
-            NSP (National Scholarship Portal), UP Scholarship या MP Medhavi योजना के लिए आवेदन करते समय बैंक खाते का आधार से NPCI/DBT लिंक होना अनिवार्य है। आय व जाति प्रमाणपत्र की वैध तिथि जांचें और संस्थान से समय पर सत्यापन कराएं।
-          </div>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('scholarship')">All Scholarships <i class="fas fa-angle-right"></i></a>
           </div>
@@ -1043,16 +1031,8 @@
       </div>
 
       <div class="footer-bottom">
-        <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;">
-          <img src="/assets/pradeep-author.jpg?v=20261213f" alt="PRADEEP THAKRE" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #60a5fa;">
-          <div style="text-align:left;line-height:1.3;">
-            <div style="font-weight:800;letter-spacing:0.5px;color:#fff;">PRADEEP THAKRE</div>
-            <div style="font-size:0.76rem;font-weight:700;color:#4ade80;">Founder &amp; Owner</div>
-            <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem;color:#93c5fd;text-decoration:none;font-weight:600;"><i class="fab fa-instagram"></i> @pradeep__thakre_</a>
-          </div>
-        </div>
         <div>
-          © 2026-27 <strong>Pradeep Sarkari News</strong>. All Rights Reserved.
+          © 2026-27 <strong>Pradeep Sarkari News</strong> • Founder &amp; Owner: <strong>Pradeep Thakre</strong>. All Rights Reserved.
         </div>
         <div>
           <span>Non-Government Informational Educational Portal</span>
@@ -1116,13 +1096,13 @@
   </nav>
 
   <!-- Core JavaScript Files (Deferred for Ultra-Fast <2 Second Page Load) -->
-  <script src="js/data.js?v=20261218c" defer></script>
-  <script src="js/data-latest-jobs.js?v=20261218b" defer></script>
-  <script src="js/data-admit-cards.js?v=20261218b" defer></script>
-  <script src="js/data-results.js?v=20261218a" defer></script>
+  <script src="js/data.js?v=20261212" defer></script>
+  <script src="js/data-latest-jobs.js?v=20261212b" defer></script>
+  <script src="js/data-admit-cards.js?v=20261211" defer></script>
+  <script src="js/data-results.js?v=20261208" defer></script>
   <script src="js/auto-fetch.js?v=20261208" defer></script>
   <script src="js/tools.js?v=20261208" defer></script>
-  <script src="js/app.js?v=20261217b" defer></script>
+  <script src="js/app.js?v=20261212" defer></script>
   <script>
     // Lazy-load heavy optional modules (276 KB) after page is interactive
     (function() {
@@ -1212,13 +1192,12 @@
     }
   </script>
 
-  <!-- Floating Rambaan E-Book Pill Hidden for AdSense Compliance -->
-  <button onclick="openEbookModal()" class="floating-ebook-pill" style="display:none !important;" title="सरकारी रामबाण ई-बुक (1000+ वस्तुनिष्ठ प्रश्न)">
+  <!-- Floating Rambaan E-Book Pill (Placed on BOTTOM-LEFT: Guaranteed Zero Overlap with WhatsApp) -->
+  <button onclick="openEbookModal()" class="floating-ebook-pill" title="सरकारी रामबाण ई-बुक (1000+ वस्तुनिष्ठ प्रश्न)">
     <span>📚</span>
     <span>रामबाण ई-बुक</span>
     <span class="price-tag">₹49</span>
   </button>
 
-  <script src="/js/cookie-consent.js?v=20261213" defer></script>
 </body>
 </html>
