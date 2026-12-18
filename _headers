@@ -4,7 +4,10 @@
   X-Frame-Options: SAMEORIGIN
   X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
-  Cache-Control: public, max-age=60, s-maxage=3600, stale-while-revalidate=86400
+  Cache-Control: public, max-age=60, s-maxage=7200, stale-while-revalidate=86400
+
+/jobs/*
+  Cache-Control: public, max-age=300, s-maxage=14400, stale-while-revalidate=86400
 
 /sitemap.xml
   Cache-Control: public, max-age=300, s-maxage=600, stale-while-revalidate=86400
