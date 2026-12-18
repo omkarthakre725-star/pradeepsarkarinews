@@ -35,6 +35,26 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "up-police-si-asi-151-2026",
+      title: "UP Police SI (Confidential) & ASI (Clerk / Accounts) Recruitment 2026 (151 Posts)",
+      shortTitle: "UP Police SI & ASI Clerk Bharti 2026 (151 Posts • Apply Online)",
+      category: "latest-jobs",
+      organization: "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)",
+      postDate: "18 Dec 2026",
+      startDate: "18 Dec 2026",
+      lastDate: "15 Jan 2027",
+      isOpen: true,
+      totalVacancy: "151 SI (Confidential) & ASI Posts",
+      badge: "New",
+      badgeType: "new",
+      qualification: "Bachelor's Degree + Typing / Steno / O-Level Computer",
+      ageLimit: "21 to 28 Years",
+      applyLink: "https://uppbpb.gov.in",
+      officialWebsite: "https://uppbpb.gov.in",
+      description: "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) द्वारा एसआई (गोपनीय) एवं एएसआई (लिपिक/लेखा) के 151 पदों पर ऑनलाइन आवेदन 18 दिसंबर 2026 से शुरू हो गए हैं।",
+      links: [{ title: "UPPRPB Apply Online", url: "https://uppbpb.gov.in", type: "primary" }]
+    },
+    {
       id: "ccl-apprentice-1181-2026",
       title: "Central Coalfields Limited (CCL) Trade & Technician Apprentice Recruitment 2026 (1,181 Posts)",
       shortTitle: "CCL Coal India Apprentice 2026 (1,181 Posts • ITI/Diploma • Last: 22 Dec)",

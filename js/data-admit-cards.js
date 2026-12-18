@@ -34,6 +34,26 @@
 
 SARKARI_DATA.admitCards = [
     {
+      id: "ibps-rrb-po-mains-2026-admit",
+      title: "IBPS RRB Officer Scale-I, II & III Mains Admit Card 2026 (Exam: 20 Dec)",
+      shortTitle: "IBPS RRB PO Mains Admit Card 2026 (Exam: 20 Dec)",
+      category: "admit-card",
+      organization: "Institute of Banking Personnel Selection (IBPS)",
+      postDate: "18 Dec 2026",
+      lastDate: "Exam Date: 20 Dec 2026",
+      isOpen: true,
+      totalVacancy: "CRP RRB Officer Scale I, II & III",
+      badge: "Admit Card",
+      badgeType: "hot",
+      qualification: "Prelims Qualified Candidates",
+      ageLimit: "As per IBPS Rules",
+      applyLink: "https://ibpsonline.ibps.in",
+      admitCardLink: "https://ibpsonline.ibps.in",
+      officialWebsite: "https://www.ibps.in",
+      description: "IBPS द्वारा आरआरबी ऑफिसर स्केल-I, II एवं III मुख्य परीक्षा (20 दिसंबर 2026) के प्रवेश पत्र आधिकारिक पोर्टल ibps.in पर जारी कर दिए गए हैं।",
+      links: [{ title: "IBPS RRB Admit Card डाउनलोड करें", url: "https://ibpsonline.ibps.in", type: "primary" }]
+    },
+    {
       id: "upsssc-vidhan-bhawan-guard-fireman-2026-admit",
       title: "UPSSSC Vidhan Bhawan Guard & Fireman Main Exam Admit Card 2026",
       shortTitle: "UPSSSC Vidhan Bhawan Guard & Fireman Admit Card 2026 (Out)",
