@@ -35,6 +35,26 @@
 
 SARKARI_DATA.jobs = [
     {
+      id: "bihar-bseidc-ae-je-264-2026",
+      title: "Bihar BSEIDC Assistant Engineer & Junior Engineer (Civil) Recruitment 2026 (264 Posts)",
+      shortTitle: "Bihar BSEIDC AE & JE Civil Bharti 2026 (264 Posts • Apply 21 Dec)",
+      category: "latest-jobs",
+      organization: "Bihar State Educational Infrastructure Development Corp. (BSEIDC)",
+      postDate: "18 Dec 2026",
+      startDate: "21 Dec 2026",
+      lastDate: "10 Jan 2027",
+      isOpen: true,
+      totalVacancy: "264 Civil Engineering Posts (AE & JE)",
+      badge: "New",
+      badgeType: "new",
+      qualification: "B.E. / B.Tech / Diploma in Civil Engineering",
+      ageLimit: "21 to 37 Years",
+      applyLink: "https://bseidc.in",
+      officialWebsite: "https://bseidc.in",
+      description: "बिहार राज्य शैक्षणिक आधारभूत संरचना विकास निगम (BSEIDC) द्वारा असिस्टेंट इंजीनियर एवं जूनियर इंजीनियर (सिविल) के 264 पदों पर भर्ती की अधिसूचना जारी की गई है। ऑनलाइन आवेदन 21 दिसंबर 2026 से शुरू होंगे।",
+      links: [{ title: "BSEIDC Official Portal", url: "https://bseidc.in", type: "primary" }]
+    },
+    {
       id: "up-police-si-asi-151-2026",
       title: "UP Police SI (Confidential) & ASI (Clerk / Accounts) Recruitment 2026 (151 Posts)",
       shortTitle: "UP Police SI & ASI Clerk Bharti 2026 (151 Posts • Apply Online)",
