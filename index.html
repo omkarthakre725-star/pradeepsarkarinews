@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="hi">
 <head>
   <meta charset="UTF-8">
@@ -41,8 +41,8 @@
 
   <!-- Critical Resource Preloads (Exact version match to prevent duplicate downloads) -->
   <link rel="preload" href="css/style.css?v=20261220a" as="style" fetchpriority="high">
-  <link rel="preload" href="js/data.js?v=20261218c" as="script">
-  <link rel="preload" href="js/data-latest-jobs.js?v=20261218b" as="script" fetchpriority="high">
+  <link rel="preload" href="js/data.js?v=20261220a" as="script">
+  <link rel="preload" href="js/data-latest-jobs.js?v=20261220a" as="script" fetchpriority="high">
   <link rel="preload" href="js/app.js?v=20261220a" as="script">
   <link rel="canonical" href="https://pradeepsarkarinews.com/">
   <link rel="alternate" hreflang="hi-IN" href="https://pradeepsarkarinews.com/">
@@ -158,6 +158,9 @@
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/style.css?v=20261220a">
+  <style>
+    .sarkari-grid { align-items: start; }
+  </style>
 </head>
 <body>
 
@@ -176,7 +179,7 @@
         </span>
       </div>
       <div class="topbar-right">
-        <button id="pwaInstallBtn" class="bookmark-counter-btn" style="background:#16a34a; border-color:#22c55e; margin-right:8px; display:inline-flex;" title="Install Android & PC App">
+        <button id="pwaInstallBtn" class="bookmark-counter-btn" style="display:none !important;" title="Install Android & PC App">
           <i class="fas fa-download"></i>
           <span>App Install</span>
         </button>
@@ -248,7 +251,7 @@
       </div>
       <div class="header-badges">
         <div class="header-feature-box">
-          <div class="feat-title"><i class="fas fa-bolt"></i> 100% Fastest Alerts</div>
+          <div class="feat-title"><i class="fas fa-bolt"></i> Verified Exam Alerts</div>
           <div class="feat-desc">Direct Official Links & PDF</div>
         </div>
         <div class="header-feature-box">
@@ -280,40 +283,7 @@
 
 
   
-  <!-- ========================================================
-       SPECIAL PROMOTION: SARKARI RAMBAAN E-BOOK (₹49)
-       ======================================================== -->
-  <section class="container" style="display: none !important;">
-    <div style="background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 14px 18px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; box-shadow: 0 4px 15px rgba(30, 58, 138, 0.25); border: 1.5px solid #3b82f6;">
-      <div style="display: flex; align-items: center; gap: 12px;">
-        <div style="background: linear-gradient(135deg, #d97706, #b45309); width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.3);">
-          📚
-        </div>
-        <div>
-          <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-            <span style="background: #fef08a; color: #854d0e; font-size: 0.65rem; font-weight: 800; padding: 1px 7px; border-radius: 10px; text-transform: uppercase;">⚡ Special 92% Off</span>
-            <span style="color: #93c5fd; font-size: 0.78rem; font-weight: 600;">SSC GD • Railway • MP/UP Police • BSSC All Exams</span>
-          </div>
-          <div style="font-size: 1.02rem; font-weight: 800; margin-top: 2px;">
-            सरकारी रामबाण GK/GS व करंट अफेयर्स मास्टर ई-बुक 2026-27
-          </div>
-          <div style="font-size: 0.78rem; color: #cbd5e1;">
-            500+ परीक्षा में बार-बार आने वाले प्रश्न, संविधान अनुच्छेद, साइंस ट्रिक्स & गणित शॉर्टकट्स
-          </div>
-        </div>
-      </div>
-
-      <div style="display: none;">
-        <div style="text-align: right;">
-          <span style="text-decoration: line-through; color: #94a3b8; font-size: 0.82rem;">₹499</span>
-          <span style="font-size: 1.3rem; font-weight: 900; color: #4ade80; margin-left: 4px;">मात्र ₹49</span>
-        </div>
-        <button onclick="openEbookModal()" style="background: linear-gradient(135deg, #16a34a, #15803d); color: white; border: none; padding: 9px 16px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(22, 163, 74, 0.35); transition: transform 0.15s;">
-          <i class="fas fa-bolt"></i> अभी अनलॉक करें (Instant UPI)
-        </button>
-      </div>
-    </div>
-  </section>
+  <!-- Promo banner removed for clean AdSense-friendly layout -->
 
   <!-- ========================================================
        5. INSTANT SEARCH & FAST FILTER PILLS
@@ -337,8 +307,12 @@
       <div class="filter-pills-row">
         <button class="pill-btn active" data-category="all"><i class="fas fa-th-large"></i> All Updates</button>
         <a href="/exam-calendar" class="pill-btn" style="background: linear-gradient(135deg, #0284c7, #0369a1); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-calendar-alt"></i> 📅 Exam Calendar 2026-27</a>
+        <a href="/blog" class="pill-btn" style="background: linear-gradient(135deg, #be185d, #9d174d); color: white; border: none; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-blog"></i> 📝 Sarkari Blog</a>
+        <a href="/exam-guide" class="pill-btn" style="background: linear-gradient(135deg, #0f766e, #115e59); color: white; border: none; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-book-open"></i> Exam Guide</a>
+        <a href="/current-affairs" class="pill-btn" style="background: linear-gradient(135deg, #b45309, #92400e); color: white; border: none; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-newspaper"></i> Current Affairs</a>
         <a href="/cpct-typing" class="pill-btn" style="background: linear-gradient(135deg, #059669, #047857); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.4); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-keyboard"></i> ⌨️ CPCT Test/Typing</a>
         <button class="pill-btn" onclick="openTestSeriesModal()" style="background: linear-gradient(135deg, #4f46e5, #3730a3); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(79, 70, 229, 0.4);"><i class="fas fa-laptop-code"></i> 📝 टेस्ट सीरीज़ (Live Test)</button>
+        <button class="pill-btn" onclick="openEbookModal()" style="display:none !important;"><i class="fas fa-book"></i> 📚 रामबाण ई-बुक (₹49)</button>
         <button class="pill-btn" data-category="latest-jobs"><i class="fas fa-briefcase"></i> Latest Jobs</button>
         <button class="pill-btn" data-category="admit-card"><i class="fas fa-id-card"></i> Admit Card</button>
         <button class="pill-btn" data-category="results"><i class="fas fa-trophy"></i> Results</button>
@@ -389,7 +363,7 @@
             <!-- Items rendered via app.js -->
           </ul>
           <div class="col-footer">
-            <a href="/all-jobs?cat=admit-card" target="_blank" rel="noopener" class="view-more-link">
+            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('admit-card')">
               View All Admit Cards <i class="fas fa-angle-right"></i>
             </a>
           </div>
@@ -408,7 +382,7 @@
             <!-- Items rendered via app.js -->
           </ul>
           <div class="col-footer">
-            <a href="/all-jobs?cat=results" target="_blank" rel="noopener" class="view-more-link">
+            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('results')">
               View All Results <i class="fas fa-angle-right"></i>
             </a>
           </div>
@@ -427,7 +401,7 @@
             <!-- Items rendered via app.js -->
           </ul>
           <div class="col-footer">
-            <a href="/all-jobs?cat=latest-jobs" target="_blank" rel="noopener" class="view-more-link">
+            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('latest-jobs')">
               View All Latest Jobs <i class="fas fa-angle-right"></i>
             </a>
           </div>
@@ -1027,16 +1001,8 @@
       </div>
 
       <div class="footer-bottom">
-        <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;">
-          <img src="/assets/pradeep-author.jpg?v=20261213f" alt="PRADEEP THAKRE" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #60a5fa;">
-          <div style="text-align:left;line-height:1.3;">
-            <div style="font-weight:800;letter-spacing:0.5px;color:#fff;">PRADEEP THAKRE</div>
-            <div style="font-size:0.76rem;font-weight:700;color:#4ade80;">Founder &amp; Owner</div>
-            <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem;color:#93c5fd;text-decoration:none;font-weight:600;"><i class="fab fa-instagram"></i> @pradeep__thakre_</a>
-          </div>
-        </div>
         <div>
-          © 2026-27 <strong>Pradeep Sarkari News</strong>. All Rights Reserved.
+          © 2026-27 <strong>Pradeep Sarkari News</strong> • Founder &amp; Owner: <strong>Pradeep Thakre</strong>. All Rights Reserved.
         </div>
         <div>
           <span>Non-Government Informational Educational Portal</span>
@@ -1100,10 +1066,10 @@
   </nav>
 
   <!-- Core JavaScript Files (Deferred for Ultra-Fast <2 Second Page Load) -->
-  <script src="js/data.js?v=20261218c" defer></script>
-  <script src="js/data-latest-jobs.js?v=20261218b" defer></script>
-  <script src="js/data-admit-cards.js?v=20261218b" defer></script>
-  <script src="js/data-results.js?v=20261218a" defer></script>
+  <script src="js/data.js?v=20261220a" defer></script>
+  <script src="js/data-latest-jobs.js?v=20261220a" defer></script>
+  <script src="js/data-admit-cards.js?v=20261211" defer></script>
+  <script src="js/data-results.js?v=20261208" defer></script>
   <script src="js/auto-fetch.js?v=20261208" defer></script>
   <script src="js/tools.js?v=20261208" defer></script>
   <script src="js/app.js?v=20261220a" defer></script>
@@ -1196,13 +1162,12 @@
     }
   </script>
 
-  <!-- Floating Rambaan E-Book Pill Hidden for AdSense Compliance -->
+  <!-- Floating Rambaan E-Book Pill (Placed on BOTTOM-LEFT: Guaranteed Zero Overlap with WhatsApp) -->
   <button onclick="openEbookModal()" class="floating-ebook-pill" style="display:none !important;" title="सरकारी रामबाण ई-बुक (1000+ वस्तुनिष्ठ प्रश्न)">
     <span>📚</span>
     <span>रामबाण ई-बुक</span>
     <span class="price-tag">₹49</span>
   </button>
 
-  <script src="/js/cookie-consent.js?v=20261213" defer></script>
 </body>
 </html>

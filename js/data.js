@@ -25,6 +25,16 @@ const SARKARI_DATA = {
 
   featuredHighlights: [
     {
+      id: "cgssb-sub-engineer-215-2026",
+      title: "CGSSB Sub Engineer 2026",
+      tag: "215 Posts • Diploma / B.Tech",
+      status: "Apply Online",
+      color: "gradient-blue",
+      category: "latest-jobs",
+      deadline: "Last Date: 08 Jan 2027",
+      isExtended: false
+    },
+    {
       id: "upsc-nda-1-2027",
       title: "UPSC NDA 1 2027",
       tag: "394 Posts • 12th Pass (Army/Navy/AF)",
@@ -65,23 +75,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "up-police-constable-2954-2026",
-      title: "UP Police Constable 2026",
-      tag: "2,954 Posts • 12th Pass",
+      id: "iocl-apprentice-1720-2026",
+      title: "IOCL Apprentice 2026",
+      tag: "1,720 Posts • 10th / ITI / Diploma",
       status: "Apply Online",
       color: "gradient-amber",
       category: "latest-jobs",
-      deadline: "Last Date: 10 Jan 2027",
+      deadline: "Last Date: 15 Dec 2026",
       isExtended: false
     },
     {
-      id: "ccl-apprentice-1181-2026",
-      title: "CCL Coal India Apprentice 2026",
-      tag: "1,181 Posts • ITI / Diploma",
+      id: "railway-rrc-nr-apprentice-2026",
+      title: "RRC Northern Railway 2026",
+      tag: "4,651 Posts • 10th + ITI Pass",
       status: "Apply Online",
       color: "gradient-blue",
       category: "latest-jobs",
-      deadline: "Last Date: 22 Dec 2026",
+      deadline: "Last Date: 11 Dec 2026",
       isExtended: false
     },
     {
@@ -105,23 +115,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "bank-of-maharashtra-go-500-2026",
-      title: "Bank of Maharashtra GO 2026",
-      tag: "500 Posts • Graduate Officer",
+      id: "sbi-sco-manager-2026",
+      title: "SBI SCO Manager 2026",
+      tag: "20 Posts • Specialist Officers",
       status: "Apply Online",
       color: "gradient-purple",
       category: "latest-jobs",
-      deadline: "Last Date: 31 Dec 2026",
+      deadline: "Last Date: 10 Dec 2026",
       isExtended: false
     },
     {
-      id: "nhpc-trainee-engineer-2026",
-      title: "NHPC Trainee Engineer 2026",
-      tag: "205 Posts • Engineering / CA",
+      id: "nlc-graduate-executive-2026",
+      title: "NLC Graduate Executive 2026",
+      tag: "143 Posts • Engineering Degree",
       status: "Apply Online",
       color: "gradient-amber",
       category: "latest-jobs",
-      deadline: "Last Date: 26 Dec 2026",
+      deadline: "Last Date: 14 Dec 2026",
       isExtended: false
     },
     {
@@ -364,6 +374,66 @@ const SARKARI_DATA = {
   ],
   admitCards: [
     {
+      id: "nta-csir-ugc-net-dec-2026-admit-card",
+      title: "NTA CSIR UGC NET December 2026 Admit Card & Exam City Slip Out",
+      shortTitle: "NTA CSIR UGC NET Dec 2026 Admit Card Out (19, 22, 27 Dec)",
+      category: "admit-card",
+      organization: "National Testing Agency (NTA)",
+      postDate: "19 Dec 2026",
+      lastDate: "27 Dec 2026",
+      isOpen: true,
+      totalVacancy: "CSIR UGC NET Dec 2026",
+      badge: "Admit Card Out",
+      badgeType: "hot",
+      qualification: "M.Sc / Integrated BS-MS / BE / B.Tech",
+      ageLimit: "JRF: Max 30 Years | Lectureship: No Limit",
+      applyLink: "https://csirnet.nta.ac.in",
+      officialWebsite: "https://csirnet.nta.ac.in",
+      detailedFee: [{ category: "Admit Card Download", fee: "₹0/- (Free)", note: "Application No. & DOB से डाउनलोड करें" }],
+      description: "NTA द्वारा CSIR UGC NET दिसंबर 2026 परीक्षा (19, 22 एवं 27 दिसंबर 2026) के एडमिट कार्ड और एग्जाम सिटी स्लिप जारी कर दिए गए हैं।",
+      links: [{ title: "Download CSIR NET Admit Card", url: "https://csirnet.nta.ac.in", type: "primary" }]
+    },
+    {
+      id: "allahabad-hc-ro-aro-ca-admit-card-2026",
+      title: "Allahabad High Court RO / ARO / Computer Assistant Admit Card 2026 Out",
+      shortTitle: "Allahabad High Court RO / ARO / CA Admit Card 2026 Out",
+      category: "admit-card",
+      organization: "High Court of Judicature at Allahabad",
+      postDate: "19 Dec 2026",
+      lastDate: "Exam Date Active",
+      isOpen: true,
+      totalVacancy: "RO, ARO & Computer Assistant",
+      badge: "Admit Card Out",
+      badgeType: "hot",
+      qualification: "Bachelor's Degree + Computer Qualification (CCC/O Level)",
+      ageLimit: "21 to 35 Years",
+      applyLink: "https://www.allahabadhighcourt.in",
+      officialWebsite: "https://www.allahabadhighcourt.in",
+      detailedFee: [{ category: "Admit Card Download", fee: "₹0/- (Free)", note: "आधिकारिक पोर्टल से डाउनलोड करें" }],
+      description: "इलाहाबाद हाईकोर्ट RO, ARO एवं कंप्यूटर असिस्टेंट भर्ती परीक्षा 2026 के एडमिट कार्ड आधिकारिक वेबसाइट पर जारी हो गए हैं।",
+      links: [{ title: "Allahabad HC Official Portal", url: "https://www.allahabadhighcourt.in", type: "primary" }]
+    },
+    {
+      id: "crpf-constable-tradesman-pet-pst-admit-card-2026",
+      title: "CRPF Constable Tradesman PET / PST Admit Card 2026 Out",
+      shortTitle: "CRPF Constable Tradesman PET / PST Admit Card 2026",
+      category: "admit-card",
+      organization: "Central Reserve Police Force (CRPF)",
+      postDate: "19 Dec 2026",
+      lastDate: "PET/PST Active",
+      isOpen: true,
+      totalVacancy: "Constable (Technical & Tradesman)",
+      badge: "PET/PST Card",
+      badgeType: "new",
+      qualification: "10th Pass + Trade Skill",
+      ageLimit: "18 to 23/27 Years",
+      applyLink: "https://rect.crpf.gov.in",
+      officialWebsite: "https://rect.crpf.gov.in",
+      detailedFee: [{ category: "Admit Card Download", fee: "₹0/- (Free)", note: "CRPF Recruitment Portal" }],
+      description: "CRPF कांस्टेबल ट्रेड्समैन भर्ती के अंतर्गत PET / PST फिजिकल टेस्ट के एडमिट कार्ड जारी कर दिए गए हैं।",
+      links: [{ title: "CRPF Recruitment Portal", url: "https://rect.crpf.gov.in", type: "primary" }]
+    },
+    {
       id: "ugc-net-dec-2026-admit",
       title: "NTA UGC NET December 2026 Exam Schedule & City Intimation Slip",
       shortTitle: "UGC NET Dec 2026 Exam Date & City Slip",
@@ -524,8 +594,7 @@ const SARKARI_DATA = {
       organization: "Railway Recruitment Cell, Northern Railway (RRC NR Delhi)",
       postDate: "11 Nov 2026",
       lastDate: "11 Dec 2026",
-      isOpen: false,
-      isExpired: true,
+      isOpen: true,
       totalVacancy: "4,651 Posts",
       badge: "10th + ITI",
       badgeType: "hot",
@@ -655,6 +724,26 @@ const SARKARI_DATA = {
 
   scholarships: [
     {
+      id: "mp-gaon-ki-beti-scholarship-2026",
+      title: "MP Gaon Ki Beti Yojana Scholarship 2026-27: Online Form, Eligibility & ₹5,000 Benefit",
+      shortTitle: "MP Gaon Ki Beti Scholarship 2026-27 (₹5,000/Year Online Form)",
+      category: "scholarship",
+      organization: "Department of Higher Education, Madhya Pradesh",
+      postDate: "19 Dec 2026",
+      lastDate: "20 Jan 2027",
+      isOpen: true,
+      totalVacancy: "₹5,000/- प्रति वर्ष (₹500 प्रतिमाह × 10 माह)",
+      badge: "New 2026-27",
+      badgeType: "hot",
+      qualification: "12वीं कक्षा प्रथम श्रेणी (60% या अधिक) से उत्तीर्ण एवं ग्रामीण निवासी छात्राएं",
+      ageLimit: "कॉलेज/उच्च शिक्षा में नियमित प्रवेशित छात्राएं",
+      applyLink: "https://scholarshipportal.mp.nic.in",
+      officialWebsite: "https://scholarshipportal.mp.nic.in",
+      detailedFee: [{ category: "सभी पात्र छात्राएं", fee: "₹0/- (निशुल्क)", note: "ऑनलाइन आवेदन पूरी तरह निःशुल्क है" }],
+      description: "मध्य प्रदेश उच्च शिक्षा विभाग द्वारा ग्रामीण क्षेत्रों की मेधावी छात्राओं को उच्च शिक्षा के लिए प्रोत्साहित करने हेतु गांव की बेटी छात्रवृत्ति योजना 2026-27 के ऑनलाइन आवेदन शुरू हो गए हैं।",
+      links: [{ title: "MP Scholarship Portal पर ऑनलाइन आवेदन करें", url: "https://scholarshipportal.mp.nic.in", type: "primary" }]
+    },
+    {
       id: "nsp-national-scholarship-2026",
       title: "National Scholarship Portal (NSP 2026-27) Pre-Matric & Post-Matric Online Registration",
       shortTitle: "NSP National Scholarship 2026-27 (Central Schemes Apply)",
@@ -720,8 +809,7 @@ const SARKARI_DATA = {
       organization: "Reliance Foundation",
       postDate: "22 Nov 2026",
       lastDate: "15 Dec 2026",
-      isOpen: false,
-      isExpired: true,
+      isOpen: true,
       totalVacancy: "5,000 Meritorious Undergraduates Across India",
       badge: "₹2 Lakh Aid",
       badgeType: "hot",
@@ -835,11 +923,7 @@ const SARKARI_DATA = {
     { title: "Ayushman Bharat Health Card (PM-JAY) Check & Download", link: "https://beneficiary.nha.gov.in", tag: "Health Card" },
     { title: "Passport Seva Online Application & Appointment Status", link: "https://www.passportindia.gov.in", tag: "MEA India" },
     { title: "e-Shram Card Registration & UAN Update Portal", link: "https://eshram.gov.in", tag: "Labour Ministry" },
-    { title: "UMANG Unified Govt Services & PF Passbook Portal", link: "https://web.umang.gov.in", tag: "Digital India" },
-    { title: "Ration Card Status, List & NFSA Portal", link: "https://nfsa.gov.in", tag: "Food & Civil Supplies" },
-    { title: "Driving Licence, RC Status & Parivahan Sewa", link: "https://parivahan.gov.in", tag: "Transport Ministry" },
-    { title: "EPFO Member Passbook & PF Claim Status", link: "https://passbook.epfindia.gov.in", tag: "EPFO India" },
-    { title: "PM Kisan Samman Nidhi Beneficiary Status & eKYC", link: "https://pmkisan.gov.in", tag: "Agriculture Ministry" }
+    { title: "UMANG Unified Govt Services & PF Passbook Portal", link: "https://web.umang.gov.in", tag: "Digital India" }
   ]
 };
 

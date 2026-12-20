@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="hi">
 <head>
   <meta charset="UTF-8">
@@ -8,7 +8,7 @@
   <title>All Government Jobs 2024–2027 (Active & 2-Year Archive) | Pradeep Sarkari News</title>
   <meta name="description" content="Complete list of 350+ active and past 2 years government job notifications (2024, 2025, 2026-27) from SSC, UPSC, Railway RRB, IBPS, Police, Defence, Teaching and State PSCs.">
   <link rel="canonical" href="https://pradeepsarkarinews.com/all-jobs">
-  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="icon" type="image/png" href="assets/logo-icon.png">
 
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -64,7 +64,7 @@
   <header class="site-header" style="background:var(--bg-card,#fff);border-bottom:1px solid var(--border-color,#e2e8f0);padding:12px 18px;">
     <div style="max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
       <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:900;font-size:1.15rem;">
-        <img src="assets/logo.svg" alt="Pradeep Sarkari News" width="34" height="34" style="border-radius:8px;">
+        <img src="assets/logo-icon.png" alt="Pradeep Sarkari News" width="34" height="34" style="border-radius:8px;">
         <span>PRADEEP SARKARI <span style="color:#dc2626;">NEWS</span></span>
       </a>
       <nav style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:0.9rem;font-weight:700;">
@@ -114,7 +114,7 @@
     </section>
 
     <section class="archive-section-card" id="archiveJobsCard">
-      <div class="archive-section-head past-head" style="display:none;">
+      <div class="archive-section-head past-head">
         <span><i class="fas fa-calendar-alt"></i> Past 2 Years Recruitment Archive (2026 → 2025 → 2024 Date-Wise)</span>
         <span id="archiveSectionBadge">0 Jobs</span>
       </div>
@@ -228,7 +228,7 @@
         const href = getDetailUrl(item);
         const statusBadge = item._open
           ? `<span class="arch-badge open"><i class="fas fa-check-circle"></i> Open / Active</span>`
-          : '';
+          : `<span class="arch-badge closed"><i class="fas fa-history"></i> Closed (${sanitize(item._year)})</span>`;
         const dateLabel = item._open
           ? `Last Date: ${sanitize(item.lastDate || item.postDate || 'Check Notice')}`
           : `Cycle / Last Date: ${sanitize(item.lastDate || item.postDate || item._year)}`;
@@ -331,6 +331,5 @@
       }
     })();
   </script>
-  <script src="/js/cookie-consent.js?v=20261213" defer></script>
 </body>
 </html>

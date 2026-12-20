@@ -454,6 +454,15 @@
   <!-- Google AdSense Verification & Auto Ads -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746"
      crossorigin="anonymous"></script>
+  <style>
+    body { background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 320px, #f1f5f9 100%) !important; }
+    .post-content-card { border-top: 4px solid #2563eb !important; box-shadow: 0 6px 20px rgba(37, 99, 235, 0.08) !important; transition: transform 0.2s ease; }
+    .content-box-heading { background: linear-gradient(90deg, #1e3a8a, #2563eb); color: #ffffff !important; padding: 10px 14px !important; border-radius: 8px; border-left: none !important; font-size: 1.05rem !important; }
+    .content-box-heading i { color: #fde047 !important; }
+    .data-matrix-table th { background: linear-gradient(90deg, #0f766e, #0d9488) !important; color: #ffffff !important; }
+    .data-matrix-table tr:nth-child(even) td { background-color: #f0f9ff !important; }
+    #vacancyCategorySalaryCard { border-top-color: #059669 !important; background: linear-gradient(180deg, #ffffff 0%, #ecfdf5 100%) !important; }
+  </style>
 </head>
 <body>
 
@@ -605,7 +614,7 @@
       <!-- ========================================================
            QUICK DIRECT ACTION LINKS BAR (4 मुख्य सीधे लिंक्स)
            ======================================================== -->
-      <div class="quick-action-bar-card">
+      <div class="quick-action-bar-card" style="display:none !important;">
         <div class="quick-action-bar-header">
           <div class="action-bar-title">
             <i class="fas fa-bolt" style="color:var(--accent-amber);"></i> 
@@ -1041,8 +1050,8 @@
           </div>
         </div>
 
-        <!-- Step 2: Pricing Breakdown (Hidden for AdSense) -->
-        <div style="display:none !important;">
+        <!-- Step 2: Pricing Breakdown (Govt fee + ₹60 extra) -->
+        <div style="margin-bottom:16px;">
           <div style="font-weight:800; font-size:0.96rem; color:var(--primary-dark); margin-bottom:8px; display:flex; align-items:center; gap:6px;">
             <i class="fas fa-receipt" style="color:var(--accent-amber);"></i>
             <span>२. फीस एवं साइबर कैफे चार्ज का पारदर्शी विवरण (Fee Breakdown):</span>
@@ -1072,6 +1081,15 @@
           <!-- FAQs -->
         </div>
       </div>
+
+      <!-- 12B. ORIGINAL INFOGRAPHIC POSTER (AUTO-GENERATED, ZERO COPYRIGHT) -->
+      <div class="post-content-card" id="jobPosterCard" style="padding:14px; display:none;"></div>
+
+      <!-- 12C. CATEGORY-WISE VACANCY & SALARY SECTION -->
+      <div class="post-content-card" id="vacancyCategorySalaryCard" style="display:none;"></div>
+
+      <!-- 12D. SECOND VACANCY-SPECIFIC POSTER (SELECTION & SALARY) -->
+      <div class="post-content-card" id="jobPosterCard2" style="padding:14px; display:none;"></div>
 
       <!-- 13. IMPORTANT OFFICIAL DIRECT LINKS -->
       <div class="post-content-card">
@@ -1233,14 +1251,6 @@
       </div>
 
       <div class="footer-bottom">
-        <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;">
-          <img src="/assets/pradeep-author.jpg?v=20261213f" alt="PRADEEP THAKRE" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #60a5fa;">
-          <div style="text-align:left;line-height:1.3;">
-            <div style="font-weight:800;letter-spacing:0.5px;color:#fff;">PRADEEP THAKRE</div>
-            <div style="font-size:0.76rem;font-weight:700;color:#4ade80;">Founder &amp; Owner</div>
-            <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem;color:#93c5fd;text-decoration:none;font-weight:600;"><i class="fab fa-instagram"></i> @pradeep__thakre_</a>
-          </div>
-        </div>
         <div>
           © 2026-27 <strong>Pradeep Sarkari News</strong>. सर्वाधिकार सुरक्षित। (100% कॉपीराइट मुक्त एवं स्वतंत्र शैक्षिक पोर्टल)।
         </div>
@@ -1666,23 +1676,23 @@
           <div style="margin-bottom:8px; border-bottom:1px dashed var(--border-color); padding-bottom:6px;">
             <div>• <strong>General / OBC / EWS:</strong> <span class="fee-badge-paid">${genFee}</span></div>
             <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
-              ऑनलाइन शुल्क (${genFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-red); font-size:0.88rem;">कुल ₹${genTotal}/-</strong>
+              आधिकारिक सरकारी शुल्क (Official Portal Fee)
             </div>
           </div>
           <div style="margin-bottom:8px; border-bottom:1px dashed var(--border-color); padding-bottom:6px;">
             <div>• <strong>SC / ST / PwD:</strong> <span class="fee-badge-free">${scFee}</span></div>
             <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
-              ऑनलाइन शुल्क (${scFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-green); font-size:0.88rem;">कुल ₹${scTotal}/- मात्र</strong>
+              आधिकारिक सरकारी शुल्क (Official Portal Fee)
             </div>
           </div>
           <div>
             <div>• <strong>महिलाएं (All Female):</strong> <span class="fee-badge-free">${femaleFee}</span></div>
             <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
-              ऑनलाइन शुल्क (${femaleFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-green); font-size:0.88rem;">कुल ₹${femaleTotal}/- मात्र</strong>
+              आधिकारिक सरकारी शुल्क (Official Portal Fee)
             </div>
           </div>
           <div style="margin-top:8px; background:rgba(16,185,129,0.08); border:1px solid #10b981; border-radius:var(--radius-sm); padding:6px 8px; font-size:0.75rem;">
-            🏠 <strong>घर बैठे फॉर्म भरवाएं:</strong> सरकारी ऑनलाइन चार्ज + ₹60 फॉर्म डालने का चार्ज।
+            ℹ️ <strong>नोट:</strong> कृपया आवेदन शुल्क केवल आधिकारिक सरकारी पोर्टल पर ही जमा करें। (CSC/MPOnline सेवा शुल्क अलग से लागू हो सकता है)।
           </div>
         `;
       }
@@ -1972,6 +1982,126 @@
       // 8. IMPORTANT OFFICIAL DIRECT LINKS TABLE
       // (Apply Link, Admit Card Link, Official Website, Photo/Sign Resizer)
       // ========================================================
+      // Render 100% Original Branded Infographic Poster
+      const posterCard = document.getElementById('jobPosterCard');
+      if (posterCard) {
+        const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        const pTitle = (item.shortTitle || item.title || 'Govt Job Update').slice(0, 62);
+        const pOrg = (item.organization || 'Govt Department / Board').slice(0, 52);
+        const pVac = (item.totalVacancy || 'See Official Notice').slice(0, 48);
+        const pQual = (item.qualification || '10th / 12th / Graduate').slice(0, 52);
+        const pAge = (item.ageLimit || 'As per Govt Rules').slice(0, 48);
+        const pStart = (item.postDate || 'Active').slice(0, 30);
+        const pLast = (item.lastDate || 'Check Portal').slice(0, 30);
+        const pWeb = (item.officialWebsite || item.applyLink || 'pradeepsarkarinews.com').replace(/^https?:\/\//, '').slice(0, 48);
+        const pCat = (item.category || 'LATEST JOB').toUpperCase().replace('-', ' ');
+
+        const isDefence = /army|navy|air\s*force|nda|cds|afcat|police|crpf|bsf|cisf|constable|si\b|agniveer/i.test(pTitle + ' ' + pOrg);
+        const isRailTech = /rrb|railway|ntpc|engineer|iti|apprentice|iocl|ongc|bhel|drdo/i.test(pTitle + ' ' + pOrg);
+        const emblemSvg = isDefence
+          ? `<g transform="translate(650,245)" opacity="0.22"><path d="M60 10 L110 30 V75 C110 108 60 132 60 132 C60 132 10 108 10 75 V30 Z" fill="#4ade80" stroke="#fde047" stroke-width="3"/><polygon points="60,38 67,58 88,58 71,70 77,90 60,78 43,90 49,70 32,58 53,58" fill="#fde047"/></g>`
+          : isRailTech
+          ? `<g transform="translate(650,245)" opacity="0.22"><circle cx="60" cy="68" r="44" fill="none" stroke="#4ade80" stroke-width="8" stroke-dasharray="16 8"/><circle cx="60" cy="68" r="22" fill="#fde047"/></g>`
+          : `<g transform="translate(650,245)" opacity="0.22"><polygon points="60,18 112,45 8,45" fill="#fde047"/><rect x="18" y="48" width="14" height="58" fill="#4ade80"/><rect x="53" y="48" width="14" height="58" fill="#4ade80"/><rect x="88" y="48" width="14" height="58" fill="#4ade80"/><rect x="10" y="108" width="100" height="12" fill="#fde047"/></g>`;
+
+        posterCard.style.display = 'block';
+        posterCard.innerHTML = `
+          <svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(pTitle)}" style="width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 6px 20px rgba(0,0,0,0.18);">
+            <defs>
+              <linearGradient id="psnBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#052e16"/>
+                <stop offset="55%" stop-color="#064e3b"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="460" fill="url(#psnBg)" rx="12"/>
+            <rect x="16" y="16" width="768" height="428" fill="none" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
+            ${emblemSvg}
+            <rect x="28" y="24" width="54" height="54" rx="10" fill="#ffffff"/>
+            <image href="/assets/logo-icon.png" x="32" y="28" width="46" height="46" preserveAspectRatio="xMidYMid meet"/>
+            <rect x="260" y="26" width="280" height="32" rx="16" fill="#ffffff"/>
+            <text x="400" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#052e16">${esc(pCat)} UPDATE 2026-27</text>
+            <text x="400" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#fde047">${esc(pTitle)}</text>
+            <line x1="40" y1="106" x2="760" y2="106" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1"/>
+            <g font-family="Arial,sans-serif" font-size="16" font-weight="700">
+              <text x="46" y="142" fill="#fde047">DEPARTMENT</text><text x="235" y="142" fill="#ffffff">: ${esc(pOrg)}</text>
+              <text x="46" y="176" fill="#fde047">VACANCIES</text><text x="235" y="176" fill="#ffffff">: ${esc(pVac)}</text>
+              <text x="46" y="210" fill="#fde047">QUALIFICATION</text><text x="235" y="210" fill="#ffffff">: ${esc(pQual)}</text>
+              <text x="46" y="244" fill="#fde047">AGE LIMIT</text><text x="235" y="244" fill="#ffffff">: ${esc(pAge)}</text>
+              <text x="46" y="278" fill="#fde047">POST / START</text><text x="235" y="278" fill="#ffffff">: ${esc(pStart)}</text>
+              <text x="46" y="312" fill="#fde047">LAST DATE</text><text x="235" y="312" fill="#4ade80">: ${esc(pLast)}</text>
+              <text x="46" y="346" fill="#fde047">APPLY MODE</text><text x="235" y="346" fill="#ffffff">: ONLINE</text>
+              <text x="46" y="380" fill="#fde047">WEBSITE</text><text x="235" y="380" fill="#93c5fd">: ${esc(pWeb)}</text>
+            </g>
+            <rect x="16" y="404" width="768" height="40" fill="#ffffff" rx="0 0 10 10"/>
+            <text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#0f172a">PRADEEP SARKARI NEWS  •  pradeepsarkarinews.com  •  Verified Official Info</text>
+          </svg>`;
+        const posterCard2 = document.getElementById('jobPosterCard2');
+        if (posterCard2) {
+          posterCard2.style.display = 'block';
+          posterCard2.innerHTML = `
+          <svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(pTitle)} Selection &amp; Salary" style="width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 6px 20px rgba(0,0,0,0.18);">
+            <defs>
+              <linearGradient id="psnBg2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e3a8a"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="460" fill="url(#psnBg2)" rx="12"/>
+            <rect x="16" y="16" width="768" height="428" fill="none" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
+            <rect x="28" y="24" width="54" height="54" rx="10" fill="#ffffff"/>
+            <image href="/assets/logo-icon.png" x="32" y="28" width="46" height="46" preserveAspectRatio="xMidYMid meet"/>
+            <text x="400" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="900" fill="#93c5fd">SELECTION, SALARY &amp; EXAM GUIDE</text>
+            <text x="400" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="900" fill="#fde047">${esc(pTitle)}</text>
+            <line x1="40" y1="108" x2="760" y2="108" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1"/>
+            <g font-family="Arial,sans-serif" font-size="16" font-weight="700">
+              <text x="46" y="148" fill="#fde047">SELECTION</text><text x="235" y="148" fill="#ffffff">: Written Exam / Merit / Document Verification</text>
+              <text x="46" y="186" fill="#fde047">PAY SCALE</text><text x="235" y="186" fill="#4ade80">: 7th Pay Commission + DA, HRA, TA</text>
+              <text x="46" y="224" fill="#fde047">CATEGORY</text><text x="235" y="224" fill="#ffffff">: UR / OBC (27%) / EWS (10%) / SC / ST</text>
+              <text x="46" y="262" fill="#fde047">DOCUMENTS</text><text x="235" y="262" fill="#ffffff">: 10th/12th Marksheet, ID, Photo, Sign</text>
+              <text x="46" y="300" fill="#fde047">EXAM MODE</text><text x="235" y="300" fill="#ffffff">: Online CBT / Offline (As per Board)</text>
+              <text x="46" y="338" fill="#fde047">PORTAL</text><text x="235" y="338" fill="#93c5fd">: ${esc(pWeb)}</text>
+            </g>
+            <rect x="16" y="404" width="768" height="40" fill="#ffffff" rx="0 0 10 10"/>
+            <text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#0f172a">PRADEEP SARKARI NEWS  •  100% Original Exam Summary</text>
+          </svg>`;
+        }
+      }
+
+      const vcsCard = document.getElementById('vacancyCategorySalaryCard');
+      if (vcsCard) {
+        const escV = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const totVac = item.totalVacancy || 'See Official Notification';
+        const salText = item.salary || '7th Pay Commission (Level-3 to Level-10 / ₹21,700 – ₹1,77,500 प्रतिमाह + DA, HRA, TA भत्ते नियमानुसार)';
+        const vacRows = Array.isArray(item.categoryVacancy) && item.categoryVacancy.length
+          ? item.categoryVacancy.map(r => `<tr><td><strong>${escV(r.category)}</strong></td><td>${escV(r.posts)}</td><td>${escV(r.note || 'नियमानुसार')}</td></tr>`).join('')
+          : `
+            <tr><td><strong>General / UR (अनारक्षित)</strong></td><td>कुल पदों (${escV(totVac)}) का ~40%–50%</td><td>आधिकारिक PDF अनुसार</td></tr>
+            <tr><td><strong>OBC (अन्य पिछड़ा वर्ग)</strong></td><td>27% आरक्षण (नियमानुसार)</td><td>नॉन-क्रीमी लेयर प्रमाण-पत्र आवश्यक</td></tr>
+            <tr><td><strong>EWS (आर्थिक कमजोर वर्ग)</strong></td><td>10% आरक्षण (नियमानुसार)</td><td>वैध EWS प्रमाण-पत्र आवश्यक</td></tr>
+            <tr><td><strong>SC (अनुसूचित जाति)</strong></td><td>15% आरक्षण (नियमानुसार)</td><td>जाति प्रमाण-पत्र आवश्यक</td></tr>
+            <tr><td><strong>ST (अनुसूचित जनजाति)</strong></td><td>7.5% आरक्षण (नियमानुसार)</td><td>जाति प्रमाण-पत्र आवश्यक</td></tr>
+          `;
+        vcsCard.style.display = 'block';
+        vcsCard.innerHTML = `
+          <h2 class="content-box-heading"><i class="fas fa-users"></i> Category-wise Vacancy Details (श्रेणीवार पद विवरण: UR / OBC / EWS / SC / ST)</h2>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:10px;">कुल पद: <strong>${escV(totVac)}</strong> — श्रेणीवार पदों का विवरण नीचे दिया गया है (सटीक संख्या के लिए आधिकारिक नोटिफिकेशन PDF देखें):</p>
+          <table class="data-matrix-table" style="margin-bottom:20px;">
+            <thead><tr><th>श्रेणी (Category)</th><th>पद / आरक्षण (Posts)</th><th>नोट्स (Notes)</th></tr></thead>
+            <tbody>${vacRows}</tbody>
+          </table>
+          <h2 class="content-box-heading"><i class="fas fa-rupee-sign"></i> Salary &amp; Pay Scale (वेतनमान एवं भत्ते — शुरू से अंत तक)</h2>
+          <table class="data-matrix-table">
+            <tbody>
+              <tr><td><strong>वेतनमान (Pay Scale)</strong></td><td>${escV(salText)}</td></tr>
+              <tr><td><strong>शुरुआती वेतन (Starting Basic Pay)</strong></td><td>प्रोबेशन/प्रशिक्षण के दौरान मूल वेतन + महंगाई भत्ता (DA)</td></tr>
+              <tr><td><strong>अन्य भत्ते (Allowances)</strong></td><td>DA (महंगाई भत्ता), HRA (मकान किराया भत्ता), TA (यात्रा भत्ता), मेडिकल एवं पेंशन लाभ</td></tr>
+              <tr><td><strong>अधिकतम वेतन (Max Pay)</strong></td><td>वार्षिक वेतन वृद्धि (Increment) व पदोन्नति के साथ लेवल के अंतिम चरण तक</td></tr>
+            </tbody>
+          </table>
+        `;
+      }
+
       const linksTable = document.getElementById('detailsLinksTable');
       if (linksTable) {
         const fullLinks = [
@@ -2066,7 +2196,8 @@
       renderHumanVacancyParagraph(item, isOpen, isPast);
       setTimeout(() => {
         renderQualJobs('10th');
-        renderAffiliateBooks('auto', item);
+        // Affiliate books disabled for AdSense compliance
+        // renderAffiliateBooks('auto', item);
       }, 0);
     }
 
@@ -2230,13 +2361,6 @@
         <h2 class="content-box-heading" style="margin-bottom:12px;">
           <i class="fas fa-newspaper"></i> ${title} — संपूर्ण विश्लेषण व अभ्यर्थियों के लिए महत्वपूर्ण जानकारी
         </h2>
-        <div style="display:flex;align-items:center;gap:14px;background:var(--bg-subtle);border:1px solid var(--border-color);border-radius:10px;padding:12px 16px;margin:10px 0 16px;">
-          <img src="/assets/pradeep-author.jpg?v=20261213f" alt="Pradeep Thakre - Founder &amp; Chief Editor" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--primary-light);flex-shrink:0;">
-          <div style="font-size:0.86rem;line-height:1.5;color:var(--text-main);">
-            <div><strong>लेखक एवं संपादक: Pradeep Thakre</strong> (Founder, Pradeep Sarkari News)</div>
-            <div style="color:var(--text-muted);">यह लेख आधिकारिक सूचना से स्वयं सत्यापित करके मौलिक रूप से लिखा गया है।</div>
-          </div>
-        </div>
         <p style="font-size:0.93rem; line-height:1.8; color:var(--text-main); margin-bottom:12px;">
           ${openings[v % openings.length]}
         </p>
@@ -2522,7 +2646,7 @@
                 </span>
               </div>
               <h4 style="font-size:0.95rem; font-weight:800; color:var(--text-main); line-height:1.35; margin-bottom:6px;">
-                <a href="${(j.category !== 'notifications' && !String(j.id).startsWith('psn-')) ? '/jobs/' + encodeURIComponent(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" style="color:inherit;">${j.shortTitle || j.title}</a>
+                <a href="/job-details?id=${j.id}" style="color:inherit;">${j.shortTitle || j.title}</a>
               </h4>
               <div style="font-size:0.78rem; color:var(--text-muted); line-height:1.4; margin-bottom:10px;">
                 <i class="fas fa-building"></i> ${j.organization || 'Govt Board'}
@@ -2530,7 +2654,7 @@
             </div>
             <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-color); padding-top:10px; margin-top:8px;">
               <span style="font-size:0.75rem; color:var(--text-muted);">अंतिम तिथि: <strong>${j.lastDate || 'Active'}</strong></span>
-              <a href="${(j.category !== 'notifications' && !String(j.id).startsWith('psn-')) ? '/jobs/' + encodeURIComponent(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" class="col-action-btn" style="padding:4px 10px; font-size:0.78rem;">
+              <a href="/job-details?id=${j.id}" class="col-action-btn" style="padding:4px 10px; font-size:0.78rem;">
                 विवरण देखें <i class="fas fa-angle-right"></i>
               </a>
             </div>
