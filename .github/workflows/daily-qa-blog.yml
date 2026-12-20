@@ -1,0 +1,34 @@
+name: Daily Blog Q&A Publisher & Telegram Alert
+
+on:
+  schedule:
+    - cron: '0 3 * * *' # Runs daily at 08:30 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish 10-15 Daily Q&As & Notify Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/publish-daily-qa.js
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "PSN Auto-Updater Bot"
+          git config user.email "bot@pradeepsarkarinews.com"
+          git add blog.html qa_published.json
+          git diff --staged --quiet || (git commit -m "📝 Daily Blog Q&A update (10-15 questions)" && git push)
