@@ -1076,6 +1076,9 @@
       <!-- 12B. ORIGINAL INFOGRAPHIC POSTER (AUTO-GENERATED, ZERO COPYRIGHT) -->
       <div class="post-content-card" id="jobPosterCard" style="padding:14px; display:none;"></div>
 
+      <!-- 12C. CATEGORY-WISE VACANCY & SALARY SECTION -->
+      <div class="post-content-card" id="vacancyCategorySalaryCard" style="display:none;"></div>
+
       <!-- 13. IMPORTANT OFFICIAL DIRECT LINKS -->
       <div class="post-content-card">
         <h2 class="content-box-heading"><i class="fas fa-link"></i> Important Useful Links (महत्वपूर्ण आधिकारिक लिंक्स)</h2>
@@ -2021,6 +2024,40 @@
             <rect x="16" y="404" width="768" height="40" fill="#ffffff" rx="0 0 10 10"/>
             <text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#0f172a">PRADEEP SARKARI NEWS  •  pradeepsarkarinews.com  •  Verified Official Info</text>
           </svg>`;
+      }
+
+      const vcsCard = document.getElementById('vacancyCategorySalaryCard');
+      if (vcsCard) {
+        const escV = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const totVac = item.totalVacancy || 'See Official Notification';
+        const salText = item.salary || '7th Pay Commission (Level-3 to Level-10 / ₹21,700 – ₹1,77,500 प्रतिमाह + DA, HRA, TA भत्ते नियमानुसार)';
+        const vacRows = Array.isArray(item.categoryVacancy) && item.categoryVacancy.length
+          ? item.categoryVacancy.map(r => `<tr><td><strong>${escV(r.category)}</strong></td><td>${escV(r.posts)}</td><td>${escV(r.note || 'नियमानुसार')}</td></tr>`).join('')
+          : `
+            <tr><td><strong>General / UR (अनारक्षित)</strong></td><td>कुल पदों (${escV(totVac)}) का ~40%–50%</td><td>आधिकारिक PDF अनुसार</td></tr>
+            <tr><td><strong>OBC (अन्य पिछड़ा वर्ग)</strong></td><td>27% आरक्षण (नियमानुसार)</td><td>नॉन-क्रीमी लेयर प्रमाण-पत्र आवश्यक</td></tr>
+            <tr><td><strong>EWS (आर्थिक कमजोर वर्ग)</strong></td><td>10% आरक्षण (नियमानुसार)</td><td>वैध EWS प्रमाण-पत्र आवश्यक</td></tr>
+            <tr><td><strong>SC (अनुसूचित जाति)</strong></td><td>15% आरक्षण (नियमानुसार)</td><td>जाति प्रमाण-पत्र आवश्यक</td></tr>
+            <tr><td><strong>ST (अनुसूचित जनजाति)</strong></td><td>7.5% आरक्षण (नियमानुसार)</td><td>जाति प्रमाण-पत्र आवश्यक</td></tr>
+          `;
+        vcsCard.style.display = 'block';
+        vcsCard.innerHTML = `
+          <h2 class="content-box-heading"><i class="fas fa-users"></i> Category-wise Vacancy Details (श्रेणीवार पद विवरण: UR / OBC / EWS / SC / ST)</h2>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:10px;">कुल पद: <strong>${escV(totVac)}</strong> — श्रेणीवार पदों का विवरण नीचे दिया गया है (सटीक संख्या के लिए आधिकारिक नोटिफिकेशन PDF देखें):</p>
+          <table class="data-matrix-table" style="margin-bottom:20px;">
+            <thead><tr><th>श्रेणी (Category)</th><th>पद / आरक्षण (Posts)</th><th>नोट्स (Notes)</th></tr></thead>
+            <tbody>${vacRows}</tbody>
+          </table>
+          <h2 class="content-box-heading"><i class="fas fa-rupee-sign"></i> Salary &amp; Pay Scale (वेतनमान एवं भत्ते — शुरू से अंत तक)</h2>
+          <table class="data-matrix-table">
+            <tbody>
+              <tr><td><strong>वेतनमान (Pay Scale)</strong></td><td>${escV(salText)}</td></tr>
+              <tr><td><strong>शुरुआती वेतन (Starting Basic Pay)</strong></td><td>प्रोबेशन/प्रशिक्षण के दौरान मूल वेतन + महंगाई भत्ता (DA)</td></tr>
+              <tr><td><strong>अन्य भत्ते (Allowances)</strong></td><td>DA (महंगाई भत्ता), HRA (मकान किराया भत्ता), TA (यात्रा भत्ता), मेडिकल एवं पेंशन लाभ</td></tr>
+              <tr><td><strong>अधिकतम वेतन (Max Pay)</strong></td><td>वार्षिक वेतन वृद्धि (Increment) व पदोन्नति के साथ लेवल के अंतिम चरण तक</td></tr>
+            </tbody>
+          </table>
+        `;
       }
 
       const linksTable = document.getElementById('detailsLinksTable');
