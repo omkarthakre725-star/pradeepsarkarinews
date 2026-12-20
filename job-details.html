@@ -666,7 +666,7 @@
       <!-- ========================================================
            TOP HOME FORM SERVICE TRIGGER BANNER (घर बैठे फॉर्म भरवाएं)
            ======================================================== -->
-      <div class="home-form-banner" style="display:none !important;" onclick="scrollToHomeFormService()">
+      <div class="home-form-banner" onclick="scrollToHomeFormService()">
         <div class="hfb-left">
           <span class="hfb-tag"><i class="fas fa-check-circle"></i> 100% सुरक्षित फॉर्म सहायता</span>
           <h3 class="hfb-title">🤝 फॉर्म भरने में मदद चाहिए? यहाँ संपर्क करें</h3>
@@ -1014,7 +1014,7 @@
         </div>
       </div>
 
-      <div class="post-content-card" id="homeFormServiceSection" style="display:none !important;">
+      <div class="post-content-card" id="homeFormServiceSection" style="border: 2px solid #10b981; background: linear-gradient(to bottom, rgba(16, 185, 129, 0.05), var(--bg-card)); box-shadow: var(--shadow-md);">
         
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--border-color); padding-bottom:12px; margin-bottom:14px;">
           <h2 class="content-box-heading" style="border-left-color: #10b981; margin-bottom:0;">
@@ -1041,8 +1041,8 @@
           </div>
         </div>
 
-        <!-- Step 2: Pricing Breakdown (Hidden for AdSense) -->
-        <div style="display:none !important;">
+        <!-- Step 2: Pricing Breakdown (Govt fee + ₹60 extra) -->
+        <div style="margin-bottom:16px;">
           <div style="font-weight:800; font-size:0.96rem; color:var(--primary-dark); margin-bottom:8px; display:flex; align-items:center; gap:6px;">
             <i class="fas fa-receipt" style="color:var(--accent-amber);"></i>
             <span>२. फीस एवं साइबर कैफे चार्ज का पारदर्शी विवरण (Fee Breakdown):</span>
@@ -1124,7 +1124,7 @@
       <!-- ========================================================
            15. RECOMMENDED EXAM PREPARATION BOOKS & STUDY MATERIAL (AMAZON)
            ======================================================== -->
-      <div class="post-content-card" id="examBooksSection" style="display:none !important;">
+      <div class="post-content-card" id="examBooksSection" style="border-top: 4px solid #f59e0b; background: var(--bg-card);">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; border-bottom:1px solid var(--border-color); padding-bottom:10px;">
           <div>
             <span class="act-badge" style="background:#fef3c7; color:#b45309; border:1px solid #fde68a; margin-bottom:4px; display:inline-block;">
@@ -1233,14 +1233,6 @@
       </div>
 
       <div class="footer-bottom">
-        <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;">
-          <img src="/assets/pradeep-author.jpg?v=20261213f" alt="PRADEEP THAKRE" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #60a5fa;">
-          <div style="text-align:left;line-height:1.3;">
-            <div style="font-weight:800;letter-spacing:0.5px;color:#fff;">PRADEEP THAKRE</div>
-            <div style="font-size:0.76rem;font-weight:700;color:#4ade80;">Founder &amp; Owner</div>
-            <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem;color:#93c5fd;text-decoration:none;font-weight:600;"><i class="fab fa-instagram"></i> @pradeep__thakre_</a>
-          </div>
-        </div>
         <div>
           © 2026-27 <strong>Pradeep Sarkari News</strong>. सर्वाधिकार सुरक्षित। (100% कॉपीराइट मुक्त एवं स्वतंत्र शैक्षिक पोर्टल)।
         </div>
@@ -1666,23 +1658,23 @@
           <div style="margin-bottom:8px; border-bottom:1px dashed var(--border-color); padding-bottom:6px;">
             <div>• <strong>General / OBC / EWS:</strong> <span class="fee-badge-paid">${genFee}</span></div>
             <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
-              ऑनलाइन शुल्क (${genFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-red); font-size:0.88rem;">कुल ₹${genTotal}/-</strong>
+              आधिकारिक सरकारी शुल्क (Official Portal Fee)
             </div>
           </div>
           <div style="margin-bottom:8px; border-bottom:1px dashed var(--border-color); padding-bottom:6px;">
             <div>• <strong>SC / ST / PwD:</strong> <span class="fee-badge-free">${scFee}</span></div>
             <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
-              ऑनलाइन शुल्क (${scFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-green); font-size:0.88rem;">कुल ₹${scTotal}/- मात्र</strong>
+              आधिकारिक सरकारी शुल्क (Official Portal Fee)
             </div>
           </div>
           <div>
             <div>• <strong>महिलाएं (All Female):</strong> <span class="fee-badge-free">${femaleFee}</span></div>
             <div style="font-size:0.77rem; color:var(--text-muted); margin-left:10px; margin-top:2px;">
-              ऑनलाइन शुल्क (${femaleFee}) + ₹60 फॉर्म चार्ज = <strong style="color:var(--accent-green); font-size:0.88rem;">कुल ₹${femaleTotal}/- मात्र</strong>
+              आधिकारिक सरकारी शुल्क (Official Portal Fee)
             </div>
           </div>
           <div style="margin-top:8px; background:rgba(16,185,129,0.08); border:1px solid #10b981; border-radius:var(--radius-sm); padding:6px 8px; font-size:0.75rem;">
-            🏠 <strong>घर बैठे फॉर्म भरवाएं:</strong> सरकारी ऑनलाइन चार्ज + ₹60 फॉर्म डालने का चार्ज।
+            ℹ️ <strong>नोट:</strong> कृपया आवेदन शुल्क केवल आधिकारिक सरकारी पोर्टल पर ही जमा करें। (CSC/MPOnline सेवा शुल्क अलग से लागू हो सकता है)।
           </div>
         `;
       }
@@ -2230,13 +2222,6 @@
         <h2 class="content-box-heading" style="margin-bottom:12px;">
           <i class="fas fa-newspaper"></i> ${title} — संपूर्ण विश्लेषण व अभ्यर्थियों के लिए महत्वपूर्ण जानकारी
         </h2>
-        <div style="display:flex;align-items:center;gap:14px;background:var(--bg-subtle);border:1px solid var(--border-color);border-radius:10px;padding:12px 16px;margin:10px 0 16px;">
-          <img src="/assets/pradeep-author.jpg?v=20261213f" alt="Pradeep Thakre - Founder &amp; Chief Editor" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--primary-light);flex-shrink:0;">
-          <div style="font-size:0.86rem;line-height:1.5;color:var(--text-main);">
-            <div><strong>लेखक एवं संपादक: Pradeep Thakre</strong> (Founder, Pradeep Sarkari News)</div>
-            <div style="color:var(--text-muted);">यह लेख आधिकारिक सूचना से स्वयं सत्यापित करके मौलिक रूप से लिखा गया है।</div>
-          </div>
-        </div>
         <p style="font-size:0.93rem; line-height:1.8; color:var(--text-main); margin-bottom:12px;">
           ${openings[v % openings.length]}
         </p>
@@ -2522,7 +2507,7 @@
                 </span>
               </div>
               <h4 style="font-size:0.95rem; font-weight:800; color:var(--text-main); line-height:1.35; margin-bottom:6px;">
-                <a href="${(j.category !== 'notifications' && !String(j.id).startsWith('psn-')) ? '/jobs/' + encodeURIComponent(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" style="color:inherit;">${j.shortTitle || j.title}</a>
+                <a href="/job-details?id=${j.id}" style="color:inherit;">${j.shortTitle || j.title}</a>
               </h4>
               <div style="font-size:0.78rem; color:var(--text-muted); line-height:1.4; margin-bottom:10px;">
                 <i class="fas fa-building"></i> ${j.organization || 'Govt Board'}
@@ -2530,7 +2515,7 @@
             </div>
             <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-color); padding-top:10px; margin-top:8px;">
               <span style="font-size:0.75rem; color:var(--text-muted);">अंतिम तिथि: <strong>${j.lastDate || 'Active'}</strong></span>
-              <a href="${(j.category !== 'notifications' && !String(j.id).startsWith('psn-')) ? '/jobs/' + encodeURIComponent(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" class="col-action-btn" style="padding:4px 10px; font-size:0.78rem;">
+              <a href="/job-details?id=${j.id}" class="col-action-btn" style="padding:4px 10px; font-size:0.78rem;">
                 विवरण देखें <i class="fas fa-angle-right"></i>
               </a>
             </div>
@@ -2915,7 +2900,7 @@
   </script>
 
   <!-- Floating WhatsApp Home Form Pill (Desktop) -->
-  <a id="floatingWhatsAppBtn" href="#homeFormServiceSection" class="floating-whatsapp-pill" style="display:none !important;" title="फॉर्म भरने में मदद चाहिए? संपर्क करें">
+  <a id="floatingWhatsAppBtn" href="#homeFormServiceSection" class="floating-whatsapp-pill" title="फॉर्म भरने में मदद चाहिए? संपर्क करें">
     <i class="fab fa-whatsapp"></i>
     <span>फॉर्म भरने में मदद चाहिए? संपर्क करें</span>
   </a>
