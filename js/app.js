@@ -3,14 +3,6 @@
  * Modern, Clean, Fast & High Performance
  */
 
-function getDirectJobUrl(id, category) {
-  const sid = String(id || '');
-  if (sid && category !== 'notifications') {
-    return '/jobs/' + encodeURIComponent(sid);
-  }
-  return '/job-details?id=' + encodeURIComponent(sid);
-}
-
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   renderBreakingNews();
@@ -144,7 +136,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="${getDirectJobUrl(item.id, item.category)}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -463,30 +455,6 @@ function getGovtPriorityTier(item) {
     return 0;
   });
 
-  if (categoryType === 'latest-jobs') {
-    const isDept = (it) => /\b(ldce|departmental)\b/i.test((it.title || '') + ' ' + (it.shortTitle || '') + ' ' + (it.id || ''));
-    const rank = (it) => (it.isPrivate ? 2 : (isDept(it) ? 1 : 0));
-    activeItems.sort((a, b) => rank(a) - rank(b));
-  }
-
-  if (!searchQuery && (categoryType === 'latest-jobs' || categoryType === 'admit-card' || categoryType === 'results')) {
-    const maxItems = 30;
-    if (activeItems.length >= maxItems) {
-      activeItems.length = maxItems;
-      pastItems.length = 0;
-    } else {
-      pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
-    }
-  } else if (!searchQuery && (categoryType === 'answer-key' || categoryType === 'syllabus' || categoryType === 'admission' || categoryType === 'iti' || categoryType === 'scholarship' || categoryType === 'notifications')) {
-    const maxItems = 4;
-    if (activeItems.length >= maxItems) {
-      activeItems.length = maxItems;
-      pastItems.length = 0;
-    } else {
-      pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
-    }
-  }
-
   let finalHtml = '';
 
   // 1. Render Active Updates at the TOP
@@ -494,8 +462,16 @@ function getGovtPriorityTier(item) {
     finalHtml += renderSingleItemHtml(item, false);
   });
 
-  // 2. Render Past / Expired Records at the BOTTOM seamlessly
+  // 2. Render Past / Expired Records at the BOTTOM with a clean separator
   if (pastItems.length > 0) {
+    if (activeItems.length > 0) {
+      finalHtml += `
+        <li class="past-records-header">
+          <i class="fas fa-history"></i>
+          <span>पूर्व भर्ती एवं पुराने विज्ञापन (Past / Archived Records - नीचे देखें)</span>
+        </li>
+      `;
+    }
     pastItems.forEach(item => {
       finalHtml += renderSingleItemHtml(item, true);
     });
@@ -544,7 +520,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item" id="item-${item.id}">
       <span class="item-bullet">➤</span>
       <div class="item-content">
-        <a class="item-link" href="${getDirectJobUrl(item.id, item.category)}">
+        <a class="item-link" href="/job-details?id=${item.id}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -735,9 +711,20 @@ function setupModal() {
 }
 
 function openJobDetailModal(id) {
-  // Direct navigation without popup
-  window.location.href = getDirectJobUrl(id);
+  // Open job detail in a new tab
+  window.open(`/job-details?id=${encodeURIComponent(id)}`, '_blank', 'noopener,noreferrer');
 }
+
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href]');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  if (!href || href.startsWith('#') || href.startsWith('javascript:')) return;
+  if (!a.getAttribute('target')) {
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener noreferrer');
+  }
+});
 
 function closeJobDetailModal() {
   // No-op
@@ -837,7 +824,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="${getDirectJobUrl(item.id, item.category)}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -1045,7 +1032,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${(j.category !== 'notifications' && !String(j.id).startsWith('psn-')) ? '/jobs/' + encodeURIComponent(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>
