@@ -477,14 +477,6 @@ function getGovtPriorityTier(item) {
     } else {
       pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
     }
-  } else if (!searchQuery && (categoryType === 'answer-key' || categoryType === 'syllabus' || categoryType === 'admission' || categoryType === 'iti' || categoryType === 'scholarship' || categoryType === 'notifications')) {
-    const maxItems = 4;
-    if (activeItems.length >= maxItems) {
-      activeItems.length = maxItems;
-      pastItems.length = 0;
-    } else {
-      pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
-    }
   }
 
   let finalHtml = '';
@@ -707,6 +699,7 @@ function filterViewByCategory(cat) {
 
   if (cat === 'all') {
     allCols.forEach(col => {
+      col.classList.remove('expanded-col');
       col.style.display = 'flex';
       col.style.gridColumn = '';
     });
@@ -717,10 +710,12 @@ function filterViewByCategory(cat) {
   allCols.forEach(col => {
     const colCat = col.getAttribute('data-cat');
     if (colCat === cat) {
+      col.classList.add('expanded-col');
       col.style.display = 'flex';
       col.style.gridColumn = '1 / -1';
       col.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } else {
+      col.classList.remove('expanded-col');
       col.style.display = 'none';
       col.style.gridColumn = '';
     }

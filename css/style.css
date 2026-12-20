@@ -872,7 +872,13 @@ button {
   flex-grow: 1;
 }
 
-#services .col-list li:nth-child(n+5) {
+#services:not(.expanded-col) .col-list li:nth-child(n+3),
+.sarkari-col[data-cat="answer-key"]:not(.expanded-col) .col-list li:nth-child(n+3),
+.sarkari-col[data-cat="syllabus"]:not(.expanded-col) .col-list li:nth-child(n+3),
+.sarkari-col[data-cat="admission"]:not(.expanded-col) .col-list li:nth-child(n+3),
+.sarkari-col[data-cat="iti"]:not(.expanded-col) .col-list li:nth-child(n+3),
+.sarkari-col[data-cat="scholarship"]:not(.expanded-col) .col-list li:nth-child(n+3),
+.sarkari-col[data-cat="notifications"]:not(.expanded-col) .col-list li:nth-child(n+3) {
   display: none;
 }
 
