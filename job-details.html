@@ -1073,6 +1073,9 @@
         </div>
       </div>
 
+      <!-- 12B. ORIGINAL INFOGRAPHIC POSTER (AUTO-GENERATED, ZERO COPYRIGHT) -->
+      <div class="post-content-card" id="jobPosterCard" style="padding:14px; display:none;"></div>
+
       <!-- 13. IMPORTANT OFFICIAL DIRECT LINKS -->
       <div class="post-content-card">
         <h2 class="content-box-heading"><i class="fas fa-link"></i> Important Useful Links (महत्वपूर्ण आधिकारिक लिंक्स)</h2>
@@ -1964,6 +1967,51 @@
       // 8. IMPORTANT OFFICIAL DIRECT LINKS TABLE
       // (Apply Link, Admit Card Link, Official Website, Photo/Sign Resizer)
       // ========================================================
+      // Render 100% Original Branded Infographic Poster
+      const posterCard = document.getElementById('jobPosterCard');
+      if (posterCard) {
+        const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        const pTitle = (item.shortTitle || item.title || 'Govt Job Update').slice(0, 62);
+        const pOrg = (item.organization || 'Govt Department / Board').slice(0, 52);
+        const pVac = (item.totalVacancy || 'See Official Notice').slice(0, 48);
+        const pQual = (item.qualification || '10th / 12th / Graduate').slice(0, 52);
+        const pAge = (item.ageLimit || 'As per Govt Rules').slice(0, 48);
+        const pStart = (item.postDate || 'Active').slice(0, 30);
+        const pLast = (item.lastDate || 'Check Portal').slice(0, 30);
+        const pWeb = (item.officialWebsite || item.applyLink || 'pradeepsarkarinews.com').replace(/^https?:\/\//, '').slice(0, 48);
+        const pCat = (item.category || 'LATEST JOB').toUpperCase().replace('-', ' ');
+
+        posterCard.style.display = 'block';
+        posterCard.innerHTML = `
+          <svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(pTitle)}" style="width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 6px 20px rgba(0,0,0,0.18);">
+            <defs>
+              <linearGradient id="psnBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#052e16"/>
+                <stop offset="55%" stop-color="#064e3b"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="460" fill="url(#psnBg)" rx="12"/>
+            <rect x="16" y="16" width="768" height="428" fill="none" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
+            <rect x="260" y="26" width="280" height="32" rx="16" fill="#ffffff"/>
+            <text x="400" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#052e16">${esc(pCat)} UPDATE 2026-27</text>
+            <text x="400" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#fde047">${esc(pTitle)}</text>
+            <line x1="40" y1="106" x2="760" y2="106" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1"/>
+            <g font-family="Arial,sans-serif" font-size="16" font-weight="700">
+              <text x="46" y="142" fill="#fde047">DEPARTMENT</text><text x="235" y="142" fill="#ffffff">: ${esc(pOrg)}</text>
+              <text x="46" y="176" fill="#fde047">VACANCIES</text><text x="235" y="176" fill="#ffffff">: ${esc(pVac)}</text>
+              <text x="46" y="210" fill="#fde047">QUALIFICATION</text><text x="235" y="210" fill="#ffffff">: ${esc(pQual)}</text>
+              <text x="46" y="244" fill="#fde047">AGE LIMIT</text><text x="235" y="244" fill="#ffffff">: ${esc(pAge)}</text>
+              <text x="46" y="278" fill="#fde047">POST / START</text><text x="235" y="278" fill="#ffffff">: ${esc(pStart)}</text>
+              <text x="46" y="312" fill="#fde047">LAST DATE</text><text x="235" y="312" fill="#4ade80">: ${esc(pLast)}</text>
+              <text x="46" y="346" fill="#fde047">APPLY MODE</text><text x="235" y="346" fill="#ffffff">: ONLINE</text>
+              <text x="46" y="380" fill="#fde047">WEBSITE</text><text x="235" y="380" fill="#93c5fd">: ${esc(pWeb)}</text>
+            </g>
+            <rect x="16" y="404" width="768" height="40" fill="#ffffff" rx="0 0 10 10"/>
+            <text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#0f172a">PRADEEP SARKARI NEWS  •  pradeepsarkarinews.com  •  Verified Official Info</text>
+          </svg>`;
+      }
+
       const linksTable = document.getElementById('detailsLinksTable');
       if (linksTable) {
         const fullLinks = [
