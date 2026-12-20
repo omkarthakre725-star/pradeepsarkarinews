@@ -1127,7 +1127,7 @@
       <!-- ========================================================
            15. RECOMMENDED EXAM PREPARATION BOOKS & STUDY MATERIAL (AMAZON)
            ======================================================== -->
-      <div class="post-content-card" id="examBooksSection" style="border-top: 4px solid #f59e0b; background: var(--bg-card);">
+      <div class="post-content-card" id="examBooksSection" style="display:none !important;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; border-bottom:1px solid var(--border-color); padding-bottom:10px;">
           <div>
             <span class="act-badge" style="background:#fef3c7; color:#b45309; border:1px solid #fde68a; margin-bottom:4px; display:inline-block;">
@@ -2106,7 +2106,8 @@
       renderHumanVacancyParagraph(item, isOpen, isPast);
       setTimeout(() => {
         renderQualJobs('10th');
-        renderAffiliateBooks('auto', item);
+        // Affiliate books disabled for AdSense compliance
+        // renderAffiliateBooks('auto', item);
       }, 0);
     }
 
