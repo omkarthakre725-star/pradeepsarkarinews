@@ -22,13 +22,16 @@ function escapeHtml(str) {
 }
 
 function loadSarkariData() {
-  const ctx = {};
+  const ctx = { window: {} };
+  const archivePath = path.join(ROOT_DIR, 'js', 'data-archive-jobs.js');
+  const archiveCode = fs.existsSync(archivePath) ? fs.readFileSync(archivePath, 'utf8') : '';
   const code = [
-    fs.readFileSync(path.join(ROOT_DIR, 'js', 'data.js'), 'utf8'),
+    fs.readFileSync(path.join(ROOT_DIR, 'js', 'data.js'), 'utf8').replace(/\bconst SARKARI_DATA\b/, 'var SARKARI_DATA'),
     fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-latest-jobs.js'), 'utf8'),
     fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-admit-cards.js'), 'utf8'),
     fs.readFileSync(path.join(ROOT_DIR, 'js', 'data-results.js'), 'utf8'),
-    ';this.SARKARI_DATA = SARKARI_DATA; this._getManualItems = getManualItems;'
+    archiveCode,
+    ';this.SARKARI_DATA = SARKARI_DATA; this._getManualItems = () => [...getAllItems(), ...(window.SARKARI_ARCHIVE_JOBS || [])];'
   ].join('\n');
   vm.runInNewContext(code, ctx);
   const all = ctx._getManualItems();
