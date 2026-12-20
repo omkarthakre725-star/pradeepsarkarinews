@@ -136,9 +136,9 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=20261212"></script>
-  <script src="js/data-latest-jobs.js?v=20261212"></script>
-  <script src="js/data-archive-jobs.js?v=20261212"></script>
+  <script src="js/data.js?v=20261220b"></script>
+  <script src="js/data-latest-jobs.js?v=20261220a"></script>
+  <script src="js/data-archive-jobs.js?v=20261220b"></script>
   <script>
     (function () {
       let currentYearFilter = 'all';
@@ -158,11 +158,11 @@
       function getDetailUrl(item) {
         const isFile = window.location.protocol === 'file:';
         const id = item.id || '';
-        const isStatic = id && !id.startsWith('psn-') && !id.startsWith('arch-') && !id.startsWith('custom-');
+        const isStatic = id && !id.startsWith('custom-');
         if (isStatic) {
           return isFile ? `jobs/${encodeURIComponent(id)}.html` : `/jobs/${encodeURIComponent(id)}`;
         }
-        return isFile ? `jobs/${encodeURIComponent(id)}` : `/jobs/${encodeURIComponent(id)}`;
+        return `/job-details?id=${encodeURIComponent(id)}`;
       }
 
       function parseSortTimestamp(item) {

@@ -3,6 +3,14 @@
  * Modern, Clean, Fast & High Performance
  */
 
+function getDirectJobUrl(id, category) {
+  const sid = String(id || '');
+  if (sid && category !== 'notifications' && !sid.startsWith('custom-')) {
+    return '/jobs/' + encodeURIComponent(sid);
+  }
+  return '/job-details?id=' + encodeURIComponent(sid);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   renderBreakingNews();
@@ -86,8 +94,12 @@ function renderBreakingNews() {
   const items = [...SARKARI_DATA.breakingNews, ...SARKARI_DATA.breakingNews];
   
   items.forEach(news => {
+    const rawLink = String(news.link || '');
+    const resolvedLink = rawLink.startsWith('/job-details?id=')
+      ? getDirectJobUrl(decodeURIComponent(rawLink.split('id=')[1].split('&')[0]), '')
+      : rawLink;
     html += `
-      <a href="${news.link}" class="ticker-item" onclick="handleNewsClick(event, '${news.link}')">
+      <a href="${resolvedLink}" class="ticker-item" onclick="handleNewsClick(event, '${resolvedLink}')">
         <span>${news.text}</span>
         ${news.isNew ? '<span class="item-badge hot" style="margin-left:6px; font-size:0.65rem;">NEW</span>' : ''}
         <span class="ticker-dot">●</span>
@@ -136,7 +148,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="${getDirectJobUrl(item.id, item.category)}" target="_blank" rel="noopener noreferrer" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -160,13 +172,17 @@ function dedupeCategoryItems(items) {
   for (const it of items) {
     if (!it || !it.id) continue;
     if (seenIds.has(it.id)) continue;
+    const rawStr = `${it.title || it.shortTitle || ''} ${it.postDate || ''} ${it.lastDate || ''}`;
+    const yrMatch = rawStr.match(/\b(202[3-8])\b/);
+    const yrKey = yrMatch ? yrMatch[1] : '';
     const topic = (it.title || it.shortTitle || '').toLowerCase()
-      .replace(/\b(2025|2026|2027|out|today|released|declared|issued|check|download|pdf|link|active|notice|notification|apply|online|offline|recruitment|bharti|exam|date|schedule|answer|key|admit|card|result|merit|list|response|sheet|know|how|to|raise|objection|direct|here|for|at|in|on|the|and|with|from|vacancies|posts|form|live)\b/g, ' ')
+      .replace(/\b(202[3-8]|out|today|released|declared|issued|check|download|pdf|link|active|notice|notification|apply|online|offline|recruitment|bharti|exam|date|schedule|answer|key|admit|card|result|merit|list|response|sheet|know|how|to|raise|objection|direct|here|for|at|in|on|the|and|with|from|vacancies|posts|form|live)\b/g, ' ')
       .replace(/[^a-z0-9\u0900-\u097F]/g, '')
       .slice(0, 26);
-    if (topic.length >= 8 && seenTopics.has(topic)) continue;
+    const topicWithYear = `${yrKey}_${topic}`;
+    if (topic.length >= 8 && seenTopics.has(topicWithYear)) continue;
     seenIds.add(it.id);
-    if (topic.length >= 8) seenTopics.add(topic);
+    if (topic.length >= 8) seenTopics.add(topicWithYear);
     out.push(it);
   }
   return out;
@@ -175,9 +191,10 @@ function dedupeCategoryItems(items) {
 function renderAllColumns(filterCategory = 'all', searchQuery = '') {
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
-  
-  // Curated SARKARI_DATA takes priority over duplicate RSS autoPosts so verified dates/vacancies win!
-  const allJobs = dedupeCategoryItems([...SARKARI_DATA.jobs, ...customPosts.filter(p => p.category === 'latest-jobs'), ...autoPosts.filter(p => p.category === 'latest-jobs')]);
+  const archiveJobs = (typeof window !== 'undefined' && Array.isArray(window.SARKARI_ARCHIVE_JOBS)) ? window.SARKARI_ARCHIVE_JOBS : [];
+
+  // Curated SARKARI_DATA takes priority over duplicate RSS autoPosts & 2-year historical archive
+  const allJobs = dedupeCategoryItems([...SARKARI_DATA.jobs, ...customPosts.filter(p => p.category === 'latest-jobs'), ...autoPosts.filter(p => p.category === 'latest-jobs'), ...archiveJobs]);
   const allAdmit = dedupeCategoryItems([...SARKARI_DATA.admitCards, ...customPosts.filter(p => p.category === 'admit-card'), ...autoPosts.filter(p => p.category === 'admit-card')]);
   const allResults = dedupeCategoryItems([...SARKARI_DATA.results, ...customPosts.filter(p => p.category === 'results'), ...autoPosts.filter(p => p.category === 'results')]);
   const allKeys = dedupeCategoryItems([...SARKARI_DATA.answerKeys, ...customPosts.filter(p => p.category === 'answer-key'), ...autoPosts.filter(p => p.category === 'answer-key')]);
@@ -461,15 +478,21 @@ function getGovtPriorityTier(item) {
     activeItems.sort((a, b) => rank(a) - rank(b));
   }
 
-  if (!searchQuery && (categoryType === 'latest-jobs' || categoryType === 'admit-card' || categoryType === 'results')) {
-    const maxItems = 30;
-    if (activeItems.length >= maxItems) {
-      activeItems.length = maxItems;
-      pastItems.length = 0;
-    } else {
-      pastItems.length = Math.min(pastItems.length, maxItems - activeItems.length);
+  // Sort Past / Archived Records descending by closing/post date so latest closed appear before 2025 & 2024
+  const getPastSortMs = (it) => {
+    if (it.sortDate) {
+      const t = Date.parse(it.sortDate);
+      if (!isNaN(t)) return t;
     }
-  }
+    if (typeof parseDeadlineDate === 'function') {
+      const pd = parseDeadlineDate(it.lastDate) || parseDeadlineDate(it.postDate);
+      if (pd) return pd.getTime();
+    }
+    const ym = `${it.lastDate || ''} ${it.postDate || ''} ${it.title || ''}`.match(/\b(202[3-7])\b/);
+    return ym ? Date.parse(`${ym[1]}-01-01`) : 0;
+  };
+  pastItems.sort((a, b) => getPastSortMs(b) - getPastSortMs(a));
+
   let finalHtml = '';
 
   // 1. Render Active Updates at the TOP
@@ -477,16 +500,8 @@ function getGovtPriorityTier(item) {
     finalHtml += renderSingleItemHtml(item, false);
   });
 
-  // 2. Render Past / Expired Records at the BOTTOM with a clean separator
+  // 2. Render Past / Expired Records at the BOTTOM seamlessly (all 2026 closed + 2025 + 2024 vacancies)
   if (pastItems.length > 0) {
-    if (activeItems.length > 0) {
-      finalHtml += `
-        <li class="past-records-header">
-          <i class="fas fa-history"></i>
-          <span>पूर्व भर्ती एवं पुराने विज्ञापन (Past / Archived Records - नीचे देखें)</span>
-        </li>
-      `;
-    }
     pastItems.forEach(item => {
       finalHtml += renderSingleItemHtml(item, true);
     });
@@ -535,7 +550,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item" id="item-${item.id}">
       <span class="item-bullet">➤</span>
       <div class="item-content">
-        <a class="item-link" href="/job-details?id=${item.id}">
+        <a class="item-link" href="${getDirectJobUrl(item.id, item.category)}" target="_blank" rel="noopener noreferrer">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -729,8 +744,8 @@ function setupModal() {
 }
 
 function openJobDetailModal(id) {
-  // Open job detail in a new tab
-  window.open(`/job-details?id=${encodeURIComponent(id)}`, '_blank', 'noopener,noreferrer');
+  // Open job detail in a new tab directly (avoiding 301 redirect)
+  window.open(getDirectJobUrl(id, ''), '_blank', 'noopener,noreferrer');
 }
 
 document.addEventListener('click', (e) => {
@@ -842,7 +857,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="${getDirectJobUrl(item.id, item.category)}" target="_blank" rel="noopener noreferrer" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -1050,7 +1065,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${getDirectJobUrl(j.id, j.category)}" target="_blank" rel="noopener noreferrer" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>

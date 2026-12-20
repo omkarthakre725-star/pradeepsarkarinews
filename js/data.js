@@ -929,8 +929,10 @@ const SARKARI_DATA = {
 
 // Helper function to extract all items across all categories
 function getAllItems() {
+  const archiveJobs = (typeof window !== 'undefined' && Array.isArray(window.SARKARI_ARCHIVE_JOBS)) ? window.SARKARI_ARCHIVE_JOBS : [];
   return [
     ...SARKARI_DATA.jobs,
+    ...archiveJobs,
     ...SARKARI_DATA.admitCards,
     ...SARKARI_DATA.results,
     ...SARKARI_DATA.answerKeys,
