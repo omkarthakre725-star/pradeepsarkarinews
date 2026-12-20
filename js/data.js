@@ -27,9 +27,12 @@ const SARKARI_DATA = {
     {
       id: "cgssb-sub-engineer-215-2026",
       title: "CGSSB Sub Engineer 2026",
-      meta: "215 Posts • Diploma / B.Tech",
-      deadline: "08 Jan 2027",
-      color: "blue"
+      tag: "215 Posts • Diploma / B.Tech",
+      status: "Apply Online",
+      color: "gradient-blue",
+      category: "latest-jobs",
+      deadline: "Last Date: 08 Jan 2027",
+      isExtended: false
     },
     {
       id: "upsc-nda-1-2027",
