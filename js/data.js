@@ -25,6 +25,13 @@ const SARKARI_DATA = {
 
   featuredHighlights: [
     {
+      id: "cgssb-sub-engineer-215-2026",
+      title: "CGSSB Sub Engineer 2026",
+      meta: "215 Posts • Diploma / B.Tech",
+      deadline: "08 Jan 2027",
+      color: "blue"
+    },
+    {
       id: "upsc-nda-1-2027",
       title: "UPSC NDA 1 2027",
       tag: "394 Posts • 12th Pass (Army/Navy/AF)",
