@@ -169,6 +169,14 @@ function run() {
       `<p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:8px;"><strong>${escapeHtml(item.title || id)}</strong> के अंतर्गत कुल पद/कार्यक्षेत्र <strong>$1</strong> निर्धारित है (श्रेणीवार विभाजन <strong>${escapeHtml(portalHost)}</strong> की मूल अधिसूचना अनुसार):</p>`
     );
 
+    // 3.5 Remove mismatched Category-wise Vacancy (40.5%) & Salary tables on Result/Admit/AnswerKey/Syllabus pages
+    const isNonVacancyPage = /results?|admit|answer-key|syllabus/i.test(item.category || '')
+      || /Result|Admit Card|Answer Key|Syllabus|Scorecard|City Intimation/i.test(item.title || '');
+    if (isNonVacancyPage) {
+      html = html.replace(/\s*<h2>Category-wise Vacancy Details[\s\S]*?<\/table>/gi, '');
+      html = html.replace(/\s*<h2>Salary &amp; Pay Scale[\s\S]*?<\/table>/gi, '');
+    }
+
     // 4. Replace repetitive boilerplate section after Important Official Links up to editorial-box
     const editorialHtml = buildUniqueEditorialHtml(item);
     const linksToEditorialRe = /(<h2>Important Official Links[\s\S]*?<\/h2>\s*<ul[^>]*>[\s\S]*?<\/ul>)\s*[\s\S]*?(<div class="editorial-box">)/i;

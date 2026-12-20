@@ -872,6 +872,9 @@ button {
   flex-grow: 1;
 }
 
+#admit-card:not(.expanded-col) .col-list li:nth-child(n+6),
+#results:not(.expanded-col) .col-list li:nth-child(n+6),
+#latest-jobs:not(.expanded-col) .col-list li:nth-child(n+6),
 #services:not(.expanded-col) .col-list li:nth-child(n+3),
 .sarkari-col[data-cat="answer-key"]:not(.expanded-col) .col-list li:nth-child(n+3),
 .sarkari-col[data-cat="syllabus"]:not(.expanded-col) .col-list li:nth-child(n+3),

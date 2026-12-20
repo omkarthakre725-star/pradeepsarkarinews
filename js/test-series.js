@@ -4,16 +4,10 @@
  * BSF Head Constable: 5 Subjects x 15 Questions = 75 Questions Total
  * SSC, Railway, Police, Banking: 4 Subjects x 15 Questions = 60 Questions Total
  * 1 Minute (60s) per Question Live Timer | Auto-Advance on Timeout | Forward Only ("Back nahi hoga")
- * Daily 1st Test 100% FREE | Subsequent Re-Test ₹15 Direct UPI Gateway to 7067822423@upi
+ * 100% Free Unlimited Practice Tests for Students
  */
 
 const TEST_SERIES_CONFIG = {
-  payeeVpa: "7067822423@upi",
-  payeePhone: "7067822423",
-  payeeName: "Pradeep Sarkari News",
-  retestPrice: 15,
-  freeDailyKey: "psn_test_daily_free_date",
-  retestPaidKey: "psn_test_retest_unlocked_date",
   secondsPerQuestion: 60
 };
 
@@ -57,7 +51,7 @@ function openTestSeriesModal(preSelectedCat = null) {
         </div>
 
         <div class="psn-test-free-tag">
-          <i class="fas fa-gift"></i> <b>प्रतिदिन 1 टेस्ट 100% फ्री!</b> दूसरा टेस्ट देने पर मात्र ₹15 का शुल्क।
+          <i class="fas fa-gift"></i> <b>सभी छात्रों के लिए 100% निःशुल्क!</b> प्रतिदिन असीमित मॉक टेस्ट अभ्यास करें।
         </div>
 
         <div class="psn-exam-grid">
@@ -258,27 +252,9 @@ function initCBTTestSecurity() {
   });
 }
 
-// Check Daily Free Status or Trigger ₹15 Re-Test Gateway
+// Start 100% Free CBT Exam directly
 function initiateCBTTest(category) {
-  const todayStr = new Date().toISOString().slice(0, 10);
-  const lastFreeDate = localStorage.getItem(TEST_SERIES_CONFIG.freeDailyKey);
-  const lastPaidDate = localStorage.getItem(TEST_SERIES_CONFIG.retestPaidKey);
-
-  // If already used today's free test and not paid for re-test today
-  if (lastFreeDate === todayStr && lastPaidDate !== todayStr) {
-    showRetestPaymentScreen(category);
-    return;
-  }
-
-  // Do not lock daily free pass until user submits/completes a test
-  if (lastFreeDate !== todayStr) {
-    currentTestState.testIndex = 0;
-  } else {
-    // If it was unlocked via ₹15 payment
-    currentTestState.testIndex = 1;
-    localStorage.removeItem(TEST_SERIES_CONFIG.retestPaidKey); // consume paid pass
-  }
-
+  currentTestState.testIndex = (currentTestState.testIndex || 0) + 1;
   startCBTExam(category);
 }
 
@@ -720,8 +696,8 @@ function renderCBTResultView() {
 
     <!-- Action Bar -->
     <div style="display:flex; justify-content:center; gap:10px; margin-bottom:18px; flex-wrap:wrap;">
-      <button onclick="showRetestPaymentScreen('${currentTestState.category}')" class="cbt-action-btn retest">
-        <i class="fas fa-redo"></i> नया री-टेस्ट दें (मात्र ₹15)
+      <button onclick="initiateCBTTest('${currentTestState.category}')" class="cbt-action-btn retest">
+        <i class="fas fa-redo"></i> नया निःशुल्क री-टेस्ट दें
       </button>
       <button onclick="openTestSeriesModal()" class="cbt-action-btn switch-exam">
         <i class="fas fa-th-list"></i> अन्य परीक्षा चुनें

@@ -111,14 +111,22 @@ function getSectorContext(sector) {
   return map[sector] || map['agriculture-general'];
 }
 
+function cleanField(val, fallback) {
+  const s = String(val || '').trim();
+  if (!s || /^(check official|refer to official|as per official|active|live|n\/a|-|—|अधिसूचना देखें)/i.test(s)) {
+    return fallback;
+  }
+  return s;
+}
+
 function normalizeMeta(item) {
   const title = (item.title || item.shortTitle || 'सरकारी भर्ती एवं परीक्षा अपडेट').trim();
   const org = (item.organization || 'संबंधित सरकारी विभाग / चयन बोर्ड').trim();
-  const posts = (item.totalVacancy || 'विभागीय विज्ञापन के अनुसार').trim();
-  const qual = (item.qualification || 'पद के अनुरूप मान्यता प्राप्त शैक्षणिक योग्यता').trim();
-  const age = (item.ageLimit || 'सरकारी नियमानुसार न्यूनतम व अधिकतम आयु सीमा').trim();
-  const postDate = (item.postDate || 'ताज़ा अधिसूचना').trim();
-  const lastDate = (item.lastDate || 'आधिकारिक पोर्टल पर देखें').trim();
+  const posts = cleanField(item.totalVacancy, 'विभागीय अधिसूचना में वर्णित पद/दायरा');
+  const qual = cleanField(item.qualification, 'संबंधित पद के अनुरूप मान्यता प्राप्त शैक्षणिक योग्यता');
+  const age = cleanField(item.ageLimit, 'सरकारी नियमानुसार न्यूनतम व अधिकतम आयु सीमा');
+  const postDate = cleanField(item.postDate, 'ताज़ा अधिसूचना');
+  const lastDate = cleanField(item.lastDate, 'आधिकारिक पोर्टल पर घोषित कार्यक्रम');
   const officialUrl = item.officialWebsite || item.applyLink || 'https://india.gov.in';
   let portalHost = item.portalHost || '';
   if (!portalHost) {
@@ -278,9 +286,15 @@ function buildUniqueEditorialHtml(item) {
   const faqs = [
     `<li><strong>प्रश्न 1: ${T} के लिए आधिकारिक वेबसाइट कौन-सी है?</strong><br>उत्तर: ${O} से संबंधित सभी आधिकारिक लिंक, नोटिस एवं फॉर्म केवल ${HLink} पर उपलब्ध कराए जाते हैं।</li>`,
     `<li><strong>प्रश्न 2: ${T} की महत्वपूर्ण तिथि अथवा वर्तमान स्थिति क्या है?</strong><br>उत्तर: विभागीय सूचना के अनुसार निर्धारित तिथि/स्थिति ${D} है (प्रकाशन: ${PD})।</li>`,
-    `<li><strong>प्रश्न 3: इसके लिए न्यूनतम योग्यता एवं आयु सीमा क्या निर्धारित की गई है?</strong><br>उत्तर: शैक्षणिक योग्यता ${Q} और आयु मानदंड ${A} तय किया गया है (नियमानुसार श्रेणी छूट सहित)।</li>`,
+    pickVariant(seed, 'faq3', [
+      `<li><strong>प्रश्न 3: ${T} के लिए शैक्षणिक योग्यता और आयु मानदंड क्या है?</strong><br>उत्तर: इस प्रक्रिया हेतु ${Q} योग्यता तथा ${A} आयु सीमा लागू होती है।</li>`,
+      `<li><strong>प्रश्न 3: ${O} द्वारा ${T} में कौन-से अभ्यर्थी पात्र हैं?</strong><br>उत्तर: वे सभी अभ्यर्थी जो ${Q} उत्तीर्ण हैं और ${A} के भीतर आते हैं, आवेदन/परीक्षा हेतु पात्र हैं।</li>`
+    ]),
     `<li><strong>प्रश्न 4: ${T} में चयन अथवा सत्यापन की मुख्य प्रक्रिया क्या होती है?</strong><br>उत्तर: ${O} के मानकों के अंतर्गत मुख्यतः ${escapeHtml(sc.stages)} की प्रक्रिया अपनाई जाती है।</li>`,
-    `<li><strong>प्रश्न 5: क्या Pradeep Sarkari News पर आवेदन शुल्क या फॉर्म भरने का चार्ज लिया जाता है?</strong><br>उत्तर: नहीं, यह पूर्णतः निःशुल्क शैक्षिक सूचना पोर्टल है। अभ्यर्थी सभी आधिकारिक आवेदन स्वयं ${H} पोर्टल पर जाकर करें।</li>`
+    pickVariant(seed, 'faq5', [
+      `<li><strong>प्रश्न 5: ${T} से जुड़े फॉर्म या अपडेट के लिए क्या पोर्टल कोई शुल्क लेता है?</strong><br>उत्तर: नहीं, यह पोर्टल निःशुल्क शैक्षिक जानकारी देता है; विभागीय शुल्क केवल ${H} पर ही जमा होता है।</li>`,
+      `<li><strong>प्रश्न 5: ${T} की आधिकारिक सूचना की अंतिम पुष्टि कहाँ से करें?</strong><br>उत्तर: किसी भी आवेदन या दस्तावेज़ प्रक्रिया से पहले ${HLink} पर जारी मूल PDF अवश्य पढ़ें।</li>`
+    ])
   ];
 
   return `<h2>${hOverview}</h2>
