@@ -242,14 +242,44 @@ function renderJobPageHtml(item) {
 function run() {
   if (!fs.existsSync(JOBS_DIR)) fs.mkdirSync(JOBS_DIR, { recursive: true });
   const items = loadSarkariData();
+  let created = 0;
   for (const item of items) {
-    fs.writeFileSync(path.join(JOBS_DIR, `${item.id}.html`), renderJobPageHtml(item), 'utf8');
+    const outPath = path.join(JOBS_DIR, `${item.id}.html`);
+    // Preserve existing curated/enriched static pages; only create missing pages
+    if (!fs.existsSync(outPath)) {
+      fs.writeFileSync(outPath, renderJobPageHtml(item), 'utf8');
+      created++;
+    }
   }
 
   const todayIso = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+  const urlMap = new Map();
+
+  // Preserve all existing sitemap URLs (including 2024-2025 historical pages & blog/guides)
+  if (fs.existsSync(SITEMAP_PATH)) {
+    const existingXml = fs.readFileSync(SITEMAP_PATH, 'utf8');
+    const urlBlocks = existingXml.match(/<url>[\s\S]*?<\/url>/g) || [];
+    for (const blk of urlBlocks) {
+      const locMatch = blk.match(/<loc>(.*?)<\/loc>/);
+      const cfMatch = blk.match(/<changefreq>(.*?)<\/changefreq>/);
+      const priMatch = blk.match(/<priority>(.*?)<\/priority>/);
+      if (!locMatch) continue;
+      const loc = locMatch[1].trim();
+      if (loc.includes('/jobs/arch-')) continue;
+      urlMap.set(loc, {
+        loc,
+        changefreq: cfMatch ? cfMatch[1].trim() : 'daily',
+        priority: priMatch ? priMatch[1].trim() : '0.8'
+      });
+    }
+  }
+
   const staticPages = [
     { loc: 'https://pradeepsarkarinews.com/', changefreq: 'daily', priority: '1.0' },
     { loc: 'https://pradeepsarkarinews.com/all-jobs', changefreq: 'daily', priority: '0.95' },
+    { loc: 'https://pradeepsarkarinews.com/blog', changefreq: 'daily', priority: '0.9' },
+    { loc: 'https://pradeepsarkarinews.com/exam-guide', changefreq: 'weekly', priority: '0.85' },
+    { loc: 'https://pradeepsarkarinews.com/current-affairs', changefreq: 'daily', priority: '0.85' },
     { loc: 'https://pradeepsarkarinews.com/cpct-exam', changefreq: 'weekly', priority: '0.9' },
     { loc: 'https://pradeepsarkarinews.com/cpct-typing', changefreq: 'weekly', priority: '0.9' },
     { loc: 'https://pradeepsarkarinews.com/exam-calendar', changefreq: 'weekly', priority: '0.8' },
@@ -259,17 +289,21 @@ function run() {
     { loc: 'https://pradeepsarkarinews.com/terms', changefreq: 'monthly', priority: '0.6' },
     { loc: 'https://pradeepsarkarinews.com/disclaimer', changefreq: 'monthly', priority: '0.6' }
   ];
-  const jobUrls = items.map(it => ({
-    loc: `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(it.id)}`,
-    changefreq: 'daily',
-    priority: '0.9'
-  }));
-  const allUrls = [...staticPages, ...jobUrls];
+  for (const sp of staticPages) {
+    urlMap.set(sp.loc, sp);
+  }
+  for (const it of items) {
+    const loc = `https://pradeepsarkarinews.com/jobs/${encodeURIComponent(it.id)}`;
+    if (!urlMap.has(loc)) {
+      urlMap.set(loc, { loc, changefreq: 'daily', priority: '0.9' });
+    }
+  }
+  const allUrls = Array.from(urlMap.values());
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
     allUrls.map(u => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`).join('\n')
   }\n</urlset>\n`;
   fs.writeFileSync(SITEMAP_PATH, xml, 'utf8');
-  console.log(`Generated ${items.length} static job pages in /jobs/ and updated sitemap.xml (${allUrls.length} URLs).`);
+  console.log(`Static pages check: ${created} new pages created (${items.length} curated checked). Sitemap preserved & updated (${allUrls.length} URLs).`);
 }
 
 run();
