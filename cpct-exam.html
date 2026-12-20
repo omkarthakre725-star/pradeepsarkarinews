@@ -616,9 +616,6 @@
       #examGrandResultConsole { display: block !important; padding: 0 !important; }
     }
   </style>
-  <!-- Google AdSense Verification & Auto Ads -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746"
-     crossorigin="anonymous"></script>
 </head>
 <body oncontextmenu="return false;">
 
@@ -673,7 +670,7 @@
         <li><b>स्टेज 3 (हिंदी टाइपिंग):</b> इंग्लिश टेस्ट के बाद 15 मिनट का मंगल रेमिंगटन गेल हिंदी टाइपिंग टेस्ट होगा (मानक अर्हता: 20+ WPM)।</li>
         <li><b>स्टेज 4 (स्कोरकार्ड व हल):</b> अंत में तीनों चरणों का संयुक्त रिजल्ट तथा सभी 75 प्रश्नों के 100% सत्यापित उत्तर व विस्तृत व्याख्या दिखाई जाएगी।</li>
         <li><b>चीटिंग रोकथाम (Anti-Cheating):</b> स्क्रीनशॉट लेना, प्रिंटस्क्रीन दबाना या टैब बदलना वर्जित है। पूर्ण स्क्रीन में परीक्षा दें।</li>
-        <li><b>शुल्क विवरण (Exam Fees):</b> प्रत्येक दिन का <b>प्रथम टेस्ट 100% पूर्णतः निःशुल्क (Free)</b> है। उसी दिन दोबारा री-टेस्ट देने पर मात्र ₹25 शुल्क (UPI द्वारा) देय होगा।</li>
+        <li><b>निःशुल्क अभ्यास विवरण (100% Free Practice):</b> पोर्टल पर सभी CPCT CBT मॉक टेस्ट एवं टाइपिंग अभ्यास सत्र विद्यार्थियों के लिए <b>पूर्णतः निःशुल्क (Free)</b> उपलब्ध हैं। आप प्रतिदिन नए प्रश्नों के साथ बार-बार अभ्यास कर सकते हैं।</li>
       </ul>
 
       <button class="start-exam-main-btn" onclick="CPCT_EXAM.startCBTExam()">
@@ -945,73 +942,6 @@
     </div>
   </div>
 
-  <!-- CPCT Re-Test ₹25 Payment Modal -->
-  <div id="cpctRetestPaymentModal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(15,23,42,0.85); backdrop-filter:blur(6px); z-index:99999; justify-content:center; align-items:center; padding:16px;">
-    <div style="background:white; border-radius:16px; max-width:480px; width:100%; box-shadow:0 25px 50px -12px rgba(0,0,0,0.35); overflow:hidden; border:2px solid #2563eb; animation:modalPop 0.3s cubic-bezier(0.16,1,0.3,1);">
-      <!-- Header -->
-      <div style="background:linear-gradient(135deg, #1e3a8a, #2563eb); color:white; padding:18px 24px; display:flex; justify-content:space-between; align-items:center;">
-        <div>
-          <h3 style="font-size:1.15rem; font-weight:800; display:flex; align-items:center; gap:8px;">
-            <i class="fas fa-lock"></i> CPCT री-टेस्ट अनलॉक (₹25)
-          </h3>
-          <p style="font-size:0.8rem; color:#bfdbfe; margin-top:2px;">आज का प्रथम टेस्ट निःशुल्क था • दूसरा टेस्ट देने के लिए शुल्क अनिवार्य है</p>
-        </div>
-        <button onclick="CPCT_EXAM.closeRetestModal()" style="background:rgba(255,255,255,0.2); border:none; color:white; width:32px; height:32px; border-radius:50%; font-size:1.2rem; cursor:pointer; display:flex; align-items:center; justify-content:center;">&times;</button>
-      </div>
-
-      <!-- Body -->
-      <div style="padding:22px; text-align:center;">
-        <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:10px; padding:12px; margin-bottom:16px;">
-          <div style="font-size:0.85rem; color:#1e40af; font-weight:600;">री-टेस्ट फीस: <span style="font-size:1.3rem; font-weight:900; color:#1e3a8a;">₹25</span> मात्र</div>
-          <div style="font-size:0.78rem; color:#64748b; margin-top:2px;">UPI ID: <b style="color:#0f172a; font-family:monospace; font-size:0.95rem;">7067822423@upi</b> (Pradeep Sarkari News)</div>
-        </div>
-
-        <!-- Step 1: QR Code + OK Button -->
-        <div id="cpctQrStep">
-          <!-- QR Code -->
-          <div style="display:inline-block; padding:10px; background:white; border:2px dashed #93c5fd; border-radius:12px; margin-bottom:14px;">
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=upi%3A%2F%2Fpay%3Fpa%3D7067822423%40upi%26pn%3DPradeep%2520Sarkari%2520News%26am%3D25%26cu%3DINR%26tn%3DCPCT%2520Retest%2520Fee" alt="Pay ₹25 via UPI QR" style="width:170px; height:170px; display:block; border-radius:8px;">
-            <div style="font-size:0.75rem; color:#64748b; margin-top:6px; font-weight:600;">Scan with PhonePe / GPay / Paytm / BHIM</div>
-          </div>
-
-          <!-- Quick Pay Button (for Mobile) -->
-          <div style="margin-bottom:10px;">
-            <a href="upi://pay?pa=7067822423@upi&pn=Pradeep%20Sarkari%20News&am=25&cu=INR&tn=CPCT%20Retest%20Fee" style="display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; background:#16a34a; color:white; padding:11px 18px; border-radius:8px; font-weight:700; text-decoration:none; font-size:0.92rem; box-shadow:0 4px 12px rgba(22,163,74,0.3);">
-              <i class="fas fa-mobile-alt"></i> सीधे UPI ऐप से ₹25 पे करें (PhonePe / GPay / Paytm)
-            </a>
-          </div>
-
-          <!-- OK Button -->
-          <button type="button" onclick="document.getElementById('cpctQrStep').style.display='none'; document.getElementById('cpctUtrStep').style.display='block'; setTimeout(() => document.getElementById('retestUtrInput')?.focus(), 100);" style="width:100%; background:#2563eb; color:white; border:none; padding:12px 18px; border-radius:8px; font-weight:800; font-size:0.96rem; cursor:pointer; box-shadow:0 4px 12px rgba(37,99,235,0.25);">
-            <i class="fas fa-check-circle"></i> OK (मैंने ₹25 पेमेंट कर दिया है)
-          </button>
-        </div>
-
-        <!-- Step 2: UTR Entry Form (Shown ONLY AFTER clicking OK) -->
-        <div id="cpctUtrStep" style="display:none; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:14px; text-align:left;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-            <label style="display:block; font-size:0.82rem; font-weight:700; color:#334155;">
-              पेमेंट के बाद 12-अंकों का UTR / Transaction No. दर्ज करें:
-            </label>
-            <button type="button" onclick="document.getElementById('cpctUtrStep').style.display='none'; document.getElementById('cpctQrStep').style.display='block';" style="background:none; border:none; color:#2563eb; font-size:0.78rem; font-weight:700; cursor:pointer; text-decoration:underline; white-space:nowrap;">← QR देखें</button>
-          </div>
-          <div style="display:flex; gap:8px;">
-            <input type="text" id="retestUtrInput" maxlength="12" placeholder="उदा. 432109876543" style="flex:1; padding:10px 12px; border:1.5px solid #cbd5e1; border-radius:8px; font-size:0.95rem; font-family:monospace; letter-spacing:1px; outline:none;" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
-            <button onclick="CPCT_EXAM.verifyAndUnlockRetest()" style="background:#16a34a; color:white; border:none; padding:10px 18px; border-radius:8px; font-weight:800; font-size:0.9rem; cursor:pointer; white-space:nowrap;">
-              Submit व टेस्ट शुरू करें <i class="fas fa-play"></i>
-            </button>
-          </div>
-          <div id="retestUtrError" style="display:none; color:#dc2626; font-size:0.78rem; font-weight:600; margin-top:6px;"></div>
-        </div>
-
-        <!-- Retest benefits notice -->
-        <div style="font-size:0.75rem; color:#64748b; margin-top:12px; line-height:1.4;">
-          ✨ री-टेस्ट में नए व बदले हुए प्रश्न एवं नए टाइपिंग पैसेज प्राप्त होंगे।
-        </div>
-      </div>
-    </div>
-  </div>
-
   <footer style="background:#0f172a; color:#cbd5e1; padding:18px 16px; text-align:center; font-size:0.82rem; margin-top:32px; border-top:1px solid #1e293b;">
     <div style="max-width:1100px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
       <div>© 2026-27 <strong>Pradeep Sarkari News</strong>. All Rights Reserved.</div>
@@ -1030,20 +960,7 @@
   <script src="js/cpct-passages.js?v=20261209" defer></script>
   <script src="js/cpct-typing.js?v=20261209" defer></script>
   <script src="js/cpct-exam-questions.js?v=20261216a" defer></script>
-  <script src="js/cpct-exam-engine.js?v=20261209" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function() {
-      if (window.CPCT_EXAM) {
-        window.CPCT_EXAM.openRetestModal = function() {
-          var inp = document.getElementById('retestUtrInput');
-          if (inp) inp.value = '000000000000';
-          if (typeof window.CPCT_EXAM.verifyAndUnlockRetest === 'function') {
-            window.CPCT_EXAM.verifyAndUnlockRetest();
-          }
-        };
-      }
-    });
-  </script>
+  <script src="js/cpct-exam-engine.js?v=20261220" defer></script>
 
   <script src="/js/cookie-consent.js?v=20261213" defer></script>
 </body>

@@ -167,90 +167,20 @@ const CPCT_EXAM = {
     } catch (e) {}
   },
 
-  // Open Re-Test Payment Modal (₹25 Fee for 2nd / Subsequent Test of the day)
+  // Start or restart free CPCT CBT Exam with fresh randomized question set
   openRetestModal: function() {
-    const modal = document.getElementById('cpctRetestPaymentModal');
-    if (modal) {
-      modal.style.display = 'flex';
-      const utrInp = document.getElementById('retestUtrInput');
-      if (utrInp) utrInp.value = '';
-      const errElem = document.getElementById('retestUtrError');
-      if (errElem) errElem.style.display = 'none';
-    }
-  },
-
-  closeRetestModal: function() {
-    const modal = document.getElementById('cpctRetestPaymentModal');
-    if (modal) modal.style.display = 'none';
-  },
-
-  verifyAndUnlockRetest: function() {
-    const utrInp = document.getElementById('retestUtrInput');
-    const utrVal = utrInp ? utrInp.value.trim() : '';
-    const errElem = document.getElementById('retestUtrError');
-
-    if (!/^\d{12}$/.test(utrVal)) {
-      if (errElem) {
-        errElem.textContent = '⚠️ कृपया बैंक ऐप (PhonePe / GPay / Paytm) से 12 अंकों का सही UTR नंबर दर्ज करें!';
-        errElem.style.display = 'block';
-      }
-      return;
-    }
-
-    if (errElem) errElem.style.display = 'none';
-
-    const todayStr = new Date().toISOString().slice(0, 10);
-    localStorage.setItem('psn_cpct_retest_paid_date', todayStr);
-
-    // Log CPCT Re-Test ₹25 UTR to Google Sheet (Paid_Orders_UTR)
-    try {
-      fetch('https://script.google.com/macros/s/AKfycbzOx7J8Yk49Lo5AfRM_6tiRq4N3bgdG7PGLcOBUOkhJ3bq1qah_XLaxTBKVGrJ6FAj1qg/exec', {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({
-          sheet: 'Paid_Orders_UTR',
-          name: 'CPCT Student',
-          mobile: '',
-          item: 'CPCT Re-Test Unlock',
-          amount: '25',
-          utr: utrVal
-        })
-      }).catch(() => {});
-    } catch (e) {}
-
-    alert(`🎉 पेमेंट सत्यापित! UTR: ${utrVal} दर्ज हुआ। आपका CPCT री-टेस्ट सफलतापूर्वक अनलॉक हो गया है!`);
-    this.closeRetestModal();
-
-    // Fresh rotation of questions for re-test
     if (typeof CPCT_EXAM_QUESTIONS !== 'undefined') {
       CPCT_EXAM_QUESTIONS.sort(() => Math.random() - 0.5);
     }
-
     this.startCBTExam();
   },
 
-  // START STAGE 1: CBT THEORY EXAM
+  // START STAGE 1: CBT THEORY EXAM (100% Free & Unlimited Practice)
   startCBTExam: function() {
-    const todayStr = new Date().toISOString().slice(0, 10);
-    const freeExamDate = localStorage.getItem('psn_cpct_free_date');
-    const retestPaidDate = localStorage.getItem('psn_cpct_retest_paid_date');
-
-    // 1st Test is 100% Free! Re-test on the same day requires ₹25 payment
-    if (freeExamDate === todayStr && retestPaidDate !== todayStr) {
-      this.openRetestModal();
-      return;
-    }
-
     const nameInput = document.getElementById('examCandidateNameInput');
     if (nameInput && nameInput.value.trim()) {
       this.state.candidateName = nameInput.value.trim();
       localStorage.setItem('psn_candidate_name', this.state.candidateName);
-    }
-
-    // Mark today's free test as consumed
-    if (freeExamDate !== todayStr) {
-      localStorage.setItem('psn_cpct_free_date', todayStr);
     }
 
     this.enterFullscreen();
