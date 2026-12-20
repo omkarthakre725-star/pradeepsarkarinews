@@ -1981,6 +1981,14 @@
         const pWeb = (item.officialWebsite || item.applyLink || 'pradeepsarkarinews.com').replace(/^https?:\/\//, '').slice(0, 48);
         const pCat = (item.category || 'LATEST JOB').toUpperCase().replace('-', ' ');
 
+        const isDefence = /army|navy|air\s*force|nda|cds|afcat|police|crpf|bsf|cisf|constable|si\b|agniveer/i.test(pTitle + ' ' + pOrg);
+        const isRailTech = /rrb|railway|ntpc|engineer|iti|apprentice|iocl|ongc|bhel|drdo/i.test(pTitle + ' ' + pOrg);
+        const emblemSvg = isDefence
+          ? `<g transform="translate(650,245)" opacity="0.22"><path d="M60 10 L110 30 V75 C110 108 60 132 60 132 C60 132 10 108 10 75 V30 Z" fill="#4ade80" stroke="#fde047" stroke-width="3"/><polygon points="60,38 67,58 88,58 71,70 77,90 60,78 43,90 49,70 32,58 53,58" fill="#fde047"/></g>`
+          : isRailTech
+          ? `<g transform="translate(650,245)" opacity="0.22"><circle cx="60" cy="68" r="44" fill="none" stroke="#4ade80" stroke-width="8" stroke-dasharray="16 8"/><circle cx="60" cy="68" r="22" fill="#fde047"/></g>`
+          : `<g transform="translate(650,245)" opacity="0.22"><polygon points="60,18 112,45 8,45" fill="#fde047"/><rect x="18" y="48" width="14" height="58" fill="#4ade80"/><rect x="53" y="48" width="14" height="58" fill="#4ade80"/><rect x="88" y="48" width="14" height="58" fill="#4ade80"/><rect x="10" y="108" width="100" height="12" fill="#fde047"/></g>`;
+
         posterCard.style.display = 'block';
         posterCard.innerHTML = `
           <svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(pTitle)}" style="width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 6px 20px rgba(0,0,0,0.18);">
@@ -1993,6 +2001,9 @@
             </defs>
             <rect width="800" height="460" fill="url(#psnBg)" rx="12"/>
             <rect x="16" y="16" width="768" height="428" fill="none" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
+            ${emblemSvg}
+            <rect x="28" y="24" width="54" height="54" rx="10" fill="#ffffff"/>
+            <image href="/assets/logo-icon.png" x="32" y="28" width="46" height="46" preserveAspectRatio="xMidYMid meet"/>
             <rect x="260" y="26" width="280" height="32" rx="16" fill="#ffffff"/>
             <text x="400" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#052e16">${esc(pCat)} UPDATE 2026-27</text>
             <text x="400" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#fde047">${esc(pTitle)}</text>
