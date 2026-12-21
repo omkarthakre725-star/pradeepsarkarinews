@@ -4,7 +4,19 @@
   X-Frame-Options: SAMEORIGIN
   X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  X-Permitted-Cross-Domain-Policies: none
+  Content-Security-Policy: upgrade-insecure-requests; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://script.google.com https://wa.me;
   Cache-Control: public, max-age=0, s-maxage=300, must-revalidate
+
+/admin
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, no-cache, must-revalidate, private
+
+/admin.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, no-cache, must-revalidate, private
 
 /jobs/*
   Cache-Control: public, max-age=300, s-maxage=14400, stale-while-revalidate=86400
