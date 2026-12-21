@@ -919,7 +919,7 @@ SARKARI_DATA.jobs = [
       postDate: "06 Dec 2026",
       startDate: "01 Dec 2026",
       lastDate: "20 Dec 2026",
-      isOpen: true,
+      isOpen: false,
       totalVacancy: "324 Posts (Trade & Technician Apprentice - Attendant Operator, Fitter, Boiler)",
       badge: "New Bharti",
       badgeType: "hot",
