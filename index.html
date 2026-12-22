@@ -180,10 +180,6 @@
         </span>
       </div>
       <div class="topbar-right">
-        <button id="pwaInstallBtn" class="bookmark-counter-btn" style="display:none !important;" title="Install Android & PC App">
-          <i class="fas fa-download"></i>
-          <span>App Install</span>
-        </button>
         <button id="navBookmarksBtn" class="bookmark-counter-btn" title="View Saved Jobs" style="margin-right:8px;">
           <i class="fas fa-bookmark"></i>
           <span>Saved</span>
@@ -1121,33 +1117,6 @@
     if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('sw.js').catch(() => {});
-      });
-    }
-
-    // PWA Install Prompt Handler
-    let deferredPrompt;
-    const pwaBtn = document.getElementById('pwaInstallBtn');
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredPrompt = e;
-      if (pwaBtn) {
-        pwaBtn.style.display = 'inline-flex';
-        pwaBtn.addEventListener('click', async () => {
-          if (deferredPrompt) {
-            deferredPrompt.prompt();
-            const { outcome } = await deferredPrompt.userChoice;
-            console.log('PWA outcome:', outcome);
-            deferredPrompt = null;
-          }
-        });
-      }
-    });
-
-    if (pwaBtn) {
-      pwaBtn.addEventListener('click', () => {
-        if (!deferredPrompt) {
-          alert('📱 Android Phone में:\nBrowser के 3 डॉट्स (⋮) पर क्लिक करें और "Add to Home screen" या "Install App" चुनें।\n\n💻 PC/Laptop में:\nChrome/Edge एड्रेस बार में ⊕ (Install) आइकन पर क्लिक करके Web App इंस्टॉल करें।');
-        }
       });
     }
 
