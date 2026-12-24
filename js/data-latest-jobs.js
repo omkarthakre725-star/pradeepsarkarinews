@@ -992,7 +992,7 @@ SARKARI_DATA.jobs = [
       postDate: "04 Dec 2026",
       startDate: "04 Dec 2026",
       lastDate: "24 Dec 2026",
-      isOpen: true,
+      isOpen: false,
       totalVacancy: "40+ Posts (Direct Recruit - General & Specialized Streams)",
       badge: "New Bharti",
       badgeType: "hot",
