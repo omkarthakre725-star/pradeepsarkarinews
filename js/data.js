@@ -6,20 +6,21 @@
 
 const SARKARI_DATA = {
   breakingNews: [
-    { text: "Indian Navy 10+2 B.Tech Cadet Entry (July 2027 Batch) Online Form - Apply Till 11 Jan 2027", link: "/jobs/indian-navy-10plus2-btech-cadet-july-2027", isNew: true },
-    { text: "CGSSB Sub Engineer Recruitment 2026-27 (215 Posts) - Apply Online Till 08 Jan 2027", link: "/jobs/cgssb-sub-engineer-215-2026", isNew: true },
-    { text: "UP Police Constable (2,954 Posts) & Sub Inspector (1,668 Posts) Apply Online - Last Date Jan 2027", link: "/jobs/up-police-constable-2954-2026", isNew: true },
-    { text: "ESIC Insurance Medical Officer (IMO) Grade-II Recruitment (871 Posts) - Apply Till 01 Feb 2027", link: "/jobs/esic-imo-grade2-871-2026", isNew: true },
-    { text: "BARC Scientific Officers OCES/DGFS 2027 Notification Out - Apply Online Till 12 Jan 2027", link: "/jobs/barc-oces-dgfs-2027", isNew: true },
-    { text: "Indian Coast Guard Assistant Commandant 01/2028 (170 Posts) - Apply Online Till 27 Dec 2026", link: "/jobs/indian-coast-guard-ac-2028", isNew: true },
-    { text: "Bank of Baroda (BOB) SO 2026 (138 Posts) & BHEL Trainee (415 Posts) - Apply Online Till 28 Dec 2026", link: "/jobs/bob-so-manager-138-2026", isNew: true },
-    { text: "TNPSC Combined Technical Services 2026 (1,166 Posts) Apply Online Till 06 Jan 2027", link: "/jobs/tnpsc-technical-1166-2026", isNew: true },
-    { text: "BPSC AEDO Recruitment 2026 (935 Posts) & BSF SI LDCE (1,167 Posts) Apply Till 31 Dec 2026", link: "/jobs/bpsc-aedo-935-2026", isNew: true },
-    { text: "UPSC NDA 1 2027 (394 Posts) & CDS 1 2027 (451 Posts) - Apply Online Till 22 Dec 2026", link: "/jobs/upsc-nda-1-2027", isNew: true },
-    { text: "WBPSC Clerkship Part-I Admit Card 2026 Out (Exam: 26-27 Dec 2026) - Download Hall Ticket", link: "/jobs/wbpsc-clerkship-part1-2026-admit", isNew: true },
-    { text: "NTA UGC NET Dec 2026 Exam Schedule & Admit Card Live (Exam Till 21 Dec 2026)", link: "/jobs/ugc-net-dec-2026-admit", isNew: true },
-    { text: "Railway RRB Section Controller Result 2026 & POWERGRID ET Result Declared (18 Dec 2026)", link: "/jobs/rrb-section-controller-result-2026", isNew: true },
-    { text: "Air Force AFCAT 01/2027 (317 Posts) Online Form Live - Apply Online Till 30 Dec 2026", link: "/jobs/iaf-afcat-01-2027", isNew: true }
+    { text: "Indian Coast Guard Assistant Commandant 01/2028 (170 Posts) - Apply Online Till 27 Dec 2026", link: "/job-details?id=indian-coast-guard-ac-2028", isNew: true },
+    { text: "Bank of Baroda (BOB) Specialist Officer Recruitment 2026 (138 Posts) - Apply Till 28 Dec 2026", link: "/job-details?id=bob-so-manager-138-2026", isNew: true },
+    { text: "TNPSC Technical Services 2026 (1,166 Posts) & SSC Steno Grade 'C' LDCE (320 Posts) Online Form Live", link: "/job-details?id=tnpsc-technical-1166-2026", isNew: true },
+    { text: "BHEL Maharatna PSU Recruitment 2026 (415 Engineer & Supervisor Trainee Posts) - Apply Online Till 28 Dec 2026", link: "/job-details?id=bhel-trainee-415-2026", isNew: true },
+    { text: "NTA UGC NET Dec 2026 Exam Schedule (14-18 & 21 Dec 2026) & City Slip Live at ugcnet.nta.nic.in", link: "/job-details?id=ugc-net-dec-2026-admit", isNew: true },
+    { text: "UPSC NDA 1 2027 (394 Posts) Official Notification Out - Online Form 02 to 22 Dec 2026 at upsconline.nic.in", link: "/job-details?id=upsc-nda-1-2027", isNew: true },
+    { text: "UPSC CDS 1 2027 (451 Posts) Official Notification Out - Apply Online Till 22 Dec 2026", link: "/job-details?id=upsc-cds-1-2027", isNew: true },
+    { text: "BPSC AEDO Recruitment 2026 (935 Posts) Apply Online 01 to 31 Dec 2026 at bpsconline.bihar.gov.in", link: "/job-details?id=bpsc-aedo-935-2026", isNew: true },
+    { text: "Air Force AFCAT 01/2027 (317 Posts) Online Form Live - Apply 01 to 30 Dec 2026", link: "/job-details?id=iaf-afcat-01-2027", isNew: true },
+    { text: "Railway RRB NTPC UG Level 2 & 3 CBTST Typing Test Admit Card & City Slip Released - Check at rrbcdg.gov.in", link: "/job-details?id=rrb-ntpc-ug-cbtst-admit-card-2026", isNew: true },
+    { text: "Bihar BSSC Stenographer 2026 Exam City Slip Live - Exam on 08 Dec 2026 at bssc.bihar.gov.in", link: "/job-details?id=bssc-steno-city-slip-2026", isNew: true },
+    { text: "IOCL Trade & Technician Apprentice 2026: 1,720 Posts (10th/ITI/Diploma) Apply Online - Last Date 15 Dec 2026", link: "/job-details?id=iocl-apprentice-1720-2026", isNew: true },
+    { text: "ONGC Apprentice Recruitment 2026-27: 2,236 Posts Apply Online - Last Date 14 Dec 2026", link: "/job-details?id=ongc-apprentice-2236-2026", isNew: true },
+    { text: "MP Police Constable (7,500 Posts): Revised Exam Date Starting 09 Dec 2026 - Check Official Notice at esb.mp.gov.in", link: "/job-details?id=mp-police-constable-7500-admit-card", isNew: true },
+    { text: "CBSE CTET Dec 2026 Exam on 12 & 13 Dec 2026 - Exam City Slip Live at ctet.nic.in", link: "https://ctet.nic.in", isNew: true }
   ],
 
   featuredHighlights: [
@@ -74,23 +75,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "up-police-constable-2954-2026",
-      title: "UP Police Constable 2026",
-      tag: "2,954 Posts • 12th Pass",
+      id: "iocl-apprentice-1720-2026",
+      title: "IOCL Apprentice 2026",
+      tag: "1,720 Posts • 10th / ITI / Diploma",
       status: "Apply Online",
       color: "gradient-amber",
       category: "latest-jobs",
-      deadline: "Last Date: 10 Jan 2027",
+      deadline: "Last Date: 15 Dec 2026",
       isExtended: false
     },
     {
-      id: "indian-navy-10plus2-btech-cadet-july-2027",
-      title: "Indian Navy B.Tech Cadet",
-      tag: "July 2027 • 10+2 PCM + JEE",
+      id: "railway-rrc-nr-apprentice-2026",
+      title: "RRC Northern Railway 2026",
+      tag: "4,651 Posts • 10th + ITI Pass",
       status: "Apply Online",
       color: "gradient-blue",
       category: "latest-jobs",
-      deadline: "Last Date: 11 Jan 2027",
+      deadline: "Last Date: 11 Dec 2026",
       isExtended: false
     },
     {
@@ -114,23 +115,23 @@ const SARKARI_DATA = {
       isExtended: false
     },
     {
-      id: "esic-imo-grade2-871-2026",
-      title: "ESIC IMO Grade-II 2026-27",
-      tag: "871 Posts • MBBS Medical Officer",
+      id: "sbi-sco-manager-2026",
+      title: "SBI SCO Manager 2026",
+      tag: "20 Posts • Specialist Officers",
       status: "Apply Online",
       color: "gradient-purple",
       category: "latest-jobs",
-      deadline: "Last Date: 01 Feb 2027",
+      deadline: "Last Date: 10 Dec 2026",
       isExtended: false
     },
     {
-      id: "barc-oces-dgfs-2027",
-      title: "BARC OCES / DGFS 2027",
-      tag: "Scientific Officer • B.Tech / M.Sc",
+      id: "nlc-graduate-executive-2026",
+      title: "NLC Graduate Executive 2026",
+      tag: "143 Posts • Engineering Degree",
       status: "Apply Online",
       color: "gradient-amber",
       category: "latest-jobs",
-      deadline: "Last Date: 12 Jan 2027",
+      deadline: "Last Date: 14 Dec 2026",
       isExtended: false
     },
     {
@@ -372,6 +373,26 @@ const SARKARI_DATA = {
     }
   ],
   admitCards: [
+    {
+      id: "rrb-ntpc-admit-card-2026-out",
+      title: "Railway RRB NTPC Admit Card & City Intimation Slip 2026 Out (CBT-1)",
+      shortTitle: "Railway RRB NTPC Admit Card & City Slip 2026 Out",
+      category: "admit-card",
+      organization: "Railway Recruitment Board (RRB)",
+      postDate: "25 Dec 2026",
+      lastDate: "CBT-1 Active",
+      isOpen: true,
+      totalVacancy: "RRB NTPC Graduate & UG Posts",
+      badge: "Admit Card Out",
+      badgeType: "hot",
+      qualification: "12th Pass / Graduate",
+      ageLimit: "18 to 33/36 Years",
+      applyLink: "https://www.rrbcdg.gov.in",
+      officialWebsite: "https://www.rrbcdg.gov.in",
+      detailedFee: [{ category: "Admit Card Download", fee: "₹0/- (Free)", note: "Registration No. & DOB से डाउनलोड करें" }],
+      description: "रेलवे भर्ती बोर्ड (RRB) द्वारा NTPC CBT-1 परीक्षा 2026 के एडमिट कार्ड और एग्जाम सिटी स्लिप जारी कर दिए गए हैं।",
+      links: [{ title: "Download RRB NTPC Admit Card", url: "https://www.rrbcdg.gov.in", type: "primary" }]
+    },
     {
       id: "nta-csir-ugc-net-dec-2026-admit-card",
       title: "NTA CSIR UGC NET December 2026 Admit Card & Exam City Slip Out",
@@ -928,10 +949,8 @@ const SARKARI_DATA = {
 
 // Helper function to extract all items across all categories
 function getAllItems() {
-  const archiveJobs = (typeof window !== 'undefined' && Array.isArray(window.SARKARI_ARCHIVE_JOBS)) ? window.SARKARI_ARCHIVE_JOBS : [];
   return [
     ...SARKARI_DATA.jobs,
-    ...archiveJobs,
     ...SARKARI_DATA.admitCards,
     ...SARKARI_DATA.results,
     ...SARKARI_DATA.answerKeys,
