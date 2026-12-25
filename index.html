@@ -159,11 +159,15 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/style.css?v=20261208">
   <style>
-    .sarkari-grid { align-items: start; }
-    body { background: radial-gradient(circle at top left, #e0e7ff 0%, #f8fafc 40%, #ecfdf5 100%) !important; }
-    .sarkari-col { border-radius: 14px !important; box-shadow: 0 8px 24px rgba(15,23,42,0.06) !important; border: 1px solid rgba(37,99,235,0.12) !important; overflow: hidden !important; }
-    .col-list li { transition: background-color 0.15s ease, transform 0.15s ease; border-radius: 6px; }
-    .col-list li:hover { background-color: #f0f9ff !important; transform: translateX(2px); }
+    .sarkari-grid { align-items: start; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)) !important; gap: 22px !important; }
+    body { background: #f8fafc !important; }
+    .hot-highlights-grid { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)) !important; gap: 14px !important; }
+    .highlight-card, .hot-card { background: #ffffff !important; color: #0f172a !important; border: 1px solid #e2e8f0 !important; border-left: 5px solid #4f46e5 !important; border-radius: 12px !important; box-shadow: 0 4px 14px rgba(15,23,42,0.05) !important; }
+    .highlight-card *, .hot-card * { color: #0f172a !important; }
+    .sarkari-col { background: #ffffff !important; border-radius: 16px !important; box-shadow: 0 6px 20px rgba(15,23,42,0.05) !important; border: 1px solid #e2e8f0 !important; overflow: hidden !important; }
+    .col-header { background: #0f172a !important; color: #ffffff !important; padding: 14px 18px !important; }
+    .col-list li { padding: 10px 14px !important; border-bottom: 1px solid #f1f5f9 !important; transition: background-color 0.15s ease; }
+    .col-list li:hover { background-color: #f8fafc !important; }
   </style>
 </head>
 <body>
