@@ -1,0 +1,278 @@
+/* Shared Light Pastel Format for All Static Vacancy Pages (/jobs/*.html) */
+:root, [data-theme="dark"] {
+  --bg-page: #ffffff !important;
+  --bg-body: #ffffff !important;
+  --bg-card: #ffffff !important;
+  --bg-subtle: #f8fafc !important;
+  --border-color: #e2e8f0 !important;
+  --border-highlight: #cbd5e1 !important;
+  --text-main: #1e293b !important;
+  --text-muted: #475569 !important;
+  --primary: #1d4ed8 !important;
+  --primary-dark: #1e3a8a !important;
+  --primary-light: #3b82f6 !important;
+  --accent-red: #dc2626 !important;
+  --accent-green: #16a34a !important;
+}
+
+html, body {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  margin: 0;
+}
+
+.psn-container {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 14px;
+  box-sizing: border-box;
+}
+.psn-svg { display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+/* TOP BAR */
+.psn-topbar { background: #eef5ff; border-bottom: 1px solid #dbeafe; color: #1e3a8a; font-size: 0.78rem; font-weight: 600; padding: 6px 0; }
+.psn-topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.psn-topbar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: #1e40af; }
+.psn-topbar-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.psn-topbar-links a { color: #1e3a8a; text-decoration: none; padding: 2px 6px; border-radius: 5px; }
+.psn-topbar-links a:hover { background: #dbeafe; }
+.psn-topbar-sep { color: #93c5fd; }
+
+/* WHITE HEADER */
+.psn-header { background: #ffffff; padding: 12px 0 10px; border-bottom: 1px solid #f1f5f9; }
+.psn-header-top-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: #475569; font-weight: 600; margin-bottom: 6px; }
+.psn-header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.psn-brand { display: flex; align-items: center; gap: 11px; text-decoration: none; flex-shrink: 0; }
+.psn-logo-circle { width: 56px; height: 56px; border-radius: 50%; border: 2px solid #dbeafe; background: #ffffff; padding: 4px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.psn-logo-circle img { width: 100%; height: 100%; object-fit: contain; }
+.psn-brand-text .psn-brand-title { margin: 0; font-size: 1.45rem; line-height: 1.08; font-weight: 900; color: #1e40af; letter-spacing: -0.02em; }
+.psn-brand-text .psn-brand-title span { display: block; font-size: 1.12rem; color: #dc2626; font-weight: 800; }
+.psn-brand-sub { margin: 2px 0 0; font-size: 0.69rem; color: #475569; font-weight: 600; }
+
+.psn-header-search { flex: 1 1 240px; max-width: 470px; min-width: 0; display: flex; align-items: center; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 999px; overflow: hidden; padding-left: 14px; }
+.psn-header-search input { flex: 1; border: none; background: transparent; outline: none; padding: 10px 8px 10px 4px; font-size: 0.9rem; color: #1e293b; min-width: 0; }
+.psn-search-submit { background: #dbeafe; color: #1e40af; border: none; border-left: 1px solid #bfdbfe; padding: 10px 18px; font-weight: 800; font-size: 0.88rem; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
+.psn-search-submit:hover { background: #bfdbfe; }
+.psn-wa-wrap { display: flex; flex-direction: column; align-items: center; gap: 2px; flex-shrink: 0; }
+.psn-wa-wrap small { font-size: 0.66rem; color: #166534; font-weight: 700; }
+.psn-wa-btn { display: inline-flex; align-items: center; gap: 8px; background: #dcfce7; border: 1.5px solid #4ade80; color: #14532d; padding: 9px 16px; border-radius: 10px; font-weight: 800; font-size: 0.86rem; text-decoration: none; line-height: 1.15; white-space: nowrap; }
+.psn-wa-btn:hover { background: #bbf7d0; }
+.psn-wa-btn .psn-svg { width: 22px; height: 22px; color: #16a34a; }
+
+/* LIGHT RED MENU BAR */
+.psn-menubar { background: #ffe4e6; border-top: 1px solid #fecdd3; border-bottom: 1.5px solid #fda4af; }
+.psn-menu-list { display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 6px 0; }
+.psn-menu-list::-webkit-scrollbar { display: none; }
+.psn-menu-link { display: inline-flex; align-items: center; gap: 6px; color: #9f1239; font-size: 0.86rem; font-weight: 700; text-decoration: none; padding: 7px 13px; border-radius: 7px; white-space: nowrap; border-right: 1px solid #fecdd3; }
+.psn-menu-link:last-child { border-right: none; }
+.psn-menu-link:hover { background: #fecdd3; color: #881337; }
+.psn-menu-link.active { background: #ffffff; color: #be123c; box-shadow: 0 1px 4px rgba(190, 18, 60, 0.12); }
+
+/* 2-COLUMN LAYOUT */
+.static-job-wrap {
+  max-width: 1220px !important;
+  margin: 14px auto 34px !important;
+  padding: 0 14px !important;
+  box-sizing: border-box;
+}
+.psn-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 20px;
+  align-items: start;
+}
+.psn-detail-main, .psn-sidebar { min-width: 0; max-width: 100%; }
+
+/* MAIN CARD & LIGHT PASTEL HERO */
+.psn-detail-main .static-job-card {
+  background: #ffffff !important;
+  border: 1.5px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 20px !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04) !important;
+}
+.psn-detail-main .breadcrumb {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 7px 12px;
+  margin-bottom: 14px !important;
+  font-size: 0.8rem;
+  color: #475569;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.psn-detail-main .breadcrumb a { color: #1d4ed8 !important; font-weight: 700; text-decoration: none; }
+
+.psn-detail-main .static-job-card > h1,
+.psn-detail-main .static-job-card > .static-job-title {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
+  border: 1.5px solid #bfdbfe !important;
+  border-radius: 12px 12px 0 0 !important;
+  padding: 18px 20px 12px !important;
+  margin: 0 !important;
+  font-size: clamp(1.22rem, 2.2vw, 1.62rem) !important;
+  font-weight: 900 !important;
+  color: #1e3a8a !important;
+  line-height: 1.3 !important;
+}
+
+.psn-detail-main .static-job-meta {
+  background: #f8fafc !important;
+  border: 1.5px solid #bfdbfe !important;
+  border-top: none !important;
+  border-radius: 0 0 12px 12px !important;
+  padding: 12px 18px !important;
+  margin: 0 0 16px !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px 16px !important;
+  font-size: 0.83rem !important;
+  color: #334155 !important;
+  font-weight: 600 !important;
+}
+.psn-detail-main .static-job-meta strong { color: #dc2626 !important; font-weight: 800 !important; }
+.psn-detail-main .static-badge {
+  background: #dbeafe !important;
+  color: #1e40af !important;
+  border: 1px solid #93c5fd !important;
+}
+
+/* ALTERNATING LIGHT PASTEL H2 BARS (MATCHING PHOTO) */
+.psn-detail-main .static-job-card h2 {
+  background: #dbeafe !important;
+  color: #1e3a8a !important;
+  border: 1px solid #bfdbfe !important;
+  border-left: none !important;
+  border-radius: 9px !important;
+  padding: 9px 14px !important;
+  margin: 20px 0 10px !important;
+  font-size: 1.03rem !important;
+  font-weight: 800 !important;
+}
+.psn-detail-main .static-job-card h2:nth-of-type(2) { background: #f3e8ff !important; color: #6b21a8 !important; border-color: #e9d5ff !important; }
+.psn-detail-main .static-job-card h2:nth-of-type(3) { background: #ffedd5 !important; color: #9a3412 !important; border-color: #fed7aa !important; }
+.psn-detail-main .static-job-card h2:nth-of-type(4) { background: #dcfce7 !important; color: #166534 !important; border-color: #bbf7d0 !important; }
+.psn-detail-main .static-job-card h2:nth-of-type(5) { background: #ccfbf1 !important; color: #115e59 !important; border-color: #99f6e4 !important; }
+.psn-detail-main .static-job-card h2:nth-of-type(6) { background: #ffe4e6 !important; color: #9f1239 !important; border-color: #fecdd3 !important; }
+
+/* TABLES */
+.psn-detail-main .static-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0 !important;
+  font-size: 0.89rem !important;
+  margin: 8px 0 16px !important;
+}
+.psn-detail-main .static-table th {
+  background: #eff6ff !important;
+  color: #1e3a8a !important;
+  font-weight: 800 !important;
+  border: 1px solid #cbd5e1 !important;
+  padding: 10px 12px !important;
+}
+.psn-detail-main .static-table td {
+  border: 1px solid #e2e8f0 !important;
+  padding: 9px 12px !important;
+  color: #1e293b !important;
+}
+.psn-detail-main .static-table tr:nth-child(even) td { background: #f8fafc !important; }
+
+.psn-detail-main .static-job-card a { color: #1d4ed8; }
+.psn-detail-main .static-job-card ul { padding-left: 20px; }
+.psn-detail-main .editorial-box {
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-left: 4px solid #60a5fa !important;
+  color: #475569 !important;
+}
+
+.psn-open-tools-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 9px 13px;
+  margin-bottom: 14px;
+  font-size: 0.82rem;
+  color: #166534;
+  font-weight: 700;
+}
+.psn-open-tools-bar a {
+  background: #dcfce7;
+  color: #14532d !important;
+  border: 1px solid #4ade80;
+  padding: 5px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+/* RIGHT SIDEBAR */
+.psn-sidebar { display: flex; flex-direction: column; gap: 16px; }
+.psn-side-card { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03); }
+.psn-side-head { padding: 10px 13px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.96rem; font-weight: 800; }
+.psn-side-head a { background: #ffffff; color: inherit; border: 1px solid currentColor; padding: 2px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.sh-blue   { background: #dbeafe; color: #1e40af; border-bottom: 1px solid #bfdbfe; }
+.sh-red    { background: #ffe4e6; color: #9f1239; border-bottom: 1px solid #fecdd3; }
+.sh-green  { background: #dcfce7; color: #166534; border-bottom: 1px solid #bbf7d0; }
+.sh-indigo { background: #e0e7ff; color: #3730a3; border-bottom: 1px solid #c7d2fe; }
+.psn-side-list { list-style: none; margin: 0; padding: 0; }
+.psn-side-list li { padding: 9px 12px; border-bottom: 1px solid #f1f5f9; }
+.psn-side-list li:last-child { border-bottom: none; }
+.psn-side-list a { display: block; color: #1e3a8a; font-size: 0.84rem; font-weight: 700; text-decoration: none; line-height: 1.35; }
+.psn-side-list a:hover { color: #1d4ed8; text-decoration: underline; }
+.psn-side-list small { display: block; color: #64748b; font-size: 0.73rem; margin-top: 2px; }
+.psn-cpct-body { padding: 16px; text-align: center; background: linear-gradient(180deg, #f8faff 0%, #eef2ff 100%); }
+.psn-cpct-icon { width: 58px; height: 58px; margin: 0 auto 10px; border-radius: 14px; background: #ffffff; border: 1.5px solid #c7d2fe; display: flex; align-items: center; justify-content: center; color: #4338ca; }
+.psn-cpct-icon .psn-svg { width: 28px; height: 28px; }
+.psn-free-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 2px 9px; border-radius: 6px; font-size: 0.7rem; font-weight: 800; margin-bottom: 10px; }
+.psn-cpct-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; background: #dbeafe; color: #1e40af; border: 1.5px solid #93c5fd; border-radius: 9px; padding: 9px 14px; font-size: 0.85rem; font-weight: 800; text-decoration: none; box-sizing: border-box; }
+.psn-side-wa { background: #fefce8; border: 1.5px solid #fde047; border-radius: 12px; padding: 14px; text-align: center; }
+.psn-side-wa p { margin: 0 0 8px; font-size: 0.84rem; font-weight: 800; color: #713f12; }
+.psn-side-wa a { display: inline-flex; align-items: center; gap: 6px; background: #dcfce7; color: #14532d; border: 1.5px solid #4ade80; padding: 7px 15px; border-radius: 8px; font-size: 0.82rem; font-weight: 800; text-decoration: none; }
+
+/* LIGHT PASTEL FOOTER */
+.psn-footer-trust { background: #eef5ff; border-top: 1px solid #dbeafe; border-bottom: 1px solid #dbeafe; padding: 12px 0; }
+.psn-trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; text-align: center; }
+.psn-trust-item { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.86rem; font-weight: 700; color: #1e3a8a; }
+.psn-footer { background: #f8fafc !important; color: #334155 !important; padding: 24px 0 20px !important; font-size: 0.86rem; }
+.psn-footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 20px; }
+.psn-footer h4 { color: #1e3a8a; margin: 0 0 10px; font-size: 0.94rem; font-weight: 800; }
+.psn-footer ul { list-style: none; margin: 0; padding: 0; }
+.psn-footer li { margin-bottom: 6px; }
+.psn-footer a { color: #334155; text-decoration: none; }
+.psn-footer a:hover { color: #1d4ed8; text-decoration: underline; }
+.psn-footer .social-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; text-decoration: none; }
+.psn-footer .social-pill.wa { background: #dcfce7; color: #14532d; border: 1px solid #86efac; }
+.psn-footer .social-pill.tg { background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc; }
+.psn-footer-bottom { margin-top: 18px; padding-top: 12px; border-top: 1px solid #e2e8f0; text-align: center; font-size: 0.8rem; color: #475569; }
+
+@media (max-width: 960px) {
+  .psn-detail-grid { grid-template-columns: 1fr; }
+  .psn-footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .psn-header-top-meta { display: none; }
+  .psn-header-search { order: 3; flex: 1 1 100%; max-width: 100%; }
+  .psn-wa-wrap small { display: none; }
+  .psn-wa-btn { padding: 7px 11px; font-size: 0.76rem; }
+  .psn-logo-circle { width: 44px; height: 44px; }
+  .psn-brand-text .psn-brand-title { font-size: 1.12rem; }
+  .psn-brand-text .psn-brand-title span { font-size: 0.92rem; }
+}
+@media (max-width: 640px) {
+  .psn-topbar-left span.hide-xs { display: none; }
+  .psn-detail-main .static-job-card { padding: 13px !important; }
+  .psn-footer-grid { grid-template-columns: 1fr; }
+  .psn-trust-grid { grid-template-columns: 1fr; gap: 6px; }
+}
