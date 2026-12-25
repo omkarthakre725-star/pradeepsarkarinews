@@ -17,7 +17,7 @@
     "officialWebsite": "https://ssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.453Z",
+    "discoveredAt": "2026-12-25T09:36:24.358Z",
     "description": "SSC GD PET PST Result 2026 घोषित, 3,638 महिला और 43,657 पुरुष DME और DV राउंड के लिए शॉर्टलिस्ट — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
@@ -50,7 +50,7 @@
     "officialWebsite": "https://ssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.453Z",
+    "discoveredAt": "2026-12-25T09:36:24.358Z",
     "description": "SSC स्टेनोग्राफर ग्रेड C और D का रिजल्ट जारी | Tap to know more | Inshorts — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
@@ -83,12 +83,540 @@
     "officialWebsite": "https://ssc.gov.in",
     "isOfficialVerified": true,
     "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.453Z",
+    "discoveredAt": "2026-12-25T09:36:24.359Z",
     "description": "SSC Stenographer Result 2026: एसएससी स्टेनोग्राफर रिजल्ट ssc.gov.in जारी, मेरिट लिस्ट पीडीएफ डाउनलोड करें — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
     "links": [
       {
         "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
         "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscgdphysicalresult2026out",
+    "title": "SSC GD Physical Result 2026 Out: जनरल, एससी, एसटी कैटेगरी वाइज कट ऑफ मार्क्स",
+    "shortTitle": "SSC GD Physical Result 2026 Out: जनरल, एससी, एसटी कै...",
+    "category": "results",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "25 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.359Z",
+    "description": "SSC GD Physical Result 2026 Out: जनरल, एससी, एसटी कैटेगरी वाइज कट ऑफ मार्क्स — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (25 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upscprincipalandviceprincipa",
+    "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
+    "shortTitle": "UPSC Principal and Vice Principal Admit Card 2027 OU...",
+    "category": "admit-card",
+    "organization": "Union Public Service Commission (UPSC)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsc.gov.in",
+    "officialWebsite": "https://upsc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.604Z",
+    "description": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
+        "url": "https://upsc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-jeemainadmitcard2027halltick",
+    "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+    "shortTitle": "JEE Main Admit Card 2027: Hall Ticket Release Date O...",
+    "category": "admit-card",
+    "organization": "National Testing Agency (NTA)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.nta.ac.in",
+    "officialWebsite": "https://www.nta.ac.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.604Z",
+    "description": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in — National Testing Agency (NTA) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
+        "url": "https://www.nta.ac.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscchsl2026notificationexamd",
+    "title": "SSC CHSL 2026 Notification, Exam Date Out (Tier 1), 2536 Vacancies",
+    "shortTitle": "SSC CHSL 2026 Notification, Exam Date Out (Tier 1), ...",
+    "category": "admit-card",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "25 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "2,536 Posts",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.607Z",
+    "description": "SSC CHSL 2026 Notification, Exam Date Out (Tier 1), 2536 Vacancies — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (25 Dec 2026)। कुल पद/विवरण: 2,536 Posts, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rpscapomainsadmitcard2026out",
+    "title": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here",
+    "shortTitle": "RPSC APO Mains Admit Card 2026 OUT: Download Assista...",
+    "category": "admit-card",
+    "organization": "Rajasthan Public Service Commission (RPSC)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://rpsc.rajasthan.gov.in",
+    "officialWebsite": "https://rpsc.rajasthan.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.608Z",
+    "description": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here — Rajasthan Public Service Commission (RPSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Rajasthan Public Service Commission (RPSC))",
+        "url": "https://rpsc.rajasthan.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-jeemaincityintimationslip202",
+    "title": "JEE Main City Intimation Slip 2027 to Be Released on Dec 30: Download Link at jeemain.nta.nic.in",
+    "shortTitle": "JEE Main City Intimation Slip 2027 to Be Released on...",
+    "category": "admit-card",
+    "organization": "National Testing Agency (NTA)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.nta.ac.in",
+    "officialWebsite": "https://www.nta.ac.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.608Z",
+    "description": "JEE Main City Intimation Slip 2027 to Be Released on Dec 30: Download Link at jeemain.nta.nic.in — National Testing Agency (NTA) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
+        "url": "https://www.nta.ac.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscgdphysicalresult2026outdo",
+    "title": "SSC GD Physical Result 2026 (OUT): Download Male & Female Constable Merit List PDF at ssc.gov.in",
+    "shortTitle": "SSC GD Physical Result 2026 (OUT): Download Male & F...",
+    "category": "results",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.608Z",
+    "description": "SSC GD Physical Result 2026 (OUT): Download Male & Female Constable Merit List PDF at ssc.gov.in — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ibpsclerkprelimsscorecard202",
+    "title": "IBPS Clerk Prelims Score Card 2026 (Out): Download Marks PDF at ibps.in - Link Active",
+    "shortTitle": "IBPS Clerk Prelims Score Card 2026 (Out): Download M...",
+    "category": "results",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "postDate": "23 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.ibps.in",
+    "officialWebsite": "https://www.ibps.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.608Z",
+    "description": "IBPS Clerk Prelims Score Card 2026 (Out): Download Marks PDF at ibps.in - Link Active — Institute of Banking Personnel Selection (IBPS) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
+        "url": "https://www.ibps.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-sscchsladmitcard2026outtier1",
+    "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+    "shortTitle": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Dow...",
+    "category": "admit-card",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "25 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.886Z",
+    "description": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (25 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upscepfoapfcexamanswerkey202",
+    "title": "UPSC EPFO APFC Exam Answer Key 2026 Out (Official), Download Response Sheet PDF",
+    "shortTitle": "UPSC EPFO APFC Exam Answer Key 2026 Out (Official), ...",
+    "category": "answer-key",
+    "organization": "Union Public Service Commission (UPSC)",
+    "postDate": "23 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsc.gov.in",
+    "officialWebsite": "https://upsc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "UPSC EPFO APFC Exam Answer Key 2026 Out (Official), Download Response Sheet PDF — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
+        "url": "https://upsc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-ibpsclerkprelimsscorecard202",
+    "title": "IBPS Clerk prelims score card 2026 out; vacancies increased to 14,353",
+    "shortTitle": "IBPS Clerk prelims score card 2026 out; vacancies in...",
+    "category": "results",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "postDate": "23 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.ibps.in",
+    "officialWebsite": "https://www.ibps.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "IBPS Clerk prelims score card 2026 out; vacancies increased to 14,353 — Institute of Banking Personnel Selection (IBPS) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
+        "url": "https://www.ibps.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-rrbntpcugcityintimationslip2",
+    "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City, Date and Download Link",
+    "shortTitle": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT...",
+    "category": "admit-card",
+    "organization": "Railway Recruitment Board (RRB)",
+    "postDate": "25 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://www.rrbapply.gov.in",
+    "officialWebsite": "https://www.rrbapply.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City, Date and Download Link — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (25 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
+        "url": "https://www.rrbapply.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-uptgtanswerkey2026officialdo",
+    "title": "UP TGT Answer Key 2026 (Official): Download Shift 1 & Shift 2 Response Sheet PDF at upessc.up.gov.in, Link Active Shortly",
+    "shortTitle": "UP TGT Answer Key 2026 (Official): Download Shift 1 ...",
+    "category": "answer-key",
+    "organization": "Staff Selection Commission (SSC)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://ssc.gov.in",
+    "officialWebsite": "https://ssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "UP TGT Answer Key 2026 (Official): Download Shift 1 & Shift 2 Response Sheet PDF at upessc.up.gov.in, Link Active Shortly — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
+        "url": "https://ssc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upscprincipalandviceprincipa",
+    "title": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here",
+    "shortTitle": "UPSC Principal and Vice Principal Admit Card 2026 Ou...",
+    "category": "admit-card",
+    "organization": "Union Public Service Commission (UPSC)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsc.gov.in",
+    "officialWebsite": "https://upsc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
+        "url": "https://upsc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upscprincipalandviceprincipa",
+    "title": "UPSC Principal and Vice Principal Exam Date 2026, Time Table",
+    "shortTitle": "UPSC Principal and Vice Principal Exam Date 2026, Ti...",
+    "category": "admit-card",
+    "organization": "Union Public Service Commission (UPSC)",
+    "postDate": "25 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsc.gov.in",
+    "officialWebsite": "https://upsc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "UPSC Principal and Vice Principal Exam Date 2026, Time Table — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (25 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
+        "url": "https://upsc.gov.in",
+        "type": "primary"
+      },
+      {
+        "title": "National Portal of India",
+        "url": "https://india.gov.in",
+        "type": "outline"
+      }
+    ]
+  },
+  {
+    "id": "psn-upssscveterinarypharmacistan",
+    "title": "UPSSSC Veterinary Pharmacist Answer Key 2026 OUT: Download Response Sheet PDF at upsssc.gov.in- Direct Link Here",
+    "shortTitle": "UPSSSC Veterinary Pharmacist Answer Key 2026 OUT: Do...",
+    "category": "answer-key",
+    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
+    "postDate": "24 Dec 2026",
+    "lastDate": "अधिसूचना देखें (Check Notice)",
+    "isOpen": false,
+    "totalVacancy": "Check Official Notification",
+    "badge": "⚡ JUST IN / अभी-अभी जारी",
+    "badgeType": "hot",
+    "qualification": "10th / 12th / Graduate (Refer to official notice)",
+    "ageLimit": "As per official notification",
+    "applyLink": "https://upsssc.gov.in",
+    "officialWebsite": "https://upsssc.gov.in",
+    "isOfficialVerified": true,
+    "isJustIn": true,
+    "discoveredAt": "2026-12-25T09:36:24.887Z",
+    "description": "UPSSSC Veterinary Pharmacist Answer Key 2026 OUT: Download Response Sheet PDF at upsssc.gov.in- Direct Link Here — Uttar Pradesh Subordinate Services (UPSSSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
+    "links": [
+      {
+        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
+        "url": "https://upsssc.gov.in",
         "type": "primary"
       },
       {
@@ -132,72 +660,6 @@
     ]
   },
   {
-    "id": "psn-sscgdphysicalresult2026outdo",
-    "title": "SSC GD Physical Result 2026 (OUT): Download Male & Female Constable Merit List PDF at ssc.gov.in",
-    "shortTitle": "SSC GD Physical Result 2026 (OUT): Download Male & F...",
-    "category": "results",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.909Z",
-    "description": "SSC GD Physical Result 2026 (OUT): Download Male & Female Constable Merit List PDF at ssc.gov.in — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-jeemainadmitcard2027halltick",
-    "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
-    "shortTitle": "JEE Main Admit Card 2027: Hall Ticket Release Date O...",
-    "category": "admit-card",
-    "organization": "National Testing Agency (NTA)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.nta.ac.in",
-    "officialWebsite": "https://www.nta.ac.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.909Z",
-    "description": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in — National Testing Agency (NTA) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
-        "url": "https://www.nta.ac.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-jeemain2027examdateoutntajee",
     "title": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 Schedule Released, Where to Check",
     "shortTitle": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 Sch...",
@@ -221,39 +683,6 @@
       {
         "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
         "url": "https://www.nta.ac.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upscprincipalandviceprincipa",
-    "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
-    "shortTitle": "UPSC Principal and Vice Principal Admit Card 2027 OU...",
-    "category": "admit-card",
-    "organization": "Union Public Service Commission (UPSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsc.gov.in",
-    "officialWebsite": "https://upsc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.909Z",
-    "description": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
-        "url": "https://upsc.gov.in",
         "type": "primary"
       },
       {
@@ -297,72 +726,6 @@
     ]
   },
   {
-    "id": "psn-rpscapomainsadmitcard2026out",
-    "title": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here",
-    "shortTitle": "RPSC APO Mains Admit Card 2026 OUT: Download Assista...",
-    "category": "admit-card",
-    "organization": "Rajasthan Public Service Commission (RPSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://rpsc.rajasthan.gov.in",
-    "officialWebsite": "https://rpsc.rajasthan.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:14.910Z",
-    "description": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here — Rajasthan Public Service Commission (RPSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Rajasthan Public Service Commission (RPSC))",
-        "url": "https://rpsc.rajasthan.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-uptgtanswerkey2026officialdo",
-    "title": "UP TGT Answer Key 2026 (Official): Download Shift 1 & Shift 2 Response Sheet PDF at upessc.up.gov.in, Link Active Shortly",
-    "shortTitle": "UP TGT Answer Key 2026 (Official): Download Shift 1 ...",
-    "category": "answer-key",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:15.232Z",
-    "description": "UP TGT Answer Key 2026 (Official): Download Shift 1 & Shift 2 Response Sheet PDF at upessc.up.gov.in, Link Active Shortly — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-ibpsrrbpoanswerkey2026outpre",
     "title": "IBPS RRB PO Answer Key 2026 Out (Prelims), Download CRP RRBs-XV Response Sheet PDF",
     "shortTitle": "IBPS RRB PO Answer Key 2026 Out (Prelims), Download ...",
@@ -386,138 +749,6 @@
       {
         "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
         "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upssscveterinarypharmacistan",
-    "title": "UPSSSC Veterinary Pharmacist Answer Key 2026 Out at upsssc.gov.in Download Response Sheet PDF",
-    "shortTitle": "UPSSSC Veterinary Pharmacist Answer Key 2026 Out at ...",
-    "category": "answer-key",
-    "organization": "Uttar Pradesh Subordinate Services (UPSSSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsssc.gov.in",
-    "officialWebsite": "https://upsssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:15.232Z",
-    "description": "UPSSSC Veterinary Pharmacist Answer Key 2026 Out at upsssc.gov.in Download Response Sheet PDF — Uttar Pradesh Subordinate Services (UPSSSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Uttar Pradesh Subordinate Services (UPSSSC))",
-        "url": "https://upsssc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upscepfoapfcexamanswerkey202",
-    "title": "UPSC EPFO APFC Exam Answer Key 2026 Out (Official), Download Response Sheet PDF",
-    "shortTitle": "UPSC EPFO APFC Exam Answer Key 2026 Out (Official), ...",
-    "category": "answer-key",
-    "organization": "Union Public Service Commission (UPSC)",
-    "postDate": "23 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsc.gov.in",
-    "officialWebsite": "https://upsc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:15.233Z",
-    "description": "UPSC EPFO APFC Exam Answer Key 2026 Out (Official), Download Response Sheet PDF — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
-        "url": "https://upsc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ibpsclerkprelimsscorecard202",
-    "title": "IBPS Clerk prelims score card 2026 out; vacancies increased to 14,353",
-    "shortTitle": "IBPS Clerk prelims score card 2026 out; vacancies in...",
-    "category": "results",
-    "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "postDate": "23 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.ibps.in",
-    "officialWebsite": "https://www.ibps.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:15.233Z",
-    "description": "IBPS Clerk prelims score card 2026 out; vacancies increased to 14,353 — Institute of Banking Personnel Selection (IBPS) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
-        "url": "https://www.ibps.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-sscchsladmitcard2026outtier1",
-    "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
-    "shortTitle": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Dow...",
-    "category": "admit-card",
-    "organization": "Staff Selection Commission (SSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://ssc.gov.in",
-    "officialWebsite": "https://ssc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T19:51:15.233Z",
-    "description": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link — Staff Selection Commission (SSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Staff Selection Commission (SSC))",
-        "url": "https://ssc.gov.in",
         "type": "primary"
       },
       {
@@ -627,39 +858,6 @@
     ]
   },
   {
-    "id": "psn-jeemaincityintimationslip202",
-    "title": "JEE Main City Intimation Slip 2027 to Be Released on Dec 30: Download Link at jeemain.nta.nic.in",
-    "shortTitle": "JEE Main City Intimation Slip 2027 to Be Released on...",
-    "category": "admit-card",
-    "organization": "National Testing Agency (NTA)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.nta.ac.in",
-    "officialWebsite": "https://www.nta.ac.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T15:49:57.293Z",
-    "description": "JEE Main City Intimation Slip 2027 to Be Released on Dec 30: Download Link at jeemain.nta.nic.in — National Testing Agency (NTA) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (National Testing Agency (NTA))",
-        "url": "https://www.nta.ac.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
     "id": "psn-upscepfoapfcanswerkey2026out",
     "title": "UPSC EPFO APFC Answer Key 2026 OUT at upsc.gov.in: Download PDF Link Here",
     "shortTitle": "UPSC EPFO APFC Answer Key 2026 OUT at upsc.gov.in: D...",
@@ -683,39 +881,6 @@
       {
         "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
         "url": "https://upsc.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ibpsclerkprelimsscorecard202",
-    "title": "IBPS Clerk Prelims Score Card 2026 (Out): Download Marks PDF at ibps.in - Link Active",
-    "shortTitle": "IBPS Clerk Prelims Score Card 2026 (Out): Download M...",
-    "category": "results",
-    "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "postDate": "23 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.ibps.in",
-    "officialWebsite": "https://www.ibps.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T13:00:23.457Z",
-    "description": "IBPS Clerk Prelims Score Card 2026 (Out): Download Marks PDF at ibps.in - Link Active — Institute of Banking Personnel Selection (IBPS) द्वारा जारी आधिकारिक अपडेट (23 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
-        "url": "https://www.ibps.in",
         "type": "primary"
       },
       {
@@ -848,39 +1013,6 @@
       {
         "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
         "url": "https://uppbpb.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-upscprincipalandviceprincipa",
-    "title": "UPSC Principal and Vice Principal Exam Date 2026, Time Table",
-    "shortTitle": "UPSC Principal and Vice Principal Exam Date 2026, Ti...",
-    "category": "admit-card",
-    "organization": "Union Public Service Commission (UPSC)",
-    "postDate": "24 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://upsc.gov.in",
-    "officialWebsite": "https://upsc.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-24T09:33:27.695Z",
-    "description": "UPSC Principal and Vice Principal Exam Date 2026, Time Table — Union Public Service Commission (UPSC) द्वारा जारी आधिकारिक अपडेट (24 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Union Public Service Commission (UPSC))",
-        "url": "https://upsc.gov.in",
         "type": "primary"
       },
       {
@@ -2499,138 +2631,6 @@
       {
         "title": "आधिकारिक पोर्टल (State Police Recruitment Board)",
         "url": "https://uppbpb.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-ibpsclerkresult2026releasedm",
-    "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
-    "shortTitle": "IBPS Clerk Result 2026 released; Mains admit card ex...",
-    "category": "results",
-    "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "postDate": "18 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.ibps.in",
-    "officialWebsite": "https://www.ibps.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-20T18:12:15.943Z",
-    "description": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23 — Institute of Banking Personnel Selection (IBPS) द्वारा जारी आधिकारिक अपडेट (18 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Institute of Banking Personnel Selection (IBPS))",
-        "url": "https://www.ibps.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-rrbstationmasterexamdate2026",
-    "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
-    "shortTitle": "RRB Station Master Exam Date 2026 Out, Check Officia...",
-    "category": "admit-card",
-    "organization": "Railway Recruitment Board (RRB)",
-    "postDate": "17 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://www.rrbapply.gov.in",
-    "officialWebsite": "https://www.rrbapply.gov.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-20T01:08:11.903Z",
-    "description": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates — Railway Recruitment Board (RRB) द्वारा जारी आधिकारिक अपडेट (17 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Railway Recruitment Board (RRB))",
-        "url": "https://www.rrbapply.gov.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-iafagniveervayuresult2026",
-    "title": "IAF Agniveervayu Result 2026: आईएएफ अग्निवीर रिजल्ट जारी, मेरिट लिस्ट पीडीएफ डाउनलोड करें",
-    "shortTitle": "IAF Agniveervayu Result 2026: आईएएफ अग्निवीर रिजल्ट ...",
-    "category": "results",
-    "organization": "Indian Air Force (IAF)",
-    "postDate": "19 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://afcat.cdac.in",
-    "officialWebsite": "https://afcat.cdac.in",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-20T01:08:12.286Z",
-    "description": "IAF Agniveervayu Result 2026: आईएएफ अग्निवीर रिजल्ट जारी, मेरिट लिस्ट पीडीएफ डाउनलोड करें — Indian Air Force (IAF) द्वारा जारी आधिकारिक अपडेट (19 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Indian Air Force (IAF))",
-        "url": "https://afcat.cdac.in",
-        "type": "primary"
-      },
-      {
-        "title": "National Portal of India",
-        "url": "https://india.gov.in",
-        "type": "outline"
-      }
-    ]
-  },
-  {
-    "id": "psn-keasoresult2026outatcetonlin",
-    "title": "KEA SO Result 2026 Out at cetonline.karnataka.gov.in: Download Merit List PDF for RPC & KK Cadre",
-    "shortTitle": "KEA SO Result 2026 Out at cetonline.karnataka.gov.in...",
-    "category": "results",
-    "organization": "Karnataka Examinations Authority (KEA)",
-    "postDate": "18 Dec 2026",
-    "lastDate": "अधिसूचना देखें (Check Notice)",
-    "isOpen": false,
-    "totalVacancy": "Check Official Notification",
-    "badge": "⚡ JUST IN / अभी-अभी जारी",
-    "badgeType": "hot",
-    "qualification": "10th / 12th / Graduate (Refer to official notice)",
-    "ageLimit": "As per official notification",
-    "applyLink": "https://cetonline.karnataka.gov.in/kea",
-    "officialWebsite": "https://cetonline.karnataka.gov.in/kea",
-    "isOfficialVerified": true,
-    "isJustIn": true,
-    "discoveredAt": "2026-12-20T01:08:12.553Z",
-    "description": "KEA SO Result 2026 Out at cetonline.karnataka.gov.in: Download Merit List PDF for RPC & KK Cadre — Karnataka Examinations Authority (KEA) द्वारा जारी आधिकारिक अपडेट (18 Dec 2026)। कुल पद/विवरण: Check Official Notification, अंतिम/निर्धारित तिथि: आधिकारिक पोर्टल देखें। पात्र अभ्यर्थी नीचे दिए गए डायरेक्ट लिंक से आधिकारिक अधिसूचना, पात्रता, चयन प्रक्रिया और आवेदन/डाउनलोड चरण देख सकते हैं।",
-    "links": [
-      {
-        "title": "आधिकारिक पोर्टल (Karnataka Examinations Authority (KEA))",
-        "url": "https://cetonline.karnataka.gov.in/kea",
         "type": "primary"
       },
       {
