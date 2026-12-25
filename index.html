@@ -16,7 +16,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1343125613058746"
      crossorigin="anonymous"></script>
   <title>Pradeep Sarkari News 2026-27: Latest Govt Jobs, Sarkari Result &amp; Admit Card Fast Updates</title>
-  
+
   <!-- Security Headers (Anti-Sniff, Referrer Policy & SSL HTTPS Enforcement) -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -26,14 +26,16 @@
     if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
       location.replace('https://' + location.host + location.pathname + location.search + location.hash);
     }
+    // Always keep clean white light pastel theme
+    try { localStorage.setItem('psn_theme', 'light'); document.documentElement.removeAttribute('data-theme'); } catch (e) {}
   </script>
 
   <!-- PWA & Mobile Web App Meta -->
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#1a56db">
+  <meta name="theme-color" content="#ffe4e6">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Pradeep Sarkari News">
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
@@ -158,225 +160,1238 @@
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/style.css?v=20261208">
-  <style>
-    body { background: #f1f5f9 !important; font-family: 'Inter', system-ui, sans-serif !important; }
-    .top-utility-bar { background: #0f2c59 !important; color: #ffffff !important; }
-    .site-header { background: #ffffff !important; color: #0f172a !important; border-bottom: 3px solid #b91c1c !important; }
-    .site-header .brand-name, .site-header .brand-name span:first-child { color: #0f2c59 !important; }
-    .site-header .brand-name span:last-child { color: #b91c1c !important; }
-    .site-header a, .site-header span { color: #0f172a !important; }
-    .filter-pills-row { background: #b91c1c !important; padding: 8px 12px !important; border-radius: 8px !important; }
-    .filter-pills-row .pill-btn { background: transparent !important; color: #ffffff !important; border: none !important; box-shadow: none !important; }
-    .filter-pills-row .pill-btn.active, .filter-pills-row .pill-btn:hover { background: rgba(255,255,255,0.2) !important; border-radius: 6px !important; }
-    .hot-highlights-grid { grid-template-columns: repeat(4, 1fr) !important; gap: 14px !important; }
-    @media (max-width: 900px) { .hot-highlights-grid { grid-template-columns: repeat(2, 1fr) !important; } }
-    .highlight-card, .hot-card { border-radius: 12px !important; box-shadow: 0 4px 14px rgba(15,23,42,0.12) !important; border: none !important; }
-    .sarkari-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 18px !important; align-items: start; }
-    @media (max-width: 900px) { .sarkari-grid { grid-template-columns: 1fr !important; } }
-    .sarkari-col { background: #ffffff !important; border-radius: 10px !important; border: 1px solid #cbd5e1 !important; box-shadow: 0 3px 12px rgba(15,23,42,0.05) !important; overflow: hidden !important; }
-    .sarkari-col[data-cat="latest-jobs"] .col-header { background: #1d4ed8 !important; color: #ffffff !important; }
-    .sarkari-col[data-cat="admit-card"] .col-header { background: #b91c1c !important; color: #ffffff !important; }
-    .sarkari-col[data-cat="results"] .col-header { background: #15803d !important; color: #ffffff !important; }
-    .col-list li { padding: 8px 12px !important; border-bottom: 1px solid #f1f5f9 !important; }
-    .col-list li:hover { background: #eff6ff !important; }
+
+  <style id="pastel-layout-theme">
+    :root, [data-theme="dark"] {
+      --bg-page: #ffffff !important;
+      --bg-body: #ffffff !important;
+      --bg-card: #ffffff !important;
+      --bg-subtle: #f8fafc !important;
+      --border-color: #e2e8f0 !important;
+      --border-highlight: #cbd5e1 !important;
+      --text-main: #1e293b !important;
+      --text-muted: #475569 !important;
+      --text-light: #64748b !important;
+      --primary: #1d4ed8 !important;
+      --primary-dark: #1e3a8a !important;
+      --primary-light: #3b82f6 !important;
+      --accent-red: #dc2626 !important;
+      --accent-green: #16a34a !important;
+    }
+
+    html, body {
+      background: #ffffff !important;
+      color: #1e293b !important;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    }
+
+    .psn-container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    /* 1. LIGHT PASTEL TOP BAR */
+    .psn-topbar {
+      background: #eef5ff;
+      border-bottom: 1px solid #dbeafe;
+      color: #1e3a8a;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 0;
+    }
+    .psn-topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .psn-topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: #1e40af;
+    }
+    .psn-topbar-left i { color: #2563eb; }
+    .psn-topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .psn-topbar-links a {
+      color: #1e3a8a;
+      text-decoration: none;
+      padding: 2px 6px;
+      border-radius: 5px;
+      transition: background 0.15s;
+    }
+    .psn-topbar-links a:hover { background: #dbeafe; }
+    .psn-topbar-sep { color: #93c5fd; }
+    .psn-saved-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 1px solid #bfdbfe;
+      color: #1e40af;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .psn-saved-btn .badge-count {
+      background: #dbeafe;
+      color: #1e3a8a;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+    }
+
+    /* 2. WHITE HEADER: LOGO + SEARCH + GREEN WHATSAPP BUTTON */
+    .psn-header {
+      background: #ffffff;
+      padding: 12px 0 10px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .psn-header-top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: #475569;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .psn-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .psn-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .psn-logo-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid #dbeafe;
+      background: #ffffff;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.08);
+      flex-shrink: 0;
+    }
+    .psn-logo-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .psn-brand-text h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      line-height: 1.08;
+      font-weight: 900;
+      color: #1e40af;
+      letter-spacing: -0.02em;
+    }
+    .psn-brand-text h1 .psn-brand-red {
+      display: block;
+      font-size: 1.15rem;
+      color: #dc2626;
+      font-weight: 800;
+    }
+    .psn-brand-sub {
+      margin: 2px 0 0;
+      font-size: 0.7rem;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    .psn-header-search {
+      flex: 1 1 300px;
+      max-width: 470px;
+      display: flex;
+      align-items: center;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 999px;
+      overflow: hidden;
+      padding-left: 14px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .psn-header-search:focus-within {
+      border-color: #60a5fa;
+      box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.18);
+      background: #ffffff;
+    }
+    .psn-header-search input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      outline: none;
+      padding: 10px 8px 10px 4px;
+      font-size: 0.9rem;
+      color: #1e293b;
+      min-width: 0;
+    }
+    .psn-header-search input::placeholder { color: #64748b; }
+    .psn-header-search .search-clear-btn {
+      position: static;
+      transform: none;
+      width: 28px;
+      height: 28px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+    .psn-header-search .search-clear-btn.active { display: inline-flex; }
+    .psn-search-submit {
+      background: #dbeafe;
+      color: #1e40af;
+      border: none;
+      border-left: 1px solid #bfdbfe;
+      padding: 10px 18px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .psn-search-submit:hover { background: #bfdbfe; }
+
+    .psn-wa-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .psn-wa-wrap small {
+      font-size: 0.66rem;
+      color: #166534;
+      font-weight: 700;
+    }
+    .psn-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #dcfce7;
+      border: 1.5px solid #4ade80;
+      color: #14532d;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.86rem;
+      text-decoration: none;
+      line-height: 1.15;
+      box-shadow: 0 2px 6px rgba(34, 197, 94, 0.14);
+      white-space: nowrap;
+    }
+    .psn-wa-btn:hover { background: #bbf7d0; }
+    .psn-wa-btn i { font-size: 1.45rem; color: #16a34a; }
+
+    /* 3. LIGHT RED MENU BAR */
+    .psn-menubar {
+      background: #ffe4e6;
+      border-top: 1px solid #fecdd3;
+      border-bottom: 1.5px solid #fda4af;
+    }
+    .psn-menu-list {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 6px 0;
+    }
+    .psn-menu-list::-webkit-scrollbar { display: none; }
+    .psn-menu-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #9f1239;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 7px 13px;
+      border-radius: 7px;
+      white-space: nowrap;
+      border-right: 1px solid #fecdd3;
+      transition: background 0.15s, color 0.15s;
+    }
+    .psn-menu-link:last-child { border-right: none; }
+    .psn-menu-link:hover { background: #fecdd3; color: #881337; }
+    .psn-menu-link.active {
+      background: #ffffff;
+      color: #be123c;
+      box-shadow: 0 1px 4px rgba(190, 18, 60, 0.12);
+    }
+
+    /* LATEST UPDATE TICKER */
+    .psn-ticker-section { padding: 12px 0 8px; }
+    .psn-ticker-box {
+      display: flex;
+      align-items: center;
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+    }
+    .psn-ticker-label {
+      background: #fee2e2;
+      color: #b91c1c;
+      border-right: 1px solid #fecaca;
+      padding: 9px 14px;
+      font-weight: 800;
+      font-size: 0.78rem;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .psn-ticker-marquee {
+      flex: 1;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 0 10px;
+    }
+    .psn-ticker-marquee .ticker-item {
+      color: #1e293b;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .psn-ticker-marquee .ticker-dot { color: #f87171; margin: 0 8px; }
+    .psn-ticker-viewall {
+      padding: 9px 12px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #1d4ed8;
+      white-space: nowrap;
+      border-left: 1px solid #e2e8f0;
+      background: #f8fafc;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .psn-ticker-viewall:hover { background: #eff6ff; }
+
+    /* 4. 8 COLORFUL PASTEL BOXES (4x2 DESKTOP, 2x4 MOBILE) */
+    .psn-catgrid-section { padding: 8px 0 16px; }
+    .psn-catgrid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .psn-catbox {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px 12px 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+      transition: transform 0.16s, box-shadow 0.16s;
+      min-height: 132px;
+    }
+    .psn-catbox:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.09);
+    }
+    .psn-catbox-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+      box-shadow: 0 2px 5px rgba(15, 23, 42, 0.06);
+    }
+    .psn-catbox h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .psn-catbox p {
+      margin: 3px 0 9px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+    .psn-catbox-pill {
+      background: #ffffff;
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+    .psn-catbox-arrow {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.95rem;
+      opacity: 0.55;
+    }
+    .psn-box-blue   { background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%); border-color: #7dd3fc; color: #0c4a6e; }
+    .psn-box-blue .psn-catbox-icon, .psn-box-blue .psn-catbox-pill { color: #0369a1; }
+    .psn-box-red    { background: linear-gradient(135deg, #ffe4e6 0%, #fecdd3 100%); border-color: #fda4af; color: #881337; }
+    .psn-box-red .psn-catbox-icon, .psn-box-red .psn-catbox-pill { color: #be123c; }
+    .psn-box-purple { background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%); border-color: #d8b4fe; color: #581c87; }
+    .psn-box-purple .psn-catbox-icon, .psn-box-purple .psn-catbox-pill { color: #7e22ce; }
+    .psn-box-green  { background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%); border-color: #86efac; color: #14532d; }
+    .psn-box-green .psn-catbox-icon, .psn-box-green .psn-catbox-pill { color: #15803d; }
+    .psn-box-orange { background: linear-gradient(135deg, #ffedd5 0%, #fed7aa 100%); border-color: #fdba74; color: #7c2d12; }
+    .psn-box-orange .psn-catbox-icon, .psn-box-orange .psn-catbox-pill { color: #c2410c; }
+    .psn-box-teal   { background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%); border-color: #5eead4; color: #134e4a; }
+    .psn-box-teal .psn-catbox-icon, .psn-box-teal .psn-catbox-pill { color: #0f766e; }
+    .psn-box-pink   { background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 100%); border-color: #f9a8d4; color: #831843; }
+    .psn-box-pink .psn-catbox-icon, .psn-box-pink .psn-catbox-pill { color: #be185d; }
+    .psn-box-indigo { background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%); border-color: #a5b4fc; color: #312e81; }
+    .psn-box-indigo .psn-catbox-icon, .psn-box-indigo .psn-catbox-pill { color: #4338ca; }
+
+    /* 5. MAIN 3-COLUMN GRID (LATEST JOBS | ADMIT CARD | RESULT) */
+    .sarkari-columns-section { padding: 8px 0 18px !important; background: #ffffff !important; }
+    .sarkari-tri-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      gap: 16px !important;
+      align-items: start !important;
+    }
+    .sarkari-tri-grid #latest-jobs { order: 1 !important; }
+    .sarkari-tri-grid #admit-card  { order: 2 !important; }
+    .sarkari-tri-grid #results     { order: 3 !important; }
+    .sarkari-col, .sarkari-col .col-item, .sarkari-col .item-content, .psn-catbox, .psn-tool-tile {
+      min-width: 0 !important;
+      overflow-wrap: break-word !important;
+    }
+    .psn-svg { display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+    .psn-svg-fill { fill: currentColor; stroke: none; }
+    .psn-catbox-icon .psn-svg { width: 22px; height: 22px; }
+    .psn-tool-tile-icon .psn-svg { width: 26px; height: 26px; }
+    .psn-mocktest-icon .psn-svg { width: 28px; height: 28px; }
+    .psn-wa-btn .psn-svg { width: 22px; height: 22px; color: #16a34a; }
+    .psn-catgrid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .sarkari-col {
+      background: #ffffff !important;
+      border: 1.5px solid #e2e8f0 !important;
+      border-radius: 12px !important;
+      overflow: hidden !important;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04) !important;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+    .sarkari-col .col-header {
+      padding: 11px 14px !important;
+      border-bottom: 1.5px solid transparent !important;
+      background-image: none !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+    }
+    .sarkari-col .col-header h2 {
+      font-size: 1.02rem !important;
+      font-weight: 800 !important;
+      margin: 0 !important;
+    }
+    .sarkari-col .col-title-wrap {
+      display: flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+    }
+    .col-viewall-pill {
+      background: #ffffff;
+      border: 1px solid currentColor;
+      color: inherit;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .col-viewall-pill:hover { opacity: 0.85; }
+    .sarkari-col[data-cat="latest-jobs"] .col-header,
+    .sarkari-col .col-header.latest-jobs {
+      background: #dbeafe !important;
+      color: #1e40af !important;
+      border-bottom-color: #bfdbfe !important;
+    }
+    .sarkari-col[data-cat="admit-card"] .col-header,
+    .sarkari-col .col-header.admit-card {
+      background: #ffe4e6 !important;
+      color: #9f1239 !important;
+      border-bottom-color: #fecdd3 !important;
+    }
+    .sarkari-col[data-cat="results"] .col-header,
+    .sarkari-col .col-header.results {
+      background: #dcfce7 !important;
+      color: #166534 !important;
+      border-bottom-color: #bbf7d0 !important;
+    }
+    .sarkari-col[data-cat="answer-key"] .col-header {
+      background: #ffedd5 !important; color: #9a3412 !important; border-bottom-color: #fed7aa !important;
+    }
+    .sarkari-col[data-cat="syllabus"] .col-header {
+      background: #f3e8ff !important; color: #6b21a8 !important; border-bottom-color: #e9d5ff !important;
+    }
+    .sarkari-col[data-cat="admission"] .col-header {
+      background: #ccfbf1 !important; color: #115e59 !important; border-bottom-color: #99f6e4 !important;
+    }
+    .sarkari-col[data-cat="services"] .col-header {
+      background: #e0e7ff !important; color: #3730a3 !important; border-bottom-color: #c7d2fe !important;
+    }
+    .sarkari-col[data-cat="iti"] .col-header {
+      background: #fef3c7 !important; color: #92400e !important; border-bottom-color: #fde68a !important;
+    }
+    .sarkari-col[data-cat="scholarship"] .col-header {
+      background: #fce7f3 !important; color: #9d174d !important; border-bottom-color: #fbcfe8 !important;
+    }
+    .sarkari-col[data-cat="notifications"] .col-header {
+      background: #e0f2fe !important; color: #075985 !important; border-bottom-color: #bae6fd !important;
+    }
+    .sarkari-col .col-count-badge {
+      background: rgba(255, 255, 255, 0.85) !important;
+      color: inherit !important;
+      border: 1px solid rgba(15, 23, 42, 0.08) !important;
+      font-weight: 800 !important;
+    }
+    .sarkari-col .col-list {
+      max-height: 460px;
+      overflow-y: auto;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+    .sarkari-col .col-item {
+      padding: 9px 12px !important;
+      border-bottom: 1px solid #f1f5f9 !important;
+      background: #ffffff !important;
+    }
+    .sarkari-col .col-item:hover { background: #f8fafc !important; }
+    .sarkari-col .item-bullet { color: #2563eb !important; font-size: 0.72rem !important; }
+    .sarkari-col[data-cat="admit-card"] .item-bullet { color: #dc2626 !important; }
+    .sarkari-col[data-cat="results"] .item-bullet { color: #16a34a !important; }
+    .sarkari-col .item-link {
+      color: #1e3a8a !important;
+      font-weight: 700 !important;
+      font-size: 0.88rem !important;
+      line-height: 1.38 !important;
+    }
+    .sarkari-col .item-link:hover { color: #1d4ed8 !important; text-decoration: underline !important; }
+    .sarkari-col .item-meta { font-size: 0.74rem !important; color: #64748b !important; margin-top: 3px !important; }
+    .sarkari-col .last-date-badge strong { color: #dc2626 !important; }
+    .sarkari-col .item-badge.hot { background: #fee2e2 !important; color: #b91c1c !important; }
+    .sarkari-col .col-footer {
+      background: #f8fafc !important;
+      border-top: 1px solid #e2e8f0 !important;
+      padding: 9px 14px !important;
+      text-align: right !important;
+    }
+    .sarkari-col .view-more-link {
+      color: #1d4ed8 !important;
+      font-weight: 800 !important;
+      font-size: 0.82rem !important;
+    }
+
+    /* SINGLE LABELED ADVERTISEMENT BOX (ADSENSE-SAFE, AWAY FROM BUTTONS) */
+    .psn-ad-section {
+      padding: 20px 0;
+      background: #ffffff;
+    }
+    .psn-ad-box {
+      max-width: 970px;
+      margin: 0 auto;
+      background: #f8fafc;
+      border: 1.5px dashed #cbd5e1;
+      border-radius: 12px;
+      padding: 16px 20px;
+      text-align: center;
+      min-height: 108px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .psn-ad-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #64748b;
+      background: #e2e8f0;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .psn-ad-placeholder {
+      color: #64748b;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    /* 6. DAILY FREE MOCK TEST BANNER */
+    .psn-mocktest-section { padding: 8px 0 18px; }
+    .psn-mocktest-banner {
+      background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%);
+      border: 1.5px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.06);
+    }
+    .psn-mocktest-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .psn-mocktest-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1.5px solid #bfdbfe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: #1d4ed8;
+      flex-shrink: 0;
+    }
+    .psn-mocktest-banner h2 {
+      margin: 0;
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: #1e3a8a;
+    }
+    .psn-mocktest-banner p {
+      margin: 3px 0 0;
+      font-size: 0.88rem;
+      color: #334155;
+      font-weight: 500;
+    }
+    .psn-mocktest-btn {
+      background: #fef08a;
+      color: #713f12;
+      border: 1.5px solid #facc15;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(234, 179, 8, 0.18);
+      white-space: nowrap;
+    }
+    .psn-mocktest-btn:hover { background: #fde047; }
+
+    /* 7. FREE ONLINE TOOLS SECTION */
+    .toolkit-section {
+      padding: 10px 0 24px !important;
+      background: #ffffff !important;
+    }
+    .psn-tools-header-bar {
+      background: linear-gradient(135deg, #e0f2fe 0%, #f0fdfa 100%);
+      border: 1.5px solid #bae6fd;
+      border-radius: 12px 12px 0 0;
+      padding: 13px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .psn-tools-header-bar h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: #0f4c81;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .psn-tools-header-bar p {
+      margin: 2px 0 0;
+      font-size: 0.8rem;
+      color: #334155;
+      font-weight: 500;
+    }
+    .psn-tools-strip-wrap {
+      border: 1.5px solid #bae6fd;
+      border-top: none;
+      border-radius: 0 0 12px 12px;
+      background: #ffffff;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .psn-tools-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .psn-tool-tile {
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      background: #fcfdff;
+      padding: 16px 12px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .psn-tool-tile:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+    }
+    .psn-tool-tile-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+    }
+    .psn-tool-tile h3 {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: #1e293b;
+    }
+    .psn-tool-tile p {
+      margin: 0;
+      font-size: 0.76rem;
+      color: #64748b;
+      line-height: 1.4;
+    }
+    .psn-tool-tile-btn {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .psn-tool-tile-note {
+      display: none;
+      font-size: 0.72rem;
+      color: #9a3412;
+      background: #ffedd5;
+      border: 1px solid #fed7aa;
+      border-radius: 6px;
+      padding: 5px 8px;
+      line-height: 1.4;
+    }
+    .psn-tool-blue   .psn-tool-tile-icon { background: #dbeafe; color: #1d4ed8; }
+    .psn-tool-blue   .psn-tool-tile-btn  { background: #dbeafe; color: #1e40af; border-color: #bfdbfe; }
+    .psn-tool-purple .psn-tool-tile-icon { background: #f3e8ff; color: #7e22ce; }
+    .psn-tool-purple .psn-tool-tile-btn  { background: #f3e8ff; color: #6b21a8; border-color: #e9d5ff; }
+    .psn-tool-pink   .psn-tool-tile-icon { background: #fce7f3; color: #be185d; }
+    .psn-tool-pink   .psn-tool-tile-btn  { background: #fce7f3; color: #9d174d; border-color: #fbcfe8; }
+    .psn-tool-red    .psn-tool-tile-icon { background: #fee2e2; color: #dc2626; }
+    .psn-tool-red    .psn-tool-tile-btn  { background: #fee2e2; color: #b91c1c; border-color: #fecaca; }
+
+    /* Existing Interactive Tool Cards styled light pastel */
+    .toolkit-grid .tool-card {
+      background: #ffffff !important;
+      border: 1.5px solid #e2e8f0 !important;
+      border-radius: 12px !important;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
+    }
+    .toolkit-grid .tool-icon-circle {
+      background: #dbeafe !important;
+      color: #1d4ed8 !important;
+    }
+    .toolkit-grid .pill-btn.active {
+      background: #dbeafe !important;
+      color: #1e40af !important;
+      border: 1px solid #93c5fd !important;
+      box-shadow: none !important;
+    }
+
+    /* COMPACT SECONDARY CATEGORY PILLS (PRESERVES ALL APP.JS FILTERS) */
+    .psn-more-filters {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 6px 0 14px;
+    }
+    .psn-more-filters-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #334155;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-pills-row {
+      background: transparent !important;
+      padding: 0 !important;
+      border: none !important;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 7px !important;
+    }
+    .filter-pills-row .pill-btn {
+      background: #ffffff !important;
+      color: #334155 !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 999px !important;
+      padding: 6px 12px !important;
+      font-size: 0.78rem !important;
+      font-weight: 700 !important;
+      box-shadow: none !important;
+      text-decoration: none !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 5px !important;
+    }
+    .filter-pills-row .pill-btn:hover { background: #eff6ff !important; border-color: #93c5fd !important; color: #1e40af !important; }
+    .filter-pills-row .pill-btn.active { background: #dbeafe !important; border-color: #60a5fa !important; color: #1e3a8a !important; }
+
+    /* EXISTING #hotHighlightsGrid OVERRIDED TO LIGHT PASTEL (ZERO DELETED POSTS) */
+    .hot-highlights-section { padding: 4px 0 16px !important; background: #ffffff !important; }
+    .hot-highlights-grid {
+      display: grid !important;
+      grid-template-columns: repeat(4, 1fr) !important;
+      gap: 10px !important;
+    }
+    .hot-highlights-grid .hot-card {
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%) !important;
+      border: 1px solid #bae6fd !important;
+      color: #0f172a !important;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04) !important;
+      border-radius: 10px !important;
+      padding: 11px 12px !important;
+    }
+    .hot-highlights-grid .hot-card.gradient-rose { background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%) !important; border-color: #fecdd3 !important; }
+    .hot-highlights-grid .hot-card.gradient-emerald, .hot-highlights-grid .hot-card.gradient-teal { background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%) !important; border-color: #bbf7d0 !important; }
+    .hot-highlights-grid .hot-card.gradient-purple, .hot-highlights-grid .hot-card.gradient-indigo { background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%) !important; border-color: #ddd6fe !important; }
+    .hot-highlights-grid .hot-card.gradient-amber { background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%) !important; border-color: #fde68a !important; }
+    .hot-highlights-grid .hot-card.gradient-pink { background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%) !important; border-color: #fbcfe8 !important; }
+    .hot-highlights-grid .hot-card .hot-card-title { color: #0f172a !important; font-size: 0.9rem !important; font-weight: 800 !important; }
+    .hot-highlights-grid .hot-card .hot-card-tag { color: #334155 !important; font-size: 0.74rem !important; background: rgba(255,255,255,0.7) !important; }
+    .hot-highlights-grid .hot-card .hot-card-status { color: #1d4ed8 !important; background: #ffffff !important; border: 1px solid #bfdbfe !important; font-size: 0.72rem !important; padding: 2px 8px !important; border-radius: 999px !important; }
+    .hot-highlights-grid .hot-card div[style*="color:#fef08a"] { color: #b91c1c !important; }
+
+    /* COMMUNITY BANNER (LIGHT PASTEL) */
+    .promo-community-section { padding: 8px 0 18px !important; background: #ffffff !important; }
+    .promo-community-card {
+      background: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%) !important;
+      border: 1.5px solid #bbf7d0 !important;
+      color: #0f172a !important;
+      border-radius: 14px !important;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04) !important;
+    }
+    .promo-community-card .promo-text h3 { color: #14532d !important; }
+    .promo-community-card .promo-text p { color: #334155 !important; }
+    .promo-community-card .btn-wa { background: #dcfce7 !important; color: #14532d !important; border: 1.5px solid #4ade80 !important; }
+    .promo-community-card .btn-tg { background: #e0f2fe !important; color: #075985 !important; border: 1.5px solid #38bdf8 !important; }
+
+    /* SECONDARY GRIDS, DIGEST & GUIDE */
+    .secondary-grid-section { padding: 10px 0 16px !important; background: #ffffff !important; }
+    .sarkari-quad-grid { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 14px !important; align-items: start !important; }
+    #dailyDigestSection, #editorialGuideSection { background: #ffffff !important; }
+    #dailyDigestContainer { background: #fcfdff !important; border: 1.5px solid #e2e8f0 !important; box-shadow: none !important; }
+    #editorialGuideSection > .container > div { background: #fcfdff !important; border: 1.5px solid #e2e8f0 !important; box-shadow: none !important; }
+
+    /* 8. LIGHT PASTEL FOOTER (NO DARK COLORS) */
+    .psn-footer-trust {
+      background: #eef5ff;
+      border-top: 1px solid #dbeafe;
+      border-bottom: 1px solid #dbeafe;
+      padding: 12px 0;
+    }
+    .psn-trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      text-align: center;
+    }
+    .psn-trust-item {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+    .psn-trust-item i { font-size: 1rem; color: #2563eb; }
+    .psn-footer {
+      background: #f8fafc !important;
+      color: #334155 !important;
+      border-top: 1px solid #e2e8f0;
+      padding: 28px 0 22px !important;
+    }
+    .psn-footer h4 {
+      color: #1e3a8a !important;
+      font-size: 0.96rem !important;
+      font-weight: 800 !important;
+      margin: 0 0 10px !important;
+    }
+    .psn-footer p { color: #475569 !important; font-size: 0.84rem !important; line-height: 1.6 !important; }
+    .psn-footer .footer-links-list a { color: #334155 !important; font-size: 0.84rem !important; }
+    .psn-footer .footer-links-list a:hover { color: #1d4ed8 !important; }
+    .psn-footer-founder {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #dbeafe;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin: 12px 0;
+    }
+    .psn-footer .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .psn-footer .social-pill.wa { background: #dcfce7; color: #14532d; border: 1px solid #86efac; }
+    .psn-footer .social-pill.tg { background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc; }
+    .psn-footer .social-pill.ig { background: #fce7f3; color: #9d174d; border: 1px solid #f9a8d4; }
+    .psn-footer .footer-bottom {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: #475569;
+    }
+
+    /* Hide old floating WhatsApp pill so it never sits near Advertisement or buttons */
+    .floating-whatsapp-pill { display: none !important; }
+
+    /* Drawer light pastel */
+    .drawer-header { background: #dbeafe !important; color: #1e3a8a !important; }
+    .drawer-header button { color: #1e3a8a !important; }
+    .scroll-top-btn { background: #dbeafe !important; color: #1e40af !important; border: 1px solid #93c5fd !important; box-shadow: 0 3px 10px rgba(37,99,235,0.16) !important; }
+
+    /* Mobile Bottom Nav light pastel */
+    .mobile-bottom-nav {
+      background: #ffffff !important;
+      border-top: 1px solid #e2e8f0 !important;
+      box-shadow: 0 -2px 10px rgba(15, 23, 42, 0.05) !important;
+    }
+    .mobile-bottom-nav .mobile-nav-item { color: #475569 !important; }
+    .mobile-bottom-nav .mobile-nav-item.active { color: #be123c !important; }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .sarkari-quad-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .psn-tools-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .psn-catgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .hot-highlights-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      .sarkari-tri-grid { grid-template-columns: minmax(0, 1fr) !important; }
+      .psn-header-top-meta { display: none; }
+      .psn-header-search { order: 3; flex: 1 1 100%; max-width: 100%; min-width: 0; }
+      .psn-wa-wrap small { display: none; }
+      .psn-wa-btn { padding: 7px 11px; font-size: 0.76rem; }
+      .psn-wa-btn i { font-size: 1.2rem; }
+      .psn-logo-circle { width: 44px; height: 44px; }
+      .psn-brand { gap: 8px; min-width: 0; }
+      .psn-brand-text h1 { font-size: 1.12rem; }
+      .psn-brand-text h1 .psn-brand-red { font-size: 0.92rem; }
+      .psn-brand-sub { font-size: 0.6rem; }
+    }
+    @media (max-width: 640px) {
+      .psn-topbar-left span.hide-xs { display: none; }
+      .psn-catbox { padding: 13px 8px 11px; min-height: 112px; }
+      .psn-catbox-icon { width: 36px; height: 36px; font-size: 1.1rem; }
+      .psn-catbox h3 { font-size: 0.92rem; }
+      .psn-catbox p { font-size: 0.68rem; }
+      .psn-catbox-arrow { right: 8px; font-size: 0.8rem; }
+      .psn-mocktest-banner { padding: 15px 14px; }
+      .psn-mocktest-banner h2 { font-size: 1.1rem; }
+      .psn-mocktest-btn { width: 100%; justify-content: center; }
+      .psn-tools-strip { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .sarkari-quad-grid { grid-template-columns: 1fr !important; }
+      .psn-trust-grid { grid-template-columns: 1fr; gap: 6px; }
+      .psn-ticker-viewall { display: none; }
+      .psn-ticker-label { padding: 8px 9px; font-size: 0.7rem; }
+    }
   </style>
 </head>
 <body>
 
   <!-- ========================================================
-       1. TOPBAR (DATE, LIVE STATUS, SOCIALS, THEME TOGGLE)
+       1. TOP BAR (About Us, Contact Us, Privacy Policy, Disclaimer)
        ======================================================== -->
-  <div class="topbar">
-    <div class="container topbar-content">
-      <div class="topbar-left">
-        <span style="font-size:0.84rem; color:#e2e8f0; font-weight:600; display:flex; align-items:center; gap:6px;">
-          <i class="fas fa-calendar-alt" style="color:#f59e0b;"></i> <span id="topbarLiveTime">Today</span>
-        </span>
-        <span style="color:#64748b; font-size:0.8rem;">|</span>
-        <span style="font-size:0.82rem; color:#cbd5e1; font-weight:500;">
-          भारत का सबसे विश्वसनीय सरकारी नौकरी एवं रिजल्ट पोर्टल
-        </span>
+  <div class="psn-topbar">
+    <div class="psn-container psn-topbar-inner">
+      <div class="psn-topbar-left">
+        <span><i class="fas fa-check-circle"></i> India's Trusted Source for Govt Jobs, Admit Card &amp; Results</span>
+        <span class="psn-topbar-sep hide-xs">|</span>
+        <span class="hide-xs"><i class="far fa-calendar-alt"></i> <span id="topbarLiveTime">Today</span></span>
       </div>
-      <div class="topbar-right">
-        <button id="pwaInstallBtn" class="bookmark-counter-btn" style="display:none !important;" title="Install Android & PC App">
-          <i class="fas fa-download"></i>
-          <span>App Install</span>
+      <div class="psn-topbar-links">
+        <a href="/about">About Us</a>
+        <span class="psn-topbar-sep">|</span>
+        <a href="/contact">Contact Us</a>
+        <span class="psn-topbar-sep">|</span>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <span class="psn-topbar-sep">|</span>
+        <a href="/disclaimer">Disclaimer</a>
+        <button id="navBookmarksBtn" class="psn-saved-btn" type="button" title="View Saved Jobs">
+          <i class="fas fa-bookmark"></i> Saved <span class="badge-count" id="bookmarkCountBadge">0</span>
         </button>
-        <button id="navBookmarksBtn" class="bookmark-counter-btn" title="View Saved Jobs" style="margin-right:8px;">
-          <i class="fas fa-bookmark"></i>
-          <span>Saved</span>
-          <span class="badge-count" id="bookmarkCountBadge">0</span>
-        </button>
-        <div class="topbar-legal-icons">
-          <a href="/about" class="corner-icon-link" title="About Us (हमारे बारे में)">
-            <i class="fas fa-info-circle"></i>
-            <span>About</span>
-          </a>
-          <a href="/privacy-policy" class="corner-icon-link" title="Privacy Policy (गोपनीयता नीति)">
-            <i class="fas fa-user-shield"></i>
-            <span>Privacy</span>
-          </a>
-          <a href="/terms" class="corner-icon-link" title="Terms & Disclaimer (नियम व शर्तें)">
-            <i class="fas fa-gavel"></i>
-            <span>Terms</span>
-          </a>
-          <a href="/contact" class="corner-icon-link" title="Contact Support (संपर्क करें)">
-            <i class="fas fa-envelope"></i>
-            <span>Contact</span>
-          </a>
-        </div>
-        <button id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Dark/Light Mode" style="margin-left:4px;">
-          <i class="fas fa-moon"></i>
-        </button>
+        <button id="pwaInstallBtn" type="button" style="display:none !important;" title="Install App">App Install</button>
       </div>
     </div>
   </div>
 
   <!-- ========================================================
-       STUDY STREAK & RETENTION BANNER
+       2. HEADER (Logo "Pradeep Sarkari News", Search Box, WhatsApp Join)
        ======================================================== -->
-  <div class="streak-banner">
-    <div class="container streak-container">
-      <div style="display:flex; align-items:center; gap:8px;">
-        <span class="streak-badge-pill">
-          <i class="fas fa-fire"></i> <span id="userStreakCount">1</span>
-        </span>
-        <span id="userStreakText" style="font-weight:600;">🔥 Day 1 Streak Started! Return tomorrow to keep your streak!</span>
+  <header class="psn-header">
+    <div class="psn-container">
+      <div class="psn-header-top-meta">
+        <span><i class="fas fa-bullhorn" style="color:#dc2626;"></i> सरकारी नौकरी की हर जानकारी सबसे पहले</span>
+        <span>Follow for Free Job Alerts</span>
       </div>
-      <div style="font-size:0.8rem; color:#cbd5e1;">
-        <i class="fas fa-graduation-cap"></i> रोज़ाना क्विज़ व नए फॉर्म देखकर अपनी तैयारी बनाए रखें
-      </div>
-    </div>
-  </div>
+      <div class="psn-header-row">
+        <a href="/" class="psn-brand">
+          <div class="psn-logo-circle">
+            <img src="assets/logo-icon.png" alt="Pradeep Sarkari News Logo">
+          </div>
+          <div class="psn-brand-text">
+            <h1>Pradeep <span class="psn-brand-red">Sarkari News</span></h1>
+            <p class="psn-brand-sub">Latest Jobs • Admit Card • Result • Exam Updates</p>
+          </div>
+        </a>
 
-  <!-- ========================================================
-       2. HEADER & LOGO
-       ======================================================== -->
-  <header class="header-main">
-    <div class="container header-row">
-      <div class="brand-wrapper">
-        <div class="brand-logo-icon" style="background: #ffffff; padding: 4px; overflow: hidden;">
-          <img src="assets/logo-icon.png" alt="Pradeep Sarkari News Logo" style="width: 100%; height: 100%; object-fit: contain;">
-        </div>
-        <div class="brand-titles">
-          <h1 class="brand-name">
-            PRADEEP SARKARI <span class="highlight">NEWS</span>
-            <span class="verified-badge" title="Verified Portal"><i class="fas fa-check-circle"></i></span>
-          </h1>
-          <p class="brand-tagline">
-            🇮🇳 भारत का सबसे तेज़ एवं विश्वसनीय सरकारी नौकरी एवं रिजल्ट पोर्टल
-          </p>
-        </div>
-      </div>
-      <div class="header-badges">
-        <div class="header-feature-box">
-          <div class="feat-title"><i class="fas fa-bolt"></i> Verified Exam Alerts</div>
-          <div class="feat-desc">Direct Official Links & PDF</div>
-        </div>
-        <div class="header-feature-box">
-          <div class="feat-title"><i class="fas fa-shield-alt"></i> Verified Content</div>
-          <div class="feat-desc">Authentic Exam Updates</div>
+        <form class="psn-header-search" onsubmit="event.preventDefault(); const el = document.getElementById('latest-jobs'); if(el) el.scrollIntoView({behavior:'smooth'});">
+          <input
+            type="text"
+            id="globalSearchInput"
+            placeholder="Search Jobs, Admit Card, Result..."
+            autocomplete="off"
+          >
+          <button type="button" id="searchClearBtn" class="search-clear-btn" title="Clear Search">
+            <i class="fas fa-times"></i>
+          </button>
+          <button type="submit" class="psn-search-submit">
+            <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg> Search
+          </button>
+        </form>
+
+        <div class="psn-wa-wrap">
+          <a href="https://chat.whatsapp.com/FTHWpwNXuLc5V4jZiOWsoL?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="psn-wa-btn">
+            <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 9.5c.3 1.4 1.6 3 3.2 3.8l1.1-.8 1.5.7c-.2.9-.9 1.6-1.9 1.6-2.8 0-5.4-2.6-5.4-5.4 0-1 .7-1.7 1.6-1.9l.7 1.5-.8 1.1z"/></svg>
+            <span>Join on<br>WhatsApp</span>
+          </a>
+          <small>Get Daily Updates</small>
         </div>
       </div>
     </div>
   </header>
 
   <!-- ========================================================
-       4. BREAKING NEWS TICKER
+       3. LIGHT RED MENU BAR
        ======================================================== -->
-  <section class="ticker-section">
-    <div class="container">
-      <div class="ticker-wrap">
-        <div class="ticker-label">
-          <i class="fas fa-bullhorn"></i> Flash News
+  <nav class="psn-menubar" aria-label="Main Menu">
+    <div class="psn-container">
+      <div class="psn-menu-list">
+        <a href="/" class="psn-menu-link active"><i class="fas fa-home"></i> Home</a>
+        <a href="/all-jobs" class="psn-menu-link"><i class="fas fa-briefcase"></i> Latest Jobs</a>
+        <a href="#admit-card" class="psn-menu-link"><i class="fas fa-id-card"></i> Admit Card</a>
+        <a href="#results" class="psn-menu-link"><i class="fas fa-trophy"></i> Result</a>
+        <a href="#answer-key" class="psn-menu-link"><i class="fas fa-key"></i> Answer Key</a>
+        <a href="#syllabus" class="psn-menu-link"><i class="fas fa-book-open"></i> Syllabus</a>
+        <a href="/cpct-typing" class="psn-menu-link"><i class="fas fa-keyboard"></i> CPCT Mock Test</a>
+        <a href="#toolkit" class="psn-menu-link"><i class="fas fa-tools"></i> Tools</a>
+        <a href="#scholarships-hub" class="psn-menu-link"><i class="fas fa-hand-holding-heart"></i> Sarkari Yojana</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LATEST UPDATE TICKER (Exact existing ticker data from data.js) -->
+  <section class="psn-ticker-section">
+    <div class="psn-container">
+      <div class="psn-ticker-box">
+        <div class="psn-ticker-label">
+          <i class="fas fa-bullhorn"></i> LATEST UPDATE
         </div>
-        <div class="ticker-marquee">
+        <div class="ticker-marquee psn-ticker-marquee">
           <div class="ticker-marquee-inner" id="tickerMarqueeInner">
             <!-- Dynamically populated from data.js -->
           </div>
         </div>
+        <a href="/all-jobs" class="psn-ticker-viewall">&raquo; View All</a>
       </div>
     </div>
   </section>
 
-
-
-  
-  <!-- Promo banner removed for clean AdSense-friendly layout -->
-
   <!-- ========================================================
-       5. INSTANT SEARCH & FAST FILTER PILLS
+       4. 8 COLORFUL PASTEL BOXES
+          (MP Police, SSC GD, Railway, MPPSC, CPCT Mock Test, Patwari, Board Result, Scholarship)
        ======================================================== -->
-  <section class="search-section">
-    <div class="container">
-      <div class="search-box-wrapper">
-        <i class="fas fa-search search-icon"></i>
-        <input 
-          type="text" 
-          id="globalSearchInput" 
-          class="search-input" 
-          placeholder="सर्च करें: SSC CGL, Railway RRB, UP Police, Admit Card, Results, etc..."
-          autocomplete="off"
-        >
-        <button id="searchClearBtn" class="search-clear-btn" title="Clear Search">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
+  <section class="psn-catgrid-section">
+    <div class="psn-container">
+      <div class="psn-catgrid">
+        <a href="/all-jobs?q=MP%20Police" class="psn-catbox psn-box-blue">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/><path d="M12 8.5l.9 1.8 2 .3-1.45 1.4.35 2L12 13l-1.8 1 .35-2L9.1 10.6l2-.3z"/></svg></div>
+          <h3>MP Police</h3>
+          <p>Police Bharti Updates</p>
+          <span class="psn-catbox-pill">View Jobs</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
 
-      <div class="filter-pills-row">
-        <button class="pill-btn active" data-category="all"><i class="fas fa-th-large"></i> All Updates</button>
-        <a href="/exam-calendar" class="pill-btn" style="background: linear-gradient(135deg, #0284c7, #0369a1); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-calendar-alt"></i> 📅 Exam Calendar 2026-27</a>
-        <a href="/blog" class="pill-btn" style="background: linear-gradient(135deg, #be185d, #9d174d); color: white; border: none; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-blog"></i> 📝 Sarkari Blog</a>
-        <a href="/exam-guide" class="pill-btn" style="background: linear-gradient(135deg, #0f766e, #115e59); color: white; border: none; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-book-open"></i> Exam Guide</a>
-        <a href="/current-affairs" class="pill-btn" style="background: linear-gradient(135deg, #b45309, #92400e); color: white; border: none; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-newspaper"></i> Current Affairs</a>
-        <a href="/cpct-typing" class="pill-btn" style="background: linear-gradient(135deg, #059669, #047857); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.4); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-keyboard"></i> ⌨️ CPCT Test/Typing</a>
-        <button class="pill-btn" onclick="openTestSeriesModal()" style="background: linear-gradient(135deg, #4f46e5, #3730a3); color: white; border: none; font-weight: 800; box-shadow: 0 2px 6px rgba(79, 70, 229, 0.4);"><i class="fas fa-laptop-code"></i> 📝 टेस्ट सीरीज़ (Live Test)</button>
-        <button class="pill-btn" onclick="openEbookModal()" style="display:none !important;"><i class="fas fa-book"></i> 📚 रामबाण ई-बुक (₹49)</button>
-        <button class="pill-btn" data-category="latest-jobs"><i class="fas fa-briefcase"></i> Latest Jobs</button>
-        <button class="pill-btn" data-category="admit-card"><i class="fas fa-id-card"></i> Admit Card</button>
-        <button class="pill-btn" data-category="results"><i class="fas fa-trophy"></i> Results</button>
-        <button class="pill-btn" data-category="iti"><i class="fas fa-tools"></i> ITI Result & Corner</button>
-        <button class="pill-btn" data-category="scholarship"><i class="fas fa-graduation-cap"></i> Scholarship & College</button>
-        <button class="pill-btn" data-category="notifications"><i class="fas fa-file-pdf"></i> Vacancy Notification PDF</button>
-        <button class="pill-btn" data-category="answer-key"><i class="fas fa-key"></i> Answer Key</button>
-        <button class="pill-btn" data-category="syllabus"><i class="fas fa-book-open"></i> Syllabus</button>
-        <button class="pill-btn" data-category="admission"><i class="fas fa-university"></i> Admission</button>
-        <a href="#toolkit" class="pill-btn" style="background:linear-gradient(135deg, #1e3a8a, #3b82f6); color:white;"><i class="fas fa-tools"></i> Aspirant Tools</a>
+        <a href="/all-jobs?q=SSC%20GD" class="psn-catbox psn-box-red">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-4 8 4-8 3-8-3z"/><path d="M6 12v3c0 1.5 2.7 3 6 3s6-1.5 6-3v-3"/><circle cx="12" cy="10" r="1"/></svg></div>
+          <h3>SSC GD</h3>
+          <p>Constable Bharti</p>
+          <span class="psn-catbox-pill">View Jobs</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a href="/all-jobs?q=Railway" class="psn-catbox psn-box-purple">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="14" rx="2"/><path d="M6 11h12M9 17l-2 4M15 17l2 4M9.5 14h.01M14.5 14h.01"/></svg></div>
+          <h3>Railway</h3>
+          <p>RRB NTPC / Group D</p>
+          <span class="psn-catbox-pill">New Updates</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a href="/all-jobs?q=MPPSC" class="psn-catbox psn-box-green">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6H3zM5 10v8M9 10v8M15 10v8M19 10v8M3 19h18"/></svg></div>
+          <h3>MPPSC</h3>
+          <p>State PSC Exams</p>
+          <span class="psn-catbox-pill">View Jobs</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a href="/cpct-typing" class="psn-catbox psn-box-orange">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20M8 10h2M12 10h4M8 13h8"/></svg></div>
+          <h3>CPCT Mock Test</h3>
+          <p>Hindi + English Typing</p>
+          <span class="psn-catbox-pill">FREE TEST</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a href="/all-jobs?q=Patwari" class="psn-catbox psn-box-teal">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+          <h3>Patwari</h3>
+          <p>MP Patwari Updates</p>
+          <span class="psn-catbox-pill">View Jobs</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a href="#results" class="psn-catbox psn-box-pink">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 10v6"/></svg></div>
+          <h3>Board Result</h3>
+          <p>Class 10th / 12th</p>
+          <span class="psn-catbox-pill">Check Now</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a href="#scholarships-hub" class="psn-catbox psn-box-indigo">
+          <div class="psn-catbox-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></svg></div>
+          <h3>Scholarship</h3>
+          <p>Govt Scholarship Forms</p>
+          <span class="psn-catbox-pill">Apply Now</span>
+          <span class="psn-catbox-arrow" aria-hidden="true">&rsaquo;</span>
+        </a>
       </div>
     </div>
   </section>
 
-
-
   <!-- ========================================================
-       6. HOT HIGHLIGHTS / TRENDING CARDS (8 MODERN BOXES)
-       ======================================================== -->
-  <section class="hot-highlights-section">
-    <div class="container">
-      <div class="hot-highlights-grid" id="hotHighlightsGrid">
-        <!-- Rendered from data.js -->
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- ========================================================
-       7. MAIN 3-COLUMN SARKARI RESULT SECTION
-          (Results | Admit Card | Latest Jobs)
+       5. THREE COLUMNS: LATEST JOBS | ADMIT CARD | RESULT
+          (Populated with the SAME existing posts & links from app.js)
        ======================================================== -->
   <main class="sarkari-columns-section">
-    <div class="container">
+    <div class="psn-container">
       <div class="sarkari-tri-grid">
 
-        <!-- Column 1: ADMIT CARD (प्रवेश पत्र) -->
+        <!-- Column 1: LATEST JOBS -->
+        <div class="sarkari-col" id="latest-jobs" data-cat="latest-jobs">
+          <div class="col-header latest-jobs">
+            <div class="col-title-wrap">
+              <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+              <h2>Latest Jobs</h2>
+            </div>
+            <a href="/all-jobs" class="col-viewall-pill">View All <i class="fas fa-angle-right"></i></a>
+          </div>
+          <ul class="col-list" id="colJobsList">
+            <!-- Items rendered via app.js -->
+          </ul>
+          <div class="col-footer">
+            <a href="/all-jobs" class="view-more-link">
+              View All Latest Jobs <i class="fas fa-angle-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: ADMIT CARD -->
         <div class="sarkari-col" id="admit-card" data-cat="admit-card">
           <div class="col-header admit-card">
             <div class="col-title-wrap">
-              <i class="fas fa-id-card"></i>
-              <h2>Admit Card / प्रवेश पत्र</h2>
+              <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M13.5 10h4M13.5 14h4M6.5 16c.6-1.2 1.5-1.8 2.5-1.8s1.9.6 2.5 1.8"/></svg>
+              <h2>Admit Card</h2>
             </div>
-            <span class="col-count-badge">Updated</span>
+            <a href="javascript:void(0)" class="col-viewall-pill" onclick="filterViewByCategory('admit-card')">View All <i class="fas fa-angle-right"></i></a>
           </div>
           <ul class="col-list" id="colAdmitCardList">
             <!-- Items rendered via app.js -->
@@ -388,14 +1403,14 @@
           </div>
         </div>
 
-        <!-- Column 2: RESULTS (परिणाम) -->
+        <!-- Column 3: RESULT -->
         <div class="sarkari-col" id="results" data-cat="results">
           <div class="col-header results">
             <div class="col-title-wrap">
-              <i class="fas fa-trophy"></i>
-              <h2>Result / परिणाम</h2>
+              <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0V4zM6 6H3v2a3 3 0 0 0 3 3M18 6h3v2a3 3 0 0 1-3 3M12 15v4M8 20h8"/></svg>
+              <h2>Result</h2>
             </div>
-            <span class="col-count-badge">Updated</span>
+            <a href="javascript:void(0)" class="col-viewall-pill" onclick="filterViewByCategory('results')">View All <i class="fas fa-angle-right"></i></a>
           </div>
           <ul class="col-list" id="colResultsList">
             <!-- Items rendered via app.js -->
@@ -407,52 +1422,99 @@
           </div>
         </div>
 
-        <!-- Column 3: LATEST JOBS (नवीनतम नौकरियां) -->
-        <div class="sarkari-col" id="latest-jobs" data-cat="latest-jobs">
-          <div class="col-header latest-jobs">
-            <div class="col-title-wrap">
-              <i class="fas fa-briefcase"></i>
-              <h2>Latest Jobs / ऑनलाइन फॉर्म</h2>
-            </div>
-            <span class="col-count-badge">Updated</span>
-          </div>
-          <ul class="col-list" id="colJobsList">
-            <!-- Items rendered via app.js -->
-          </ul>
-          <div class="col-footer">
-            <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('latest-jobs')">
-              View All Latest Jobs <i class="fas fa-angle-right"></i>
-            </a>
-          </div>
-        </div>
-
       </div>
     </div>
   </main>
 
   <!-- ========================================================
-       8. ASPIRANTS SUPER TOOLKIT (DAILY RETENTION MAGNET)
+       SINGLE LABELED ADVERTISEMENT BOX (FOR ADSENSE, AWAY FROM BUTTONS)
+       ======================================================== -->
+  <section class="psn-ad-section" aria-label="Advertisement">
+    <div class="psn-container">
+      <div class="psn-ad-box">
+        <span class="psn-ad-label">Advertisement</span>
+        <div class="psn-ad-placeholder">AdSense Display Ad Space (Responsive)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       6. DAILY FREE MOCK TEST SECTION
+       ======================================================== -->
+  <section class="psn-mocktest-section">
+    <div class="psn-container">
+      <div class="psn-mocktest-banner">
+        <div class="psn-mocktest-left">
+          <div class="psn-mocktest-icon">
+            <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <h2>Daily Free Mock Test</h2>
+            <p>Practice for CPCT, Police, SSC &amp; Railway Exams</p>
+          </div>
+        </div>
+        <button type="button" class="psn-mocktest-btn" onclick="openTestSeriesModal()">
+          Start Test <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       7. FREE ONLINE TOOLS SECTION
+          (Age Calculator, Image Resizer, Photo and Signature Resize, PDF Compressor)
+          + Existing Working Interactive Tools Kept Below Unchanged
        ======================================================== -->
   <section class="toolkit-section" id="toolkit">
-    <div class="container">
-      <div class="toolkit-header">
+    <div class="psn-container">
+      <div class="psn-tools-header-bar">
         <div>
-          <h2 class="toolkit-title">
-            <i class="fas fa-toolbox" style="color:var(--accent-red);"></i> Aspirant Super Toolkit (छात्र उपयोगी टूल्स)
-          </h2>
-          <p style="font-size:0.86rem; color:var(--text-muted); margin-top:2px;">
-            फॉर्म भरने और परीक्षा तैयारी के लिए दैनिक रूप से उपयोगी टूल्स - 100% फ्री एवं सुरक्षित
-          </p>
+          <h2><i class="fas fa-tools" style="color:#0284c7;"></i> Free Online Tools</h2>
+          <p>Useful Tools for Students • No Registration Needed</p>
         </div>
-        <div style="font-size:0.82rem; font-weight:700; color:var(--accent-green);">
-          <i class="fas fa-check-shield"></i> 100% Safe • In-Browser Processing
+        <a href="/cpct-typing" class="col-viewall-pill" style="color:#0f4c81; border-color:#7dd3fc;">
+          CPCT Typing Test <i class="fas fa-angle-right"></i>
+        </a>
+      </div>
+
+      <div class="psn-tools-strip-wrap">
+        <div class="psn-tools-strip">
+          <div class="psn-tool-tile psn-tool-blue">
+            <div class="psn-tool-tile-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h4M8 16h2M12 16h4"/></svg></div>
+            <h3>Age Calculator</h3>
+            <p>Calculate age for any job</p>
+            <a href="#ageToolCard" class="psn-tool-tile-btn">Use Tool &rsaquo;</a>
+          </div>
+
+          <div class="psn-tool-tile psn-tool-purple">
+            <div class="psn-tool-tile-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5-8 8"/></svg></div>
+            <h3>Image Resizer</h3>
+            <p>Resize images in seconds</p>
+            <a href="#photoTool" class="psn-tool-tile-btn" onclick="const s=document.getElementById('resizerTypeSelect'); if(s) s.value='photo';">Use Tool &rsaquo;</a>
+          </div>
+
+          <div class="psn-tool-tile psn-tool-pink">
+            <div class="psn-tool-tile-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3"/><path d="M4 19c0-3 2.5-5 6-5s6 2 6 5M16 11l4 4m0-4l-4 4"/></svg></div>
+            <h3>Photo and Signature Resize</h3>
+            <p>Resize for online forms</p>
+            <a href="#photoTool" class="psn-tool-tile-btn" onclick="const s=document.getElementById('resizerTypeSelect'); if(s) s.value='signature';">Use Tool &rsaquo;</a>
+          </div>
+
+          <div class="psn-tool-tile psn-tool-red">
+            <div class="psn-tool-tile-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14h6M12 11v6"/></svg></div>
+            <h3>PDF Compressor</h3>
+            <p>Compress PDF files easily</p>
+            <button type="button" class="psn-tool-tile-btn" onclick="const n=document.getElementById('pdfToolNote'); if(n) n.style.display=(n.style.display==='block'?'none':'block');">Use Tool &rsaquo;</button>
+            <div id="pdfToolNote" class="psn-tool-tile-note">JPG/Photo &amp; Signature compression is live below. PDF compressor coming soon.</div>
+          </div>
         </div>
       </div>
 
+      <!-- Existing Interactive Aspirant Super Toolkit (ALL IDs & TOOLS PRESERVED) -->
       <div class="toolkit-grid">
 
         <!-- Tool 1: Sarkari Age Calculator -->
-        <div class="tool-card">
+        <div class="tool-card" id="ageToolCard">
           <div class="tool-card-head">
             <div class="tool-icon-circle">
               <i class="fas fa-calculator"></i>
@@ -496,11 +1558,11 @@
         <!-- Tool 2: Photo & Signature Resizer -->
         <div class="tool-card" id="photoTool">
           <div class="tool-card-head">
-            <div class="tool-icon-circle">
+            <div class="tool-icon-circle" style="background:#f3e8ff !important; color:#7e22ce !important;">
               <i class="fas fa-crop-alt"></i>
             </div>
             <div>
-              <h3>Photo & Signature Resizer (फोटो व साइन रिसाइज़र)</h3>
+              <h3>Photo &amp; Signature Resizer (फोटो व साइन रिसाइज़र)</h3>
               <p>सरकारी फॉर्म के लिए फोटो (20-50 KB) व साइन (10-20 KB) तुरंत रिसाइज़ करें</p>
             </div>
           </div>
@@ -514,15 +1576,15 @@
           </div>
 
           <div class="dropzone-box" onclick="document.getElementById('resizerFileInput').click()">
-            <i class="fas fa-cloud-upload-alt" style="font-size:1.8rem; color:var(--primary-light); margin-bottom:6px;"></i>
+            <i class="fas fa-cloud-upload-alt" style="font-size:1.8rem; color:#3b82f6; margin-bottom:6px;"></i>
             <p style="font-size:0.86rem; font-weight:700;">फोटो या हस्ताक्षर चुनें (Select Image)</p>
-            <span style="font-size:0.74rem; color:var(--text-muted);">PNG, JPG, JPEG समर्थित (बिना सर्वर अपलोड के सुरक्षित)</span>
+            <span style="font-size:0.74rem; color:#64748b;">PNG, JPG, JPEG समर्थित (बिना सर्वर अपलोड के सुरक्षित)</span>
             <input type="file" id="resizerFileInput" accept="image/*" style="display:none;">
           </div>
 
           <div class="preview-container" id="resizerPreviewWrapper">
             <img id="resizerPreviewImg" class="preview-thumb" src="" alt="Preview" style="display:none;">
-            <div id="resizerFileInfo" style="font-size:0.8rem; color:var(--text-muted);">
+            <div id="resizerFileInfo" style="font-size:0.8rem; color:#64748b;">
               कृपया पहले कोई फोटो या सिग्नेचर चुनें।
             </div>
           </div>
@@ -531,16 +1593,16 @@
             <button id="processResizeBtn" class="pill-btn active" style="flex:1; justify-content:center; padding:10px; font-size:0.84rem; font-weight:800;" disabled>
               <i class="fas fa-magic"></i> रिसाइज करें (Resize)
             </button>
-            <a id="downloadResizedBtn" class="pill-btn" style="display:none; flex:1; background:var(--accent-green); color:white; justify-content:center; padding:10px; font-size:0.84rem; font-weight:800;">
+            <a id="downloadResizedBtn" class="pill-btn" style="display:none; flex:1; background:#dcfce7; color:#14532d; border:1px solid #4ade80; justify-content:center; padding:10px; font-size:0.84rem; font-weight:800;">
               <i class="fas fa-download"></i> डाउनलोड करें
             </a>
           </div>
         </div>
 
-        <!-- Tool 4: 7th Pay Commission Salary Calculator -->
+        <!-- Tool 3: 7th Pay Commission Salary Calculator -->
         <div class="tool-card">
           <div class="tool-card-head">
-            <div class="tool-icon-circle">
+            <div class="tool-icon-circle" style="background:#ffedd5 !important; color:#c2410c !important;">
               <i class="fas fa-rupee-sign"></i>
             </div>
             <div>
@@ -582,28 +1644,28 @@
           </div>
         </div>
 
-        <!-- Tool 5: CPCT English & Hindi Typing Test (Free Portal) -->
-        <div class="tool-card" style="border: 1.5px solid #10b981;">
+        <!-- Tool 4: CPCT English & Hindi Typing Test (Free Portal) -->
+        <div class="tool-card" style="border: 1.5px solid #86efac !important;">
           <div class="tool-card-head">
-            <div class="tool-icon-circle" style="background:#10b981; color:white;">
+            <div class="tool-icon-circle" style="background:#dcfce7 !important; color:#15803d !important;">
               <i class="fas fa-keyboard"></i>
             </div>
             <div>
-              <div style="display:flex; align-items:center; gap:6px;">
-                <h3>CPCT टाइपिंग टेस्ट (English & Hindi)</h3>
-                <span style="background:#10b981; color:white; font-size:0.65rem; font-weight:800; padding:1px 6px; border-radius:10px;">100% FREE</span>
+              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <h3>CPCT टाइपिंग टेस्ट (English &amp; Hindi)</h3>
+                <span style="background:#dcfce7; color:#166534; border:1px solid #86efac; font-size:0.65rem; font-weight:800; padding:1px 6px; border-radius:10px;">100% FREE</span>
               </div>
               <p>म.प्र. CPCT (रेमिंगटन गेल/मंगल) व अंग्रेजी टाइपिंग अभ्यास, लाइव स्पीड WPM एवं आधिकारिक प्रमाण-पत्र</p>
             </div>
           </div>
 
-          <div style="background:var(--bg-subtle); padding:12px; border-radius:8px; font-size:0.8rem; line-height:1.6; color:var(--text-muted); margin-bottom:12px;">
-            <i class="fas fa-check-circle" style="color:#10b981;"></i> 15 अंग्रेजी + 15 हिंदी प्रामाणिक गद्यांश<br>
-            <i class="fas fa-check-circle" style="color:#10b981;"></i> 1, 2, 3, 4, 5, 10, 15, 50 मिनट एवं कस्टम समय सीमा<br>
-            <i class="fas fa-check-circle" style="color:#10b981;"></i> लाइव स्पीड (WPM), एक्यूरेसी एवं निःशुल्क डाउनलोड योग्य सर्टिफिकेट
+          <div style="background:#f0fdf4; border:1px solid #bbf7d0; padding:12px; border-radius:8px; font-size:0.8rem; line-height:1.6; color:#1e293b; margin-bottom:12px;">
+            <i class="fas fa-check-circle" style="color:#16a34a;"></i> 15 अंग्रेजी + 15 हिंदी प्रामाणिक गद्यांश<br>
+            <i class="fas fa-check-circle" style="color:#16a34a;"></i> 1, 2, 3, 4, 5, 10, 15, 50 मिनट एवं कस्टम समय सीमा<br>
+            <i class="fas fa-check-circle" style="color:#16a34a;"></i> लाइव स्पीड (WPM), एक्यूरेसी एवं निःशुल्क डाउनलोड योग्य सर्टिफिकेट
           </div>
 
-          <a href="/cpct-typing" class="pill-btn active" style="width:100%; justify-content:center; padding:12px; font-weight:800; background:linear-gradient(135deg, #059669, #047857); text-decoration:none; display:flex; align-items:center; gap:8px;">
+          <a href="/cpct-typing" class="pill-btn" style="width:100%; justify-content:center; padding:12px; font-weight:800; background:#dcfce7; color:#14532d; border:1.5px solid #4ade80; text-decoration:none; display:flex; align-items:center; gap:8px; border-radius:10px;">
             <i class="fas fa-play"></i> ⌨️ अभी टाइपिंग टेस्ट शुरू करें (Free Test)
           </a>
         </div>
@@ -612,13 +1674,50 @@
     </div>
   </section>
 
-
-
   <!-- ========================================================
-       8. WHATSAPP & TELEGRAM COMMUNITY JOIN BANNER
+       EXISTING FEATURED HIGHLIGHTS & ALL OTHER CATEGORIES
+       (PRESERVED 100% SO ZERO CONTENT OR LINKS ARE LOST)
        ======================================================== -->
+  <section class="psn-more-sec" style="padding: 4px 0 8px;">
+    <div class="psn-container">
+      <div class="psn-more-filters">
+        <div class="psn-more-filters-title"><i class="fas fa-compass" style="color:#2563eb;"></i> Quick Category Filters &amp; Other Sections</div>
+        <div class="filter-pills-row">
+          <button class="pill-btn active" data-category="all"><i class="fas fa-th-large"></i> All Updates</button>
+          <a href="/exam-calendar" class="pill-btn"><i class="fas fa-calendar-alt"></i> Exam Calendar 2026-27</a>
+          <a href="/blog" class="pill-btn"><i class="fas fa-blog"></i> Sarkari Blog</a>
+          <a href="/exam-guide" class="pill-btn"><i class="fas fa-book-open"></i> Exam Guide</a>
+          <a href="/current-affairs" class="pill-btn"><i class="fas fa-newspaper"></i> Current Affairs</a>
+          <a href="/cpct-typing" class="pill-btn"><i class="fas fa-keyboard"></i> CPCT Test/Typing</a>
+          <button class="pill-btn" onclick="openTestSeriesModal()"><i class="fas fa-laptop-code"></i> टेस्ट सीरीज़ (Live Test)</button>
+          <button class="pill-btn" onclick="openEbookModal()" style="display:none !important;"><i class="fas fa-book"></i> रामबाण ई-बुक (₹49)</button>
+          <button class="pill-btn" data-category="latest-jobs"><i class="fas fa-briefcase"></i> Latest Jobs</button>
+          <button class="pill-btn" data-category="admit-card"><i class="fas fa-id-card"></i> Admit Card</button>
+          <button class="pill-btn" data-category="results"><i class="fas fa-trophy"></i> Results</button>
+          <button class="pill-btn" data-category="iti"><i class="fas fa-tools"></i> ITI Result &amp; Corner</button>
+          <button class="pill-btn" data-category="scholarship"><i class="fas fa-graduation-cap"></i> Scholarship &amp; College</button>
+          <button class="pill-btn" data-category="notifications"><i class="fas fa-file-pdf"></i> Vacancy Notification PDF</button>
+          <button class="pill-btn" data-category="answer-key"><i class="fas fa-key"></i> Answer Key</button>
+          <button class="pill-btn" data-category="syllabus"><i class="fas fa-book-open"></i> Syllabus</button>
+          <button class="pill-btn" data-category="admission"><i class="fas fa-university"></i> Admission</button>
+          <a href="#toolkit" class="pill-btn"><i class="fas fa-tools"></i> Aspirant Tools</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Existing Featured Highlights from data.js (Preserved!) -->
+  <section class="hot-highlights-section">
+    <div class="psn-container">
+      <div class="hot-highlights-grid" id="hotHighlightsGrid">
+        <!-- Rendered from data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- WHATSAPP & TELEGRAM COMMUNITY JOIN BANNER -->
   <section class="promo-community-section">
-    <div class="container">
+    <div class="psn-container">
       <div class="promo-community-card">
         <div class="promo-text">
           <h3>📢 सबसे पहले सरकारी नौकरी अपडेट्स पाएं</h3>
@@ -639,17 +1738,10 @@
     </div>
   </section>
 
-
-
-  <!-- ========================================================
-       9. SECONDARY 4-COLUMN SECTION
-          (Answer Key | Syllabus | Admission | Services)
-       ======================================================== -->
+  <!-- SECONDARY 4-COLUMN SECTION (Answer Key | Syllabus | Admission | Services) -->
   <section class="secondary-grid-section">
-    <div class="container">
+    <div class="psn-container">
       <div class="sarkari-quad-grid">
-
-        <!-- Column 1: Answer Key -->
         <div class="sarkari-col" id="answer-key" data-cat="answer-key">
           <div class="col-header answer-key">
             <div class="col-title-wrap">
@@ -658,15 +1750,12 @@
             </div>
             <span class="col-count-badge">New</span>
           </div>
-          <ul class="col-list" id="colAnswerKeyList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colAnswerKeyList"></ul>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('answer-key')">View All <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
 
-        <!-- Column 2: Syllabus -->
         <div class="sarkari-col" id="syllabus" data-cat="syllabus">
           <div class="col-header syllabus">
             <div class="col-title-wrap">
@@ -675,15 +1764,12 @@
             </div>
             <span class="col-count-badge">PDF</span>
           </div>
-          <ul class="col-list" id="colSyllabusList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colSyllabusList"></ul>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('syllabus')">View All <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
 
-        <!-- Column 3: Admission -->
         <div class="sarkari-col" id="admission" data-cat="admission">
           <div class="col-header admission">
             <div class="col-title-wrap">
@@ -692,15 +1778,12 @@
             </div>
             <span class="col-count-badge">2026-27</span>
           </div>
-          <ul class="col-list" id="colAdmissionList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colAdmissionList"></ul>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('admission')">View All <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
 
-        <!-- Column 4: Certificate / Important Services -->
         <div class="sarkari-col" id="services" data-cat="services">
           <div class="col-header services">
             <div class="col-title-wrap">
@@ -709,33 +1792,26 @@
             </div>
             <span class="col-count-badge">Direct</span>
           </div>
-          <ul class="col-list" id="colServicesList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colServicesList"></ul>
           <div class="col-footer">
             <a href="#services" class="view-more-link">All Official Portals <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ========================================================
-       10. SPECIALIZED HUB: ITI CORNER, SCHOLARSHIPS & VACANCY NOTIFICATION PDFS
-       ======================================================== -->
+  <!-- SPECIALIZED HUB: ITI CORNER, SCHOLARSHIPS & VACANCY NOTIFICATION PDFS -->
   <section class="secondary-grid-section" id="iti-corner-section" style="padding-top:10px;">
-    <div class="container">
+    <div class="psn-container">
       <div class="section-title-wrap" style="margin-bottom:12px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
-        <h2 style="font-size:1.15rem; font-weight:800; color:var(--text-main); display:flex; align-items:center; gap:8px;">
-          <i class="fas fa-star" style="color:#f59e0b;"></i> ITI Corner, Scholarships & Official Notifications
+        <h2 style="font-size:1.12rem; font-weight:800; color:#1e293b; display:flex; align-items:center; gap:8px;">
+          <i class="fas fa-star" style="color:#f59e0b;"></i> ITI Corner, Scholarships &amp; Official Notifications
         </h2>
-        <span style="font-size:0.75rem; color:var(--text-muted); font-weight:600;">NCVT MIS Marksheet • NSP Portal • Official PDFs</span>
+        <span style="font-size:0.75rem; color:#64748b; font-weight:600;">NCVT MIS Marksheet • NSP Portal • Official PDFs</span>
       </div>
 
       <div class="sarkari-tri-grid">
-
-        <!-- Column 1: ITI Corner -->
         <div class="sarkari-col" id="iti-hub" data-cat="iti">
           <div class="col-header iti">
             <div class="col-title-wrap">
@@ -744,15 +1820,12 @@
             </div>
             <span class="col-count-badge">NCVT MIS</span>
           </div>
-          <ul class="col-list" id="colItiList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colItiList"></ul>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('iti')">All ITI Updates <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
 
-        <!-- Column 2: Scholarships & College Forms -->
         <div class="sarkari-col" id="scholarships-hub" data-cat="scholarship">
           <div class="col-header scholarship">
             <div class="col-title-wrap">
@@ -761,15 +1834,12 @@
             </div>
             <span class="col-count-badge">HDFC / NSP / लाड़ली</span>
           </div>
-          <ul class="col-list" id="colScholarshipList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colScholarshipList"></ul>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('scholarship')">All Scholarships <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
 
-        <!-- Column 3: Official Vacancy Notifications -->
         <div class="sarkari-col" id="official-notices" data-cat="notifications">
           <div class="col-header notifications">
             <div class="col-title-wrap">
@@ -778,73 +1848,64 @@
             </div>
             <span class="col-count-badge">Official PDF</span>
           </div>
-          <ul class="col-list" id="colNoticesList">
-            <!-- Rendered via app.js -->
-          </ul>
+          <ul class="col-list" id="colNoticesList"></ul>
           <div class="col-footer">
             <a href="javascript:void(0)" class="view-more-link" onclick="filterViewByCategory('notifications')">All Official Notices <i class="fas fa-angle-right"></i></a>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-
-
-  <!-- ========================================================
-       10B. DAILY AUTO-ACTIVE SARKARI DIGEST & EXAM BOOSTER
-       ======================================================== -->
-  <section id="dailyDigestSection" style="padding: 26px 0 34px; background: var(--bg-body);">
-    <div class="container">
-      <div id="dailyDigestContainer" style="background: var(--bg-card); border: 1.5px solid var(--border-color); border-radius: 14px; padding: 22px; box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);">
+  <!-- DAILY AUTO-ACTIVE SARKARI DIGEST -->
+  <section id="dailyDigestSection" style="padding: 16px 0 22px;">
+    <div class="psn-container">
+      <div id="dailyDigestContainer" style="border-radius: 14px; padding: 20px;">
         <!-- Populated automatically every day via js/app.js -->
       </div>
     </div>
   </section>
 
-  <!-- ========================================================
-       10C. ORIGINAL EDITORIAL GUIDE & EXAM FAQ (ADSENSE HIGH-VALUE CONTENT)
-       ======================================================== -->
-  <section id="editorialGuideSection" style="padding: 10px 0 36px; background: var(--bg-body);">
-    <div class="container">
-      <div style="background: var(--bg-card); border: 1.5px solid var(--border-color); border-radius: 14px; padding: 24px; box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);">
-        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--primary-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+  <!-- ORIGINAL EDITORIAL GUIDE & EXAM FAQ (100% VERBATIM) -->
+  <section id="editorialGuideSection" style="padding: 8px 0 28px;">
+    <div class="psn-container">
+      <div style="border-radius: 14px; padding: 22px;">
+        <h2 style="font-size: 1.25rem; font-weight: 900; color: #1e3a8a; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
           <i class="fas fa-book-reader" style="color: #2563eb;"></i> सरकारी परीक्षा एवं ऑनलाइन आवेदन गाइड (Candidate Guide &amp; FAQ)
         </h2>
-        <p style="font-size: 0.92rem; line-height: 1.75; color: var(--text-main); margin-bottom: 16px;">
+        <p style="font-size: 0.92rem; line-height: 1.75; color: #1e293b; margin-bottom: 16px;">
           <strong>Pradeep Sarkari News</strong> पर प्रकाशित प्रत्येक सरकारी भर्ती, एडमिट कार्ड, परीक्षा परिणाम और उत्तर कुंजी की जानकारी संबंधित आयोगों (UPSC, SSC, RRB, IBPS, State PSC, MPESB, UPSSSC, BPSC) के आधिकारिक पोर्टल से सत्यापित करने के बाद सरल हिंदी व अंग्रेजी में प्रस्तुत की जाती है। आवेदन करने से पूर्व अभ्यर्थी मूल आधिकारिक अधिसूचना (Official PDF) का अवलोकन अवश्य करें।
         </p>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 22px;">
-          <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
+          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px;">
             <h3 style="font-size: 0.98rem; font-weight: 800; color: #1e3a8a; margin-bottom: 6px;">1. आवेदन से पहले जरूरी दस्तावेज</h3>
-            <p style="font-size: 0.85rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+            <p style="font-size: 0.85rem; line-height: 1.65; color: #475569; margin: 0;">
               आधार कार्ड, 10वीं/12वीं एवं स्नातक अंकसूची, नवीनतम पासपोर्ट फोटो, स्पष्ट हस्ताक्षर, सक्रिय मोबाइल नंबर, ईमेल आईडी तथा श्रेणी प्रमाण-पत्र (OBC/SC/ST/EWS) तैयार रखें। हमारे <b>फोटो व सिग्नेचर रिसाइज़र</b> टूल से आप बिना किसी ऐप के सही साइज की फोटो बना सकते हैं।
             </p>
           </div>
-          <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
+          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px;">
             <h3 style="font-size: 0.98rem; font-weight: 800; color: #047857; margin-bottom: 6px;">2. CPCT एवं CBT मॉक टेस्ट अभ्यास</h3>
-            <p style="font-size: 0.85rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+            <p style="font-size: 0.85rem; line-height: 1.65; color: #475569; margin: 0;">
               म.प्र. CPCT, SSC, रेलवे, बैंकिंग और पुलिस परीक्षाओं की तैयारी के लिए पोर्टल पर निःशुल्क <b>ऑनलाइन CBT टेस्ट सीरीज़</b> व <b>हिंदी मंगल रेमिंगटन गेल / इंग्लिश टाइपिंग ट्यूटर</b> उपलब्ध है, जिससे छात्र घर बैठे परीक्षा जैसा अभ्यास कर सकते हैं।
             </p>
           </div>
-          <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
+          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px;">
             <h3 style="font-size: 0.98rem; font-weight: 800; color: #b45309; margin-bottom: 6px;">3. गैर-सरकारी एवं पारदर्शी सूचना</h3>
-            <p style="font-size: 0.85rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+            <p style="font-size: 0.85rem; line-height: 1.65; color: #475569; margin: 0;">
               यह एक स्वतंत्र शैक्षणिक सूचना पोर्टल है। किसी भी भर्ती का फॉर्म भरने से पहले संबंधित विभाग की आधिकारिक वेबसाइट पर जाकर अंतिम तिथि, आयु सीमा और शुल्क की पुष्टि अवश्य करें। अधिक जानकारी के लिए <a href="/disclaimer" style="color: #2563eb; font-weight: 700;">Disclaimer</a> देखें।
             </p>
           </div>
         </div>
 
-        <div style="border-top: 1px solid var(--border-color); padding-top: 18px; margin-bottom: 20px;">
-          <h3 style="font-size: 1.08rem; font-weight: 800; color: var(--text-main); margin-bottom: 10px;">
+        <div style="border-top: 1px solid #e2e8f0; padding-top: 18px; margin-bottom: 20px;">
+          <h3 style="font-size: 1.08rem; font-weight: 800; color: #1e293b; margin-bottom: 10px;">
             <i class="fas fa-clipboard-check" style="color: #059669;"></i> सरकारी नौकरी ऑनलाइन फॉर्म भरने की सही प्रक्रिया (Step-by-Step Apply Guide)
           </h3>
-          <p style="font-size: 0.88rem; line-height: 1.75; color: var(--text-muted); margin-bottom: 10px;">
+          <p style="font-size: 0.88rem; line-height: 1.75; color: #475569; margin-bottom: 10px;">
             भारत में UPSC, SSC, Railway RRB, IBPS तथा राज्य स्तरीय भर्तियों (UP Police, MP ESB, BPSC, UKSSSC, RPSC) के लिए आवेदन प्रक्रिया अब पूरी तरह ऑनलाइन और One-Time Registration (OTR) आधारित हो चुकी है। सही तरीके से फॉर्म भरने के लिए नीचे दिए गए चरणों का पालन करें:
           </p>
-          <ul style="font-size: 0.86rem; line-height: 1.75; color: var(--text-main); padding-left: 20px; margin: 0 0 14px 0;">
+          <ul style="font-size: 0.86rem; line-height: 1.75; color: #1e293b; padding-left: 20px; margin: 0 0 14px 0;">
             <li><strong>चरण 1 — आधिकारिक अधिसूचना पढ़ें:</strong> आवेदन से पहले पात्रता (शैक्षणिक योग्यता), आयु सीमा की कट-ऑफ तिथि (Age As On Date) और श्रेणी-वार रिक्तियों (Category-wise Vacancy) की जांच जरूर करें।</li>
             <li><strong>चरण 2 — OTR व लॉगिन पंजीकरण:</strong> SSC (ssc.gov.in) और UPSC (upsconline.nic.in) जैसी वेबसाइटों पर पहले OTR प्रोफाइल बनाएं। नाम, माता-पिता का नाम और जन्मतिथि हमेशा 10वीं की मार्कशीट के अनुसार ही दर्ज करें।</li>
             <li><strong>चरण 3 — फोटो व सिग्नेचर अपलोड:</strong> अधिकांश भर्तियों में 20KB–50KB की फोटो (सफेद बैकग्राउंड, बिना चश्मे/टोपी के) और 10KB–20KB का स्पष्ट हस्ताक्षर (काली/नीली स्याही से सफेद कागज पर) मांगा जाता है।</li>
@@ -852,96 +1913,96 @@
           </ul>
         </div>
 
-        <div style="border-top: 1px solid var(--border-color); padding-top: 18px; margin-bottom: 20px;">
-          <h3 style="font-size: 1.08rem; font-weight: 800; color: var(--text-main); margin-bottom: 10px;">
+        <div style="border-top: 1px solid #e2e8f0; padding-top: 18px; margin-bottom: 20px;">
+          <h3 style="font-size: 1.08rem; font-weight: 800; color: #1e293b; margin-bottom: 10px;">
             <i class="fas fa-graduation-cap" style="color: #7c3aed;"></i> प्रमुख प्रतियोगी परीक्षाओं की तैयारी रणनीति (Exam Preparation Strategy 2026-27)
           </h3>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
-            <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 13px;">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px;">
               <h4 style="font-size: 0.92rem; font-weight: 800; color: #1e3a8a; margin-bottom: 5px;">SSC व रेलवे (RRB NTPC / Group-D)</h4>
-              <p style="font-size: 0.83rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+              <p style="font-size: 0.83rem; line-height: 1.65; color: #475569; margin: 0;">
                 सामान्य गणित, रीजनिंग, जनरल अवेयरनेस और करंट अफेयर्स पर समान ध्यान दें। पिछले वर्षों के प्रश्नपत्र (PYQs) और समयबद्ध CBT मॉक टेस्ट हल करने से स्पीड व एक्यूरेसी दोनों बेहतर होती है।
               </p>
             </div>
-            <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 13px;">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px;">
               <h4 style="font-size: 0.92rem; font-weight: 800; color: #b91c1c; margin-bottom: 5px;">पुलिस व रक्षा भर्तियां (NDA / CDS / SI)</h4>
-              <p style="font-size: 0.83rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+              <p style="font-size: 0.83rem; line-height: 1.65; color: #475569; margin: 0;">
                 लिखित परीक्षा के साथ-साथ शारीरिक दक्षता परीक्षा (PET/PST — दौड़, ऊंची कूद, सीना माप) की तैयारी शुरू से करें। मेडिकल मानकों (दृष्टि व शारीरिक फिटनेस) की जानकारी पहले ही जांच लें।
               </p>
             </div>
-            <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 13px;">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px;">
               <h4 style="font-size: 0.92rem; font-weight: 800; color: #047857; margin-bottom: 5px;">MP CPCT व क्लर्क टाइपिंग परीक्षा</h4>
-              <p style="font-size: 0.83rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+              <p style="font-size: 0.83rem; line-height: 1.65; color: #475569; margin: 0;">
                 CPCT में कंप्यूटर के 75 प्रश्नों में न्यूनतम 50% अंक तथा इंग्लिश (30 WPM) या हिंदी मंगल रेमिंगटन गेल (20 WPM) टाइपिंग पास करना अनिवार्य होता है। रोज 30 मिनट हमारे फ्री टाइपिंग ट्यूटर पर अभ्यास करें।
               </p>
             </div>
           </div>
         </div>
 
-        <div style="border-top: 1px solid var(--border-color); padding-top: 18px; margin-bottom: 20px;">
-          <h3 style="font-size: 1.08rem; font-weight: 800; color: var(--text-main); margin-bottom: 10px;">
+        <div style="border-top: 1px solid #e2e8f0; padding-top: 18px; margin-bottom: 20px;">
+          <h3 style="font-size: 1.08rem; font-weight: 800; color: #1e293b; margin-bottom: 10px;">
             <i class="fas fa-id-card" style="color: #0284c7;"></i> एडमिट कार्ड, परीक्षा दिवस व दस्तावेज सत्यापन गाइड (Admit Card &amp; DV Checklist)
           </h3>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px;">
-            <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 13px;">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px;">
               <h4 style="font-size: 0.92rem; font-weight: 800; color: #0369a1; margin-bottom: 5px;">एडमिट कार्ड व परीक्षा केंद्र नियम</h4>
-              <p style="font-size: 0.83rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+              <p style="font-size: 0.83rem; line-height: 1.65; color: #475569; margin: 0;">
                 परीक्षा से 4–7 दिन पहले अपना City Intimation और E-Admit Card डाउनलोड करें। परीक्षा केंद्र पर रंगीन/स्पष्ट एडमिट कार्ड के साथ मूल फोटो पहचान पत्र (आधार कार्ड, पैन कार्ड या ड्राइविंग लाइसेंस) तथा दो पासपोर्ट फोटो साथ ले जाएं।
               </p>
             </div>
-            <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 10px; padding: 13px;">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px;">
               <h4 style="font-size: 0.92rem; font-weight: 800; color: #047857; margin-bottom: 5px;">रिजल्ट, कट-ऑफ व डॉक्यूमेंट वेरिफिकेशन</h4>
-              <p style="font-size: 0.83rem; line-height: 1.65; color: var(--text-muted); margin: 0;">
+              <p style="font-size: 0.83rem; line-height: 1.65; color: #475569; margin: 0;">
                 लिखित परीक्षा के बाद जारी प्रोविजनल आंसर-की से अपने अंक मिलाएं। मेरिट सूची में चयन के बाद डॉक्यूमेंट वेरिफिकेशन (DV) के लिए सभी मूल शैक्षणिक प्रमाण-पत्र, निवास प्रमाण-पत्र, नवीनतम जाति/EWS सर्टिफिकेट और आवेदन की हार्ड कॉपी सुरक्षित रखें।
               </p>
             </div>
           </div>
         </div>
 
-        <div style="border-top: 1px solid var(--border-color); padding-top: 18px;">
-          <h3 style="font-size: 1.08rem; font-weight: 800; color: var(--text-main); margin-bottom: 12px;">
+        <div style="border-top: 1px solid #e2e8f0; padding-top: 18px;">
+          <h3 style="font-size: 1.08rem; font-weight: 800; color: #1e293b; margin-bottom: 12px;">
             <i class="fas fa-question-circle" style="color: #dc2626;"></i> अक्सर पूछे जाने वाले प्रश्न (Frequently Asked Questions)
           </h3>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;" open>
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">Pradeep Sarkari News पर दी गई भर्ती सूचनाएं कितनी विश्वसनीय होती हैं?</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;" open>
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">Pradeep Sarkari News पर दी गई भर्ती सूचनाएं कितनी विश्वसनीय होती हैं?</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 पोर्टल पर सभी भर्तियां, एडमिट कार्ड और रिजल्ट केवल संबंधित आयोगों की आधिकारिक वेबसाइट (.gov.in / .nic.in) से जांचने के बाद ही प्रकाशित किए जाते हैं और हर पोस्ट के नीचे आधिकारिक वेबसाइट का सीधा लिंक दिया जाता है।
               </p>
             </details>
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;">
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">क्या पोर्टल पर उपलब्ध CPCT मॉक टेस्ट और टाइपिंग प्रैक्टिस निःशुल्क हैं?</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;">
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">क्या पोर्टल पर उपलब्ध CPCT मॉक टेस्ट और टाइपिंग प्रैक्टिस निःशुल्क हैं?</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 जी हां, छात्र बिना किसी शुल्क के <a href="/cpct-exam" style="color:#2563eb; font-weight:600;">CPCT CBT Mock Test</a> और <a href="/cpct-typing" style="color:#2563eb; font-weight:600;">Hindi/English Typing Tutor</a> का उपयोग कर सकते हैं।
               </p>
             </details>
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;">
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">ऑनलाइन फॉर्म भरते समय किन गलतियों से आवेदन रिजेक्ट हो सकता है?</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;">
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">ऑनलाइन फॉर्म भरते समय किन गलतियों से आवेदन रिजेक्ट हो सकता है?</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 धुंधली फोटो अपलोड करना, सफेद की जगह रंगीन या कैपिटल अक्षरों में सिग्नेचर करना, 10वीं की मार्कशीट से अलग जन्मतिथि लिखना, या अंतिम तिथि के बाद फीस जमा करना आवेदन निरस्त होने के मुख्य कारण हैं।
               </p>
             </details>
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;">
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">आने वाली भर्तियों की जानकारी पहले से कैसे देखें?</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;">
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">आने वाली भर्तियों की जानकारी पहले से कैसे देखें?</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 आप हमारे <a href="/exam-calendar" style="color:#2563eb; font-weight:600;">Yearly Exam Calendar 2026-27</a> पेज पर UPSC, SSC, Railway और राज्य स्तरीय आगामी परीक्षाओं की संभावित व आधिकारिक तिथियां देख सकते हैं।
               </p>
             </details>
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;">
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">आवेदन के बाद फोटो, सिग्नेचर या दस्तावेज का साइज कैसे कम करें?</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;">
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">आवेदन के बाद फोटो, सिग्नेचर या दस्तावेज का साइज कैसे कम करें?</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 आप बिना किसी बाहरी ऐप के हमारे पोर्टल पर मौजूद फ्री <strong>Photo &amp; Signature Resizer Tool</strong> और <strong>Age Calculator</strong> की मदद से फॉर्म के अनुसार सटीक KB साइज और आयु की गणना कर सकते हैं।
               </p>
             </details>
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;">
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">क्या यह किसी सरकारी विभाग की आधिकारिक वेबसाइट है?</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;">
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">क्या यह किसी सरकारी विभाग की आधिकारिक वेबसाइट है?</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 नहीं, Pradeep Sarkari News एक स्वतंत्र शैक्षणिक सूचना पोर्टल है जो छात्रों की सुविधा के लिए सरकारी भर्तियों, एडमिट कार्ड और रिजल्ट की जानकारी एक स्थान पर उपलब्ध कराता है। किसी भी शुल्क या आवेदन से पहले आधिकारिक वेबसाइट अवश्य जांचें।
               </p>
             </details>
-            <details style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: 8px; padding: 11px 14px;">
-              <summary style="font-weight: 700; font-size: 0.88rem; color: var(--text-main); cursor: pointer;">Pradeep Sarkari News के Founder और Owner कौन हैं? (Who is the owner of Pradeep Sarkari News?)</summary>
-              <p style="font-size: 0.84rem; line-height: 1.65; color: var(--text-muted); margin: 8px 0 0 0;">
+            <details style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 11px 14px;">
+              <summary style="font-weight: 700; font-size: 0.88rem; color: #1e293b; cursor: pointer;">Pradeep Sarkari News के Founder और Owner कौन हैं? (Who is the owner of Pradeep Sarkari News?)</summary>
+              <p style="font-size: 0.84rem; line-height: 1.65; color: #475569; margin: 8px 0 0 0;">
                 <strong>Pradeep Sarkari News</strong> के Founder और Owner <strong>Pradeep Thakre (प्रदीप ठाकरे)</strong> हैं (Balaghat, Madhya Pradesh)। अधिक जानकारी के लिए <a href="/about" style="color:#2563eb; font-weight:600;">About Us</a> पेज देखें या Instagram (<a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="color:#2563eb; font-weight:600;">@pradeep__thakre_</a>) पर जुड़ें।
               </p>
             </details>
@@ -952,32 +2013,42 @@
   </section>
 
   <!-- ========================================================
-       11. FOOTER
+       8. LIGHT PASTEL FOOTER (Important Links, Telegram & WhatsApp Join)
        ======================================================== -->
-  <footer class="site-footer">
-    <div class="container">
+  <div class="psn-footer-trust">
+    <div class="psn-container">
+      <div class="psn-trust-grid">
+        <div class="psn-trust-item"><i class="fas fa-shield-alt"></i> 100% Free Mock Tests</div>
+        <div class="psn-trust-item"><i class="fas fa-check-circle" style="color:#16a34a;"></i> Updated Daily Jobs</div>
+        <div class="psn-trust-item"><i class="fas fa-star" style="color:#f59e0b;"></i> Trusted by Students</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer psn-footer">
+    <div class="psn-container">
       <div class="footer-grid">
-        
+
         <div class="footer-col">
-          <h4 style="color:#ffffff;">Pradeep Sarkari News</h4>
+          <h4>Pradeep Sarkari News</h4>
           <p>
             Your ultimate portal for genuine government job notifications, admit cards, results, syllabus, and online forms. Fast, clean, and trusted by thousands of candidates.
           </p>
-          <div style="display:flex; align-items:center; gap:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:10px; padding:10px 12px; margin:12px 0;">
-            <img src="assets/pradeep-thakre.jpg" alt="Pradeep Thakre - Founder & Owner" width="48" height="48" loading="lazy" style="width:48px; height:48px; object-fit:cover; border-radius:50%; border:2px solid #38bdf8; flex-shrink:0;">
+          <div class="psn-footer-founder">
+            <img src="assets/pradeep-thakre.jpg" alt="Pradeep Thakre - Founder & Owner" width="48" height="48" loading="lazy" style="width:48px; height:48px; object-fit:cover; border-radius:50%; border:2px solid #93c5fd; flex-shrink:0;">
             <div style="min-width:0;">
-              <div style="color:#ffffff; font-weight:800; font-size:0.88rem; line-height:1.25;">PRADEEP THAKRE</div>
-              <div style="color:#94a3b8; font-size:0.75rem; margin:2px 0 4px;">Founder &amp; Owner</div>
-              <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="color:#f472b6; font-size:0.76rem; font-weight:700; text-decoration:none;">
+              <div style="color:#1e293b; font-weight:800; font-size:0.88rem; line-height:1.25;">PRADEEP THAKRE</div>
+              <div style="color:#64748b; font-size:0.75rem; margin:2px 0 4px;">Founder &amp; Owner</div>
+              <a href="https://www.instagram.com/pradeep__thakre_/" target="_blank" rel="noopener noreferrer" style="color:#be185d; font-size:0.76rem; font-weight:700; text-decoration:none;">
                 <i class="fab fa-instagram"></i> @pradeep__thakre_
               </a>
             </div>
           </div>
-          <div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px;">
-            <a href="https://chat.whatsapp.com/FTHWpwNXuLc5V4jZiOWsoL?s=cl&p=a&iam=2" class="social-pill whatsapp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp Group</a>
-            <a href="https://whatsapp.com/channel/0029VbEm1A66BIEi02HD2F3i" class="social-pill whatsapp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp Channel</a>
-            <a href="https://t.me/padeepsarkarinews" class="social-pill telegram" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram-plane"></i> Telegram</a>
-            <a href="https://www.instagram.com/pradeep__thakre_/" class="social-pill" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#fff;" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a>
+          <div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
+            <a href="https://chat.whatsapp.com/FTHWpwNXuLc5V4jZiOWsoL?s=cl&p=a&iam=2" class="social-pill wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp Group</a>
+            <a href="https://whatsapp.com/channel/0029VbEm1A66BIEi02HD2F3i" class="social-pill wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp Channel</a>
+            <a href="https://t.me/padeepsarkarinews" class="social-pill tg" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram-plane"></i> Telegram</a>
+            <a href="https://www.instagram.com/pradeep__thakre_/" class="social-pill ig" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a>
           </div>
         </div>
 
@@ -986,34 +2057,34 @@
           <ul class="footer-links-list">
             <li><a href="#latest-jobs">Latest Jobs 2026-27</a></li>
             <li><a href="#admit-card">Admit Card Downloads</a></li>
-            <li><a href="#results">Exam Results & Merit</a></li>
+            <li><a href="#results">Exam Results &amp; Merit</a></li>
             <li><a href="#answer-key">Official Answer Keys</a></li>
-            <li><a href="#syllabus">Exam Syllabus & Pattern</a></li>
+            <li><a href="#syllabus">Exam Syllabus &amp; Pattern</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Top Boards</h4>
           <ul class="footer-links-list">
-            <li><a href="https://ssc.gov.in" target="_blank">SSC (Staff Selection)</a></li>
-            <li><a href="https://upsc.gov.in" target="_blank">UPSC Civil Services</a></li>
-            <li><a href="https://indianrailways.gov.in" target="_blank">Railway RRB / RRC</a></li>
-            <li><a href="https://ibps.in" target="_blank">IBPS Banking Exams</a></li>
-            <li><a href="https://nta.ac.in" target="_blank">NTA Examinations</a></li>
+            <li><a href="https://ssc.gov.in" target="_blank" rel="noopener noreferrer">SSC (Staff Selection)</a></li>
+            <li><a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">UPSC Civil Services</a></li>
+            <li><a href="https://indianrailways.gov.in" target="_blank" rel="noopener noreferrer">Railway RRB / RRC</a></li>
+            <li><a href="https://ibps.in" target="_blank" rel="noopener noreferrer">IBPS Banking Exams</a></li>
+            <li><a href="https://nta.ac.in" target="_blank" rel="noopener noreferrer">NTA Examinations</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Legal & AdSense Policy</h4>
+          <h4>Important Links</h4>
           <ul class="footer-links-list">
             <li><a href="/about">About Us (हमारे बारे में)</a></li>
             <li><a href="/privacy-policy">Privacy Policy (गोपनीयता नीति)</a></li>
-            <li><a href="/terms">Terms & Conditions (नियम व शर्तें)</a></li>
-            <li><a href="/disclaimer" style="color:#fef08a; font-weight:700;">Disclaimer (अस्वीकरण)</a></li>
+            <li><a href="/terms">Terms &amp; Conditions (नियम व शर्तें)</a></li>
+            <li><a href="/disclaimer" style="color:#b45309 !important; font-weight:700;">Disclaimer (अस्वीकरण)</a></li>
             <li><a href="/contact">Contact Us (संपर्क करें)</a></li>
           </ul>
-          <p style="margin-top: 10px; font-size: 0.82rem; color: #94a3b8;">
-            Email: <a href="mailto:pradeepthkre1223@gmail.com" style="color:#38bdf8; font-weight:700;">pradeepthkre1223@gmail.com</a>
+          <p style="margin-top: 10px; font-size: 0.82rem;">
+            Email: <a href="mailto:pradeepthkre1223@gmail.com" style="color:#1d4ed8; font-weight:700;">pradeepthkre1223@gmail.com</a>
           </p>
         </div>
 
@@ -1030,61 +2101,48 @@
     </div>
   </footer>
 
-  <!-- ========================================================
-       13. BOOKMARKS DRAWER (SAVED JOBS PANEL)
-       ======================================================== -->
+  <!-- BOOKMARKS DRAWER -->
   <div class="drawer-overlay" id="bookmarkDrawerOverlay">
     <div class="drawer-panel">
       <div class="drawer-header">
-        <h3><i class="fas fa-bookmark"></i> Saved Jobs & Updates</h3>
-        <button id="drawerCloseBtn" style="color:white; font-size:1.3rem;">
+        <h3><i class="fas fa-bookmark"></i> Saved Jobs &amp; Updates</h3>
+        <button id="drawerCloseBtn" style="font-size:1.3rem;">
           <i class="fas fa-times"></i>
         </button>
       </div>
-      <div class="drawer-body" id="drawerBookmarkList">
-        <!-- Rendered via app.js -->
-      </div>
+      <div class="drawer-body" id="drawerBookmarkList"></div>
     </div>
   </div>
-
-  <!-- ========================================================
-       14. FLOATING ACTION: SCROLL TO TOP & WHATSAPP FORM PILL
-       ======================================================== -->
-  <a href="https://wa.me/917067822423?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%AB%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE%20%E0%A4%AD%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%AF%E0%A4%BE%20%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-pill" title="फॉर्म भरने में मदद चाहिए? संपर्क करें">
-    <i class="fab fa-whatsapp"></i>
-    <span>फॉर्म भरने में मदद चाहिए? संपर्क करें</span>
-  </a>
 
   <button id="scrollTopBtn" class="scroll-top-btn" title="Back to Top">
     <i class="fas fa-arrow-up"></i>
   </button>
 
-  <!-- App-Style Bottom Navigation for Mobile Phones -->
+  <!-- Mobile Bottom Navigation -->
   <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
     <a href="/" class="mobile-nav-item active">
       <i class="fas fa-home"></i>
-      <span>होम</span>
+      <span>Home</span>
     </a>
-    <a href="#latest-jobs" class="mobile-nav-item">
+    <a href="/all-jobs" class="mobile-nav-item">
       <i class="fas fa-briefcase"></i>
-      <span>जॉब्स</span>
-      <span class="mobile-nav-badge">New</span>
+      <span>Jobs</span>
     </a>
     <a href="#admit-card" class="mobile-nav-item">
       <i class="fas fa-id-card"></i>
-      <span>एडमिट</span>
+      <span>Admit Card</span>
     </a>
     <a href="#results" class="mobile-nav-item">
       <i class="fas fa-trophy"></i>
-      <span>रिजल्ट</span>
+      <span>Result</span>
     </a>
-    <a href="https://wa.me/917067822423?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%98%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%A8%E0%A5%8C%E0%A4%95%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%AB%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE%20%E0%A4%AD%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%AF%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AC%E0%A4%A4%E0%A4%BE%E0%A4%8F%E0%A4%82%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="mobile-nav-item highlight">
-      <i class="fab fa-whatsapp"></i>
-      <span>फॉर्म मदद</span>
+    <a href="#toolkit" class="mobile-nav-item">
+      <i class="fas fa-tools"></i>
+      <span>Tools</span>
     </a>
   </nav>
 
-  <!-- Core JavaScript Files (Deferred for Ultra-Fast <2 Second Page Load) -->
+  <!-- Core JavaScript Files (UNCHANGED) -->
   <script src="js/data.js?v=20261212" defer></script>
   <script src="js/data-latest-jobs.js?v=20261212b" defer></script>
   <script src="js/data-admit-cards.js?v=20261211" defer></script>
@@ -1115,7 +2173,6 @@
           loadScript('js/ebook-store.js')
         ]);
       }
-      // Load heavy optional modules (276 KB) only when needed or when browser is completely idle
       window.addEventListener('load', () => {
         if ('requestIdleCallback' in window) {
           requestIdleCallback(() => setTimeout(loadHeavyModules, 3000), { timeout: 6000 });
@@ -1147,42 +2204,13 @@
         navigator.serviceWorker.register('sw.js').catch(() => {});
       });
     }
-
-    // PWA Install Prompt Handler
-    let deferredPrompt;
-    const pwaBtn = document.getElementById('pwaInstallBtn');
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredPrompt = e;
-      if (pwaBtn) {
-        pwaBtn.style.display = 'inline-flex';
-        pwaBtn.addEventListener('click', async () => {
-          if (deferredPrompt) {
-            deferredPrompt.prompt();
-            const { outcome } = await deferredPrompt.userChoice;
-            console.log('PWA outcome:', outcome);
-            deferredPrompt = null;
-          }
-        });
-      }
-    });
-
-    if (pwaBtn) {
-      pwaBtn.addEventListener('click', () => {
-        if (!deferredPrompt) {
-          alert('📱 Android Phone में:\nBrowser के 3 डॉट्स (⋮) पर क्लिक करें और "Add to Home screen" या "Install App" चुनें।\n\n💻 PC/Laptop में:\nChrome/Edge एड्रेस बार में ⊕ (Install) आइकन पर क्लिक करके Web App इंस्टॉल करें।');
-        }
-      });
-    }
-
-    // Anti-Clickjacking Frame Busting
     if (window.top !== window.self) {
       try { window.top.location = window.self.location; } catch (e) { }
     }
   </script>
 
-  <!-- Floating Rambaan E-Book Pill (Placed on BOTTOM-LEFT: Guaranteed Zero Overlap with WhatsApp) -->
-  <button onclick="openEbookModal()" class="floating-ebook-pill" style="display:none !important;" title="सरकारी रामबाण ई-बुक (1000+ वस्तुनिष्ठ प्रश्न)">
+  <!-- Hidden legacy placeholder (kept disabled for AdSense compliance) -->
+  <button onclick="openEbookModal()" class="floating-ebook-pill" style="display:none !important;" title="सरकारी रामबाण ई-बुक">
     <span>📚</span>
     <span>रामबाण ई-बुक</span>
     <span class="price-tag">₹49</span>
