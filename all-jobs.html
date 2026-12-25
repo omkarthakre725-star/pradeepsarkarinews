@@ -20,6 +20,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body { background: #f8fafc !important; font-family: 'Inter', system-ui, sans-serif !important; }
+    .site-header { background: #ffffff !important; border-bottom: 3px solid #b91c1c !important; }
+    .vacancy-hero { background: linear-gradient(135deg, #0f2c59, #1d4ed8); color: #fff; padding: 20px 24px; border-radius: 12px; margin-bottom: 18px; }
+    .job-card { background: #ffffff !important; border: 1px solid #e2e8f0 !important; border-left: 5px solid #1d4ed8 !important; border-radius: 12px !important; padding: 16px !important; margin-bottom: 14px !important; box-shadow: 0 2px 10px rgba(15,23,42,0.04) !important; }
+    .ad-box { border: 1px dashed #cbd5e1; background: #f8fafc; border-radius: 10px; padding: 16px; text-align: center; color: #64748b; font-size: 0.8rem; margin: 18px 0; }
+  </style>
   <link rel="stylesheet" href="css/style.css?v=20261212">
 
   <style>
@@ -59,14 +66,6 @@
       .archive-row { flex-direction: column; align-items: flex-start; }
     }
   </style>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KJTQMC630B"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-KJTQMC630B');
-  </script>
 </head>
 <body>
   <header class="site-header" style="background:var(--bg-card,#fff);border-bottom:1px solid var(--border-color,#e2e8f0);padding:12px 18px;">
@@ -128,37 +127,6 @@
       </div>
       <ul class="archive-list" id="archiveJobsList"></ul>
     </section>
-    <section class="legal-card" style="background:var(--bg-card,#fff);border:1px solid var(--border-color,#e2e8f0);border-radius:14px;padding:24px;margin-top:26px;box-shadow:0 2px 10px rgba(15,23,42,0.04);">
-      <h2 style="font-size:1.3rem;font-weight:800;color:#1e3a8a;margin:0 0 12px;">भारत में सरकारी नौकरी परीक्षाओं एवं भर्ती पोर्टलों की संपूर्ण मार्गदर्शिका (2026–2027)</h2>
-      <p style="font-size:0.94rem;line-height:1.78;color:#334155;margin-bottom:12px;">
-        <strong>Pradeep Sarkari News All Jobs Directory</strong> विद्यार्थियों को केंद्र सरकार, राज्य लोक सेवा आयोगों (PSC), कर्मचारी चयन आयोगों, रेलवे भर्ती बोर्डों (RRB), सार्वजनिक क्षेत्र के उपक्रमों (PSU) और डिफेंस सेक्टर की सक्रिय एवं पूर्व भर्ती अधिसूचनाओं का एक व्यवस्थित संग्रह प्रदान करती है। किसी भी भर्ती के लिए आवेदन करने से पहले अभ्यर्थी को विभाग की आधिकारिक पात्रता शर्तों, शैक्षणिक समकक्षता, आयु गणना की कट-ऑफ तिथि (Cut-off Date) तथा आरक्षण प्रमाण-पत्र की वैधता का ध्यानपूर्वक अध्ययन करना आवश्यक है।
-      </p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0;">
-        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px;">
-          <h3 style="font-size:1rem;font-weight:800;color:#0f172a;margin:0 0 6px;">1. 10वीं एवं आईटीआई पास भर्तियां (Matric &amp; Trade Level)</h3>
-          <p style="font-size:0.86rem;line-height:1.65;color:#475569;margin:0;">रेलवे अपरेंटिस (RRC), DRDO टेक्नीशियन, IOCL/ONGC ट्रेड अपरेंटिस, इंडिया पोस्ट जीडीएस, एसएससी एमटीएस तथा राज्य पुलिस कांस्टेबल भर्तियां मुख्यतः 10वीं एवं NCVT/SCVT ITI प्रमाण-पत्र धारकों के लिए आयोजित की जाती हैं। इन परीक्षाओं में सामान्य गणित, तर्कशक्ति, विज्ञान व ट्रेड थ्योरी का विशेष महत्व रहता है।</p>
-        </div>
-        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px;">
-          <h3 style="font-size:1rem;font-weight:800;color:#0f172a;margin:0 0 6px;">2. 12वीं एवं डिप्लोमा स्तर (Higher Secondary &amp; Tech)</h3>
-          <p style="font-size:0.86rem;line-height:1.65;color:#475569;margin:0;">UPSC NDA, SSC CHSL, RRB NTPC UG, MP CPCT आधारित लिपिक/डाटा एंट्री, राज्य स्टेनोग्राफर एवं सब-इंजीनियर (पॉलिटेक्निक डिप्लोमा) भर्तियां इंटरमीडिएट अथवा तकनीकी डिप्लोमा अभ्यर्थियों के लिए सुनहरे अवसर प्रदान करती हैं। इनमें CBT परीक्षा के साथ स्किल टेस्ट या टाइपिंग अर्हता निर्णायक होती है।</p>
-        </div>
-        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px;">
-          <h3 style="font-size:1rem;font-weight:800;color:#0f172a;margin:0 0 6px;">3. स्नातक एवं राजपत्रित पद (Graduate &amp; Officer Cadre)</h3>
-          <p style="font-size:0.86rem;line-height:1.65;color:#475569;margin:0;">UPSC सिविल सेवा व CDS, SSC CGL, IBPS PO/SO, RBI ग्रेड A/B, राज्य PSC, BPSC AEDO तथा रक्षा अधिकारी प्रविष्टियां (AFCAT, Coast Guard AC) किसी भी मान्यता प्राप्त विश्वविद्यालय की स्नातक डिग्री धारक युवाओं के लिए आयोजित की जाती हैं, जिनमें बहु-स्तरीय चयन व साक्षात्कार प्रक्रिया अपनाई जाती है।</p>
-        </div>
-      </div>
-      <h3 style="font-size:1.1rem;font-weight:800;color:#1e3a8a;margin:16px 0 8px;">आवेदन पूर्व आवश्यक दस्तावेज़ व OTR पंजीकरण मानक</h3>
-      <p style="font-size:0.93rem;line-height:1.76;color:#334155;margin-bottom:10px;">
-        UPSC, SSC (ssc.gov.in), RRB और राज्य चयन आयोगों ने One Time Registration (OTR) प्रणाली लागू कर दी है। अभ्यर्थी अपना सक्रिय ईमेल, आधार-लिंक्ड मोबाइल नंबर, 10वीं अंकसूची के अनुसार जन्मतिथि, नवीनतम लाइव वेबकैम/पासपोर्ट फोटो (हल्की पृष्ठभूमि) तथा अस्पष्ट न होने वाले हस्ताक्षर स्कैन कर सुरक्षित रखें। OBC-NCL एवं EWS प्रमाण-पत्र नवीनतम वित्तीय वर्ष के भीतर जारी होने पर ही आयु व आरक्षण लाभ मान्य होता है।
-      </p>
-      <h3 style="font-size:1.1rem;font-weight:800;color:#1e3a8a;margin:16px 0 8px;">अक्सर पूछे जाने वाले सामान्य प्रश्न (All Jobs FAQ)</h3>
-      <p style="font-size:0.91rem;line-height:1.72;color:#475569;margin-bottom:8px;">
-        <strong>प्र. इस पेज पर पूर्व (Past) व सक्रिय (Active) भर्तियां अलग कैसे पहचानें?</strong> प्रत्येक भर्ती पंक्ति के साथ आधिकारिक अंतिम तिथि (Last Date) स्पष्ट रूप से अंकित है। जिन भर्तियों की तिथि समाप्त हो चुकी है, उन्हें संदर्भ एवं आगामी परीक्षा चक्र की तैयारी के लिए अलग सूचीबद्ध किया गया है।
-      </p>
-      <p style="font-size:0.91rem;line-height:1.72;color:#475569;margin-bottom:0;">
-        <strong>प्र. क्या अंतिम वर्ष के छात्र आवेदन कर सकते हैं?</strong> UPSC NDA, CDS तथा कुछ विशेष भर्तियों में निर्धारित तिथि तक परिणाम घोषित होने की शर्त के साथ अपीयरिंग अभ्यर्थी पात्र होते हैं, जबकि अधिकांश राज्य एवं PSU विज्ञापनों में आवेदन की अंतिम तिथि तक उत्तीर्ण अंकसूची अनिवार्य मानी जाती है।
-      </p>
-    </section>
   </main>
 
   <footer style="background:#0f172a;color:#cbd5e1;padding:24px 16px;text-align:center;font-size:0.88rem;">
@@ -175,9 +143,9 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=20261220b"></script>
-  <script src="js/data-latest-jobs.js?v=20261220a"></script>
-  <script src="js/data-archive-jobs.js?v=20261220b"></script>
+  <script src="js/data.js?v=20261212"></script>
+  <script src="js/data-latest-jobs.js?v=20261212"></script>
+  <script src="js/data-archive-jobs.js?v=20261212"></script>
   <script>
     (function () {
       let currentYearFilter = 'all';
@@ -197,11 +165,11 @@
       function getDetailUrl(item) {
         const isFile = window.location.protocol === 'file:';
         const id = item.id || '';
-        const isStatic = id && !id.startsWith('custom-');
+        const isStatic = id && !id.startsWith('psn-') && !id.startsWith('arch-') && !id.startsWith('custom-');
         if (isStatic) {
           return isFile ? `jobs/${encodeURIComponent(id)}.html` : `/jobs/${encodeURIComponent(id)}`;
         }
-        return `/job-details?id=${encodeURIComponent(id)}`;
+        return isFile ? `jobs/${encodeURIComponent(id)}` : `/jobs/${encodeURIComponent(id)}`;
       }
 
       function parseSortTimestamp(item) {
@@ -370,6 +338,5 @@
       }
     })();
   </script>
-<script src="/js/cookie-consent.js?v=20261213" defer></script>
 </body>
 </html>
