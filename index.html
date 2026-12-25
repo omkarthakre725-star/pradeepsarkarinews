@@ -159,16 +159,23 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/style.css?v=20261208">
   <style>
-    body { background: #f8fafc !important; }
-    .site-header { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%) !important; color: #ffffff !important; }
-    .site-header a, .site-header span { color: #ffffff !important; }
-    .hot-highlights-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important; gap: 14px !important; }
-    .highlight-card, .hot-card { background: #ffffff !important; color: #0f172a !important; border: 1px solid #e2e8f0 !important; border-top: 4px solid #3b82f6 !important; border-radius: 14px !important; box-shadow: 0 4px 14px rgba(15,23,42,0.05) !important; }
-    .highlight-card *, .hot-card * { color: #0f172a !important; }
-    .sarkari-grid { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)) !important; gap: 20px !important; align-items: start; }
-    .sarkari-col { background: #ffffff !important; border-radius: 16px !important; box-shadow: 0 6px 20px rgba(15,23,42,0.05) !important; border: 1px solid #e2e8f0 !important; border-top: 5px solid #1e3a8a !important; overflow: hidden !important; }
-    .col-header { background: #f1f5f9 !important; color: #0f172a !important; padding: 14px 18px !important; border-bottom: 1px solid #e2e8f0 !important; }
-    .col-list li { padding: 10px 14px !important; border-bottom: 1px solid #f1f5f9 !important; }
+    body { background: #f1f5f9 !important; font-family: 'Inter', system-ui, sans-serif !important; }
+    .top-utility-bar { background: #0f2c59 !important; color: #ffffff !important; }
+    .site-header { background: #ffffff !important; color: #0f172a !important; border-bottom: 3px solid #b91c1c !important; }
+    .site-header a, .site-header span { color: #0f172a !important; }
+    .filter-pills-row { background: #b91c1c !important; padding: 8px 12px !important; border-radius: 8px !important; }
+    .filter-pills-row .pill-btn { background: transparent !important; color: #ffffff !important; border: none !important; box-shadow: none !important; }
+    .filter-pills-row .pill-btn.active, .filter-pills-row .pill-btn:hover { background: rgba(255,255,255,0.2) !important; border-radius: 6px !important; }
+    .hot-highlights-grid { grid-template-columns: repeat(4, 1fr) !important; gap: 14px !important; }
+    @media (max-width: 900px) { .hot-highlights-grid { grid-template-columns: repeat(2, 1fr) !important; } }
+    .highlight-card, .hot-card { border-radius: 12px !important; box-shadow: 0 4px 14px rgba(15,23,42,0.12) !important; border: none !important; }
+    .sarkari-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 18px !important; align-items: start; }
+    @media (max-width: 900px) { .sarkari-grid { grid-template-columns: 1fr !important; } }
+    .sarkari-col { background: #ffffff !important; border-radius: 10px !important; border: 1px solid #cbd5e1 !important; box-shadow: 0 3px 12px rgba(15,23,42,0.05) !important; overflow: hidden !important; }
+    .sarkari-col[data-cat="latest-jobs"] .col-header { background: #1d4ed8 !important; color: #ffffff !important; }
+    .sarkari-col[data-cat="admit-card"] .col-header { background: #b91c1c !important; color: #ffffff !important; }
+    .sarkari-col[data-cat="results"] .col-header { background: #15803d !important; color: #ffffff !important; }
+    .col-list li { padding: 8px 12px !important; border-bottom: 1px solid #f1f5f9 !important; }
     .col-list li:hover { background: #eff6ff !important; }
   </style>
 </head>
