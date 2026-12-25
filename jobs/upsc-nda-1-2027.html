@@ -32,35 +32,88 @@
     .static-btn.secondary { background: #1d4ed8; }
     .editorial-box { margin-top: 24px; background: var(--bg-subtle); border: 1px solid var(--border-color); border-left: 4px solid #2563eb; border-radius: 8px; padding: 14px; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6; }
   </style>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KJTQMC630B"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-KJTQMC630B');
-  </script>
+  <link rel="stylesheet" href="/css/pastel-job-page.css?v=20261225">
 </head>
 <body>
-  <header class="header-main" style="padding: 12px 0;">
-    <div class="container header-row">
-      <div class="brand-wrapper">
-        <div class="brand-logo-icon" style="width: 42px; height: 42px; background: #fff; padding: 3px;">
-          <img src="/assets/logo-icon.png" alt="Pradeep Sarkari News" style="width:100%;height:100%;object-fit:contain;">
-        </div>
-        <div class="brand-titles">
-          <a href="/" class="brand-name" style="font-size: 1.3rem;">PRADEEP SARKARI <span class="highlight">NEWS</span></a>
-        </div>
+    <!-- 1. LIGHT PASTEL TOP BAR -->
+  <div class="psn-topbar">
+    <div class="psn-container psn-topbar-inner">
+      <div class="psn-topbar-left">
+        <span>India's Trusted Source for Govt Jobs, Admit Card &amp; Results</span>
+        <span class="psn-topbar-sep hide-xs">|</span>
+        <span class="hide-xs" id="topbarLiveTime">Today</span>
       </div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/" class="col-action-btn" style="background:var(--primary);color:#fff;padding:8px 14px;"><i class="fas fa-home"></i> Home</a>
-        <a href="/job-details?id=upsc-nda-1-2027" class="col-action-btn" style="padding:8px 14px;"><i class="fas fa-tools"></i> Interactive Tools View</a>
+      <div class="psn-topbar-links">
+        <a href="/about">About Us</a>
+        <span class="psn-topbar-sep">|</span>
+        <a href="/contact">Contact Us</a>
+        <span class="psn-topbar-sep">|</span>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <span class="psn-topbar-sep">|</span>
+        <a href="/disclaimer">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. WHITE HEADER -->
+  <header class="psn-header">
+    <div class="psn-container">
+      <div class="psn-header-top-meta">
+        <span>सरकारी नौकरी की हर जानकारी सबसे पहले</span>
+        <span>Follow for Free Job Alerts</span>
+      </div>
+      <div class="psn-header-row">
+        <a href="/" class="psn-brand">
+          <div class="psn-logo-circle">
+            <img src="/assets/logo-icon.png" alt="Pradeep Sarkari News Logo">
+          </div>
+          <div class="psn-brand-text">
+            <div class="psn-brand-title">Pradeep <span>Sarkari News</span></div>
+            <p class="psn-brand-sub">Latest Jobs • Admit Card • Result • Exam Updates</p>
+          </div>
+        </a>
+        <form class="psn-header-search" action="/all-jobs" method="get">
+          <input type="text" name="q" placeholder="Search Jobs, Admit Card, Result..." autocomplete="off">
+          <button type="submit" class="psn-search-submit">
+            <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg> Search
+          </button>
+        </form>
+        <div class="psn-wa-wrap">
+          <a href="https://chat.whatsapp.com/FTHWpwNXuLc5V4jZiOWsoL?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="psn-wa-btn">
+            <svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 9.5c.3 1.4 1.6 3 3.2 3.8l1.1-.8 1.5.7c-.2.9-.9 1.6-1.9 1.6-2.8 0-5.4-2.6-5.4-5.4 0-1 .7-1.7 1.6-1.9l.7 1.5-.8 1.1z"/></svg>
+            <span>Join on<br>WhatsApp</span>
+          </a>
+          <small>Get Daily Updates</small>
+        </div>
       </div>
     </div>
   </header>
 
+  <!-- 3. LIGHT RED MENU BAR -->
+  <nav class="psn-menubar" aria-label="Main Menu">
+    <div class="psn-container">
+      <div class="psn-menu-list">
+        <a href="/" class="psn-menu-link">Home</a>
+        <a href="/all-jobs" class="psn-menu-link active">Latest Jobs</a>
+        <a href="/#admit-card" class="psn-menu-link">Admit Card</a>
+        <a href="/#results" class="psn-menu-link">Result</a>
+        <a href="/#answer-key" class="psn-menu-link">Answer Key</a>
+        <a href="/#syllabus" class="psn-menu-link">Syllabus</a>
+        <a href="/cpct-typing" class="psn-menu-link">CPCT Mock Test</a>
+        <a href="/#toolkit" class="psn-menu-link">Tools</a>
+        <a href="/#scholarships-hub" class="psn-menu-link">Sarkari Yojana</a>
+      </div>
+    </div>
+  </nav>
+
   <main class="static-job-wrap">
-    <div class="static-job-card">
+    <div class="psn-detail-grid">
+      <div class="psn-detail-main">
+        <div class="psn-open-tools-bar">
+          <span>Photo/Sign Resize &amp; Full Interactive View</span>
+          <a href="/job-details?id=upsc-nda-1-2027">Open Interactive View &rsaquo;</a>
+        </div>
+        <div class="static-job-card">
       <nav class="breadcrumb" style="margin-bottom:12px;">
         <a href="/">Home</a> <span>/</span> <span>LATEST-JOBS</span> <span>/</span> <span>UPSC NDA 1 2027 Online Form (394 Posts • 12th Pass)</span>
       </nav>
@@ -74,23 +127,38 @@
 
       <p style="font-size:0.96rem;line-height:1.8;color:var(--text-main);">संघ लोक सेवा आयोग (UPSC) द्वारा राष्ट्रीय रक्षा अकादमी (NDA-I) एवं नौसेना अकादमी (NA) परीक्षा 2027 के अंतर्गत 394 पदों पर ऑनलाइन आवेदन 02 दिसंबर से 22 दिसंबर 2026 (शाम 6:00 बजे) तक आमंत्रित किए गए हैं।</p>
 
-      <div class="static-cta-row">
+      <div class="static-cta-row" style="display:none !important;">
         <a href="https://upsconline.nic.in" target="_blank" rel="noopener noreferrer" class="static-btn"><i class="fas fa-external-link-alt"></i> Official Apply / Portal Link</a>
         <a href="https://upsconline.nic.in" target="_blank" rel="noopener noreferrer" class="static-btn secondary"><i class="fas fa-id-card"></i> Direct Admit Card / Login Portal</a>
         <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer" class="static-btn secondary" style="background:#475569;"><i class="fas fa-globe"></i> Official Website (upsc.gov.in)</a>
       </div>
-      <div style="margin:14px 0 18px;">
-        <svg viewBox="0 0 640 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts Summary Card" style="width:100%;max-width:640px;height:auto;border-radius:12px;box-shadow:0 4px 14px rgba(15,23,42,0.12);display:block;">
-          <defs><linearGradient id="psnCardGrad_2918965646" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3f1d2b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs>
-          <rect width="640" height="240" fill="url(#psnCardGrad_2918965646)" rx="12"/>
-          <text x="24" y="34" font-family="Arial,sans-serif" font-size="12" font-weight="900" fill="#fca5a5" letter-spacing="1">OFFICIAL RECRUITMENT BRIEF</text>
-          <text x="24" y="62" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#ffffff">UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air...</text>
-          <text x="24" y="92" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">Department: Union Public Service Commission (UPSC)</text>
-          <text x="24" y="118" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">Posts / Scope: 394 Posts (NDA Army: 208, Navy: 42, Air...</text>
-          <text x="24" y="144" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">Qualification: 12th Pass / Appearing (Army Wing: Any Strea...</text>
-          <text x="24" y="170" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#4ade80">Key Date / Status: 22 Dec 2026 | Portal: upsc.gov.in</text>
-          <rect x="0" y="198" width="640" height="42" fill="rgba(255,255,255,0.95)" rx="0 0 12 12"/>
-          <text x="320" y="224" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">PRADEEP SARKARI NEWS • Verified Info from upsc.gov.in</text>
+
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0 20px;">
+        <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Upcoming Govt Jobs Exam Calendar 2027" style="width:100%;height:auto;border-radius:10px;box-shadow:0 4px 14px rgba(15,23,42,0.12);">
+          <defs><linearGradient id="calG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#052e16"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs>
+          <rect width="600" height="320" fill="url(#calG1)" rx="12"/>
+          <image href="/assets/logo-icon.png" x="20" y="18" width="42" height="42"/>
+          <text x="300" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="900" fill="#fde047">EXAM CALENDAR 2027</text>
+          <text x="36" y="96" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• UPSC NDA 2 2027 : May 2027 (Expected)</text>
+          <text x="36" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• SSC CGL &amp; CHSL 2027 : Apr - May 2027 (Expected)</text>
+          <text x="36" y="164" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• Railway RRB NTPC / Group D : Q1 - Q3 2027</text>
+          <text x="36" y="198" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• IBPS PO / Clerk / RRB 2027 : Jan 2027 Calendar</text>
+          <text x="36" y="232" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#4ade80">• 200+ Central &amp; State Govt Vacancies 2027</text>
+          <rect x="0" y="276" width="600" height="44" fill="#ffffff" rx="0 0 12 12"/>
+          <text x="300" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#0f172a">PRADEEP SARKARI NEWS • pradeepsarkarinews.com</text>
+        </svg>
+        <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="200+ Upcoming Vacancies 2027" style="width:100%;height:auto;border-radius:10px;box-shadow:0 4px 14px rgba(15,23,42,0.12);">
+          <defs><linearGradient id="calG2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs>
+          <rect width="600" height="320" fill="url(#calG2)" rx="12"/>
+          <image href="/assets/logo-icon.png" x="20" y="18" width="42" height="42"/>
+          <text x="300" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="900" fill="#93c5fd">2027 BHARTI ROADMAP</text>
+          <text x="36" y="96" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• Defence (NDA, CDS, AFCAT, Agniveer) : 45+ Exams</text>
+          <text x="36" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• SSC &amp; Railway (CGL, GD, NTPC, ALP) : 40+ Exams</text>
+          <text x="36" y="164" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• State Police &amp; PSC (UP, MP, Bihar, Raj) : 65+ Exams</text>
+          <text x="36" y="198" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">• Banking, Teaching &amp; PSU (IBPS, CTET, Gate) : 50+ Exams</text>
+          <text x="36" y="232" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fde047">• 100% Original Expected Schedule &amp; Preparation FAQ</text>
+          <rect x="0" y="276" width="600" height="44" fill="#ffffff" rx="0 0 12 12"/>
+          <text x="300" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#0f172a">PRADEEP SARKARI NEWS • Verified 2027 Exam Guide</text>
         </svg>
       </div>
       <h2>Important Dates &amp; Schedule (महत्वपूर्ण तिथियां)</h2>
@@ -115,7 +183,7 @@
 
       
       <h2>Category-wise Vacancy Details (श्रेणीवार पद विवरण: UR / OBC / EWS / SC / ST)</h2>
-      <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:8px;"><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> के अंतर्गत कुल पद/कार्यक्षेत्र <strong>394 Posts (NDA Army: 208, Navy: 42, Air Force: 120, Naval Academy: 24)</strong> निर्धारित है (श्रेणीवार विभाजन <strong>upsc.gov.in</strong> की मूल अधिसूचना अनुसार):</p>
+      <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:8px;">कुल पद: <strong>394 Posts (NDA Army: 208, Navy: 42, Air Force: 120, Naval Academy: 24)</strong> (सटीक श्रेणीवार संख्या के लिए आधिकारिक नोटिफिकेशन PDF देखें):</p>
       <table class="static-table">
         <thead><tr><th>श्रेणी (Category)</th><th>पद / आरक्षण (Posts)</th><th>नोट्स</th></tr></thead>
         <tbody>
@@ -140,37 +208,20 @@
       <h2>Important Official Links (महत्वपूर्ण आधिकारिक लिंक्स)</h2>
       <ul style="line-height:1.9;font-size:0.94rem;"><li><a href="https://upsconline.nic.in" target="_blank" rel="noopener noreferrer">UPSC NDA 1 2027 ऑनलाइन आवेदन करें</a></li><li><a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">UPSC आधिकारिक वेबसाइट</a></li></ul>
 
-      <h2>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts — विभागीय विश्लेषण एवं ऑनलाइन आवेदन एवं चयन प्रक्रिया</h2>
-      <div style="display:flex;align-items:center;gap:14px;background:var(--bg-subtle);border:1px solid var(--border-color);border-radius:10px;padding:12px 16px;margin:12px 0 16px;">
-        <img src="/assets/pradeep-author.jpg?v=20261213f" alt="Pradeep Thakre - Founder &amp; Chief Editor" style="width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--primary-light);flex-shrink:0;">
-        <div style="font-size:0.86rem;line-height:1.5;color:var(--text-main);">
-          <div><strong>संपादक एवं लेखक: Pradeep Thakre</strong> (Founder, Pradeep Sarkari News)</div>
-          <div style="color:var(--text-muted);">यह विश्लेषण <strong>upsc.gov.in</strong> पर उपलब्ध आधिकारिक अधिसूचना से सत्यापित कर प्रस्तुत किया गया है।</div>
-        </div>
-      </div>
-      <div class="unique-editorial-body" style="font-size:0.94rem;line-height:1.85;color:var(--text-main);">
-        <p><strong>Union Public Service Commission (UPSC)</strong> द्वारा <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> के लिए प्रकाशित ताज़ा अपडेट ने सिविल सेवा एवं राज्य लोक सेवा आयोग (UPSC / State PSC) से जुड़े परीक्षार्थियों को स्पष्ट दिशा प्रदान की है। विज्ञापन में उल्लिखित <strong>394 Posts (NDA Army: 208, Navy: 42, Air Force: 120, Naval Academy: 24)</strong> विवरण और <strong>22 Dec 2026</strong> जैसी महत्वपूर्ण समय-सारणी को ध्यान में रखते हुए अभ्यर्थियों को अपनी तैयारी और दस्तावेज़ व्यवस्थापन अभी से व्यवस्थित कर लेना चाहिए, जिसकी पुष्टि सीधे <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in</a> पर की जा सकती है।</p>
-        <p>पात्रता मानदंडों के दृष्टिकोण से <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> में सम्मिलित होने वाले आवेदकों के लिए न्यूनतम शैक्षणिक अर्हता <strong>12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy &amp; Naval Academy: 12th with Physics &amp; Maths)</strong> तथा आयु सीमा <strong>Born between 02 July 2008 and 01 July 2011 (16.5 to 19.5 Years)</strong> तय की गई है। आरक्षित वर्गों (SC, ST, OBC-NCL, EWS एवं PwBD) के अभ्यर्थियों को आयु व अर्हक अंकों में छूट केवल <strong>Union Public Service Commission (UPSC)</strong> के नवीनतम प्रारूप वाले वैध प्रमाण-पत्र प्रस्तुत करने पर ही अनुमन्य होती है।</p>
-        <h3>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts चयन चरण, पात्रता सत्यापन एवं तैयारी रणनीति</h3>
-        <p><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> की तैयारी करने वाले उम्मीदवारों को प्रारंभिक परीक्षा (Prelims), मुख्य लिखित परीक्षा (Mains Descriptive) एवं व्यक्तित्व परीक्षण/साक्षात्कार (Interview) के प्रत्येक स्तर के लिए संतुलित समय-सारणी बनानी चाहिए। प्रमुख विषयों में भारतीय राजव्यवस्था (Polity), आधुनिक इतिहास, भूगोल, अर्थव्यवस्था, पर्यावरण एवं समसामयिक विश्लेषण पर विशेष पकड़ बनाएं और सप्ताह में कम से कम दो बार समयबद्ध मॉक टेस्ट हल कर गलत होने वाले प्रश्नों का पृथक विश्लेषण करें।</p>
-        <h3>आधिकारिक पोर्टल (upsc.gov.in) उपयोग व आवश्यक चेकलिस्ट</h3>
-        <p><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> के लिए कोई भी ऑनलाइन कार्य केवल अधिकृत वेबसाइट <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in</a> पर डेस्कटॉप या सुरक्षित ब्राउज़र के माध्यम से ही संपादित करें। अंतिम दिनों (<strong>22 Dec 2026</strong> के समीप) सर्वर पर भारी ट्रैफिक होने के कारण पेज धीमा हो सकता है, इसलिए समय रहते पंजीकरण, दस्तावेज़ अपलोड और फाइनल प्रिंट की पीडीएफ डाउनलोड कर सुरक्षित रखें।</p>
-        <p><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> विद्यार्थियों और रोज़गार की तैयारी कर रहे युवाओं को <strong>Union Public Service Commission (UPSC)</strong> के प्रतिष्ठित दायरे में आगे बढ़ने का ठोस मंच प्रदान करता है। हमने ऊपर दी गई सभी तिथियां (<strong>22 Dec 2026</strong>), योग्यता (<strong>12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy &amp; Naval Academy: 12th with Physics &amp; Maths)</strong>) और श्रेणी विवरण <strong>upsc.gov.in</strong> के आधिकारिक प्रकाशनों के आधार पर संकलित किए हैं; किसी भी अंतिम निर्णय के लिए विभागीय गजट/विज्ञापन को ही सर्वोपरि माना जाए।</p>
-        <p><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> की समूची प्रक्रिया के दौरान ईमेल इनबॉक्स और एसएमएस अलर्ट नियमित रूप से जांचते रहें, क्योंकि <strong>Union Public Service Commission (UPSC)</strong> कई बार स्क्रूटनी, त्रुटि सुधार (Correction Window) या अतिरिक्त दस्तावेज़ अपलोड करने हेतु अल्प सूचना पर पोर्टल (<strong>upsc.gov.in</strong>) सक्रिय करता है। किसी भी संदिग्ध कॉल या अनधिकृत संदेश पर अपना OTP अथवा पासवर्ड कभी साझा न करें और न ही किसी थर्ड-पार्टी माध्यम को निजी दस्तावेज़ भेजें।</p>
-        <ul>
-          <li><strong>मूल अभिलेख मिलान:</strong> <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> हेतु 10वीं अंकसूची के अनुसार नाम व जन्मतिथि तथा <strong>12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy &amp; Naval Academy: 12th with Physics &amp; Maths)</strong> प्रमाण-पत्र पहले से तैयार रखें।</li>
-          <li><strong>आयु एवं श्रेणी सत्यापन:</strong> <strong>Born between 02 July 2008 and 01 July 2011 (16.5 to 19.5 Years)</strong> दायरे के अंतर्गत लागू आरक्षण या आयु छूट हेतु नवीनतम वैध प्रमाण-पत्र संलग्न करें।</li>
-          <li><strong>आधिकारिक माध्यम (upsc.gov.in):</strong> <strong>Union Public Service Commission (UPSC)</strong> द्वारा निर्धारित सभी ऑनलाइन चरण केवल <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in</a> के सुरक्षित पोर्टल से पूरे करें।</li>
-          <li><strong>रसीद व स्टेटस सुरक्षित रखना:</strong> <strong>22 Dec 2026</strong> संबंधित आवेदन या डाउनलोड प्रति (PDF Receipt) भविष्य के सत्यापन के लिए सहेज कर रखें।</li>
-        </ul>
-        <h3><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> — प्रमुख प्रश्नोत्तर (FAQ)</h3>
-        <ul>
-          <li><strong>प्रश्न 1: <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> के लिए आधिकारिक वेबसाइट कौन-सी है?</strong><br>उत्तर: <strong>Union Public Service Commission (UPSC)</strong> से संबंधित सभी आधिकारिक लिंक, नोटिस एवं फॉर्म केवल <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in</a> पर उपलब्ध कराए जाते हैं।</li>
-          <li><strong>प्रश्न 2: <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> की महत्वपूर्ण तिथि अथवा वर्तमान स्थिति क्या है?</strong><br>उत्तर: विभागीय सूचना के अनुसार निर्धारित तिथि/स्थिति <strong>22 Dec 2026</strong> है (प्रकाशन: <strong>02 Dec 2026</strong>)।</li>
-          <li><strong>प्रश्न 3: <strong>Union Public Service Commission (UPSC)</strong> द्वारा <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> में कौन-से अभ्यर्थी पात्र हैं?</strong><br>उत्तर: वे सभी अभ्यर्थी जो <strong>12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy &amp; Naval Academy: 12th with Physics &amp; Maths)</strong> उत्तीर्ण हैं और <strong>Born between 02 July 2008 and 01 July 2011 (16.5 to 19.5 Years)</strong> के भीतर आते हैं, आवेदन/परीक्षा हेतु पात्र हैं।</li>
-          <li><strong>प्रश्न 4: <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> में चयन अथवा सत्यापन की मुख्य प्रक्रिया क्या होती है?</strong><br>उत्तर: <strong>Union Public Service Commission (UPSC)</strong> के मानकों के अंतर्गत मुख्यतः प्रारंभिक परीक्षा (Prelims), मुख्य लिखित परीक्षा (Mains Descriptive) एवं व्यक्तित्व परीक्षण/साक्षात्कार (Interview) की प्रक्रिया अपनाई जाती है।</li>
-          <li><strong>प्रश्न 5: <strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> की आधिकारिक सूचना की अंतिम पुष्टि कहाँ से करें?</strong><br>उत्तर: किसी भी आवेदन या दस्तावेज़ प्रक्रिया से पहले <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in</a> पर जारी मूल PDF अवश्य पढ़ें।</li>
-        </ul>
+      <h2>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts — मुख्य विवरण एवं मार्गदर्शन</h2>
+      <div style="font-size:0.94rem;line-height:1.85;color:var(--text-main);">
+        <p><strong>UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts</strong> से जुड़ी आधिकारिक सूचना <strong>Union Public Service Commission (UPSC)</strong> द्वारा प्रकाशित कर दी गई है। जो अभ्यर्थी लंबे समय से इस परीक्षा या भर्ती प्रक्रिया का इंतजार कर रहे थे, उनके लिए यह अपडेट करियर निर्माण का एक सुनहरा अवसर है। किसी भी सरकारी प्रक्रिया में शामिल होने से पहले उसके सभी नियमों, शैक्षणिक योग्यताओं, आयु सीमा और महत्वपूर्ण तिथियों को गहराई से समझना आवश्यक होता है, ताकि आवेदन या परीक्षा के दौरान कोई तकनीकी या दस्तावेजी त्रुटि न हो।</p>
+        <p><strong>पात्रता, शैक्षणिक योग्यता और आयु सीमा का विश्लेषण:</strong> इस भर्ती प्रक्रिया में भाग लेने के लिए न्यूनतम शैक्षणिक योग्यता <strong>12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy &amp; Naval Academy: 12th with Physics &amp; Maths)</strong> और आयु सीमा <strong>Born between 02 July 2008 and 01 July 2011 (16.5 to 19.5 Years)</strong> निर्धारित की गई है। ध्यान रहे कि शैक्षणिक योग्यता से संबंधित सभी अंकसूचियां और प्रमाण-पत्र आवेदन की अंतिम तिथि से पहले या अधिसूचना में दी गई कट-ऑफ तारीख तक प्राप्त होने चाहिए। आरक्षित वर्गों (OBC नॉन-क्रीमी लेयर, SC, ST, EWS, दिव्यांग एवं भूतपूर्व सैनिक) के उम्मीदवारों को सरकारी नियमानुसार ऊपरी आयु सीमा में छूट का लाभ दिया जाता है, बशर्ते उनके पास सक्षम प्राधिकारी द्वारा जारी वैध प्रमाण-पत्र उपलब्ध हो।</p>
+        <p><strong>ऑनलाइन आवेदन व दस्तावेज अपलोड करने की सही विधि:</strong> ऑनलाइन फॉर्म भरते समय हमेशा डेस्कटॉप या लैपटॉप का उपयोग करना बेहतर रहता है ताकि फाइल अपलोड या पेमेंट के समय कोई नेटवर्क बाधा न आए। फॉर्म शुरू करने से पहले अपनी 10वीं व 12वीं की मार्कशीट, स्नातक/डिप्लोमा प्रमाण-पत्र, आधार कार्ड, हालिया रंगीन पासपोर्ट फोटो (सफेद बैकग्राउंड में 20KB से 50KB), और सफेद कागज पर काले या नीले पेन से किए गए स्पष्ट हस्ताक्षर (10KB से 20KB) स्कैन करके रखें। फॉर्म में आपका नाम, माता-पिता का नाम और जन्मतिथि 10वीं की मार्कशीट से अक्षरशः मेल खानी चाहिए। आवेदन शुल्क का भुगतान केवल आधिकारिक पेमेंट गेटवे (UPI, नेट बैंकिंग, डेबिट/क्रेडिट कार्ड) से करें और फाइनल प्रिंटआउट की पीडीएफ सुरक्षित रखें।</p>
+        <p><strong>चयन प्रक्रिया और परीक्षा तैयारी की प्रभावी रणनीति:</strong> किसी भी प्रतियोगी परीक्षा में सफलता केवल मेहनत से नहीं, बल्कि सही दिशा में की गई स्मार्ट तैयारी से मिलती है। सबसे पहले पूरे पाठ्यक्रम (Syllabus) को छोटे-छोटे साप्ताहिक लक्ष्यों में विभाजित करें। सामान्य ज्ञान (GK/GS), समसामयिक घटनाक्रम (Current Affairs), तर्कशक्ति (Reasoning), संख्यात्मक अभियोग्यता (Mathematics) और भाषा (हिंदी/अंग्रेजी) के बुनियादी सिद्धांतों को मजबूत करें। पिछले 5 वर्षों के प्रश्नपत्रों (PYQs) को हल करने से परीक्षा के कठिनाई स्तर और बार-बार पूछे जाने वाले टॉपिक्स की सटीक समझ विकसित होती है। सप्ताह में कम से कम दो फुल-लेंथ मॉक टेस्ट दें और प्रत्येक टेस्ट के बाद अपनी गलतियों का विश्लेषण करें ताकि नकारात्मक अंकन (Negative Marking) से बचा जा सके।</p>
+        <p><strong>दस्तावेज सत्यापन (Document Verification) के लिए आवश्यक चेकलिस्ट:</strong> चयन के अंतिम चरण में दस्तावेज सत्यापन सबसे निर्णायक होता है। इसके लिए आपके पास 10वीं-12वीं के मूल प्रमाण-पत्र, उच्च शिक्षा की डिग्री/मार्कशीट, जाति प्रमाण-पत्र (नवीनतम प्रारूप में), ईडब्ल्यूएस/निवास प्रमाण-पत्र, फोटो पहचान पत्र, और ऑनलाइन आवेदन फॉर्म की हार्ड कॉपी व फीस रसीद होनी चाहिए। यदि किसी प्रमाण-पत्र में नाम या पते की वर्तनी में अंतर है, तो समय रहते उसमें सुधार करवा लें।</p>
+        <h3>महत्वपूर्ण प्रश्नोत्तर (Frequently Asked Questions)</h3>
+      <ul>
+        <li><strong>प्रश्न 1: UPSC NDA &amp; NA (I) Recruitment 2027 (Army, Navy, Air Force) - 394 Posts के लिए आधिकारिक वेबसाइट कौन-सी है?</strong><br>उत्तर: सभी आधिकारिक सूचनाएं, एडमिट कार्ड और परिणाम केवल <strong>Union Public Service Commission (UPSC)</strong> के अधिकृत पोर्टल पर ही जारी किए जाते हैं।</li>
+        <li><strong>प्रश्न 2: इस अपडेट के लिए न्यूनतम योग्यता और आयु सीमा क्या है?</strong><br>उत्तर: शैक्षणिक योग्यता <strong>12th Pass / Appearing (Army Wing: Any Stream; Air Force, Navy &amp; Naval Academy: 12th with Physics &amp; Maths)</strong> और आयु सीमा <strong>Born between 02 July 2008 and 01 July 2011 (16.5 to 19.5 Years)</strong> निर्धारित है (आरक्षित वर्गों को नियमानुसार छूट मिलती है)।</li>
+        <li><strong>प्रश्न 3: ऑनलाइन आवेदन या पोर्टल लॉगिन करते समय किन बातों का ध्यान रखें?</strong><br>उत्तर: अपना रजिस्ट्रेशन नंबर, पासवर्ड और ईमेल आईडी सुरक्षित रखें, फोटो व हस्ताक्षर सही साइज में अपलोड करें और अंतिम तिथि से पहले प्रक्रिया पूरी करें।</li>
+        <li><strong>प्रश्न 4: परीक्षा में नेगेटिव मार्किंग से कैसे बचें?</strong><br>उत्तर: केवल उन्हीं प्रश्नों को हल करें जिनमें आप आश्वस्त हों; अनिश्चित प्रश्नों पर तुक्का लगाने से बचें और मॉक टेस्ट से अभ्यास करें।</li>
+      </ul>
       </div>
 
       <div class="editorial-box">
@@ -178,16 +229,112 @@
         <div><strong>आधिकारिक स्रोत (Official Source):</strong> <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in</a> • <strong>प्रकाशित तिथि:</strong> 02 Dec 2026</div>
         <div>अस्वीकरण: यह एक स्वतंत्र शैक्षिक सूचना पोर्टल है। किसी भी आवेदन या शुल्क भुगतान से पूर्व विभाग की आधिकारिक वेबसाइट पर मूल विज्ञापन अवश्य देखें।</div>
       </div>
+            </div>
+      </div>
+      <aside class="psn-sidebar">
+        <div class="psn-side-card">
+          <div class="psn-side-head sh-blue">
+            <span>Latest Jobs</span>
+            <a href="/all-jobs">View All &rsaquo;</a>
+          </div>
+          <ul class="psn-side-list" id="sideJobsList">
+            <li><small>Loading Latest Jobs...</small></li>
+          </ul>
+        </div>
+        <div class="psn-side-card">
+          <div class="psn-side-head sh-red">
+            <span>Admit Card</span>
+            <a href="/#admit-card">View All &rsaquo;</a>
+          </div>
+          <ul class="psn-side-list" id="sideAdmitList">
+            <li><small>Loading Admit Cards...</small></li>
+          </ul>
+        </div>
+        <div class="psn-side-card">
+          <div class="psn-side-head sh-green">
+            <span>Result</span>
+            <a href="/#results">View All &rsaquo;</a>
+          </div>
+          <ul class="psn-side-list" id="sideResultList">
+            <li><small>Loading Results...</small></li>
+          </ul>
+        </div>
+        <div class="psn-side-card">
+          <div class="psn-side-head sh-indigo">
+            <span>CPCT Mock Test</span>
+            <a href="/cpct-typing">View All &rsaquo;</a>
+          </div>
+          <div class="psn-cpct-body">
+            <div class="psn-cpct-icon"><svg class="psn-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h2M11 9h2M15 9h2M7 13h2M11 13h6"/></svg></div>
+            <h3 style="margin:0 0 4px;font-size:1.02rem;font-weight:800;color:#312e81;">Practice Daily</h3>
+            <p style="margin:0 0 8px;font-size:0.8rem;color:#475569;">Hindi + English Typing Test</p>
+            <span class="psn-free-tag">FREE TEST</span>
+            <a href="/cpct-typing" class="psn-cpct-btn">Start Free Test &rsaquo;</a>
+          </div>
+        </div>
+        <div class="psn-side-wa">
+          <p>Get Free Job Alerts on WhatsApp</p>
+          <a href="https://chat.whatsapp.com/FTHWpwNXuLc5V4jZiOWsoL?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">Join Now &rsaquo;</a>
+        </div>
+      </aside>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom">
-        <div>© 2026-27 <strong>Pradeep Sarkari News</strong> • <a href="/about">About</a> • <a href="/privacy-policy">Privacy Policy</a> • <a href="/terms">Terms</a> • <a href="/disclaimer">Disclaimer</a> • <a href="/contact">Contact</a></div>
+    <div class="psn-footer-trust">
+    <div class="psn-container">
+      <div class="psn-trust-grid">
+        <div class="psn-trust-item">100% Free Mock Tests</div>
+        <div class="psn-trust-item">Updated Daily Jobs</div>
+        <div class="psn-trust-item">Trusted by Students</div>
+      </div>
+    </div>
+  </div>
+  <footer class="psn-footer">
+    <div class="psn-container">
+      <div class="psn-footer-grid">
+        <div>
+          <h4>Pradeep Sarkari News</h4>
+          <p style="margin:0 0 10px;line-height:1.55;color:#475569;">Official dates &amp; notifications verified from respective government portals.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <a href="https://chat.whatsapp.com/FTHWpwNXuLc5V4jZiOWsoL?s=cl&p=a&iam=2" class="social-pill wa" target="_blank" rel="noopener noreferrer">WhatsApp Group</a>
+            <a href="https://t.me/padeepsarkarinews" class="social-pill tg" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/all-jobs">Latest Jobs</a></li>
+            <li><a href="/#admit-card">Admit Card</a></li>
+            <li><a href="/#results">Result</a></li>
+            <li><a href="/cpct-typing">CPCT Mock Test</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Important Links</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <p style="margin:0 0 6px;color:#475569;">Email: <a href="mailto:pradeepthkre1223@gmail.com" style="color:#1d4ed8;font-weight:700;">pradeepthkre1223@gmail.com</a></p>
+          <a href="https://whatsapp.com/channel/0029VbEm1A66BIEi02HD2F3i" target="_blank" rel="noopener noreferrer" style="color:#15803d;font-weight:700;">WhatsApp Channel</a>
+        </div>
+      </div>
+      <div class="psn-footer-bottom">
+        &copy; 2026-27 <strong>Pradeep Sarkari News</strong> • Verified Educational Information Portal
       </div>
     </div>
   </footer>
-  <script src="/js/cookie-consent.js?v=20261213" defer></script>
+  <script src="/js/data.js?v=20261212" defer></script>
+  <script src="/js/data-latest-jobs.js?v=20261212b" defer></script>
+  <script src="/js/data-admit-cards.js?v=20261211" defer></script>
+  <script src="/js/data-results.js?v=20261208" defer></script>
+  <script src="/js/pastel-job-sidebar.js?v=20261225" defer></script>
 </body>
 </html>
