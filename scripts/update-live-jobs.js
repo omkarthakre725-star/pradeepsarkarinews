@@ -7,6 +7,11 @@
 const fs = require('fs');
 const path = require('path');
 
+if (!process.argv.includes('--manual-allow')) {
+  console.log('Auto-update disabled for AdSense compliance. Pass --manual-allow only for intentional manual runs.');
+  process.exit(0);
+}
+
 const ROOT_DIR = path.resolve(__dirname, '..');
 const LIVE_JSON_PATH = path.join(ROOT_DIR, 'live_updates.json');
 const ANDROID_LIVE_JSON_PATH = path.join(ROOT_DIR, 'android-app', 'app', 'src', 'main', 'assets', 'www', 'live_updates.json');
@@ -364,12 +369,12 @@ async function run() {
     const todayIso = getTodayIST().toISOString().slice(0, 10);
     const smOrig = fs.readFileSync(sitemapPath, 'utf8');
     let smNew = smOrig.replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, `<lastmod>${todayIso}</lastmod>`);
-    const existingSmIds = new Set([...smNew.matchAll(/\/jobs\/([^<]+)/g)].map(m => decodeURIComponent(m[1])));
+    const existingSmIds = new Set([...smNew.matchAll(/\?id=([^<]+)/g)].map(m => m[1]));
     const newEntries = [];
     for (const item of finalList) {
       if (item.id && !existingSmIds.has(item.id)) {
         existingSmIds.add(item.id);
-        newEntries.push(`  <url>\n    <loc>https://pradeepsarkarinews.com/jobs/${encodeURIComponent(item.id)}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`);
+        newEntries.push(`  <url>\n    <loc>https://pradeepsarkarinews.com/job-details?id=${item.id}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`);
       }
     }
     if (newEntries.length > 0) {
