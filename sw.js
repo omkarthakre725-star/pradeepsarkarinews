@@ -3,7 +3,7 @@
  * Full Offline & Instant Load for Mobile App & Desktop PWA
  */
 
-const CACHE_NAME = 'psn-cache-v5.0';
+const CACHE_NAME = 'psn-cache-v5.1';
 const CORE_ASSETS = [
   './',
   'index.html',
@@ -70,7 +70,7 @@ self.addEventListener('fetch', (event) => {
   // Stale-While-Revalidate for JS, CSS, Fonts, Icons (instant load from cache)
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
-      const fetchPromise = fetch(event.request).then((networkResponse) => {
+      const fetchPromise = fetch(event.request, { cache: 'reload' }).then((networkResponse) => {
         if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
           const responseToCache = networkResponse.clone();
           caches.open(CACHE_NAME).then((cache) => {
