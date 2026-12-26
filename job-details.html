@@ -9,7 +9,7 @@
   <title>Job Complete Details - Pradeep Sarkari News</title>
 
   <!-- Dynamic SEO, Canonical & Viral Social Share Meta Tags -->
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="robots" id="robotsMeta" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="description" id="metaDesc" content="Check complete official details, last date, eligibility, age limit, application fee, and direct apply link on Pradeep Sarkari News.">
   <link rel="canonical" id="canonicalLink" href="https://pradeepsarkarinews.com/job-details">
   <meta property="og:type" content="article">
@@ -18,12 +18,15 @@
   <meta property="og:title" id="ogTitle" content="Job Complete Details - Pradeep Sarkari News">
   <meta property="og:description" id="ogDesc" content="Verified Sarkari Job, Admit Card & Result Official Notification Details.">
   <meta property="og:url" id="ogUrl" content="https://pradeepsarkarinews.com/job-details">
+  <script src="js/static-job-slugs.js?v=20261227"></script>
   <script>
     (function() {
       try {
         var id = new URLSearchParams(window.location.search).get('id');
         if (id) {
-          var exactUrl = 'https://pradeepsarkarinews.com/job-details?id=' + encodeURIComponent(id);
+          var exactUrl = (typeof window.psnCanonicalJobUrl === 'function')
+            ? window.psnCanonicalJobUrl(id)
+            : 'https://pradeepsarkarinews.com/job-details?id=' + encodeURIComponent(id);
           var cl = document.getElementById('canonicalLink');
           var ou = document.getElementById('ogUrl');
           if (cl) cl.setAttribute('href', exactUrl);
@@ -1739,7 +1742,7 @@
         const el = document.getElementById(elId);
         if (!el) return;
         el.innerHTML = items.length
-          ? items.map(x => `<li><a href="/job-details?id=${encodeURIComponent(x.id)}">&#9656; ${esc(x.shortTitle || x.title)}</a><small>${esc(x.lastDate || x.postDate || fallbackLabel)}</small></li>`).join('')
+          ? items.map(x => { const u = (typeof window.psnJobUrl === 'function') ? window.psnJobUrl(x.id) : `/job-details?id=${encodeURIComponent(x.id)}`; return `<li><a href="${u}">&#9656; ${esc(x.shortTitle || x.title)}</a><small>${esc(x.lastDate || x.postDate || fallbackLabel)}</small></li>`; }).join('')
           : `<li><small>${esc(fallbackLabel)}</small></li>`;
       };
       const draw = (live) => {
@@ -1766,7 +1769,9 @@
     }
 
     function updateJobSEOAndSchema(item) {
-      const pageUrl = `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(item.id)}`;
+      const pageUrl = (typeof window.psnCanonicalJobUrl === 'function')
+        ? window.psnCanonicalJobUrl(item.id)
+        : `https://pradeepsarkarinews.com/job-details?id=${encodeURIComponent(item.id)}`;
       const dateHook = (item.lastDate && !/check|अधिसूचना|closed/i.test(item.lastDate)) ? ` (Last Date: ${item.lastDate})` : '';
       const titleText = `${item.title}${dateHook} — Direct Link & Full Details`;
       const descText = `${item.title}: Check Official Notification, ${item.totalVacancy || 'Vacancy Details'}, Last Date (${item.lastDate || 'Official Notice'}), Age Limit, Fee, Eligibility & Direct Apply Online Link on Pradeep Sarkari News.`;
@@ -1939,6 +1944,8 @@
         } catch (e) {}
       }
       if (!item) {
+        var rm = document.getElementById('robotsMeta');
+        if (rm) rm.setAttribute('content', 'noindex, follow');
         document.getElementById('postTitle').textContent = "Job Not Found or Link Expired";
         return;
       }
@@ -3065,7 +3072,7 @@
                 </span>
               </div>
               <h4 style="font-size:0.95rem; font-weight:800; color:var(--text-main); line-height:1.35; margin-bottom:6px;">
-                <a href="/job-details?id=${j.id}" style="color:inherit;">${j.shortTitle || j.title}</a>
+                <a href="${(typeof window.psnJobUrl === 'function') ? window.psnJobUrl(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" style="color:inherit;">${j.shortTitle || j.title}</a>
               </h4>
               <div style="font-size:0.78rem; color:var(--text-muted); line-height:1.4; margin-bottom:10px;">
                 <i class="fas fa-building"></i> ${j.organization || 'Govt Board'}
@@ -3073,7 +3080,7 @@
             </div>
             <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-color); padding-top:10px; margin-top:8px;">
               <span style="font-size:0.75rem; color:var(--text-muted);">अंतिम तिथि: <strong>${j.lastDate || 'Active'}</strong></span>
-              <a href="/job-details?id=${j.id}" class="col-action-btn" style="padding:4px 10px; font-size:0.78rem;">
+              <a href="${(typeof window.psnJobUrl === 'function') ? window.psnJobUrl(j.id) : '/job-details?id=' + encodeURIComponent(j.id)}" class="col-action-btn" style="padding:4px 10px; font-size:0.78rem;">
                 विवरण देखें <i class="fas fa-angle-right"></i>
               </a>
             </div>

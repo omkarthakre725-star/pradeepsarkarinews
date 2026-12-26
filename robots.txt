@@ -4,5 +4,6 @@ Disallow: /admin
 Disallow: /admin.html
 Disallow: /ebook-reader
 Disallow: /ebook-reader.html
+Disallow: /cdn-cgi/
 
 Sitemap: https://pradeepsarkarinews.com/sitemap.xml

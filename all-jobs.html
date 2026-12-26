@@ -1094,6 +1094,7 @@
   <script src="js/data-admit-cards.js?v=20261226"></script>
   <script src="js/data-results.js?v=20261226"></script>
   <script src="js/data-archive-jobs.js?v=20261226"></script>
+  <script src="js/static-job-slugs.js?v=20261227"></script>
   <script>
     (function () {
       let currentYearFilter = 'all';
@@ -1113,11 +1114,12 @@
           .replace(/'/g, '&#39;');
       }
 
-      // Safely route only verified static pages to /jobs/<id>, preventing Soft-404s!
+      // Safely route verified static pages to /jobs/<id>, preventing duplicate /job-details?id= & Soft-404s
       function getDetailUrl(item) {
-        const isFile = window.location.protocol === 'file:';
-        const id = item.id || '';
+        const id = (item && item.id) || '';
         if (!id) return '/all-jobs';
+        if (typeof window.psnJobUrl === 'function') return window.psnJobUrl(id);
+        const isFile = window.location.protocol === 'file:';
         return isFile ? `job-details.html?id=${encodeURIComponent(id)}` : `/job-details?id=${encodeURIComponent(id)}`;
       }
 
@@ -1280,11 +1282,11 @@
         const topResults = uniqueTop([...resultCurated, ...liveResults], 5);
 
         document.getElementById('sideAdmitList').innerHTML = topAdmits.length
-          ? topAdmits.map(a => `<li><a href="/job-details?id=${encodeURIComponent(a.id)}">&#9656; ${sanitize(a.shortTitle || a.title)}</a><small>${sanitize(a.lastDate || a.postDate || 'Check Status')}</small></li>`).join('')
+          ? topAdmits.map(a => `<li><a href="${getDetailUrl(a)}">&#9656; ${sanitize(a.shortTitle || a.title)}</a><small>${sanitize(a.lastDate || a.postDate || 'Check Status')}</small></li>`).join('')
           : '<li><small>Check Admit Cards on Home Page</small></li>';
 
         document.getElementById('sideResultList').innerHTML = topResults.length
-          ? topResults.map(r => `<li><a href="/job-details?id=${encodeURIComponent(r.id)}">&#9656; ${sanitize(r.shortTitle || r.title)}</a><small>${sanitize(r.lastDate || r.postDate || 'Check Result')}</small></li>`).join('')
+          ? topResults.map(r => `<li><a href="${getDetailUrl(r)}">&#9656; ${sanitize(r.shortTitle || r.title)}</a><small>${sanitize(r.lastDate || r.postDate || 'Check Result')}</small></li>`).join('')
           : '<li><small>Check Results on Home Page</small></li>';
       }
 

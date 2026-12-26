@@ -20,12 +20,15 @@
 
 /js/*
   Cache-Control: public, max-age=604800, s-maxage=604800, stale-while-revalidate=2592000
+  X-Robots-Tag: noindex
 
 /js/data*.js
   Cache-Control: public, max-age=600, s-maxage=3600, stale-while-revalidate=86400
+  X-Robots-Tag: noindex
 
 /live_updates.json
   Cache-Control: public, max-age=300, s-maxage=900, stale-while-revalidate=3600
+  X-Robots-Tag: noindex
 
 /assets/*
   Cache-Control: public, max-age=2592000, s-maxage=2592000, immutable
