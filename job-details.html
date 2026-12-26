@@ -74,7 +74,7 @@
   </noscript>
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css?v=20261208">
+  <link rel="stylesheet" href="css/style.css?v=20261209">
   <style>
     .details-page-container {
       padding: 16px 0 50px;
@@ -1246,7 +1246,7 @@
                 ३. प्रिव्यू एवं परिणाम (Preview & Status):
               </label>
               <div style="border:1px solid var(--border-color); background:var(--bg-card); border-radius:var(--radius-sm); padding:10px; text-align:center; min-height:120px; display:flex; flex-direction:column; align-items:center; justify-content:center;">
-                <img id="detailResizerPreview" src="" alt="Preview" style="display:none; max-height:110px; border-radius:4px; border:1px solid var(--border-color); margin-bottom:6px; object-fit:contain;">
+                <img id="detailResizerPreview" alt="Preview" style="display:none; max-height:110px; border-radius:4px; border:1px solid var(--border-color); margin-bottom:6px; object-fit:contain;">
                 <div id="detailResizerStatus" style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">
                   कृपया पहले कोई फ़ोटो या हस्ताक्षर चुनें।
                 </div>
@@ -1654,7 +1654,7 @@
     // Lazy-load optional heavy modules (~290 KB) after page is interactive for <1s load
     window.addEventListener('load', () => {
       const loadOpt = () => {
-        ['js/test-questions.js?v=20261208', 'js/test-series.js?v=20261208', 'js/ebook-store.js?v=20261208'].forEach(src => {
+        ['js/test-questions.js?v=20261208', 'js/test-series.js?v=20261208'].forEach(src => {
           const s = document.createElement('script');
           s.src = src;
           s.async = false;
@@ -1941,7 +1941,7 @@
         return;
       }
 
-      document.title = `${item.title}${(item.lastDate && !/check|अधिसूचना|closed/i.test(item.lastDate)) ? ` (Last Date: ${item.lastDate})` : ''} — Direct Link | Pradeep Sarkari News`;
+      document.title = `${item.title}${(item.lastDate && !/check|अधिसूचना|closed/i.test(item.lastDate)) ? ` (Last Date: ${item.lastDate})` : ''} – Apply Online, Eligibility & Fee | Pradeep Sarkari News`;
       updateJobSEOAndSchema(item);
       const bcCat = document.getElementById('breadcrumbCategory');
       if (bcCat) bcCat.textContent = item.category ? item.category.toUpperCase() : 'RECRUITMENT';

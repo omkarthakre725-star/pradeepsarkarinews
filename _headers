@@ -4,25 +4,10 @@
   X-Frame-Options: SAMEORIGIN
   X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
-  Cross-Origin-Opener-Policy: same-origin-allow-popups
-  X-Permitted-Cross-Domain-Policies: none
-  Content-Security-Policy: upgrade-insecure-requests; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://script.google.com https://wa.me;
-  Cache-Control: public, max-age=0, s-maxage=300, must-revalidate
-
-/admin
-  X-Robots-Tag: noindex, nofollow, noarchive
-  Cache-Control: no-store, no-cache, must-revalidate, private
-
-/admin.html
-  X-Robots-Tag: noindex, nofollow, noarchive
-  Cache-Control: no-store, no-cache, must-revalidate, private
-
-/jobs/*
-  Cache-Control: public, max-age=300, s-maxage=14400, stale-while-revalidate=86400
+  Cache-Control: public, max-age=120, s-maxage=900, stale-while-revalidate=86400
 
 /sitemap.xml
-  Cache-Control: public, max-age=60, s-maxage=300, must-revalidate
+  Cache-Control: public, max-age=300, s-maxage=600, stale-while-revalidate=86400
 
 /robots.txt
   Cache-Control: public, max-age=3600, s-maxage=86400
@@ -31,13 +16,16 @@
   Cache-Control: public, max-age=3600, s-maxage=86400
 
 /css/*
-  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+  Cache-Control: public, max-age=604800, s-maxage=604800, stale-while-revalidate=2592000
 
 /js/*
-  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+  Cache-Control: public, max-age=604800, s-maxage=604800, stale-while-revalidate=2592000
 
 /js/data*.js
-  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  Cache-Control: public, max-age=600, s-maxage=3600, stale-while-revalidate=86400
+
+/live_updates.json
+  Cache-Control: public, max-age=300, s-maxage=900, stale-while-revalidate=3600
 
 /assets/*
-  Cache-Control: public, max-age=2592000, immutable
+  Cache-Control: public, max-age=2592000, s-maxage=2592000, immutable
