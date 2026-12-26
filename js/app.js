@@ -3,14 +3,6 @@
  * Modern, Clean, Fast & High Performance
  */
 
-function getDirectJobUrl(id, category) {
-  const sid = String(id || '');
-  if (sid && category !== 'notifications' && !sid.startsWith('custom-')) {
-    return '/jobs/' + encodeURIComponent(sid);
-  }
-  return '/job-details?id=' + encodeURIComponent(sid);
-}
-
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   renderBreakingNews();
@@ -94,12 +86,8 @@ function renderBreakingNews() {
   const items = [...SARKARI_DATA.breakingNews, ...SARKARI_DATA.breakingNews];
   
   items.forEach(news => {
-    const rawLink = String(news.link || '');
-    const resolvedLink = rawLink.startsWith('/job-details?id=')
-      ? getDirectJobUrl(decodeURIComponent(rawLink.split('id=')[1].split('&')[0]), '')
-      : rawLink;
     html += `
-      <a href="${resolvedLink}" class="ticker-item" onclick="handleNewsClick(event, '${resolvedLink}')">
+      <a href="${news.link}" class="ticker-item" onclick="handleNewsClick(event, '${news.link}')">
         <span>${news.text}</span>
         ${news.isNew ? '<span class="item-badge hot" style="margin-left:6px; font-size:0.65rem;">NEW</span>' : ''}
         <span class="ticker-dot">●</span>
@@ -148,7 +136,7 @@ function renderHotHighlights() {
     const dateLine = item.deadline ? `<div style="font-size:0.72rem; color:#fef08a; margin-top:3px; font-weight:700;"><i class="far fa-calendar-alt"></i> ${item.deadline} ${extPill}</div>` : '';
 
     return `
-      <a href="${getDirectJobUrl(item.id, item.category)}" target="_blank" rel="noopener noreferrer" class="hot-card ${item.color}" style="text-decoration:none;">
+      <a href="/job-details?id=${item.id}" class="hot-card ${item.color}" style="text-decoration:none;">
         <div>
           <h3 class="hot-card-title">${item.title}</h3>
           <span class="hot-card-tag">${item.tag}</span>
@@ -172,17 +160,13 @@ function dedupeCategoryItems(items) {
   for (const it of items) {
     if (!it || !it.id) continue;
     if (seenIds.has(it.id)) continue;
-    const rawStr = `${it.title || it.shortTitle || ''} ${it.postDate || ''} ${it.lastDate || ''}`;
-    const yrMatch = rawStr.match(/\b(202[3-8])\b/);
-    const yrKey = yrMatch ? yrMatch[1] : '';
     const topic = (it.title || it.shortTitle || '').toLowerCase()
-      .replace(/\b(202[3-8]|out|today|released|declared|issued|check|download|pdf|link|active|notice|notification|apply|online|offline|recruitment|bharti|exam|date|schedule|answer|key|admit|card|result|merit|list|response|sheet|know|how|to|raise|objection|direct|here|for|at|in|on|the|and|with|from|vacancies|posts|form|live)\b/g, ' ')
+      .replace(/\b(2025|2026|2027|out|today|released|declared|issued|check|download|pdf|link|active|notice|notification|apply|online|offline|recruitment|bharti|exam|date|schedule|answer|key|admit|card|result|merit|list|response|sheet|know|how|to|raise|objection|direct|here|for|at|in|on|the|and|with|from|vacancies|posts|form|live)\b/g, ' ')
       .replace(/[^a-z0-9\u0900-\u097F]/g, '')
       .slice(0, 26);
-    const topicWithYear = `${yrKey}_${topic}`;
-    if (topic.length >= 8 && seenTopics.has(topicWithYear)) continue;
+    if (topic.length >= 8 && seenTopics.has(topic)) continue;
     seenIds.add(it.id);
-    if (topic.length >= 8) seenTopics.add(topicWithYear);
+    if (topic.length >= 8) seenTopics.add(topic);
     out.push(it);
   }
   return out;
@@ -191,10 +175,9 @@ function dedupeCategoryItems(items) {
 function renderAllColumns(filterCategory = 'all', searchQuery = '') {
   const customPosts = typeof getCustomAdminPosts === 'function' ? getCustomAdminPosts() : [];
   const autoPosts = typeof getAutoFetchedPosts === 'function' ? getAutoFetchedPosts() : [];
-  const archiveJobs = (typeof window !== 'undefined' && Array.isArray(window.SARKARI_ARCHIVE_JOBS)) ? window.SARKARI_ARCHIVE_JOBS : [];
-
-  // Curated SARKARI_DATA takes priority over duplicate RSS autoPosts & 2-year historical archive
-  const allJobs = dedupeCategoryItems([...SARKARI_DATA.jobs, ...customPosts.filter(p => p.category === 'latest-jobs'), ...autoPosts.filter(p => p.category === 'latest-jobs'), ...archiveJobs]);
+  
+  // Curated SARKARI_DATA takes priority over duplicate RSS autoPosts so verified dates/vacancies win!
+  const allJobs = dedupeCategoryItems([...SARKARI_DATA.jobs, ...customPosts.filter(p => p.category === 'latest-jobs'), ...autoPosts.filter(p => p.category === 'latest-jobs')]);
   const allAdmit = dedupeCategoryItems([...SARKARI_DATA.admitCards, ...customPosts.filter(p => p.category === 'admit-card'), ...autoPosts.filter(p => p.category === 'admit-card')]);
   const allResults = dedupeCategoryItems([...SARKARI_DATA.results, ...customPosts.filter(p => p.category === 'results'), ...autoPosts.filter(p => p.category === 'results')]);
   const allKeys = dedupeCategoryItems([...SARKARI_DATA.answerKeys, ...customPosts.filter(p => p.category === 'answer-key'), ...autoPosts.filter(p => p.category === 'answer-key')]);
@@ -299,35 +282,37 @@ function getVacancyPopularityScore(item) {
   let score = 10;
   const text = ((item.id || '') + ' ' + (item.title || '') + ' ' + (item.shortTitle || '') + ' ' + (item.organization || '')).toLowerCase();
 
-  // Mega application volume & active student demand in India:
-  if (text.includes('up police') || text.includes('mp police') || text.includes('police constable') || text.includes('subedar')) {
-    score += 170; // Police Constable / SI
-  } else if (text.includes('bsf') || text.includes('itbp') || text.includes('crpf') || text.includes('cisf') || text.includes('ssb') || text.includes('coast guard')) {
+  // Mega search demand & highest form volume exams ALWAYS appear at the TOP (Jobs, Admit Card & Result):
+  if (text.includes('ssc gd') || text.includes('ssc cgl') || text.includes('ssc chsl') || text.includes('ssc mts')) {
+    score += 200; // Top SSC national searches
+  } else if (text.includes('up police') || text.includes('mp police') || text.includes('delhi police') || text.includes('police constable') || text.includes('subedar')) {
+    score += 195; // Top Police Constable / SI searches
+  } else if (text.includes('rrb ntpc') || text.includes('rrb je') || text.includes('rrb group d') || text.includes('rrb alp') || text.includes('railway') || text.includes('rpf')) {
+    score += 190; // Top Railway RRB searches
+  } else if (text.includes('mppsc') || text.includes('upsc nda') || text.includes('upsc cds') || text.includes('upsc cse') || text.includes('upsc ies')) {
+    score += 182; // Top PSC & UPSC searches
+  } else if (text.includes('ibps clerk') || text.includes('ibps po') || text.includes('ibps rrb') || text.includes('sbi') || text.includes('rbi') || text.includes('lic')) {
+    score += 178; // Top Banking & Insurance searches
+  } else if (text.includes('ctet') || text.includes('lekhpal') || text.includes('upsssc') || text.includes('patwari')) {
+    score += 172; // Top Teaching & UP/MP State searches
+  } else if (text.includes('bsf') || text.includes('itbp') || text.includes('crpf') || text.includes('cisf') || text.includes('ssb') || text.includes('coast guard') || text.includes('navy') || text.includes('agniveer')) {
     score += 168; // Paramilitary & Defence
-  } else if (text.includes('ssc gd') || text.includes('gd constable') || text.includes('ssc cgl') || text.includes('ssc chsl') || text.includes('ssc')) {
-    score += 165; // SSC
-  } else if (text.includes('nda') || text.includes('cds')) {
-    score += 162; // UPSC NDA & CDS
-  } else if (text.includes('esic') || text.includes('barc')) {
-    score += 155; // Central Govt Medical & Scientific Officer
-  } else if (text.includes('ugc net') || text.includes('csir net')) {
-    score += 152; // NTA UGC NET
-  } else if (text.includes('sbi') || text.includes('rbi') || text.includes('bank of baroda') || text.includes('ibps')) {
-    score += 148; // Public Sector Banks
-  } else if (text.includes('ntpc') || text.includes('rrb') || text.includes('rpf')) {
-    score += 145; // Railway RRB
-  } else if (text.includes('agniveer') || text.includes('air force') || text.includes('afcat') || text.includes('army')) {
-    score += 140; // Defence Agniveer / AFCAT
+  } else if (text.includes('ssc')) {
+    score += 165;
+  } else if (text.includes('esic') || text.includes('barc') || text.includes('ugc net') || text.includes('csir net')) {
+    score += 155;
+  } else if (text.includes('ibps') || text.includes('bank')) {
+    score += 148;
+  } else if (text.includes('air force') || text.includes('afcat') || text.includes('army')) {
+    score += 140;
   } else if (text.includes('upsc') || text.includes('bpsc') || text.includes('tnpsc') || text.includes('uppsc') || text.includes('uksssc') || text.includes('jkssb')) {
-    score += 135; // Public Service Commissions
-  } else if (text.includes('upsssc') || text.includes('junior assistant')) {
-    score += 120; // UPSSSC
+    score += 135;
   } else if (text.includes('apprentice') || text.includes('trainee')) {
-    score += 50; // Apprentice / Trainee (placed below permanent govt vacancies)
+    score += 55;
   } else if (text.includes('ncvt') || text.includes('iti')) {
-    score += 65; // ITI
+    score += 65;
   } else if (text.includes('scholarship') || text.includes('nsp') || text.includes('hdfc')) {
-    score += 85; // Scholarships
+    score += 85;
   }
 
   if (item.badgeType === 'hot') score += 5;
@@ -472,27 +457,6 @@ function getGovtPriorityTier(item) {
     return 0;
   });
 
-  if (categoryType === 'latest-jobs') {
-    const isDept = (it) => /\b(ldce|departmental)\b/i.test((it.title || '') + ' ' + (it.shortTitle || '') + ' ' + (it.id || ''));
-    const rank = (it) => (it.isPrivate ? 2 : (isDept(it) ? 1 : 0));
-    activeItems.sort((a, b) => rank(a) - rank(b));
-  }
-
-  // Sort Past / Archived Records descending by closing/post date so latest closed appear before 2025 & 2024
-  const getPastSortMs = (it) => {
-    if (it.sortDate) {
-      const t = Date.parse(it.sortDate);
-      if (!isNaN(t)) return t;
-    }
-    if (typeof parseDeadlineDate === 'function') {
-      const pd = parseDeadlineDate(it.lastDate) || parseDeadlineDate(it.postDate);
-      if (pd) return pd.getTime();
-    }
-    const ym = `${it.lastDate || ''} ${it.postDate || ''} ${it.title || ''}`.match(/\b(202[3-7])\b/);
-    return ym ? Date.parse(`${ym[1]}-01-01`) : 0;
-  };
-  pastItems.sort((a, b) => getPastSortMs(b) - getPastSortMs(a));
-
   let finalHtml = '';
 
   // 1. Render Active Updates at the TOP
@@ -500,8 +464,16 @@ function getGovtPriorityTier(item) {
     finalHtml += renderSingleItemHtml(item, false);
   });
 
-  // 2. Render Past / Expired Records at the BOTTOM seamlessly (all 2026 closed + 2025 + 2024 vacancies)
+  // 2. Render Past / Expired Records at the BOTTOM with a clean separator
   if (pastItems.length > 0) {
+    if (activeItems.length > 0) {
+      finalHtml += `
+        <li class="past-records-header">
+          <i class="fas fa-history"></i>
+          <span>पूर्व भर्ती एवं पुराने विज्ञापन (Past / Archived Records - नीचे देखें)</span>
+        </li>
+      `;
+    }
     pastItems.forEach(item => {
       finalHtml += renderSingleItemHtml(item, true);
     });
@@ -550,7 +522,7 @@ function renderSingleItemHtml(item, isPast = false) {
     <li class="col-item" id="item-${item.id}">
       <span class="item-bullet">➤</span>
       <div class="item-content">
-        <a class="item-link" href="${getDirectJobUrl(item.id, item.category)}" target="_blank" rel="noopener noreferrer">
+        <a class="item-link" href="/job-details?id=${item.id}">
           ${item.shortTitle || item.title}
         </a>
         <div class="item-meta">
@@ -713,7 +685,6 @@ function filterViewByCategory(cat) {
 
   if (cat === 'all') {
     allCols.forEach(col => {
-      col.classList.remove('expanded-col');
       col.style.display = 'flex';
       col.style.gridColumn = '';
     });
@@ -724,12 +695,10 @@ function filterViewByCategory(cat) {
   allCols.forEach(col => {
     const colCat = col.getAttribute('data-cat');
     if (colCat === cat) {
-      col.classList.add('expanded-col');
       col.style.display = 'flex';
       col.style.gridColumn = '1 / -1';
       col.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } else {
-      col.classList.remove('expanded-col');
       col.style.display = 'none';
       col.style.gridColumn = '';
     }
@@ -744,8 +713,8 @@ function setupModal() {
 }
 
 function openJobDetailModal(id) {
-  // Open job detail in a new tab directly (avoiding 301 redirect)
-  window.open(getDirectJobUrl(id, ''), '_blank', 'noopener,noreferrer');
+  // Open job detail in a new tab
+  window.open(`/job-details?id=${encodeURIComponent(id)}`, '_blank', 'noopener,noreferrer');
 }
 
 document.addEventListener('click', (e) => {
@@ -857,7 +826,7 @@ function updateBookmarksUI() {
       ${bookmarkedItems.map(item => `
         <li class="col-item">
           <div class="item-content">
-            <a href="${getDirectJobUrl(item.id, item.category)}" target="_blank" rel="noopener noreferrer" class="item-link">${item.shortTitle || item.title}</a>
+            <a href="/job-details?id=${item.id}" class="item-link">${item.shortTitle || item.title}</a>
             <div class="item-meta">
               <span>${item.organization || 'Govt'}</span>
               ${item.lastDate ? `<span>• Last: ${item.lastDate}</span>` : ''}
@@ -1065,7 +1034,7 @@ function renderDailyActiveDigest() {
           <i class="fas fa-bolt" style="color:#ef4444;"></i> आज की प्रमुख सक्रिय भर्तियाँ
         </h3>
         <ul style="margin:0; padding-left:16px; font-size:0.84rem; line-height:1.65;">
-          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="${getDirectJobUrl(j.id, j.category)}" target="_blank" rel="noopener noreferrer" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
+          ${topFresh.map(j => `<li style="margin-bottom:4px;"><a href="/job-details?id=${j.id}" style="color:var(--text-main); font-weight:600; text-decoration:none;">${j.shortTitle || j.title}</a></li>`).join('')}
         </ul>
       </div>
     </div>
