@@ -7,6 +7,96 @@
  *
  *  [COPY-PASTE TEMPLATE] नई Job जोड़ने के लिए नीचे दिए गए { ... }, ब्लॉक को
  *  SARKARI_DATA.jobs = [
+  {
+    id: "rrc-er-apprentice-3304-2027",
+    title: "Railway RRC Eastern Railway Apprentice 2027 (3,304 Posts) – Apply Online",
+    shortTitle: "RRC ER Apprentice 2027 (3,304 Posts | Last: 21 Jan)",
+    category: "latest-jobs",
+    organization: "Railway Recruitment Cell – Eastern Railway (RRC ER)",
+    postDate: "27 Dec 2026",
+    lastDate: "21 Jan 2027",
+    totalVacancy: "3,304 Posts",
+    qualification: "10th Pass + ITI in Relevant Trade (Check Official Notice)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "पूर्व रेलवे (RRC Eastern Railway) में 3,304 अप्रेंटिस पदों पर भर्ती 2026-27 के लिए ऑनलाइन आवेदन 21 जनवरी 2027 तक स्वीकार किए जाएंगे। 10वीं + ITI पास अभ्यर्थी आधिकारिक पोर्टल rrcer.org से पूरी अधिसूचना पढ़कर आवेदन करें।",
+    dates: [{"label":"Post Date","value":"27 Dec 2026"},{"label":"Last Date to Apply Online","value":"21 Jan 2027"}],
+    links: [
+      { title: "Official Portal (rrcer.org)", url: "https://rrcer.org", type: "primary" }
+    ]
+  },
+  {
+    id: "crpf-paramedical-staff-502-2027",
+    title: "CRPF Paramedical Staff Recruitment 2027 (502 Posts) – Apply Online",
+    shortTitle: "CRPF Paramedical 2027 (502 Posts | 01–30 Jan)",
+    category: "latest-jobs",
+    organization: "Central Reserve Police Force (CRPF)",
+    postDate: "27 Dec 2026",
+    lastDate: "30 Jan 2027",
+    totalVacancy: "502 Posts",
+    qualification: "Relevant Paramedical / Group B & C Qualification (Check Notice)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "CRPF पैरामेडिकल स्टाफ भर्ती 2027 के तहत कुल 502 Group B एवं C पदों (Inspector, SI, ASI, Head Constable, Constable) पर ऑनलाइन आवेदन 01 जनवरी 2027 से 30 जनवरी 2027 तक rect.crpf.gov.in पर खुलेंगे।",
+    dates: [{"label":"Application Begin","value":"01 Jan 2027"},{"label":"Last Date to Apply Online","value":"30 Jan 2027"}],
+    links: [
+      { title: "Official Portal (rect.crpf.gov.in)", url: "https://rect.crpf.gov.in", type: "primary" }
+    ]
+  },
+  {
+    id: "uiic-assistant-400-2027",
+    title: "UIIC Assistant Recruitment 2026-27 (400 Posts) – Apply Online",
+    shortTitle: "UIIC Assistant 2027 (400 Posts | Open Now)",
+    category: "latest-jobs",
+    organization: "United India Insurance Company Limited (UIIC)",
+    postDate: "27 Dec 2026",
+    lastDate: "January 2027 (Check Notice)",
+    totalVacancy: "400 Posts",
+    qualification: "Graduation Degree (Check Official Notice)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "यूनाइटेड इंडिया इंश्योरेंस कंपनी लिमिटेड (UIIC) में 400 असिस्टेंट पदों के लिए भर्ती 2026-27 की आवेदन प्रक्रिया सक्रिय है। पात्र स्नातक उम्मीदवार आधिकारिक वेबसाइट uiic.co.in पर मूल विज्ञापन देखकर आवेदन करें।",
+    dates: [{"label":"Post Date","value":"27 Dec 2026"},{"label":"Application Window","value":"Active till January 2027 (Check Notice)"}],
+    links: [
+      { title: "Official Portal (uiic.co.in)", url: "https://uiic.co.in", type: "primary" }
+    ]
+  },
+  {
+    id: "jkssb-sub-inspector-274-2027",
+    title: "JKSSB Sub-Inspector (SI) Recruitment 2027 (274 Posts) – Full Details",
+    shortTitle: "JKSSB SI 2027 (274 Posts | 22 Jan–20 Feb)",
+    category: "latest-jobs",
+    organization: "Jammu & Kashmir Services Selection Board (JKSSB)",
+    postDate: "27 Dec 2026",
+    lastDate: "20 Feb 2027",
+    totalVacancy: "274 Posts",
+    qualification: "Graduation (Sub-Inspector & SI Telecommunication)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "जम्मू एवं कश्मीर सेवा चयन बोर्ड (JKSSB) द्वारा Home Department में Sub-Inspector एवं SI Telecommunication के 274 पदों पर भर्ती की घोषणा की गई है। ऑनलाइन आवेदन 22 जनवरी 2027 से 20 फरवरी 2027 तक चलेंगे।",
+    dates: [{"label":"Application Begin","value":"22 Jan 2027"},{"label":"Last Date to Apply Online","value":"20 Feb 2027"}],
+    links: [
+      { title: "Official Portal (jkssb.nic.in)", url: "https://jkssb.nic.in", type: "primary" }
+    ]
+  },
+  {
+    id: "ukmssb-xray-technician-18-2027",
+    title: "UKMSSB X-Ray Technician Recruitment 2027 (18 Posts) – Apply Online",
+    shortTitle: "UKMSSB X-Ray Tech 2027 (18 Posts | 31 Dec–20 Jan)",
+    category: "latest-jobs",
+    organization: "Uttarakhand Medical Service Selection Board (UKMSSB)",
+    postDate: "27 Dec 2026",
+    lastDate: "20 Jan 2027",
+    totalVacancy: "18 Posts",
+    qualification: "Diploma / Degree in X-Ray Technology (Check Notice)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "उत्तराखंड चिकित्सा सेवा चयन बोर्ड (UKMSSB) में Group C के अंतर्गत 18 एक्स-रे टेक्नीशियन पदों पर भर्ती के लिए ऑनलाइन आवेदन 31 दिसंबर 2026 से 20 जनवरी 2027 तक ukmssb.org पर स्वीकार किए जाएंगे।",
+    dates: [{"label":"Application Begin","value":"31 Dec 2026"},{"label":"Last Date to Apply Online","value":"20 Jan 2027"}],
+    links: [
+      { title: "Official Portal (ukmssb.org)", url: "https://ukmssb.org", type: "primary" }
+    ]
+  },
     {
       id: "nabard-assistant-manager-grade-a-2027",
       title: "NABARD Assistant Manager Grade A Recruitment 2027 (158 Posts) Online Form",
