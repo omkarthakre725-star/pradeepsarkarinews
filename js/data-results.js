@@ -5,7 +5,35 @@
  *  यहाँ से आप बिना बड़ी फाइल खोले नया Result आसानी से जोड़ सकते हैं।
  *
  *  [COPY-PASTE TEMPLATE] नया Result जोड़ने के लिए नीचे दिए गए { ... }, ब्लॉक को
- *  SARKARI_DATA.results = [ के ठीक बाद (सबसे ऊपर) पेस्ट करें:
+ *  SARKARI_DATA.results = [
+  {
+    id: "rrb-technician-grade1-result-2026",
+    title: "RRB Technician Grade 1 Result 2026 Out (CEN 02/2026) – DV List PDF",
+    shortTitle: "RRB Technician Grade 1 Result 2026 Out",
+    category: "results",
+    organization: "Railway Recruitment Boards (RRB)",
+    postDate: "28 Dec 2026",
+    lastDate: "Declared (DV Shortlist)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "रेलवे भर्ती बोर्ड (RRB) ने CEN 02/2026 के तहत Technician Grade 1 Signal का रिजल्ट और डॉक्यूमेंट वेरिफिकेशन (DV) शॉर्टलिस्ट लिंक जारी कर दिया है। अपने क्षेत्रीय RRB पोर्टल से रोल नंबर जांचें।",
+    dates: [{"label":"CEN Number","value":"CEN 02/2026"},{"label":"Result Status","value":"Declared (Late Dec 2026)"}],
+    links: [{ title: "Official Result Portal (rrbapply.gov.in)", url: "https://www.rrbapply.gov.in", type: "primary" }]
+  },
+  {
+    id: "mppsc-adpo-result-2026",
+    title: "MPPSC ADPO Result 2026 Out – Interview Shortlist PDF Download",
+    shortTitle: "MPPSC ADPO Result 2026 Out (Interview List)",
+    category: "results",
+    organization: "Madhya Pradesh Public Service Commission (MPPSC)",
+    postDate: "28 Dec 2026",
+    lastDate: "Declared on 22 Dec 2026",
+    isOpen: true,
+    isJustIn: true,
+    summary: "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने ADPO लिखित परीक्षा 2026 का परिणाम और साक्षात्कार (Interview) हेतु चयनित अभ्यर्थियों की मेरिट लिस्ट PDF mppsc.mp.gov.in पर जारी कर दी है।",
+    dates: [{"label":"Result Declared","value":"22 Dec 2026"},{"label":"Next Stage","value":"Interview / Document Verification"}],
+    links: [{ title: "Official Result Portal (mppsc.mp.gov.in)", url: "https://mppsc.mp.gov.in", type: "primary" }]
+  }, के ठीक बाद (सबसे ऊपर) पेस्ट करें:
  *
  *    {
  *      id: "my-new-result-2026",                   // यूनिक ID (बिना स्पेस के)
