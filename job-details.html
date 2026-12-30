@@ -1756,7 +1756,7 @@
         renderList('sideResultList', pick([...(sd.results || []), ...lv.filter(x => x.category === 'results')], 5), 'Check Results');
       };
       draw([]);
-      fetch('live_updates.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(draw).catch(() => {});
+      fetch('/live_updates.json').then(r => r.ok ? r.json() : []).then(draw).catch(() => {});
     }
 
     // Helper to safely extract numeric fee from string (e.g. '₹100/-' -> 100, '₹0/-' -> 0)
@@ -1928,7 +1928,7 @@
         const pt = document.getElementById('postTitle');
         if (pt) pt.textContent = "आधिकारिक विवरण लोड हो रहा है...";
         try {
-          const res = await fetch(`live_updates.json?_t=${Date.now()}`, { cache: 'no-cache' });
+          const res = await fetch('/live_updates.json');
           if (res.ok) {
             const list = await res.json();
             if (Array.isArray(list)) {
