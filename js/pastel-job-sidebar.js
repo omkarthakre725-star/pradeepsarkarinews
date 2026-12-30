@@ -57,7 +57,7 @@
       });
     }
     draw([]);
-    fetch('/live_updates.json', { cache: 'no-cache' })
+    fetch('/live_updates.json')
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(draw)
       .catch(function () {});
