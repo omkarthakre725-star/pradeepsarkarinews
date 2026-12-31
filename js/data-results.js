@@ -7,6 +7,28 @@
  *  [COPY-PASTE TEMPLATE] नया Result जोड़ने के लिए नीचे दिए गए { ... }, ब्लॉक को
  *  SARKARI_DATA.results = [
   {
+    id: "bsf-asi-steno-cbt-result-2026",
+    title: "BSF ASI Steno CBT Result 2026 Out – Merit List PDF & Cut Off",
+    shortTitle: "BSF ASI Steno CBT Result 2026 Out (4,534 Pass | Cut Off)",
+    category: "results",
+    organization: "Border Security Force (BSF)",
+    postDate: "31 Dec 2026",
+    lastDate: "Declared on 28 Dec 2026",
+    totalVacancy: "4,534 Shortlisted (Skill Test)",
+    isOpen: true,
+    isJustIn: true,
+    summary: "BSF ASI (Steno) CBT Result 2026 जारी हो चुका है। 4,534 उम्मीदवार Skill Test के लिए शॉर्टलिस्ट हुए। Category-wise Cut Off (UR: 60, OBC/EWS: 45, SC/ST: 40) व Merit List PDF rectt.bsf.gov.in से देखें।",
+    dates: [
+      { label: "CBT Exam Date", value: "03 Sep 2026" },
+      { label: "Result Declared", value: "28 Dec 2026" },
+      { label: "Shortlisted Candidates", value: "4,534 Candidates (Skill Test)" },
+      { label: "Next Stage", value: "Stenography Skill Test, DV & DME/RME" }
+    ],
+    links: [
+      { title: "Download Result / Merit List PDF (rectt.bsf.gov.in)", url: "https://rectt.bsf.gov.in", type: "primary" }
+    ]
+  },
+  {
     id: "rrb-technician-grade1-result-2026",
     title: "RRB Technician Grade 1 Result 2026 Out (CEN 02/2026) – DV List PDF",
     shortTitle: "RRB Technician Grade 1 Result 2026 Out",
