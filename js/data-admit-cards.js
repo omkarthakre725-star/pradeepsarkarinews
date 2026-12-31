@@ -5,7 +5,21 @@
  *  यहाँ से आप बिना बड़ी फाइल खोले नया Admit Card आसानी से जोड़ सकते हैं।
  *
  *  [COPY-PASTE TEMPLATE] नया Admit Card जोड़ने के लिए नीचे दिए गए { ... }, ब्लॉक को
- *  SARKARI_DATA.admitCards = [ के ठीक बाद (सबसे ऊपर) पेस्ट करें:
+ *  SARKARI_DATA.admitCards = [
+  {
+    id: "nta-jee-main-2027-session1-city-slip",
+    title: "NTA JEE Main 2027 Session 1 Exam City Slip Out – Direct Link",
+    shortTitle: "JEE Main 2027 Session 1 City Slip Out (20–28 Jan)",
+    category: "admit-card",
+    organization: "National Testing Agency (NTA)",
+    postDate: "31 Dec 2026",
+    lastDate: "Exam: 20–28 Jan 2027",
+    isOpen: true,
+    isJustIn: true,
+    summary: "NTA ने JEE Main 2027 Session 1 परीक्षा की Advance Exam City Intimation Slip 30 दिसंबर 2026 को जारी कर दी है। परीक्षाएं 20 से 28 जनवरी 2027 तक आयोजित होंगी। अभ्यर्थी jeemain.nta.nic.in से शहर और परीक्षा तिथि जांचें।",
+    dates: [{"label":"City Slip Released","value":"30 Dec 2026"},{"label":"Session 1 Exam Dates","value":"20–28 Jan 2027"}],
+    links: [{ title: "Check Exam City Slip (jeemain.nta.nic.in)", url: "https://jeemain.nta.nic.in", type: "primary" }]
+  }, के ठीक बाद (सबसे ऊपर) पेस्ट करें:
  *
  *    {
  *      id: "my-new-admit-card-2026",               // यूनिक ID (बिना स्पेस के)

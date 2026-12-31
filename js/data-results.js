@@ -7,6 +7,20 @@
  *  [COPY-PASTE TEMPLATE] नया Result जोड़ने के लिए नीचे दिए गए { ... }, ब्लॉक को
  *  SARKARI_DATA.results = [
   {
+    id: "csir-ugc-net-dec-2026-answer-key",
+    title: "NTA CSIR UGC NET Dec 2026 Answer Key Out – Download PDF",
+    shortTitle: "CSIR UGC NET Dec 2026 Answer Key Out",
+    category: "results",
+    organization: "National Testing Agency (NTA)",
+    postDate: "31 Dec 2026",
+    lastDate: "Released on 31 Dec 2026",
+    isOpen: true,
+    isJustIn: true,
+    summary: "NTA ने CSIR UGC NET December 2026 परीक्षा की प्रोविजनल Answer Key और Response Sheet 31 दिसंबर 2026 को जारी कर दी है। उम्मीदवार csirnet.nta.ac.in पर लॉगिन करके अपने उत्तर जांच सकते हैं और आपत्ति दर्ज कर सकते हैं।",
+    dates: [{"label":"Answer Key Released","value":"31 Dec 2026"},{"label":"Mode","value":"Online Login (Response Sheet + Key)"}],
+    links: [{ title: "Download Answer Key (csirnet.nta.ac.in)", url: "https://csirnet.nta.ac.in", type: "primary" }]
+  },
+  {
     id: "bsf-asi-steno-cbt-result-2026",
     title: "BSF ASI Steno CBT Result 2026 Out – Merit List PDF & Cut Off",
     shortTitle: "BSF ASI Steno CBT Result 2026 Out (4,534 Pass | Cut Off)",
